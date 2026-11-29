@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T17:39:39+09:00",
+ "updated": "2026-11-29T18:07:47+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 91,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "한국에서 바로 살 수 있는 딜을 위에, 그 밖의 딜을 아래에 놓았습니다. 각 구역 안에서는 ?에러페어 · ?비즈니스 · 신규... ANA·JAL 항공 이용 패키지 최대 2만엔 쿠폰 · 라쿠팩 JR 열차 이용 패키지 최대 1만2000엔 쿠폰 · 액티비티·체험 최대 10% 할인 ▶ 기사... 캐시백·프로모션 코드·쿠폰·브라우저 확장 프로그램 사용 시 오퍼 무효",
@@ -21021,9 +21021,30 @@
   }
  ],
  "errors": [
+  "gnews 'United Airlines Korea sale': HTTP Error 503: Service Unavailable",
+  "gnews 'Air Canada sale Korea': HTTP Error 503: Service Unavailable",
+  "gnews '대한항공 미주 특가': HTTP Error 503: Service Unavailable",
+  "gnews 'Air Canada promo code Seoul': HTTP Error 503: Service Unavailable",
+  "gnews '에어프레미아 미주 특가': HTTP Error 503: Service Unavailable",
+  "gnews 'site:aircanada.com ICN DEN June 2027 sale': HTTP Error 503: Service Unavailable",
+  "gnews '파라타항공 LA 특가 탑승기간': HTTP Error 503: Service Unavailable",
+  "gnews '인천 덴버 항공권 특가': HTTP Error 503: Service Unavailable",
+  "gnews '파라타항공 미주 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews '델타항공 프로모션 코드 한국': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 밴쿠버 경유 덴버': HTTP Error 429: Too Many Requests",
+  "gnews '에어프레미아 프로모션 LA': HTTP Error 503: Service Unavailable",
+  "gnews '미국행 항공권 특가 카드 할인': HTTP Error 503: Service Unavailable",
+  "gnews 'site:aircanada.com/ko-kr 프로모션 약관': HTTP Error 503: Service Unavailable",
+  "gnews '대한항공 미주 프로모션 2027': HTTP Error 503: Service Unavailable",
+  "gnews 'Delta Korea promo': HTTP Error 503: Service Unavailable",
+  "gnews '알래스카항공 한국 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews '델타항공 인천 출발 특가': HTTP Error 503: Service Unavailable",
+  "gnews 'ANA 미주 특가 한국 출발': HTTP Error 503: Service Unavailable",
+  "gnews '유나이티드항공 한국 출발 프로모션': HTTP Error 503: Service Unavailable",
   "gnews 'Air Canada Korea origin USA June 2027 promo code': HTTP Error 503: Service Unavailable",
-  "gnews 'Korean Air US sale': HTTP Error 503: Service Unavailable",
-  "gnews 'site:aircanada.com/ko-kr 프로모션 약관': HTTP Error 503: Service Unavailable"
+  "gnews '에어캐나다 할인 이벤트 카드': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 한국 출발 미국 할인코드 2027 6월': HTTP Error 503: Service Unavailable",
+  "gnews '일본항공 미주 특가 인천': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 87
+ "skipped_for_time": 0
 }
