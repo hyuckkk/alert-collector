@@ -1,8 +1,29 @@
 {
- "updated": "2026-11-29T11:07:48+09:00",
+ "updated": "2026-11-29T12:07:48+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 6,
+ "new_this_run": 3,
  "hits": [
+  {
+   "title": "지난해부터는 홍수기인 매년 6월 21일부터 9월 20일까지 수문 7개를 완전히 개방한 상태에서 유입되는 물을 즉시 방류하는 방식으로 운영되고 있습니다. 이는 댐 수위를 안정적으로... #괴산댐 #괴산댐방류 #충북 #괴산 #집중호우 #홍수 #장마 #댐방류 #괴산군 #기상청 #안전문자 #호우 #침수 #재난 #하천수위 #수문개방 #홍수기 #충북날씨 #폭우 #재난",
+   "url": "https://blog.naver.com/fassionfollow/224338920421",
+   "engine": "naver_all",
+   "query": "대청댐 홍수방류 재난문자",
+   "first_seen": "2026-11-29T12:07:48+09:00"
+  },
+  {
+   "title": "수위·강우·유량·댐 방류·조위 자료를 10분마다 모아 LSTM 시계열 모델로 수백 지점을 한꺼번에 예측합니다. 관측 자료가 부족한 지점은 물리모델 결과로 학습 자료를 채웠고, 홍수기가 끝날 때마다 오차를 분석해 다시 학습합니다. 2024년 4월에는 수자원법 시행규칙을 고쳐 특보 지점을 75곳에서 223곳으로 늘렸습니다(지방하천은 12곳에서 111곳). 재난",
+   "url": "https://codeparadise.tistory.com/844",
+   "engine": "naver_blog",
+   "query": "대청댐 홍수방류 재난문자",
+   "first_seen": "2026-11-29T12:07:48+09:00"
+  },
+  {
+   "title": "강우·수위·댐 방류량 등을 10분마다 모아 LSTM 시계열 모델로 수백 지점을 한꺼번에 예측합니다. 예보 지점도 75곳에서 223곳으로 늘었습니다. AI 홍수예보 도입 전후: 분석 30분에서 10분으로 AI가 바로 특보를 내지는 않습니다. 예보관이 AI 결과를 물리모델·실시간 자료와 한 번 더 대조한 뒤 발령합니다. 특보가 나면 휴대폰 위치에 맞춘 재난문자",
+   "url": "https://codeparadise.tistory.com/843",
+   "engine": "naver_blog",
+   "query": "대청댐 홍수방류 재난문자",
+   "first_seen": "2026-11-29T12:07:48+09:00"
+  },
   {
    "title": "아래와 같이 금주 예정되어 있던 부남호 방류가 취소되었다고 문자를 받았습니다. 소리벗고 팬티질러~☆ ㅡ0ㅡ// [Web발신] 《부남호 방류일정 취소 안내》 공지되었던 9/8(화)부터... 방류 일정은 모두 취소(중단) 되었음을 알려드리오니 업무 참조하시기 바라며 향후 기상상황에 따라 방류계획이 변경될 수 있습니다. ▣민원콜센터:070-7707-8822 현대",
    "url": "https://cafe.naver.com/mkfishingtv/27061?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1rZmlzaGluZ3R2IiwiYXJ0aWNsZUlkIjoyNzA2MSwiaXNzdWVkQXQiOjE3OTU5MTgyMTk0NjZ9.VxvA2kN69drWkcViug7sAONjkE4kuGbgQrYzz3PWO-s",
@@ -2176,5 +2197,5 @@
   }
  ],
  "errors": [],
- "skipped_for_time": 22
+ "skipped_for_time": 29
 }
