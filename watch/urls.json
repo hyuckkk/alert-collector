@@ -2660,5 +2660,17 @@
   "url": "https://www.shshopping.co.kr/",
   "render": true,
   "note": "수협쇼핑 메인(기획전·수산대전 쿠폰 배너) — links.json으로 기획전 목록 URL 확인 후 교체 (JOB8) | 2026-11-30 추가"
+ },
+ {
+  "id": "dmcc-notice-1653",
+  "url": "https://www.edurang.net/dmcc/na/ntt/selectNttList.do?mi=41378&bbsId=1653",
+  "render": true,
+  "note": "JOB10 대전수학문화관 메인 '공지사항' 실제 목록(mi=41378 bbsId=1653, dmcc-main links.json 기준) — 기존 dmcc-notice(bbsId 1647)는 메뉴만 수집. 수학·예술 융합 체험·토요 가족 수학체험교실·겨울캠프 모집 공고 확인용 | 2026-11-30 추가"
+ },
+ {
+  "id": "dmcc-notice-1307982",
+  "url": "https://www.edurang.net/dmcc/na/ntt/selectNttInfo.do?mi=41378&bbsId=1653&nttSn=1307982",
+  "render": true,
+  "note": "JOB10 대전수학문화관 공지 상세(최신 nttSn 추정: '2026년 수학·예술 융합 체험 프로그램(샌드아트)' 11/30) — 대상·일시·정원·신청 방법 확인용(세션 DNS 차단) | 2026-11-30 추가"
  }
 ]
