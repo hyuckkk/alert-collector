@@ -1,10 +1,12 @@
 {
- "updated": "2026-11-30T06:46:54+09:00",
+ "updated": "2026-12-01T06:42:06+09:00",
  "source": "aside",
  "note": "Aside 실제 브라우저 네이버 검색 결과(하루 1회). 각 JOB 은 job 이 자기 것이고 first_seen 이 직전 실행 이후인 hit 만 판정한다.",
- "searches_done": 16,
- "searches_failed": 0,
- "errors": [],
+ "searches_done": 18,
+ "searches_failed": 1,
+ "errors": [
+  "['daejeon-familycenter-programs', 'daejeonseogu-familycenter-programs', 'vol-ysvc-main']: 답 JSON 아님: {\"pages\":[{\"id\":\"daejeon-familycenter-programs\",\"url\":\"https://daejeo"
+ ],
  "hits": [
   {
    "title": "뮤지컬 헬로카봇 <카봇크루가 되어줘!> - 대전",
@@ -803,6 +805,138 @@
    "engine": "aside_naver",
    "first_seen": "2026-11-30T06:46:54+09:00",
    "official_url": "https://life.sje.go.kr/edu/community/events/program-detail/2568"
+  },
+  {
+   "title": "12월작품 - 루돌프와 산타",
+   "url": "https://blog.naver.com/abbulsa-86/224496070743",
+   "snippet": "2026년 12월 · 대전광역시어린이회관 공연장 · 어린이 9,500원, 보호자 8,000원 · 12개월 이상(권장연령 4세이상) ※안전을 위해 보호자 동반 필수",
+   "evidence": "2026년 12월",
+   "query": "대전어린이회관 공연",
+   "job": "job1",
+   "engine": "aside_naver",
+   "first_seen": "2026-12-01T06:42:06+09:00",
+   "official_url": "https://www.djkids.or.kr/resve/indvdl/s0.do?key=m2008167905806"
+  },
+  {
+   "title": "[대전] 2026 크리스마스 가족뮤지컬 [산타클로스와 브레멘음악대]",
+   "url": "https://blog.naver.com/storm0528/224497744470",
+   "snippet": "2026. 12. 6(일) · 대전 평송청소년문화센터 소극장 · 15,000원 ~ 40,000원 · 24개월이상 관람가",
+   "evidence": "2026년 12월 6일(일) 일요일 13시, 15시, 17시",
+   "query": "대전 크리스마스 가족뮤지컬",
+   "job": "job1",
+   "engine": "aside_naver",
+   "first_seen": "2026-12-01T06:42:06+09:00",
+   "official_url": "https://booking.naver.com/booking/12/bizes/1740663/items/8069838?startDateTime=2026-12-06T00%3A00%3A00%2B09%3A00&tab=details"
+  },
+  {
+   "title": "[대전] 2026 크리스마스 가족뮤지컬 [산타클로스와 브레멘음악대]",
+   "url": "https://blog.naver.com/storm0528/224497744470",
+   "snippet": "2026. 12. 6(일) · 대전 평송청소년문화센터 소극장 · 15,000원 ~ 40,000원 · 24개월이상 관람가",
+   "evidence": "2026년 12월 6일(일) 일요일 13시, 15시, 17시",
+   "query": "대전 12월 어린이 공연 예매",
+   "job": "job1",
+   "engine": "aside_naver",
+   "first_seen": "2026-12-01T06:42:06+09:00",
+   "official_url": "https://booking.naver.com/booking/12/bizes/1740663/items/8069838?startDateTime=2026-12-06T00%3A00%3A00%2B09%3A00&tab=details"
+  },
+  {
+   "title": "대전시립무용단 기획공연 춤으로 그리는 동화 [꿈꾸는 이름, 콩쥐 팥쥐]",
+   "url": "https://blog.naver.com/kidsrak/224497647013",
+   "snippet": "2026년 12월 16일(수)~19일(토) / 4일 7회 · 대전예술의전당 앙상블홀 · 전석 1만원 · 36개월 이상 관람 가능",
+   "evidence": "2026년 12월 16일(수)~19일(토) / 4일 7회",
+   "query": "대전 12월 어린이 공연 예매",
+   "job": "job1",
+   "engine": "aside_naver",
+   "first_seen": "2026-12-01T06:42:06+09:00",
+   "official_url": "https://daejeon.go.kr/djac/performanceView.do?code=5449&menuSeq=6709"
+  },
+  {
+   "title": "유니버설발레단 [호두까기인형]",
+   "url": "https://blog.naver.com/bigdata1596/224497723816",
+   "snippet": "2026년 12월 11일(금) ~ 12일(토) / 2일 3회 · 대전예술의전당 아트홀 · R석 8만원, S석 6만원, A석 4만원, B석 2만원 · 48개월 이상 관람가",
+   "evidence": "2026년 12월 11일(금) ~ 12일(토) / 2일 3회",
+   "query": "대전 12월 어린이 공연 예매",
+   "job": "job1",
+   "engine": "aside_naver",
+   "first_seen": "2026-12-01T06:42:06+09:00",
+   "official_url": "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5386"
+  },
+  {
+   "title": "대전시립교향악단 마스터즈 시리즈 10 송년음악회 [베토벤 교향곡 제9번 ‘합창’]",
+   "url": "https://blog.naver.com/thesaltflower/224462340954",
+   "snippet": "2026년 12월 22일(화) ~ 23일(수) / 2일 2회 · 대전예술의전당 아트홀 · R석 3만원, S석 2만원, A석 1만원, B석 5천원 · 초등학생 이상(2019년부터 입장가능)",
+   "evidence": "공연기간\n2026년 12월 22일(화) ~ 23일(수) / 2일 2회",
+   "query": "대전시립예술단 무료 공연 어린이",
+   "job": "job1",
+   "engine": "aside_naver",
+   "first_seen": "2026-12-01T06:42:06+09:00",
+   "official_url": "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5432"
+  },
+  {
+   "title": "2026 유성온천 크리스마스축제",
+   "url": "https://blog.naver.com/zofldls/224499058451",
+   "snippet": "2026.12.04.(금) ~ 2026.12.06.(일) · 유림공원",
+   "evidence": "2026.12.04.(금) ~ 2026.12.06.(일)",
+   "query": "대전 축제 개막식 불꽃놀이",
+   "job": "job4",
+   "engine": "aside_naver",
+   "first_seen": "2026-12-01T06:42:06+09:00",
+   "official_url": "https://daejeontour.co.kr/festival_djt/59"
+  },
+  {
+   "title": "2026 대전디자인페스타 - 천연수세미로 만드는 크리스마스 오너먼트",
+   "url": "https://blog.naver.com/042mom/224498893331",
+   "snippet": "12. 5.(토) · 캠퍼스혁신파크 A동 1층 · 참가비 없음 (체험키트: 1인당 1개씩 무료제공)",
+   "evidence": "천연수세미로 만드는 크리스마스 오너먼트 일시 12. 5.(토) 10:00 ~ 15:00",
+   "query": "대전 가족 체험 선착순",
+   "job": "job7",
+   "engine": "aside_naver",
+   "first_seen": "2026-12-01T06:42:06+09:00",
+   "official_url": "https://ddf.codedayone.co.kr/"
+  },
+  {
+   "title": "「이십사: 하늘을 읽어 땅을 살리다」 연계 체험 프로그램 내가 조선시대 여행자라면, 시간과 방향을 어떻게 알았을까?",
+   "url": "https://blog.naver.com/tourblox_official/224498588097",
+   "snippet": "2026. 12. 6.(일) · 한국과학기술사관 전시실 및 세미나실 · 무료 · 초등학교 3학년 이상 누구나",
+   "evidence": "○ 행사일정 : 2026년 12월 6일(일) 하루!",
+   "query": "대전 가족 체험 선착순",
+   "job": "job7",
+   "engine": "aside_naver",
+   "first_seen": "2026-12-01T06:42:06+09:00",
+   "official_url": "https://science.go.kr/mps/1092/bbs/163/moveBbsNttDetail.do?nttSn=50381&"
+  },
+  {
+   "title": "2026 첨단기술 원정대 겨울 시즌 체험 안내",
+   "url": "https://blog.naver.com/usilver0607/224497927488",
+   "snippet": "2026. 12. 6.(일) · 국립중앙과학관 미래기술관 3층 특별전시실 · 무료(단 주차료는 유료) · 초등학생(2026년도 학년 및 연령 기준)",
+   "evidence": "◦ 체험일자 : 2026년 12월 6일(일)",
+   "query": "대전 어린이 체험 접수",
+   "job": "job7",
+   "engine": "aside_naver",
+   "first_seen": "2026-12-01T06:42:06+09:00",
+   "official_url": "https://www.science.go.kr/mps/0/bbs/431/moveBbsNttDetail.do?nttSn=50329"
+  },
+  {
+   "title": "[12/5] 재생종이 크리스마스 오너먼트",
+   "url": "https://blog.naver.com/leeseojae1/224497311286",
+   "snippet": "2026-12-05 · 세종새활용센터 체험교육실 · 무료/ 재료비(8,000원) · 가족단위, 청소년, 성인 (유아~초등2학년은 보호자 1명 동석 가능)",
+   "evidence": "교육일정 2026-12-05",
+   "query": "세종 가족 체험 모집",
+   "job": "job7",
+   "engine": "aside_naver",
+   "first_seen": "2026-12-01T06:42:06+09:00",
+   "official_url": "https://sjupc.or.kr/index.php?mid=allprogram&act=dispAllprogramDetail&event_srl=2&page=2&program_srl=188"
+  },
+  {
+   "title": "안다미로아트컴퍼니 〈도로시의 대모험:OZ〉-세종",
+   "url": "https://blog.naver.com/sjcf01/224498420459",
+   "snippet": "기간 2026.12.05 · 세종문화예술회관(조치원) · 전석 10,000원 · 연령 전체관람가",
+   "evidence": "12월 5일 토요일 오후 3시",
+   "query": "세종 공연장상주단체 가족 공연",
+   "job": "job10",
+   "engine": "aside_naver",
+   "first_seen": "2026-12-01T06:42:06+09:00",
+   "official_url": "https://nol.yanolja.com/ticket/products/26016029"
   }
  ]
 }
