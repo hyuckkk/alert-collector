@@ -1,8 +1,24 @@
 {
- "updated": "2026-11-30T23:07:48+09:00",
+ "updated": "2026-12-01T00:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 231,
+ "new_this_run": 2,
  "hits": [
+  {
+   "title": "교육연합신문 - 교육연합신문",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUOU90dGRvSFBxWWhxTTRldWw2NW44YjlpVmZ6VWtKdGRwYXVBc0hGN0I2WmJoS0NwVHlick5QTHYzdk5uNDhBNEN2Rm1adTZCbnlVaUpuNjVqeWQ3Rmc?oc=5",
+   "pub": "Wed, 25 Nov 2026 09:45:00 GMT",
+   "engine": "gnews",
+   "query": "온누리상품권 환급 행사",
+   "first_seen": "2026-12-01T00:07:50+09:00"
+  },
+  {
+   "title": "대구로페이 2조 원 놓고 민주당·대구시 또 충돌…“발행 확대” vs “재정 부담” - 대구일보",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tUXVNYVZ4UVpBQ29FS3NEVzZLcWxhdnljdWdOM3JKMDBMLXh0NmtVZ3k0eWwtc0w4dkZYUkVNV3NESV9JRElwYXhuVW1SM1ppa1dTM3hrVjdRQW9hTkxKc2U3Zl81MGRW?oc=5",
+   "pub": "Thu, 26 Nov 2026 04:27:43 GMT",
+   "engine": "gnews",
+   "query": "온누리상품권 환급 행사",
+   "first_seen": "2026-12-01T00:07:50+09:00"
+  },
   {
    "title": "일주일 만에 1억 8천만 원 환급…'구미형 온누리페이백' 흥행몰이 - 골든타임뉴스",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oR18yUzNhS1YxN0ZfUDNfRzE0TXV2S0tyVDRWemNrejNoMUdrTGw4ZUszRk9HczVNa19DRzBZMFZVdGhodnFYeEVaWHJjUHNWWlMtOVFkeFNlRUFrSGRhRzZUR0dESW9obWc?oc=5",
@@ -21133,22 +21149,30 @@
    "engine": "naver_all",
    "query": "수산대전 오아시스 컬리 쿠팡 쿠폰 기간",
    "first_seen": "2026-11-29T22:07:47+09:00"
-  },
-  {
-   "title": "(주)오아시스는 판매 상품 중 오아시스마켓에 입점한 개별 판매자가 판매하는 상품의 경우 거래 당사자가 아닌 통신판매중개자이며, 입점 판매자가 등록한 상품 정보 및 거래에 대한 책임을 부담하지 않습니다. Copyright © OASIS Corp. All Rights새 창 열림",
-   "url": "https://m.oasis.co.kr/event/2024/soosanKorea_240408",
-   "engine": "naver_all",
-   "query": "수산대전 오아시스 컬리 쿠팡 쿠폰 기간",
-   "first_seen": "2026-11-29T22:07:47+09:00"
-  },
-  {
-   "title": "제주고등어살(특대)*150g이상 · 쿠폰적용가 4,200원 · 5,250원지도표 성경김 3번구운 김밥김 (22g/10매) · 쿠폰적용가 2,760원 · 3,450원국산 손질 민물 통장어(350g/천연소스) · 쿠폰적용가 32,000원 · 40,000원새 창 열림",
-   "url": "https://m.oasis.co.kr/event/2026/soosanKorea_1029",
-   "engine": "naver_all",
-   "query": "수산대전 오아시스 컬리 쿠팡 쿠폰 기간",
-   "first_seen": "2026-11-29T22:07:47+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 132
+ "errors": [
+  "gnews '수산대전 참여 쇼핑몰 기획전 시작': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전 12월 특별전': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전': HTTP Error 503: Service Unavailable",
+  "gnews '우체국쇼핑 수산페스타 쿠폰 주차': HTTP Error 503: Service Unavailable",
+  "gnews '온누리상품권 페이백 재가동 군': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전 온라인 쿠폰 마트 중복 할인': HTTP Error 503: Service Unavailable",
+  "gnews '전통시장 가을 온누리상품권 환급행사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 세종 충남 전통시장 수산물 환급 일정': HTTP Error 503: Service Unavailable",
+  "gnews '전통시장 수산물 환급': HTTP Error 503: Service Unavailable",
+  "gnews '농할상품권 발행': HTTP Error 503: Service Unavailable",
+  "gnews '디지털 온누리 특별할인 캐시백 한도': HTTP Error 503: Service Unavailable",
+  "gnews '컬리 수산대전 할인': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전 온라인몰 차수 쿠폰': HTTP Error 503: Service Unavailable",
+  "gnews '수협쇼핑 수산물 기획전 할인쿠폰': HTTP Error 503: Service Unavailable",
+  "gnews 'site:fsale.kr 환급 참여시장': HTTP Error 503: Service Unavailable",
+  "gnews '11월 수산물 온누리상품권 환급행사 시장': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전상품권': HTTP Error 503: Service Unavailable",
+  "gnews '우체국쇼핑 수산대전 할인쿠폰': HTTP Error 503: Service Unavailable",
+  "gnews '수산물 할인 쿠폰': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전 고등어 마른김 특별전': HTTP Error 503: Service Unavailable",
+  "gnews '모바일 농할상품권 20% 할인 판매': HTTP Error 503: Service Unavailable"
+ ],
+ "skipped_for_time": 0
 }

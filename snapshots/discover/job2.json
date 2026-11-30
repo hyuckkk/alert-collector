@@ -1,8 +1,15 @@
 {
- "updated": "2026-11-30T23:07:48+09:00",
+ "updated": "2026-12-01T00:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 95,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "김은식씨, 황석희 전 평화은행장, 구본태 세무사, 이민명 전 한밭대 교수 등 춘천고 35회 졸업생 다섯이 뜻을 모아 김청자의 이름을...열면 홍보에 나섰다. 김해성씨는 아들 다니엘의 공연에도 여러 차례 팸플릿 광고를 지원했다. 응원은 김청자가 말라위로 떠난...",
+   "url": "http://v.daum.net/v/20261127000702092",
+   "engine": "daum_news",
+   "query": "한밭대 공연",
+   "first_seen": "2026-12-01T00:07:50+09:00"
+  },
   {
    "title": "1954년 개교하여 올해 72주년을 맞이한 목원대학교는 대전 최초의 사립대학으로서 지역사회와 함께 성장해 왔습니다. 특히 1969년 음악교육과의 신설을 시작으로 57년의 역사와 전통을 이어온 목원대학교 음악대학은 중부권 음악교육의 산실로서 수많은 음악 인재를 배출하며 지역 문화예술 발전에 기여해 왔습니다. 목원대학교 음악대학은 오는 12월 3일, 헨델의 오",
    "url": "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5487",
@@ -21092,15 +21099,39 @@
    "engine": "naver_cafe",
    "query": "대전 대학 도서관 음악회",
    "first_seen": "2026-11-29T19:07:48+09:00"
-  },
-  {
-   "title": "달리기를 말할 때 내가 하고 싶은 이야기 무라카미 하루키2016문학사상 하루키 하면 대학 시절의 도서관이 떠오를만큼 20대에 열심히 읽었던 작가입니다. 특별히 의식했던 것은 아니었는데 이제 와서 돌이켜... 아침 일찍 시작하는 규칙적인 일상, 꾸준히 하는 운동, 성실히 하는 일, 미국 생활, 새로운 지역에서 일정 기간 머무르는 생활, 그 지역에서의 달리기,",
-   "url": "https://cafe.naver.com/bookmami/178593?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJvb2ttYW1pIiwiYXJ0aWNsZUlkIjoxNzg1OTMsImlzc3VlZEF0IjoxNzk1OTQ3Mzg3OTM0fQ.eJnKKjKriaI0HPmlc97IkPUlY1hIzr0ViJCHrnSrPtU&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-11-29T19:07:48+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 217
+ "errors": [
+  "gnews '목원대학교 음악대학 합창 정기연주회': HTTP Error 503: Service Unavailable",
+  "gnews '카이스트 공연 동아리': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 정심화홀 정기연주회': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 백마홀 공연 11월': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 공연': HTTP Error 503: Service Unavailable",
+  "gnews '한밭대 응원단 댄스 밴드 공연': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 축제': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 정기공연': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 루나틱': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학 방송국 방송제 관람': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학 오케스트라 정기연주회 무료': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 대동제 2026 라인업': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 태울석림제': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 오케스트라 연극 뮤지컬': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST LUNATIC 정기공연': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 축제 외부인': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 동아리 정기공연 외부인': HTTP Error 503: Service Unavailable",
+  "gnews '대학 원어연극 대전': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 오케스트라 정기연주회': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 앵커 행사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학 합창단 영화음악 뮤지컬 공연': HTTP Error 503: Service Unavailable",
+  "gnews '한밭대 백련제': HTTP Error 503: Service Unavailable",
+  "gnews '백마대동제': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 11월 정기공연': HTTP Error 503: Service Unavailable",
+  "gnews '대전 합창 축제 무료 입장 누구나': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 공연': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 방송제 외부인 관람': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학 합창단 디즈니 애니메이션 공연': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST CHORUS 정기연주회 합창단': HTTP Error 503: Service Unavailable",
+  "gnews '카이스트 합창단 제39회 정기연주회': HTTP Error 429: Too Many Requests"
+ ],
+ "skipped_for_time": 0
 }
