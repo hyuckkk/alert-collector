@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T07:07:49+09:00",
+ "updated": "2026-12-01T08:07:47+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 42,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "지금모습은 좀 큰 모습이라 더 마음이 찡했음 ㅠ 혹시 망설이고 계신다면, 엄마랑, 친구랑, 혼자라도 한 번 꼭 다녀와 보세요. 아이들도, 그리고 나 자신도 분명 변해 있을 거예요. 다음에 시간 될때 또 가봐야겠어요!! 그때 까지 애들아 건강하렴!! #대전동물보호센터 #유기견봉사 #1365자원봉사 #동물보호소봉사 #유기견입양 #봉사활동후기 #유기견보호 #반려",
@@ -21114,6 +21114,17 @@
    "first_seen": "2026-11-29T17:07:48+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 58
+ "errors": [
+  "gnews '대전 복지관 가족 봉사 프로그램': HTTP Error 503: Service Unavailable",
+  "gnews '대전 자원봉사센터 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 김장 나눔 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 유기동물보호소 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '갑천 정화활동 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 플로깅 가족 참여': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족 자원봉사 초등학생': HTTP Error 503: Service Unavailable",
+  "gnews '대전 나무심기 시민 참여': HTTP Error 503: Service Unavailable",
+  "gnews '유성구 가족 자원봉사 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 나눔 꾸러미 만들기 봉사': HTTP Error 503: Service Unavailable"
+ ],
+ "skipped_for_time": 0
 }

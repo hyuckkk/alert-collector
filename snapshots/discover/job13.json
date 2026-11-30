@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-01T07:07:49+09:00",
+ "updated": "2026-12-01T08:07:47+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 185,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "멈추고 기념사진을 남겼다. 엔씨는 리니지 이용자들이 혈맹이라는 이름으로 함께 써온 역사를 축제 공간에 담았다는 설명이다. 켄트성과 기란성을 거쳐 결국 모든 혈맹이 꿈꾸던 곳이 아덴성이었다는 점을 떠올리면 행사 콘셉트로 이만한 장소도 없다. 광장의 주인공...",
+   "url": "http://v.daum.net/v/20261125175712201",
+   "engine": "daum_news",
+   "query": "기념주화 한정판매",
+   "first_seen": "2026-12-01T08:07:47+09:00"
+  },
   {
    "title": "한국조폐공사는 호주 조폐국인 퍼스 민트와 공동 기획한 수교 65주년 기념메달 세트를 30일 출시해 조폐공사 쇼핑몰을 통해 650세트 한정 수량 판매한다. ⓒ한국조폐공사 제공 대한민국과 오스트레일리아(호주)의 수교 65주년을 맞아 두 나라의 대표 상징 동물을 담은 기념메달 세트가 한정판으로 선보인다.... 새 창 열림",
    "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430320",
@@ -21078,15 +21085,32 @@
    "engine": "naver_cafe",
    "query": "중국인민은행 기념주화 국내 출시",
    "first_seen": "2026-11-30T19:07:49+09:00"
-  },
-  {
-   "title": "뚫린 은행… 당국은 실태조차 파악 못해 이경원의 질문 “‘AI시대 준비됐느냐’ 어른들도 함께 친 수능… 결과는 0점이었다” 전체기사 1,831 3건11.23 기사 리스트로 이동 2026년 11월 25일 23:17괴롭힘... 국민의힘 02:04“‘스시자로’는 풀어주면서…” 비만 초위험군 건보 적용 목소리 지난 12일부터 ‘스시자로’(일본의 마운자로) 등 해외",
-   "url": "https://cafe.naver.com/greenb0k6k/201937?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMTkzNywiaXNzdWVkQXQiOjE3OTYwMzQzMjM4ODV9.6NiHte5GWcOBLvbnA4beRhMNJuR9sRL8Dv_Vvw8Zmyg&q=%ec%a4%91%ea%b5%ad%ec%9d%b8%eb%af%bc%ec%9d%80%ed%96%89%20%ea%b8%b0%eb%85%90%ec%a3%bc%ed%99%94%20%ea%b5%ad%eb%82%b4%20%ec%b6%9c%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "중국인민은행 기념주화 국내 출시",
-   "first_seen": "2026-11-30T19:07:49+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 238
+ "errors": [
+  "gnews '조폐공사 예약판매 콜라보': HTTP Error 503: Service Unavailable",
+  "gnews '프루프 민트 세트 한정 실버바': HTTP Error 503: Service Unavailable",
+  "gnews '미국 조폐국 신상품 판매 시작 한국 배송': HTTP Error 503: Service Unavailable",
+  "gnews '연결형 은행권 판매': HTTP Error 503: Service Unavailable",
+  "gnews '영국 왕립조폐국 기념주화 한정': HTTP Error 503: Service Unavailable",
+  "gnews '조폐공사 출시 일정 기념메달 한정수량': HTTP Error 503: Service Unavailable",
+  "gnews '특판 예금 연 7%': HTTP Error 503: Service Unavailable",
+  "gnews '유럽 조폐국 기념주화 국내 예약판매': HTTP Error 503: Service Unavailable",
+  "gnews '미국 조폐국 트럼프 주화 판매': HTTP Error 503: Service Unavailable",
+  "gnews '풍산화동양행 기념주화 판매': HTTP Error 503: Service Unavailable",
+  "gnews '퍼스민트 신제품 출시': HTTP Error 503: Service Unavailable",
+  "gnews '띠 기념 실버바 온라인 판매 시작': HTTP Error 503: Service Unavailable",
+  "gnews '특판 적금 고금리': HTTP Error 503: Service Unavailable",
+  "gnews '중국인민은행 기념주화 국내 출시': HTTP Error 503: Service Unavailable",
+  "gnews '기념주화 국내 출시 은행 선착순 예약': HTTP Error 503: Service Unavailable",
+  "gnews '영국 왕립조폐국 컬러 50펜스 국내 판매': HTTP Error 503: Service Unavailable",
+  "gnews '은행 골드바 한정 판매': HTTP Error 503: Service Unavailable",
+  "gnews '기념주화 한정판매': HTTP Error 429: Too Many Requests",
+  "gnews '미국 조폐국 코믹 아트 주화': HTTP Error 503: Service Unavailable",
+  "gnews '기념주화 발행 계획': HTTP Error 503: Service Unavailable",
+  "gnews '은행 기념 골드바 출시': HTTP Error 503: Service Unavailable",
+  "gnews '교황 방한 기념주화': HTTP Error 503: Service Unavailable",
+  "gnews '한국은행 기념주화': HTTP Error 503: Service Unavailable"
+ ],
+ "skipped_for_time": 0
 }
