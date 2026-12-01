@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-01T08:07:47+09:00",
+ "updated": "2026-12-01T09:07:49+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 5,
+ "new_this_run": 2,
  "hits": [
+  {
+   "title": "국가소방동원령을 발령했습니다. 인근 주민에게도 대피령이 발령됐습니다. 오늘(1일) 오전 3시 10분쯤 동해고속도로에서 \"산에 불꽃이 보인다\"는 신고가 접수됐습니다. 오전 3시 9분쯤 강릉시 성산면 금산리 금산교회 뒤편 야산에서 발생한 산불은 강풍을 타고 강릉...",
+   "url": "http://v.daum.net/v/20261201090024448",
+   "engine": "daum_news",
+   "query": "금산 불꽃",
+   "first_seen": "2026-12-01T09:07:49+09:00"
+  },
+  {
+   "title": "1일 오전 3시 9분쯤 강원 강릉시 성산면 금산리 산 70-1번지 금산교회 뒤편에서 산불이 발생해 산림·소방 당국이 공중진화대와 산불...밝혔다. 이날 오전 3시 9분쯤 고속도로에서 산에 불꽃이 보인다는 신고가 소방당국에 접수됐다. 산불이 8부 능선까지 확산...",
+   "url": "http://v.daum.net/v/20261201083009470",
+   "engine": "daum_news",
+   "query": "금산 불꽃",
+   "first_seen": "2026-12-01T09:07:49+09:00"
+  },
   {
    "title": "“단순 모객 넘어 ‘화천 관광 대변혁’ … K-축제 모델 수출” - 강원일보",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oWXVkUmVfSjVLYndHSDBpT1k3bXJnNlNPTlRkeEhSY3FWWUNvMEhyZ1NBeG5Pem1GMkFsZFBfeDQ3Q0hTS3JQRUV5RXM3VmtQdTc0Nk9HNDdZUHM?oc=5",
@@ -21027,36 +21041,38 @@
    "engine": "naver_all",
    "query": "금산 불꽃",
    "first_seen": "2026-11-29T19:07:48+09:00"
-  },
-  {
-   "title": "하늘물빛정원 전통참숯가마 찜질방 영업시간 : 월-목 오전 9시~오후 8시 30분 금-일 24시간 운영 불꽃체험 숯 빼는 날 : 매주 수,토요일 12시, 15시 수면실, 테라피실 사전 예약 필요 찜질방 가는 길 & 외부 대전 시내를 지나서 금산방향 17번 국도를... 이용 요금은 나와 같은 주중 일반인은 15000원 금산군민, 서포터즈와 소인은 3000원 할",
-   "url": "https://blog.naver.com/crystalfilm/224459585915",
-   "engine": "naver_all",
-   "query": "금산 불꽃",
-   "first_seen": "2026-11-29T19:07:48+09:00"
-  },
-  {
-   "title": "\"제44회 금산 세계 인삼축제\" 축제 기간: 2026년 10월 2일(금) ~ 10월 11일(일) / 10일간 운영 시간: 10:00 ~ 21:00 개최 장소: 충청남도 금산군 금산읍 인삼광장로 30 (금산세계인삼엑스포광장 및... K-컬처 & 야간 드론·불꽃 쇼 개막식과 폐막식을 비롯해 주말 저녁마다 엑스포 메인 무대에서 인기가수 축하공연, 금산 전통 민속",
-   "url": "https://blog.naver.com/biglight34/224426743139",
-   "engine": "naver_all",
-   "query": "금산 불꽃",
-   "first_seen": "2026-11-29T19:07:48+09:00"
   }
  ],
  "errors": [
-  "gnews '청주 불꽃축제': HTTP Error 503: Service Unavailable",
+  "naver_cafe 'site:g2b.go.kr 세종 불꽃': HTTP Error 403: Forbidden",
+  "gnews '공주 불꽃놀이': HTTP Error 503: Service Unavailable",
+  "gnews '세종시의회 낙화 행정사무감사': HTTP Error 503: Service Unavailable",
   "gnews '제야 불꽃 대전 근교 12월 31일': HTTP Error 503: Service Unavailable",
+  "gnews '세종 불꽃 행사 용역 과업지시서': HTTP Error 503: Service Unavailable",
+  "gnews 'site:g2b.go.kr 세종 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '세종 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '대전 오월드 불꽃 취소 우천': HTTP Error 503: Service Unavailable",
+  "gnews '옥천 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '계룡 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '세종 낙화놀이 예산': HTTP Error 503: Service Unavailable",
+  "gnews '대전 구 축제 불꽃 시간표': HTTP Error 503: Service Unavailable",
+  "gnews '청주 불꽃축제': HTTP Error 503: Service Unavailable",
+  "gnews '오월드 불꽃쇼': HTTP Error 503: Service Unavailable",
+  "gnews '딜라잇 엑스포 브릿지': HTTP Error 503: Service Unavailable",
+  "gnews '세종 낙화축제 내년 개최': HTTP Error 503: Service Unavailable",
+  "gnews '세종 불꽃 예산 사업계획 회의록': HTTP Error 503: Service Unavailable",
+  "gnews '대전 야구 불꽃 피날레': HTTP Error 503: Service Unavailable",
+  "gnews '유성국화축제 드론쇼': HTTP Error 503: Service Unavailable",
+  "gnews '동구동락 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '유성국화축제 불꽃': HTTP Error 503: Service Unavailable",
   "gnews '대전 빵축제 불꽃': HTTP Error 503: Service Unavailable",
   "gnews '대전 축제 개막식 불꽃놀이': HTTP Error 503: Service Unavailable",
-  "gnews '동구동락 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '세종 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '금산 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '대전 구 축제 불꽃 시간표': HTTP Error 503: Service Unavailable",
-  "gnews '세종 불꽃 행사 용역 과업지시서': HTTP Error 503: Service Unavailable",
-  "gnews '세종 불꽃 예산 사업계획 회의록': HTTP Error 503: Service Unavailable",
-  "gnews '세종 낙화축제 내년 개최': HTTP Error 503: Service Unavailable",
   "gnews '대전 불꽃놀이': HTTP Error 503: Service Unavailable",
-  "gnews '금산 옥천 불꽃 낙화': HTTP Error 503: Service Unavailable"
+  "gnews '세종 낙화축제': HTTP Error 503: Service Unavailable",
+  "gnews '불꽃놀이 대신 드론쇼 대전': HTTP Error 503: Service Unavailable",
+  "gnews '유성국화축제 개막 드론쇼': HTTP Error 503: Service Unavailable",
+  "gnews '엑스포다리 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '대전 불꽃쇼': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
