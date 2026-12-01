@@ -94,9 +94,6 @@
 "javascript:fn_drt('2804')",
 "javascript:fn_drt('2804')",
 "javascript:fn_reserve_url('2804','1001','3001', 'N', '20000')",
-"javascript:fn_drt('2853')",
-"javascript:fn_drt('2853')",
-"javascript:fn_reserve_url('2853','1001','3001', 'N', '1000')",
 "javascript:fn_drt('2742')",
 "javascript:fn_drt('2742')",
 "javascript:fn_drt('2855')",
@@ -113,6 +110,8 @@
 "javascript:fn_drt('2862')",
 "javascript:fn_drt('2749')",
 "javascript:fn_drt('2749')",
+"javascript:fn_drt('2853')",
+"javascript:fn_drt('2853')",
 "javascript:fn_set_list(1)",
 "https://www.science.go.kr/mps/1164/bbs/325/moveBbsNttList.do",
 "https://www.science.go.kr/mps/cntnts/1029/moveCntnts.do",
@@ -169,6 +168,7 @@
 "onclick: 접수 준비 => return false;",
 "onclick: 접수 준비 => return false;",
 "onclick: 접수 준비 => return false;",
+"onclick: 접수 종료 => return false;",
 "onclick: 접수 종료 => return false;",
 "onclick: 연장하기 => fn_extend_time()"
 ]
