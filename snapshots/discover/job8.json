@@ -1,8 +1,24 @@
 {
- "updated": "2026-12-02T02:07:50+09:00",
+ "updated": "2026-12-02T03:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 137,
+ "new_this_run": 2,
  "hits": [
+  {
+   "title": "일주일 만에 1억 8천만 원 환급…'구미형 온누리페이백' 흥행몰이 - 웹이코노미",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80Q2l6aVk4cUJtZTZpSzNmRmhBYm5YZjNmbUtqUHBuQmsydzBuYW5pMlZBOUFVenIzS3NJZS01VzdqbV9LcGszblJsbDJYWGZ1VDdxMS1wZmpJRGs5dkthZEpHanFwVTFrX1BzTDFvZFpxZw?oc=5",
+   "pub": "Sun, 29 Nov 2026 06:14:37 GMT",
+   "engine": "gnews",
+   "query": "온누리상품권 환급 행사",
+   "first_seen": "2026-12-02T03:07:50+09:00"
+  },
+  {
+   "title": "부산·인천은 2조원, 대구는 3천억원…지역화폐 빈부격차의 이면 - 영남일보",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZW5WQ1l1TWlXbFFQUng3em5ob2otZXo0WVZxcTIxZVhBOXJueGcyRm1sWE1XWnl0SnlRMm11U0c0LW83cDRPY0lwZl8yTkFzVVlLajdoYjZDZndoS0RyaVV4THZrTDBRX3VN?oc=5",
+   "pub": "Wed, 25 Nov 2026 12:04:59 GMT",
+   "engine": "gnews",
+   "query": "전통시장 가을 온누리상품권 환급행사",
+   "first_seen": "2026-12-02T03:07:50+09:00"
+  },
   {
    "title": "농림축산식품부와 해양수산부는 추석 명절 소비자 체감 물가 안정에 선제적으로 대응하기 위해 15일부터 다음달 12일까지 29일 동안 온오프라인으로 ‘추석맞이 농축수산물 할인대전’을 공동 개최한다.농축수산물 할인쿠폰 행사는 대형마트, 온라인몰, 전통시장 등에서 농축수산물 ...새 창 열림",
    "url": "https://sisatoday.co.kr/article/179571686754755",
@@ -21131,22 +21147,30 @@
    "engine": "naver_blog",
    "query": "수산대전",
    "first_seen": "2026-12-01T03:07:47+09:00"
-  },
-  {
-   "title": "주차와 웨이팅, 가기 전에 알 것들 주차는 건물 1층에서 바로 할 수 있고, 주차비는 무료임! 자리가 없으면 근처 공영주차장을 쓰면됨 주말 저녁은 대기가 길다고 하니 시간을 넉넉하게 잡아 두거나, 무조건 예약 추천. #대전맛집 #중리동맛집 #중부수산 #중부회수산 #대전횟집 #대전회센터 #중리동횟집 #대전가볼만한곳 #대전여행 #내돈내산새 창 열림",
-   "url": "https://blog.naver.com/wintercotton/224498961755",
-   "engine": "naver_blog",
-   "query": "수산대전",
-   "first_seen": "2026-12-01T03:07:47+09:00"
-  },
-  {
-   "title": "다음에는 또 다른 메뉴도 맛보고 싶네요. 보물섬수산 주소 : 대전 유성구 계룡로 15-3 전화 : 0507-1308-4827 주요 메뉴 : 회정식, 모둠회, 로얄스페셜, 황제물회 등 #대전맛집 #대전유성구맛집 #유성구맛집 #구암동맛집 #대전횟집 #유성횟집 #보물섬수산 #대전해산물맛집 #대전점심맛집 #유성구점심 #대전회정식 #대전가족외식 #대전맛집추천새 창 ",
-   "url": "https://blog.naver.com/smarthb_g640/224498905717",
-   "engine": "naver_blog",
-   "query": "수산대전",
-   "first_seen": "2026-12-01T03:07:47+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 160
+ "errors": [
+  "gnews '수산대전 온라인몰 차수 쿠폰': HTTP Error 503: Service Unavailable",
+  "gnews '컬리 수산대전 할인': HTTP Error 503: Service Unavailable",
+  "gnews 'e경남몰 수산물 기획전 쿠폰': HTTP Error 503: Service Unavailable",
+  "gnews '수산물 소비촉진 이벤트 응모': HTTP Error 503: Service Unavailable",
+  "gnews '수산물직매장 할인쿠폰 행사': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전상품권': HTTP Error 503: Service Unavailable",
+  "gnews '11월 수산물 온누리상품권 환급행사 시장': HTTP Error 503: Service Unavailable",
+  "gnews '전통시장 수산물 온누리 환급 12월': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전 참여 쇼핑몰 기획전 시작': HTTP Error 503: Service Unavailable",
+  "gnews '디지털 온누리 특별할인 캐시백 한도': HTTP Error 503: Service Unavailable",
+  "gnews '수협쇼핑 수산물 기획전 할인쿠폰': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전 김장 페스타 쿠폰 온라인몰': HTTP Error 503: Service Unavailable",
+  "gnews '김장철 수산물 온누리상품권 환급 전통시장': HTTP Error 503: Service Unavailable",
+  "gnews '대전 세종 충남 전통시장 수산물 환급 일정': HTTP Error 503: Service Unavailable",
+  "gnews '우체국쇼핑 수산대전 할인쿠폰': HTTP Error 503: Service Unavailable",
+  "gnews '제로페이 수산 이벤트': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전 고등어 마른김 특별전': HTTP Error 503: Service Unavailable",
+  "gnews '모바일 농할상품권 20% 할인 판매': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전 12월 특별전': HTTP Error 503: Service Unavailable",
+  "gnews '수산물 할인 쿠폰': HTTP Error 503: Service Unavailable",
+  "gnews '우체국쇼핑 수산페스타 쿠폰 주차': HTTP Error 503: Service Unavailable"
+ ],
+ "skipped_for_time": 0
 }
