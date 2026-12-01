@@ -1,51 +1,54 @@
-[science-reservation] rendered 1072 chars same
-[khs-notice] rendered 309 chars same
-[aircanada-kr-moretotravel] rendered 2889 chars CHANGED
-[nol-product-magickids-daejeon] rendered 2165 chars CHANGED
-[nol-product-bubblemagic-daejeon] rendered 1673 chars CHANGED
-[ticketlink-product-65585] rendered 282054 chars CHANGED
-[yes24-perf-60278] rendered 199 chars CHANGED
-[chuncheon-notice-announcement] rendered 3672 chars CHANGED
-[chuncheon-notice-announcement-76219] rendered 2136 chars CHANGED
-[ysfesta-main] rendered 133 chars CHANGED
-[nol-nutcracker-daejeon] rendered 5027 chars CHANGED
-[mara1080-goldrun-geumsan] rendered 4300 chars CHANGED
-[runningon-schedule-open] rendered 9999 chars CHANGED
-[leis-ski-snowon] rendered 593 chars CHANGED
-[cwg-dmz-crane-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[daejeon-its-board] rendered 3390 chars CHANGED
+[naver-entertain-018-0006379428] rendered 45762 chars CHANGED
+[melon-artist-songsohee] rendered 2190 chars CHANGED
+[interpark-artist-leejuck] rendered 10149 chars CHANGED
+[chuncheon-municipal-news] rendered 1740 chars CHANGED
+[mokwon-general-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.cwg.go.kr/dmzmpt/selectBbsNttList.do?bbsNo=123&key=1242", waiting until "domcontentloaded"
+  - navigating to "https://www.mokwon.ac.kr/kr/html/sub06/0601.html", waiting until "domcontentloaded"
 
-[djac-perf-5487] rendered 3946 chars CHANGED
-[nol-product-26015783] rendered 2851 chars CHANGED
-[nol-product-26016080] rendered 3088 chars CHANGED
-[leis-cycling-cbsports-list] rendered 1012 chars CHANGED
-[epost-fsale-coupon] rendered 1306 chars CHANGED
-[sejong-notice-gogohak-festa] rendered 1256 chars CHANGED
-[sejong-notice-gogohak-festa-alt] rendered 1256 chars CHANGED
-[kopis-perf-kids-circus-daejeon-2027] rendered 7787 chars same
-[sejong-notice-yeondong-storyfest] rendered 2167 chars CHANGED
-[djkids-main] rendered 1624 chars CHANGED
-[djkids-program-notice] rendered 1215 chars CHANGED
-[kaist-orchestra-appassionato-booking] rendered 4559 chars CHANGED
-[onsejong-localo-family] rendered 154 chars CHANGED
-[sooperang-event-board] rendered 1413 chars CHANGED
-[shshopping-main] rendered 122 chars CHANGED
-[egnmall-main] RENDER ERROR rendered but too little text (63 chars)
-[pyoungsong] rendered 883 chars CHANGED
-[djkids-musical] rendered 1642 chars CHANGED
-[djkids-notice] rendered 1028 chars CHANGED
-[dctf] rendered 1476 chars same
-[nol-family] rendered 3861 chars CHANGED
-[yes24-notice] rendered 196 chars CHANGED
-[oworld-notice] rendered 1706 chars CHANGED
-[baekje-schedule] rendered 1512 chars CHANGED
-[ticketlink-kids-cat-daejeon] rendered 302034 chars CHANGED
-[royal-khs-events] rendered 1207 chars CHANGED
-[expo-park] rendered 733 chars CHANGED
-[nol-upcoming-notice] rendered 10397 chars CHANGED
-[nol-notice-kotgumeong-daejeon] rendered 10414 chars CHANGED
-[dsecc-programs] rendered 2076 chars CHANGED
-[seogu-exprn-list] rendered 980 chars CHANGED
-[seogu-event-list] rendered 980 chars CHANGED
-[seogu-edu-list] rendered 986 chars CHANGED
+[templestay-main] rendered 2629 chars CHANGED
+[thekpop-itzy-schedule] rendered 20944 chars CHANGED
+[thekpop-a2olite-schedule] rendered 20861 chars CHANGED
+[ticketlink-facility-notice] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://facility.ticketlink.co.kr/help/notice']' timed out after 75 seconds
+[swissmintshop-gold-coins] rendered 744 chars same
+[swissmint-latest-news] rendered 1177 chars CHANGED
+[vol-commonz042-notice] rendered 1255 chars CHANGED
+[leis-cbsports-notice] RENDER ERROR rendered but too little text (65 chars)
+[djac-perf-5653] rendered 3524 chars CHANGED
+[leis-ski-kssa-notices] RENDER ERROR rendered but too little text (76 chars)
+[leis-ski-kssa-season-class-580] RENDER ERROR rendered but too little text (76 chars)
+[leis-runningon-justrun10-sejong-2027] rendered 3132 chars CHANGED
+[leis-run-runten-main] rendered 6268 chars CHANGED
+[leis-run-runten-justrun10-sejong-2027] rendered 927 chars CHANGED
+[nmcik-reserve-main] rendered 703 chars CHANGED
+[cheongju-ticket-exprn-key62] rendered 2904 chars CHANGED
+[dmcc-notice] rendered 555 chars CHANGED
+[wegive-event-list] rendered 2311 chars CHANGED
+[bscc-perf-2027-04] rendered 1477 chars CHANGED
+[leis-runningon-musimcheon-noeul-2027] rendered 3578 chars CHANGED
+[djsiseol-sajeong-inline-class-list] rendered 1837 chars CHANGED
+[dmcc-notice-1653] rendered 976 chars CHANGED
+[dmcc-notice-1307982] rendered 434 chars CHANGED
+[sejong-notice-climbing-free] rendered 1391 chars CHANGED
+[ticketlink-notice-mobile] rendered 262076 chars CHANGED
+[zeropay-events] rendered 572 chars CHANGED
+[chuncheon-festival-news] rendered 904 chars CHANGED
+[chuncheon-festival-news-459539] rendered 801 chars CHANGED
+[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
+
+[chuncheon-festival-news-464131] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view
+Call log:
+  - navigating to "https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view", waiting until "
+[pyeongtaek-news-board] rendered 3158 chars CHANGED
+[pyeongtaek-festival-alrimi] rendered 2635 chars CHANGED
+[pyeongtaek-gosi] rendered 1678 chars CHANGED
+[hanbat-library-culture] rendered 1042 chars CHANGED
+[chuncheon-festival-news-465019] rendered 1224 chars CHANGED
+[pyoungsong-event-nunkkot] rendered 454 chars same
+[pyoungsong-event-piglets] rendered 484 chars same
+[pyoungsong-event-sandmagic] rendered 498 chars same
+[yctf-show] rendered 417 chars CHANGED
+[sejong-notice-science-concert] rendered 1017 chars CHANGED
