@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T09:07:48+09:00",
+ "updated": "2026-12-02T10:07:48+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 70,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "대한항공 라이브 단독 특가 정보 ️ • 판매처: 하나투어 (공식인증예약센터 한교투어) • 프로모션: 대한항공 라이브 단독 특가 (최대 30% 할인) • 판매 기간: 2026.12.1 ~ 12.3 • 출발 기간: 2026.12.3 ~ 2027.10.31 • 출발 도시: 인천 / 김포 / 부산 • 대상 노선: 일본·중국·동남아·미주·유럽 등 대한항공 전노선 •",
@@ -21023,6 +21023,18 @@
    "first_seen": "2026-12-01T03:07:47+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 109
+ "errors": [
+  "gnews 'Air Canada sale Korea': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 특가': HTTP Error 503: Service Unavailable",
+  "gnews '파라타항공 미주 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews '대한항공 특가 라이브 12월 미주': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 항공권 기획전 여행사 미국': HTTP Error 503: Service Unavailable",
+  "gnews 'site:aircanada.com/ko-kr 프로모션 약관': HTTP Error 503: Service Unavailable",
+  "gnews '대한항공 미주 특가': HTTP Error 503: Service Unavailable",
+  "gnews '유나이티드항공 할인코드 인천': HTTP Error 503: Service Unavailable",
+  "gnews '파라타항공 LA 특가 탑승기간': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 밴쿠버 경유 덴버': HTTP Error 503: Service Unavailable",
+  "gnews '아시아나 미주 특가': HTTP Error 503: Service Unavailable"
+ ],
+ "skipped_for_time": 0
 }
