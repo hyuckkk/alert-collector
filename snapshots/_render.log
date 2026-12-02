@@ -1,63 +1,68 @@
-[aircanada-kr-so-hub] rendered 2437 chars CHANGED
-[aircanada-kr-kbcard] rendered 26544 chars CHANGED
-[bok-press-list] rendered 720 chars CHANGED
-[blog-seogu-artfest-fringe-cvovz] rendered 5698 chars CHANGED
-[blog-seogu-artfest-blu2sky7] rendered 6501 chars CHANGED
-[kwater-realtime-sumun] rendered 2315 chars CHANGED
-[cnu-jsh-schedule-178-2026-11] rendered 2383 chars CHANGED
-[cnu-jsh-schedule-178-2026-12] rendered 4420 chars CHANGED
-[kmusic-calendar-2026-11] rendered 1571 chars CHANGED
-[kmusic-calendar-2026-12] rendered 1278 chars CHANGED
-[kmusic-calendar-year] rendered 6318 chars CHANGED
-[leis-ski-snowon-notices] rendered 1022 chars CHANGED
-[leis-ski-snowon-youth] rendered 766 chars CHANGED
-[leis-ski-muju-school] rendered 1394 chars CHANGED
-[leis-ski-skiland-lessons] rendered 599 chars CHANGED
-[leis-ski-mentor-lessons] rendered 4746 chars CHANGED
-[leis-ski-jb-sports] rendered 1234 chars CHANGED
-[djac-perf-5653] rendered 3525 chars CHANGED
-[leis-ski-kssa-notices] RENDER ERROR rendered but too little text (76 chars)
-[leis-ski-kssa-season-class-580] RENDER ERROR rendered but too little text (76 chars)
-[leis-runningon-justrun10-sejong-2027] rendered 2827 chars CHANGED
-[leis-run-runten-main] rendered 6268 chars CHANGED
-[leis-run-runten-justrun10-sejong-2027] rendered 928 chars CHANGED
-[nmcik-reserve-main] rendered 394 chars CHANGED
-[cheongju-ticket-exprn-key62] rendered 2904 chars CHANGED
-[dmcc-notice] rendered 555 chars CHANGED
-[wegive-event-list] rendered 2306 chars CHANGED
-[bscc-perf-2027-04] rendered 1477 chars CHANGED
-[leis-runningon-musimcheon-noeul-2027] rendered 3292 chars CHANGED
-[djsiseol-sajeong-inline-class-list] rendered 1837 chars CHANGED
-[dmcc-notice-1653] rendered 976 chars CHANGED
-[dmcc-notice-1307982] rendered 434 chars CHANGED
-[sejong-notice-climbing-free] rendered 1393 chars CHANGED
-[tnc-korea-notices] rendered 8384 chars CHANGED
-[naver-booking-1771764] rendered 3164 chars CHANGED
-[perthmint-live-aid-2oz-pt] rendered 6240 chars CHANGED
-[mnd-main] rendered 16841 chars CHANGED
-[gcfct-schedule] rendered 371 chars CHANGED
-[pyoungsong-performance] rendered 1301 chars same
-[seogu-edu-list] rendered 986 chars CHANGED
-[daejeon-its-board] rendered 3392 chars CHANGED
-[zeropay-events] rendered 572 chars CHANGED
-[chuncheon-festival-news] rendered 904 chars CHANGED
-[chuncheon-festival-news-459539] rendered 801 chars CHANGED
-[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[naver-booking-joyculture-daejeon] rendered 4081 chars CHANGED
+[naver-blog-kaist-chorus-39th] rendered 10858 chars CHANGED
+[dmak-main] rendered 533 chars CHANGED
+[vol-djv1365-notice] rendered 1441 chars CHANGED
+[vol-djv1365-notice-411] rendered 681 chars CHANGED
+[vol-djv1365-bongsadan] rendered 877 chars CHANGED
+[yes24-mobile-notice-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
+  - navigating to "https://m.ticket.yes24.com/Notice?order=1&type=1", waiting until "domcontentloaded"
 
-[nol-product-26001112] rendered 3666 chars CHANGED
-[blog-daedeokgu-224432911721] rendered 2670 chars CHANGED
-[leis-ski-sejong-sports] rendered 954 chars CHANGED
-[leis-ski-snowon-lifestyle] rendered 906 chars CHANGED
-[leis-spectator-archery] rendered 3992 chars CHANGED
-[visitkorea-travelmonth-local-all] rendered 1784 chars CHANGED
-[visitkorea-travelmonth-benefit] rendered 6281 chars CHANGED
-[hueandwork-busan-seogu-workation] rendered 2206 chars same
-[royalmint-lotr] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[yes24-notice-18875] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.royalmint.com/shop/limited-editions/the-lord-of-the-rings/", waiting until "domcontentloaded"
+  - navigating to "https://m.ticket.yes24.com/Notice/18875?order=1&type=1", waiting until "domcontentloaded"
 
-[sejong-youth-prog-list] rendered 3051 chars CHANGED
-[ssg-fsale-coupon] rendered 2351 chars CHANGED
-[nol-product-26011246] rendered 1720 chars CHANGED
+[naver-booking-kids-circus-daejeon] rendered 2960 chars CHANGED
+[smart-science-exhibitions-list] RENDER ERROR Error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://smart.science.go.kr/exhibitions/list.action?menuCd=DOM_000000101000000000
+Call log:
+  - navigating to "https://smart.science.go.kr/exhibitions/list.action?menuCd=DOM_000000101000000000", waiting until "domcontentloaded"
+
+[sejong-citylib-main] RENDER ERROR Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://library.sejong.go.kr/
+Call log:
+  - navigating to "https://library.sejong.go.kr/", waiting until "domcontentloaded"
+
+[leis-cycling-speedagency] rendered 337 chars CHANGED
+[kywa-camp-reservation-list] rendered 3696 chars same
+[blog-mandoodad-224482518648] rendered 3918 chars CHANGED
+[leis-cbsports-notice-view-12315] rendered 1019 chars CHANGED
+[taean-halftour-notice] rendered 659 chars CHANGED
+[cheongju-ticket-exprn-key10-svc02] rendered 2305 chars CHANGED
+[cheongju-ticket-exprn-key9-svc01] rendered 2305 chars CHANGED
+[ticketlink-facility-product-67375] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://facility.ticketlink.co.kr/product/67375", waiting until "domcontentloaded"
+
+[emart-event-progress-list] rendered 2588 chars CHANGED
+[ticketlink-facility-product-67360] rendered 202195 chars CHANGED
+[ticketlink-facility-product-67083] rendered 182468 chars CHANGED
+[yuseong-round-event] rendered 1325 chars CHANGED
+[seogu-yeyak] rendered 2810 chars CHANGED
+[woosongart-schedule] rendered 599 chars CHANGED
+[pyeongtaek-main] rendered 18344 chars CHANGED
+[kopis-daejeon-kids] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.kopis.or.kr/por/db/pblprfr/pblprfr.do?menuId=MNU_00020", waiting until "domcontentloaded"
+
+[chuncheon-festival-news-464131] rendered 1061 chars CHANGED
+[pyeongtaek-news-board] rendered 3204 chars CHANGED
+[pyeongtaek-festival-alrimi] rendered 2600 chars CHANGED
+[pyeongtaek-gosi] rendered 1712 chars CHANGED
+[hanbat-library-culture] rendered 1042 chars CHANGED
+[chuncheon-festival-news-465019] rendered 1224 chars CHANGED
+[blog-namuac21-224424725714] rendered 4580 chars CHANGED
+[blog-youneed4613-224436099074] rendered 4619 chars CHANGED
+[nol-product-26008375] rendered 1746 chars CHANGED
+[englishegg-eggshow] rendered 3225 chars CHANGED
+[pyoungsong-tribe-events-api-p2] rendered 132622 chars same
+[kopis-pf297232] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20Id=PF297232", waiting until "domcontentloaded"
+
+[dgdr-festival] rendered 203 chars CHANGED
+[yuseong-lib-lecture-12604] rendered 1523 chars CHANGED
+[yuseong-lib-lecture-list] rendered 2249 chars CHANGED
+[blog-gotaekmusicfesta-224426168539] rendered 2684 chars CHANGED
+[yuseong-cultprfr-list] rendered 634 chars CHANGED
+[khs-main] rendered 2237 chars CHANGED
+[khs-eventinfo] rendered 1144 chars CHANGED
+[namwon-missiontour] rendered 809 chars CHANGED
