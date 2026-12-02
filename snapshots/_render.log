@@ -1,64 +1,43 @@
-[komsco-shop-cate2284] rendered 243 chars CHANGED
-[mcst-culture-71983] rendered 1098 chars CHANGED
-[aircanada-korea] rendered 22681 chars CHANGED
-[kmusic-calendar-year] rendered 6318 chars CHANGED
-[nol-product-26001112] rendered 3666 chars CHANGED
-[blog-daedeokgu-224432911721] rendered 2670 chars CHANGED
-[leis-ski-sejong-sports] rendered 954 chars CHANGED
-[leis-ski-snowon-lifestyle] rendered 906 chars CHANGED
-[leis-spectator-archery] rendered 3992 chars CHANGED
-[visitkorea-travelmonth-local-all] rendered 1784 chars CHANGED
-[visitkorea-travelmonth-benefit] rendered 6281 chars CHANGED
-[hueandwork-busan-seogu-workation] rendered 2206 chars same
-[royalmint-lotr] rendered 4414 chars CHANGED
-[sejong-youth-prog-list] rendered 3051 chars CHANGED
-[ssg-fsale-coupon] rendered 1869 chars CHANGED
-[nol-product-26011246] rendered 1720 chars CHANGED
-[naver-booking-joyculture-daejeon] rendered 2674 chars CHANGED
-[naver-blog-kaist-chorus-39th] rendered 10907 chars CHANGED
-[dmak-main] rendered 533 chars CHANGED
-[vol-djv1365-notice] rendered 1441 chars CHANGED
-[vol-djv1365-notice-411] rendered 681 chars CHANGED
-[vol-djv1365-bongsadan] rendered 877 chars CHANGED
-[yes24-mobile-notice-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://m.ticket.yes24.com/Notice?order=1&type=1", waiting until "domcontentloaded"
-
-[yes24-notice-18875] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://m.ticket.yes24.com/Notice/18875?order=1&type=1", waiting until "domcontentloaded"
-
-[naver-booking-kids-circus-daejeon] rendered 2960 chars CHANGED
-[smart-science-exhibitions-list] RENDER ERROR Error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://smart.science.go.kr/exhibitions/list.action?menuCd=DOM_000000101000000000
-Call log:
-  - navigating to "https://smart.science.go.kr/exhibitions/list.action?menuCd=DOM_000000101000000000", waiting until "domcontentloaded"
-
-[sejong-citylib-main] RENDER ERROR Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://library.sejong.go.kr/
-Call log:
-  - navigating to "https://library.sejong.go.kr/", waiting until "domcontentloaded"
-
-[leis-cycling-speedagency] rendered 337 chars CHANGED
-[kywa-camp-reservation-list] rendered 3696 chars same
-[blog-mandoodad-224482518648] rendered 3902 chars CHANGED
-[leis-cbsports-notice-view-12315] rendered 1019 chars CHANGED
-[taean-halftour-notice] rendered 658 chars CHANGED
-[cheongju-ticket-exprn-key10-svc02] rendered 2305 chars CHANGED
-[cheongju-ticket-exprn-key9-svc01] rendered 2305 chars CHANGED
-[ticketlink-facility-product-67375] rendered 202195 chars CHANGED
-[emart-event-progress-list] rendered 2631 chars CHANGED
-[ticketlink-facility-product-67360] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://facility.ticketlink.co.kr/product/67360", waiting until "domcontentloaded"
-
-[ticketlink-facility-product-67083] rendered 202754 chars CHANGED
-[nol-family] rendered 3963 chars CHANGED
-[yes24-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://ticket.yes24.com/Notice", waiting until "domcontentloaded"
-
-[oworld-notice] rendered 1706 chars CHANGED
-[baekje-schedule] rendered 1512 chars CHANGED
-[ticketlink-kids-cat-daejeon] rendered 252192 chars CHANGED
-[science-reservation] rendered 1099 chars same
-[khs-notice] rendered 309 chars same
-[royal-khs-events] rendered 1209 chars same
+[expo-park] rendered 736 chars CHANGED
+[nol-upcoming-notice] rendered 8804 chars CHANGED
+[nol-notice-kotgumeong-daejeon] rendered 8778 chars CHANGED
+[ticketlink-notice-mobile] rendered 282055 chars CHANGED
+[aircanada-kr-so-hub] rendered 2435 chars CHANGED
+[blog-namuac21-224424725714] rendered 4579 chars CHANGED
+[blog-youneed4613-224436099074] rendered 4582 chars CHANGED
+[nol-product-26008375] rendered 1746 chars CHANGED
+[englishegg-eggshow] RENDER ERROR rendered but too little text (13 chars)
+[pyoungsong-tribe-events-api-p2] rendered 132622 chars same
+[kopis-pf297232] rendered 7859 chars same
+[dgdr-festival] rendered 203 chars CHANGED
+[yuseong-lib-lecture-12604] rendered 1523 chars CHANGED
+[yuseong-lib-lecture-list] rendered 2249 chars CHANGED
+[namwon-missiontour] rendered 809 chars CHANGED
+[oworld-notice-list] rendered 993 chars CHANGED
+[ticketlink-product-64315] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/product/64315']' timed out after 75 seconds
+[naver-cafe-everandon-main] rendered 495 chars CHANGED
+[naver-cafe-everandon-252] rendered 2930 chars CHANGED
+[naver-cafe-everandon-251] rendered 2741 chars CHANGED
+[jeonju-board-jeollagamyeong] rendered 1907 chars CHANGED
+[onsejong-localo-main] rendered 2512 chars CHANGED
+[perthmint-upcoming-releases] rendered 9076 chars CHANGED
+[ticketlink-product-64605] rendered 202717 chars CHANGED
+[sslib-sanseong-notice] rendered 1302 chars CHANGED
+[sslib-sanseong-lect-list] rendered 2109 chars CHANGED
+[belift-illit-schedule] rendered 8797 chars CHANGED
+[djsiseol-sajeong-inline-kids-class] rendered 1568 chars same
+[blog-nanviolet-info-224496243765] rendered 5062 chars CHANGED
+[oworld-event-list] rendered 1055 chars CHANGED
+[djsiseol-gujeuk-class-list] rendered 3448 chars CHANGED
+[ticketlink-notice] rendered 47709 chars CHANGED
+[geumriver-dam] rendered 4513 chars CHANGED
+[gongjeon-kids] rendered 548 chars CHANGED
+[navy-visit-notice] RENDER ERROR rendered but too little text (34 chars)
+[katc-schedule] rendered 750 chars CHANGED
+[dsecc-programs] rendered 2076 chars CHANGED
+[seogu-exprn-list] rendered 980 chars CHANGED
+[seogu-event-list] rendered 980 chars CHANGED
+[aircanada-kr-kbcard] rendered 26511 chars CHANGED
+[blog-gotaekmusicfesta-224426168539] rendered 2685 chars CHANGED
+[yuseong-cultprfr-list] rendered 634 chars CHANGED
+[khs-main] rendered 2237 chars same
