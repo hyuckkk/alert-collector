@@ -1,55 +1,49 @@
-[blog-namuac21-224424725714] rendered 4579 chars CHANGED
-[blog-youneed4613-224436099074] rendered 4578 chars CHANGED
-[nol-product-26008375] rendered 1746 chars CHANGED
-[englishegg-eggshow] RENDER ERROR rendered but too little text (13 chars)
-[pyoungsong-tribe-events-api-p2] rendered 132622 chars same
-[kopis-pf297232] rendered 7859 chars same
-[dgdr-festival] rendered 203 chars CHANGED
-[yuseong-lib-lecture-12604] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[kopis-pf302030] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://lib.yuseong.go.kr/web/program/lectureDetail.do?lectureIdx=12604", waiting until "domcontentloaded"
+  - navigating to "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20Id=PF302030&mt10Id=undefined&search=plc&", waiting until "domcontentloaded"
 
-[yuseong-lib-lecture-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[blog-gotaekmusicfesta-224428285877] rendered 2924 chars CHANGED
+[blog-gotaekmusicfesta-224426135103] rendered 3650 chars CHANGED
+[vol-djv1365-main] rendered 4870 chars CHANGED
+[leis-cycling-kcf] rendered 2188 chars CHANGED
+[sje-life-events] rendered 49458 chars CHANGED
+[leis-spectator-archery-current] rendered 8340 chars same
+[foresttrip-notice] rendered 141 chars same
+[donggu-yeyak-exprn-list] rendered 1342 chars CHANGED
+[djac-perf-5603] rendered 3277 chars CHANGED
+[djac-perf-5606] rendered 3496 chars CHANGED
+[djac-perf-5441] rendered 3470 chars CHANGED
+[thekpop-illit-schedule] rendered 20976 chars CHANGED
+[thekpop-yena-schedule] rendered 20953 chars CHANGED
+[daumcafe-yena-schedule] rendered 1072 chars same
+[dcinside-illit-schedule] rendered 3649 chars CHANGED
+[foresttrip-notice-280206] rendered 8197 chars CHANGED
+[yes24-perf-61277] rendered 198 chars CHANGED
+[nol-product-26010436] rendered 1538 chars CHANGED
+[chungju-halftour] rendered 3387 chars CHANGED
+[bac-perf-253034] rendered 1770 chars CHANGED
+[leis-ski-areumdree-notices] RENDER ERROR rendered but too little text (79 chars)
+[dmcc-main] rendered 423 chars CHANGED
+[wegive-event-800-daejeon-seogu] rendered 5602 chars CHANGED
+[wegive-event-801-daejeon-seogu] rendered 5602 chars CHANGED
+[wegive-event-835-wanju] rendered 5602 chars CHANGED
+[wegive-event-841] rendered 5602 chars CHANGED
+[yuseong-round-event] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://lib.yuseong.go.kr/web/program/lectureList.do", waiting until "domcontentloaded"
+  - navigating to "https://www.yuseong.go.kr/prog/rndevent/kor/sub03_22_01/list.do", waiting until "domcontentloaded"
 
-[blog-gotaekmusicfesta-224426168539] rendered 2684 chars CHANGED
-[yuseong-cultprfr-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[seogu-yeyak] rendered 2808 chars CHANGED
+[woosongart-schedule] rendered 599 chars CHANGED
+[pyeongtaek-main] rendered 18348 chars CHANGED
+[kopis-daejeon-kids] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.yuseong.go.kr/prog/cultprfr/tour/sub04_04/list.do", waiting until "domcontentloaded"
+  - navigating to "https://www.kopis.or.kr/por/db/pblprfr/pblprfr.do?menuId=MNU_00020", waiting until "domcontentloaded"
 
-[khs-main] rendered 2237 chars CHANGED
-[namwon-missiontour] rendered 809 chars CHANGED
-[oworld-notice-list] rendered 993 chars CHANGED
-[ticketlink-product-64315] rendered 282054 chars CHANGED
-[naver-cafe-everandon-main] rendered 495 chars CHANGED
-[naver-cafe-everandon-252] rendered 2887 chars CHANGED
-[naver-cafe-everandon-251] rendered 2810 chars CHANGED
-[jeonju-board-jeollagamyeong] rendered 1907 chars CHANGED
-[onsejong-localo-main] rendered 2512 chars CHANGED
-[perthmint-upcoming-releases] rendered 9076 chars CHANGED
-[ticketlink-product-64605] rendered 282054 chars CHANGED
-[sslib-sanseong-notice] rendered 1302 chars CHANGED
-[sslib-sanseong-lect-list] rendered 2109 chars CHANGED
-[belift-illit-schedule] rendered 8797 chars CHANGED
-[djsiseol-sajeong-inline-kids-class] rendered 1568 chars same
-[blog-nanviolet-info-224496243765] rendered 5058 chars CHANGED
-[oworld-event-list] rendered 1055 chars CHANGED
-[djsiseol-gujeuk-class-list] rendered 3448 chars CHANGED
-[mnd-main] rendered 16841 chars CHANGED
-[gcfct-schedule] rendered 371 chars CHANGED
-[pyoungsong-performance] rendered 1301 chars same
-[seogu-edu-list] rendered 986 chars CHANGED
-[daejeon-its-board] rendered 3392 chars CHANGED
-[zeropay-events] rendered 572 chars CHANGED
-[chuncheon-festival-news] rendered 904 chars CHANGED
-[chuncheon-festival-news-459539] rendered 801 chars CHANGED
-[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
-
-[chuncheon-festival-news-464131] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view
-Call log:
-  - navigating to "https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view", waiting until "
-[pyeongtaek-news-board] rendered 3208 chars CHANGED
-[khs-eventinfo] rendered 1144 chars CHANGED
+[pyeongtaek-festival-alrimi] rendered 2596 chars CHANGED
+[pyeongtaek-gosi] rendered 1716 chars CHANGED
+[hanbat-library-culture] rendered 1042 chars CHANGED
+[chuncheon-festival-news-465019] rendered 1224 chars CHANGED
+[pyoungsong-event-nunkkot] rendered 454 chars same
+[pyoungsong-event-piglets] rendered 484 chars same
+[pyoungsong-event-sandmagic] rendered 498 chars same
+[pyoungsong-event-stonesoup] rendered 335 chars same
