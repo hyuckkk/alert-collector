@@ -1,42 +1,61 @@
-[nol-upcoming-notice] rendered 8466 chars CHANGED
-[nol-notice-kotgumeong-daejeon] rendered 8432 chars CHANGED
-[ticketlink-notice-mobile] rendered 302034 chars CHANGED
-[dsecc-programs] rendered 2110 chars CHANGED
-[seogu-exprn-list] rendered 892 chars CHANGED
-[seogu-event-list] rendered 892 chars CHANGED
-[blog-namuac21-224427113169] rendered 4842 chars CHANGED
-[royal-khs-notice] rendered 1273 chars CHANGED
-[taean-halftour-apply] rendered 3911 chars CHANGED
-[seocheon-halftour-apply] rendered 1385 chars CHANGED
-[komsco-shop-cate2284] rendered 247 chars CHANGED
-[mcst-culture-71983] rendered 1098 chars CHANGED
-[aircanada-korea] rendered 22772 chars CHANGED
-[nol-product-magickids-daejeon] rendered 2236 chars CHANGED
-[nol-product-bubblemagic-daejeon] rendered 1762 chars CHANGED
-[ticketlink-product-65585] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/product/65585']' timed out after 75 seconds
-[yes24-perf-60278] rendered 198 chars CHANGED
-[leis-spectator-archery-current] rendered 8340 chars CHANGED
-[foresttrip-notice] rendered 141 chars same
-[donggu-yeyak-exprn-list] rendered 1342 chars CHANGED
-[djac-perf-5603] rendered 3277 chars CHANGED
-[djac-perf-5606] rendered 3496 chars CHANGED
-[djac-perf-5441] rendered 3470 chars CHANGED
-[naver-cafe-everandon-251] rendered 2724 chars CHANGED
-[jeonju-board-jeollagamyeong] rendered 1900 chars CHANGED
-[onsejong-localo-main] rendered 2512 chars CHANGED
-[perthmint-upcoming-releases] rendered 9049 chars CHANGED
-[ticketlink-product-64605] rendered 262075 chars CHANGED
-[sslib-sanseong-notice] rendered 1303 chars CHANGED
-[sslib-sanseong-lect-list] rendered 2111 chars CHANGED
-[belift-illit-schedule] rendered 8797 chars CHANGED
-[djsiseol-sajeong-inline-kids-class] rendered 1568 chars same
-[blog-nanviolet-info-224496243765] rendered 5094 chars CHANGED
-[oworld-event-list] rendered 1055 chars CHANGED
-[ticketlink-facility-product-67083] rendered 202825 chars CHANGED
-[oworld-performance] rendered 426 chars CHANGED
-[mnd-main] rendered 16796 chars CHANGED
-[gcfct-schedule] rendered 371 chars CHANGED
-[pyoungsong-performance] rendered 1312 chars same
-[seogu-edu-list] rendered 898 chars CHANGED
-[daejeon-its-board] rendered 3393 chars CHANGED
-[zeropay-events] rendered 572 chars CHANGED
+[chuncheon-festival-news] rendered 899 chars CHANGED
+[chuncheon-festival-news-459539] rendered 801 chars CHANGED
+[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
+
+[aircanada-kr-so-hub] rendered 2735 chars CHANGED
+[aircanada-kr-kbcard] rendered 26263 chars CHANGED
+[chuncheon-notice-announcement] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/notice-announcement/
+Call log:
+  - navigating to "https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/notice-announcement/", waiting until "domcontentloaded"
+
+[chuncheon-notice-announcement-76219] rendered 3915 chars CHANGED
+[chuncheon-municipal-news] rendered 1733 chars CHANGED
+[mokwon-general-notice] rendered 732 chars same
+[templestay-main] rendered 2629 chars CHANGED
+[hwadong-main] rendered 12865 chars CHANGED
+[mokpo-harborfestival-main] rendered 8982 chars CHANGED
+[nol-product-26012487] rendered 1472 chars CHANGED
+[hanbat-library-media-friend] rendered 506 chars CHANGED
+[kopis-place-pyoungsong-small] rendered 10107 chars same
+[bok-press-list] rendered 720 chars CHANGED
+[blog-seogu-artfest-fringe-cvovz] rendered 5884 chars CHANGED
+[blog-seogu-artfest-blu2sky7] rendered 6626 chars CHANGED
+[ysfesta-main] rendered 133 chars CHANGED
+[foresttrip-main] rendered 7380 chars CHANGED
+[nol-product-ghibli-love-daejeon-2027] rendered 2981 chars CHANGED
+[nol-product-ghibli-disney-daejeon-2027] rendered 3371 chars CHANGED
+[nol-product-dorothy-oz-sejong] rendered 2036 chars CHANGED
+[miraeasset-kids-economic-class] rendered 102 chars same
+[aircanada-kr-flights-from-korea] rendered 24367 chars CHANGED
+[sslib-sanseong-lecture] rendered 1595 chars CHANGED
+[daejeoni-parent-edu-list] rendered 3193 chars CHANGED
+[ktostay-special-disaster-stay] rendered 2080 chars CHANGED
+[kspo-svoucher-notice] rendered 1909 chars CHANGED
+[oasis-fsale-coupon] rendered 6028 chars CHANGED
+[nol-product-christmas-film-carol-festa-daejeon] rendered 3627 chars CHANGED
+[nol-product-stagem-christmas-carol-daejeon] rendered 2213 chars CHANGED
+[nol-product-lab-concert-daejeon] rendered 5279 chars CHANGED
+[djac-performance-2026-12-p2] rendered 4599 chars CHANGED
+[thekpop-illit-schedule] rendered 21099 chars CHANGED
+[thekpop-yena-schedule] rendered 20953 chars CHANGED
+[daumcafe-yena-schedule] rendered 1072 chars same
+[dcinside-illit-schedule] rendered 3431 chars CHANGED
+[djsiseol-gujeuk-class-list] rendered 3448 chars CHANGED
+[yuseong-round-event] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.yuseong.go.kr/prog/rndevent/kor/sub03_22_01/list.do", waiting until "domcontentloaded"
+
+[seogu-yeyak] rendered 2815 chars CHANGED
+[woosongart-schedule] rendered 599 chars CHANGED
+[pyeongtaek-main] rendered 18631 chars CHANGED
+[kopis-daejeon-kids] rendered 30546 chars same
+[chuncheon-festival-news-464131] rendered 1061 chars CHANGED
+[pyeongtaek-news-board] rendered 3206 chars CHANGED
+[pyeongtaek-festival-alrimi] rendered 2546 chars CHANGED
+[pyeongtaek-gosi] rendered 1677 chars CHANGED
+[hanbat-library-culture] rendered 1042 chars CHANGED
+[kwater-realtime-sumun] rendered 2302 chars CHANGED
+[cnu-jsh-schedule-178-2026-11] rendered 2383 chars CHANGED
+[cnu-jsh-schedule-178-2026-12] rendered 4246 chars CHANGED
