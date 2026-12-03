@@ -1,8 +1,665 @@
 {
- "updated": "2026-12-03T09:07:50+09:00",
+ "updated": "2026-12-03T10:07:49+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 466,
+ "new_this_run": 93,
  "hits": [
+  {
+   "title": "구미어린이과학체험관 ‘요리조리! 스마트 자동차’ 운영 - www.culturegb.com",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xRGhQNzFyZ1ZNZGVPaHJBTHhkRVZqa2w4UFFIYVdaRC0yVGJpV09aR2k5WExDVVBXYjE4U1lvaFU0cU0tWkRtRlFfa0JhN2tvVTlvNXQwSzNhTnRj?oc=5",
+   "pub": "Tue, 01 Dec 2026 15:04:00 GMT",
+   "engine": "gnews",
+   "query": "대전 과학 체험 가족 신청",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "대전 중구, 가족문화체험「메리산타와 함께하는 댄스 챌린지」 개최 - 세계타임즈",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBndmRXWUJXTVNGSGZGTWJBY2NJaWQ2ZW45WkJkNm1kVU9YR01xT3VOZ3pMeDRaNElVVTRxSUZ0eGgyRXJ6ZHNscFJFalQ4RW91aHZ2bXRFZ05RMTjSAVNBVV95cUxQbkNvTGVHNEZ0b2tuZy1mSzVBUmxNYVhvNy1kZ2xmekx6WG8tT0FoZmVXNzY5RkVWeTN4Q0RjbWI5Z2xQWFRMb2pqd2x2aEVMYVVTWQ?oc=5",
+   "pub": "Mon, 30 Nov 2026 07:11:57 GMT",
+   "engine": "gnews",
+   "query": "대전 중구 가족 체험",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "대전 동부, 학교·돌봄센터가 위기학생 함께 찾는다 - 뉴스세상",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11SVhjbVRDMndFczdYRkQtU0VpblVpdENFQ0lJVi1DUVN5YVBwa1dRTzNNN0RBV1FDdXItZFdxVzljVHloTS0wOWpOdDhOV3ppNndyT2ZZX0VISHliemxPUG1DX1dPZ3JVUE5zcGQ1Y9IBb0FVX3lxTE11SVhjbVRDMndFczdYRkQtU0VpblVpdENFQ0lJVi1DUVN5YVBwa1dRTzNNN0RBV1FDdXItZFdxVzljVHloTS0wOWpOdDhOV3ppNndyT2ZZX0VISHliemxPUG1DX1dPZ3JVUE5zcGQ1Yw?oc=5",
+   "pub": "Tue, 01 Dec 2026 01:17:09 GMT",
+   "engine": "gnews",
+   "query": "대전 중구 가족 체험",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "유은희 대전 중구의원, 발달장애인 일상 사고 보험 지원 조례안 발의 - 뉴스티앤티",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzal9uX2E5QjlSU0puUzQzVDUzcUJncVZuNlNFaWZ1cDZQLTIyN0ZrRmFCeG4xa3ppd1BqR1BQYU1uSWFrYnZnTFVXdXU1UjhkUDA2MXdHVnhQczlhSHFiMFpTNUNpV25qTnc?oc=5",
+   "pub": "Wed, 02 Dec 2026 02:05:43 GMT",
+   "engine": "gnews",
+   "query": "대전 중구 가족 체험",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "대전 중구의회 유은희 의원, 발달장애인 사회 참여 증진에 앞장 - 투데이플러스",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ec04waGZ1dGZrTGJMSjViOWpoYW9vb0c4cGc1NTJNV3dQNmhicERSWE5ISU1uSFFFcEU1emtKcDI0X014WDY5ajJsakVJTnZyVmtfYWNqWnI0LVRiTHIxb3BEZi1tVHJG?oc=5",
+   "pub": "Wed, 02 Dec 2026 00:20:43 GMT",
+   "engine": "gnews",
+   "query": "대전 중구 가족 체험",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "김석환 중구의원, 군복무 청년 상해보험 지원 추진 - 투데이플러스",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90UWw4VkE3NVNENVdTbnJpdHNtM3gyRFhHRC1ENzNNQmNBWE8xRlFIRklXRy1MUDVva2QwQ2NpSjFzM2g2VFJ4cXZweGYtdXBjNUYzRk9objZmVEk3SGZQZTJwLXUtOVQt?oc=5",
+   "pub": "Wed, 02 Dec 2026 00:19:47 GMT",
+   "engine": "gnews",
+   "query": "대전 중구 가족 체험",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "유성구 평생학습센터새 창 열림",
+   "url": "https://lifelong.yuseong.go.kr/lly/lly/index.do",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "평생학습도시 유성 커뮤니티 공지사항 공지사항 전체 공통 구암 전민 총 게시물 330 , 페이지 1 / 17 적용 번호 분류 제목 작성자 조회수 등록일 첨부파일 공통 2027년도 유성구 평생학습센터 강사 모집 서류심사 결과... 배움성장학교 프로그램 참여자 모집 관리자 300 2026-08-18 324 구암 구암에서 만나는 스탭업클래스 관리자 408 2026",
+   "url": "https://lifelong.yuseong.go.kr/lly/prog/bbsArticle/BBSMSTR_000000000051/list.do",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "2026 유성 세대이음 AI 페스타 - 일시 : 2026년 12월 5일(토) 10:00 ~ 15:00 : 1부 10:00 ~ 12:00 / 2부 13:00 ~ 15:00 (1·2부 동일 프로그램 운영) - 장소 : 용산디지털전환(DX)지원센터 일원 (대전 유성구 배울1로 118, 용산도서관 2층) - 모집 대상 : 유성구 거주 가족 총 150가족 (1부 7",
+   "url": "https://blog.naver.com/mandoodad/224482518648",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "대전 유성구에서 조금 특별한 가족 캠핑 프로그램을 모집합니다. 이름은 ‘2026 유성 라떼파파’. 아빠와 아이가 함께 하기숲캠핑장에서 캠핑을 즐기는 공동육아 체험 프로그램이에요. 저녁 만들기와 캠프파이어 등 아빠와 아이가 함께 추억을 만드는 프로그램으로 진행될 예정입니다. 특히 이번 행사는 누구나 신청할 수 있는 캠핑 행사는 아니에요. 유성구에... 새 창",
+   "url": "https://blog.naver.com/042mom/224423240924",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "2026 유성 세대이음 AI 페스타 - 행사 일시 : 2026년 12월 5일(토) 10:00 ~ 15:00 : 1부 10:00 ~ 12:00 / 2부 13:00 ~ 15:00 (1·2부 동일 프로그램 진행) - 장소 : 용산디지털전환(DX)지원센터 (대전 유성구 배울1로 118, 용산도서관 2층) - 모집 대상 : 유성구 거주 가족 150가족 (1·2부 각",
+   "url": "https://blog.naver.com/mandoodad/224492063160",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "유성구 자원봉사 본가, 유성구자원봉사센터에서 「유성봉가(家)_가족봉사단」을 아래와 같이 모집합니다! 가족과 함께 즐거운 체험과 소중한 경험을! 유성구 가족 여러분의 많은 관심과 참여 부탁드립니다^^ 좋은건 서로 나눠요♡ 2025 「유성봉가(家)」 가족봉사단 신청서 다운로드 꾹!새 창 열림",
+   "url": "http://www.ysvc.or.kr/contents/03_infor/board.html?board_id=board_notice&mode=view&no=88",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "가족상담 및 교육, 문화 프로그램 실시 등 안내새 창 열림",
+   "url": "https://daejeon.familynet.or.kr/",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "채용공고새 창 열림",
+   "url": "https://daejeon.familynet.or.kr/center/lay1/bbs/S295T311C313/A/7/list.do",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "프로그램안내새 창 열림",
+   "url": "https://daejeon.familynet.or.kr/center/lay1/S295T295C322/sublink.do",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "조직/구성원새 창 열림",
+   "url": "https://daejeon.familynet.or.kr/center/lay1/program/S295T315C320/center_info/member.do",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "공지사항새 창 열림",
+   "url": "https://daejeon.familynet.or.kr/center/lay1/bbs/S295T311C312/A/6/list.do",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "사업소개새 창 열림",
+   "url": "https://daejeon.familynet.or.kr/center/lay1/S295T315C318/contents.do",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "인사말새 창 열림",
+   "url": "https://daejeon.familynet.or.kr/center/lay1/S295T315C316/contents.do",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "◇ 중구, 세대공감 맞춤형 평생학습 추진 대전 중구는 평생학습 프로그램 학습자를 모집하고 있다고 29일 밝혔다. 이번 프로그램은 세대별 삶의 변화와 주민의 다양한 수요를 반영한 맞춤형 학습기회를 제공하기 위해 마련됐다. 특히 △아동과 학부모의 건강한 성장과 가족참여 프로그램 △경력단절자... 새 창 열림",
+   "url": "https://www.sisajournal.com/news/articleView.html?idxno=388506",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/586/0000139034?sid=102",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/056/0012302559?sid=102",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "이번 모집엔 다양한 지역과 배경을 가진 청년들의 참여가 이어졌다. 자치구별로는 동구 81명, 중구 66명, 서구 196명, 유성구 216명, 대덕구 42명이 지원했다.... 시는 선발된 청년의원들의 역량강화를 위해 맞춤형 정책학교 운영, 시정 정책현장 방문, 청년정책 선진지 연수, 워크숍 등 다양한 프로그램을 운영하고... 새 창 열림",
+   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=914435",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "평생학습도시 유성 커뮤니티 공지사항 공지사항 전체 공통 구암 전민 총 게시물 330 , 페이지 1 / 17 적용 번호 분류 제목 작성자 조회수 등록일 첨부파일 공통 2027년도 유성구 평생학습센터 강사 모집 서류심사 결과... 배움성장학교 프로그램 참여자 모집 관리자 304 2026-08-18 324 구암 구암에서 만나는 스탭업클래스 관리자 416 2026",
+   "url": "https://lifelong.yuseong.go.kr/lly/bbs/BBSMSTR_000000000051/list.do",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "문화예술교육 프로그램 「추억 제작소 : 우리 가족의 추억을 기록하다」 참여자 모집 유성구행복누리재단에서는 가족이 함께 참여하여 추억과 이야기를 음악·미술 활동으로 기록하는 문화예술교육 프로그램 「추억 제작소 : 우리 가족의 추억을 기록하다」를…새 창 열림",
+   "url": "https://www.ys-happy.or.kr/culture/board/view?md_id=culture_notice&code=994648&page=1",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "캠프 모집 규모: 회차당 최대 32가족 (초등 4학년에서 6학년 자녀를 둔 3ㅡ4인 가족 단위) 참가 비용: 1인당 75,000원 (성인... ※ 참고: 본 캠프는 대전 유성구에 위치한 대전외국인학교(TCIS)의 글로벌 교육 환경과 기숙사 시설을 직접 체류하며 활용하도록 기획되었습니다. 연계 시설: 대덕연구개발특구 내 과학 인프라 및 대전시민천문대 주요 프",
+   "url": "https://cafe.naver.com/happy1555/90101?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhcHB5MTU1NSIsImFydGljbGVJZCI6OTAxMDEsImlzc3VlZEF0IjoxNzk2MjYwMjE4NTk4fQ.OTKHV2G98rHoC5c_8CLUL4XtIQ_Tyr3rcXWWLF30iVs",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "일시 : 2026년 4월 18일(토) 12:40 ~ 18:20 장소 : 송강근린공원 아이부터 부모님까지 모두 즐길 수 있는 다양한 체험과 공연, 먹거리까지 준비되어 있습니다 주요 프로그램 ✔ 돼지 저금통 굴리기 대회 (유아 대상) ✔ 가족 도전 골든벨 (초등학생 가족 참여) ✔ 미니올림픽 (현장 참여 가능!) ✔ 다양한 공연 & 서커스 퍼포먼스 ✔ 먹거리 ",
+   "url": "https://cafe.naver.com/songgangmom/447363?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNvbmdnYW5nbW9tIiwiYXJ0aWNsZUlkIjo0NDczNjMsImlzc3VlZEF0IjoxNzk2MjYwMjE4NTk4fQ.UuOkIKwC7VJ2M9eZuwXVsoIDR69W7OCyDSc_XzsH--U",
+   "engine": "naver_all",
+   "query": "유성구 가족 프로그램 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "가족 숲체험 프로그램이에요. 구분 내용 프로그램명 별빛따라 걷는 숲마실 운영장소 국립대전숲체원, 방동저수지 윤슬거리 일대 운영대상 유아·초등·청소년 포함 가족 누구나 (잔여객실에 따라 3~5인 가족 선착순 마감) 참가비 가족당 10만 원 모집기간 운영일정 약 3주 전 오픈 ~ 1주 전 마감 신청방법 QR코드 스캔 후 네이버폼 신청 문의처... 새 창 열림",
+   "url": "https://blog.naver.com/boppikim/224417711233",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "Green 숲! 힐링 가을 캠프 - 기간 : 2026년 11월 14일(토) 15:00 ~ 11월 15일(일) 11:50 (1박 2일) - 장소 : 만인산자연휴양림 일원 - 모집 대상 : 대전 관내 거주 초등학생 포함 가족 (부모 동반 필수) - 모집 규모 : 10가족 (40~50명 규모) - 참가비 : 프로그램 체험비 무료 (숙소 사용료 136,000원 자",
+   "url": "https://blog.naver.com/mandoodad/224455763161",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "별빛따라 걷는 숲마실 한눈에 보기 구분 내용 일정 10월 2일(금)~10월 3일(토) 장소 국립대전숲체원 대상 유아·초등·청소년을 포함한 가족 모집 15가족, 총 60명 내외 참가비 가족당... 프로그램은 숲 활동 하나만 참여하고 돌아오는 방식은 아니에요. 첫날 오후부터 밤까지 숲에서 보내고 숙박한 뒤, 다음 날 만들기까지 이어져 당일 프로그램보다는 1박2",
+   "url": "https://blog.naver.com/nanviolet-info/224416099234",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "잔여 객실 상황에 따라 신청 인원이 많은 가족이 우선 선정될 수 있으며, 대전을 제외한 타지역 신청자가 우선 선정되는 기준도 있으니 신청 전 모집 안내를 꼼꼼하게 확인해 주세요. 오늘뭐하지맘의 한 줄 평 아이와 부모가 함께 숲을 걷고, 만들고, 하룻밤 쉬어가는 가을 가족캠프를 찾고 있다면 일정표부터 한번 살펴보세요. #가족캠프 #대전숲체원 #가을체험새 창 ",
+   "url": "https://blog.naver.com/candleyh/224416343460",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "124) 모집인원: 14가정(선착순) 다홍웨딩 - 숲속에서 자연을 즐기며 편백베개 만들기, 숲 산책, 분수쇼 관람, 목재 키링 만들기 등 다양한 체험을 할 수 있으며, 1박 2일 숙박과 식사도 함께 제공됩니다. 대전세종 하나센터 제공 특히 통일2세 아이들과 함께 참여하면 가족여행과 힐링을 동시에 즐길 수 있는 좋은 기회가 될 것으로 생각합니다. 다홍웨딩 회",
+   "url": "https://blog.naver.com/dahongwedding/224355656573",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "신청하기 <> [대전 가족캠프] [대전 가족캠프] 국립대전숲체원 1박 2일 ‘아날로그 힐링 워크’ 모집｜임산부 가족 대상 임산부를 포함한 가족이 참여할 수 있는 대전 1박 2일 숲체험... 임산부가족여행 #임산부가족캠프 #숲체험 #가족숲체험 #대전아이와가볼만한곳 #대전공정관광 #다자녀할인 #가족체험 #1박2일가족여행 #아이와여행 #가을가족여행 #가족프로그램",
+   "url": "https://blog.naver.com/paleplanet_log/224415897097",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "운영 일정 2026년 10월 9일(금) ~ 10월 10일(토) 1박2일 장소 국립대전숲체원 모집 인원 총 15가족 (약 60명) 잔여 객실에 따라 선착순 마감됩니다. 참가비 가족당 100,000원 객실 1개... ☎️ 문의: 국립대전숲체원 042-718-1555 #국립대전숲체원 #별빛따라걷는숲마실 #가족숲캠프 #1박2일가족캠프 #대전가족여행 #가족힐링캠프 ",
+   "url": "https://blog.naver.com/paleplanet_log/224419504664",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "대전시 공원관리사업소는 11월 14~15일 대전에 거주하는 초등학생 자녀가 있는 가족을 대상으로 '우리 가족이 Green 숲!' 체험행사를 운영한다. 모집 규모는 10가족으로, 목공과 숲체험을 통해 가족 간 소통과 휴식을 돕는다. 가족 찻상 만들기는 공동의 결과물을 남기는 활동이다. 부모와 자녀가 하나의 생활용품을... 새 창 열림",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2448440",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "참가자 모집 2026년 서울청소년자원봉사대회 포스터. ⓒ서울특별시립청소년활동진흥센터 서울특별시와 성평등가족부가 주최하고... 특히 플로깅과 숲체험, 생태지도 만들기, 천문대 탐방 등 다양한 활동을 통해 청소년들은 자연환경과 지역의 역사·문화를 직접 체험한다. 또래와 함께 과제를 수행하며 협력과... 새 창 열림",
+   "url": "https://www.ibabynews.com/news/articleView.html?idxno=153297",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "홍보문 대전 동구는 '느린학습자 통합 성장지원 프로그램'을 본격 운영하며, 다음 달 8일까지 프로그램 참여자를 모집한다고 밝혔다. '느린학습자 통합... 멘토링 ▲숲체험 프로그램 ▲'느림걸음 관계이음' 가족상담 등으로 구성되며, 학습·정서·사회적 영역을 아우르는 통합지원 방식으로 운영된다. 동구는 대전... 새 창 열림",
+   "url": "http://www.gocj.net/news/articleView.html?idxno=148770",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "[대전동구소식] '교육경비보조금 심의위원회' 개최 외새 창 열림",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1371457",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "카테고리 : 여행, 아이랑 ; 2025년 여름방학을 맞아 초등학생 포함 가족(부모 동반)을 대상으로 만인산자연휴양림에서 우리 가족이 Green 숲! 힐링 캠프를 개최하오니 많은 참여 바랍니다. 부모동반 3인 이상 가족을 대상으로 참가비 무료로 진행합니다. * 1인당 최대지원금은 1팀당 최대지원금일수도 있으며, 상황에 따라 여러형태로 변하기때문에 본문 혹은 ",
+   "url": "https://www.monthler.kr/programs/2684",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "1박 2일 동안 숲에서 다양한 만들기 체험과 산책, 가족이 함께하는 시간을 보낼 수 있는 프로그램인데요. 편백베개 만들기부터 청사초롱을 들고 밤숲을 걸어보는 특별한 체험, 그리고 목재 키링 만들기까지 알차게 구성되어 있어 아이들도 즐겁고 부모님도 함께 힐링할 수 있는 일정입니다. 한눈에 보는 모집 정보 출처: 국립대전숲체원 프로그램명 별빛따라 걷는... 새",
+   "url": "https://blog.naver.com/candleyh/224327415372",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "국립대전숲체원 12회차 '별빛따라 걷는 숲마실' 1박2일 캠프 참가자 모집 정보! 10월 2일~3일 일정, 가족당 10만 원 접수 방법 및 당첨... 핵심 체험 오리엔티어링, 청사초롱 밤 숲산책, 윤슬거리 분수쇼, 목재 키링 만들기 접수 방법 QR코드 스캔 및 네이버 폼 신청 (숲e랑 아이디 필요) #국립대전숲체원 #별빛따라걷는숲마실 #대전가볼만한곳 #가족",
+   "url": "https://blog.naver.com/tjrudska82/224416208305",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "안녕하세요^^ 천재예삐맘이에요~ 지난 4월에 소개해드렸던 국립대전숲체원 '별빛따라 걷는 숲마실' 기억하시나요? 접수만... 많은 가족들이 기다리는 프로그램일까요? 숲체험이라고 해서 숲만 걷는 프로그램은 아니에요. 숙박과 식사는 물론, 아이와 부모가 함께 즐길 수 있는 만들기 체험과 야간 숲 산책까지 알차게 구성되어 있어 가족 여행처럼 다녀오기 좋은... 새",
+   "url": "https://blog.naver.com/nanviolet77/224359650457",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "대전 충남 생명의 숲 가꾸기 국민운동, 주요활동, 숲 소식, 지역 나무정보 수록.새 창 열림",
+   "url": "https://djforest.or.kr/",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "나눔의숲새 창 열림",
+   "url": "https://djforest.or.kr/gallery",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "참여의숲새 창 열림",
+   "url": "https://djforest.or.kr/19",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "후원안내새 창 열림",
+   "url": "https://djforest.or.kr/20",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "문의하기새 창 열림",
+   "url": "https://djforest.or.kr/contact",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "공모전과 모집공고, 체험 소식은 앞으로도 계속 정리해 둘게요. 공감과 이웃추가를 눌러 두시면 다음 소식을 놓치지 않고 받아보실 수 있어요. 오늘도 해봄 ※ 출처: 노컷뉴스 「대전 유림공원서 11월 7~8일 가족 숲 체험 축제」, 한국영농신문 보도 ※ 일정과 운영 시간은 바뀔 수 있으니 공식 안내에서 최종 확인하세요. #산림문화페스티벌 #대전유림공원... 새",
+   "url": "https://blog.naver.com/cjncj/224458978812",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "셀프 체험 (약 30분) 이 외에도 다양한 체험 프로그램이 운영되며, 실제 운영일, 모집 인원, 체험료는 숲e랑 예약 화면에서 확인해야 합니다. 특히 가족 단위 방문 시에는... 국립대전숲체원 비용 정보 (2026년 기준) 프로그램 체험료 ・개인/가족 : 숲e랑 예약 화면에서 날짜별 요금 확인 ・단체 (20명 이상) : 1인당 10,000원 ~ 26,000",
+   "url": "https://blog.naver.com/make2t0701/224486755067",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "대국민 가족 참여형 축제로 마련되었습니다. 산림문화페스티벌은 문화, 연결, 채움, 경험 4개의 구역으로 나눠 구역별 산림문화와 관련된 다양한 체험을 해볼 수 있었습니다. '문화'구역에서는 퍼포먼스 및 문화공연이 진행되었는데요. 현장에서 즉석해서 참여자를 선착순으로 모집해 진행자가 내는 퀴즈를 맞히는 재미있는 대회가 한창 진행 중이었습니다. '연결... 새 ",
+   "url": "https://blog.naver.com/yuseonggu/224479661319",
+   "engine": "naver_web",
+   "query": "대전 숲체험 가족 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "Lotto 로또 당첨금 1등 수령방법--서울 서대문구 농협 본점 방문 로또 당첨금 수령방법 : 네이버 검색 로또 당첨금 수령방법 : 네이버 검색 '로또 당첨금 수령방법'의 네이버 검색 결과입니다. search.naver.com 아는 바에 의하면 그 곳에는 수많은 후원단체자들이 대기하여 당첨금 수령자를 기다리며 끈질지게 달라 붇는다고 함.. 여러 문제가 있으",
+   "url": "https://cafe.naver.com/dlxogns01/455108?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRseG9nbnMwMSIsImFydGljbGVJZCI6NDU1MTA4LCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3Nn0.in_AwztapL4lOVJwAt6pHWvAiTaD6_AclObGoownHss&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "5/9 유아~초등 현장 마리 앙투아네트 스타일 12/18 ~ 3/31 초등 고학년~고등 12/4(금) 10시 첫 예매 국립중앙과학관 과학캠프 2027년 1월 (공고... kr/event/yonsei-campus-tour/c 5기 12/26(토) 카이스트 대전캠퍼스 12/22(화) https://tourblox.kr/event/kaist-campus-tour",
+   "url": "https://cafe.naver.com/tourblox/491?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRvdXJibG94IiwiYXJ0aWNsZUlkIjo0OTEsImlzc3VlZEF0IjoxNzk2MjYwMjI1NDc2fQ.AdZF-sGdqMAh3IBb73_4W3RyXDsoD0dZWHupt31C34Y&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "17.(목)~27.01.07.(목) 3주 ● 육군정보학교 (경기 이천 장호원) ㆍ(152101) 신호정보/전자전운용 12.17.(목)~27.01.07.(목) 3주 ● 육군공병학교 (전남 장성 상무대) ㆍ(162102) 소방장비 12.17.(목)~26.12.31.(목) 2주 ㆍ(163112) 로더운전 12.17.(목)~27.01.07.(목) 3주 ㆍ(1631",
+   "url": "https://cafe.naver.com/armyagso/2677?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFybXlhZ3NvIiwiYXJ0aWNsZUlkIjoyNjc3LCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3Nn0.CBZBcQ7eIF4ThXYpZJKNzerXPfUleYL-r8VIkxatwDk&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "짐승 밥그릇 보다 더러운 배달용기로 아이들에게 정크푸드를 먹이니, 한국 20대 암이 세계 1위 아이들이 노예도 아닌데... 배생다캠프신청및 그림구입은 010 235일 일909 미국에서 배생다로 전신암 완치 https://cafe.naver.com/loveearthloveyou/81008 수술없이 자궁 혹 사라지자 의사도 배생다추천 https://naver.",
+   "url": "https://cafe.naver.com/loveearthloveyou/84152?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxvdmVlYXJ0aGxvdmV5b3UiLCJhcnRpY2xlSWQiOjg0MTUyLCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3Nn0.IdOkOAEfZ4NJx7E0sqDOuoWdGyj_q2RZFQ8hdHZGRO0&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "반마다 한국인 보조 선생님(TA)이 2~3명 함께해요. ▶ 신청 마감: 12월 6일 ▶ 선정: 학년과 날짜를 고려해 무작위로 뽑아요. 성적은 따로 내지 않아요. ※캠프 장소 안내※ [서울 캠프 장소 : 고려대학교 문과대학 1층] [대전 캠프 장소 : 충남대학교 백마교양교육관 2층] 학생에게도, 우리 아이에게도 MIT 학생들과 함께하는 겨울방학 하루 ➡️MI",
+   "url": "https://cafe.naver.com/ycloudssamcrew/5385?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InljbG91ZHNzYW1jcmV3IiwiYXJ0aWNsZUlkIjo1Mzg1LCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3Nn0.GYvTww_24SrHxJmGVvYQnCHxgCBnCK-wqvQTOBB7pe8&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "학원/학교/유아기관명/학습지명 ( ex : 대전 둔산동 S수학학원 ) - 글 제목도 반드시 지역명부터 동일하게 작성 : 송림태권도 (유성 하기동) 2. 학원비 & 월 또는 주횟수/수업시간 : 태권도 주5회 16만 3. 학습후기... (수영특강,기계체조,스키캠프 등) 기타 자체적인 행사도 많이있습니다. (파티,에어바운스 등~) 도장 최근에 리모델링해서 넓고 ",
+   "url": "https://cafe.naver.com/happy1555/94651?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhcHB5MTU1NSIsImFydGljbGVJZCI6OTQ2NTEsImlzc3VlZEF0IjoxNzk2MjYwMjI1NDc2fQ.UuiXNEcUmvkBMZbkCppLRgiDLHRwrDmZR1rqiK2i2hQ&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "(관련 기업: AP위성, 쎄트렉아이, 컨텍 — 시그니 선정, 위성 제조·지상국, 미래에셋생명, 하나에어로 — 12월 1일 우주 칸에 선 기업) 삼성 \"공장 손\", LG \"두 발\" — CES 2027 맞대결 윤곽: LG전자는 CES 2027 개막 전 1월 5일(현지) \"LG 월드 프리미어\" 초청장에 두 발로 선 휴머노이드 클로이드를 처음 공개했고, 삼성전자도",
+   "url": "https://cafe.naver.com/danjeonglee/3979?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRhbmplb25nbGVlIiwiYXJ0aWNsZUlkIjozOTc5LCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3Nn0.00AKo68-lygQuv350edDk2F2YS9_yjg9sgKjOaJvUjE&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "저희 아이는 7살 때 세부 한 달 살기를 시작으로 어학연수도 다녀오고, 매년 여름·겨울방학에는 베트남 영어캠프도 경험했어요. 댓글도 정말 많이 달아주셨죠. 쪽지로 숙소와 캠프 다녀온 후 화상영어등... 한번은 대전 내려가는 길에 휴게소에서 수업한 적도 있어요. ㅋㅋㅋ 한국의 교육학 박사님이 직접 교사 교육과 수업 준비, 학생 지도 및 피드백까지 지속적으로 ",
+   "url": "https://cafe.naver.com/stereovinylcruiser/327201?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InN0ZXJlb3ZpbnlsY3J1aXNlciIsImFydGljbGVJZCI6MzI3MjAxLCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3Nn0.xP43MEypZuwzTlHkcWWmUuPqPIkvOgDtozJlnsEeSc0&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "국회의원 이건태 5시간전 법관들은 부끄러운 줄도 모르나? 법관들은 부끄러운 줄도 모르나? 12.3. 내란 때 국민이 장갑차 앞에 드러눕고, 국회의원들이 담을 넘어 계엄 해제를 요구할 때 단 한마디 말도 못 했던 조희대 대법원장이 부끄럽지 않은가? 조희대 대법원장 보위가 전국법관대표회의가 할 일인가? 대법원장은 무슨 짓을 해도 성역인가? 전국법관대표회의 정말",
+   "url": "https://cafe.naver.com/jungamironware/21928?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imp1bmdhbWlyb253YXJlIiwiYXJ0aWNsZUlkIjoyMTkyOCwiaXNzdWVkQXQiOjE3OTYyNjAyMjU0NzZ9.LxDe_tQcVjafea7jUwDiikjgm7p1j_WyswXL6itRj8A&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "4 장 이미지 더보기 〉 상품 정보 아이캠퍼 스카이캠프3.0 랩토 올세트 판매합니다. 2,200,000원 시세조회 결제 혜택 N KB국민카드 12개월 5.5% 특별 할부 수수료 결제 혜택 받기 〉 상품 상태 중고, 구성품... 이전설치비는 반반 부담하면 될거 같고 지역은 평택인데 아이캠퍼 대전점이나 수원점이나 평택점이나 가까운데서 하면 될거 같아요. ?? ",
+   "url": "https://cafe.naver.com/joonggonara/1138945682?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Impvb25nZ29uYXJhIiwiYXJ0aWNsZUlkIjoxMTM4OTQ1NjgyLCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3Nn0.XDt_gW0VoN2F_XC9d4mJKKNbvOWWvrLjlfaVf9_Smug&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "09 타임라인 ] [ 00:03:07 ] 공주 mic on [ 00:14:55 ] 밍이봤 [ 00:55:02 ] 밍끄럼틀 [ 02:03:15 ] 2023년 버튜버 오리지널 탑텐 [ 02:30:06 ] 왁타버스 작곡캠프 오리지널곡 [ 03:03:26 ] 하디아님의... 좋밥대전 맵 입장(제갈금자, 재수피기, 여르미, 빕어, 마왕, 쿠마묭) [ 00:40:48",
+   "url": "https://cafe.naver.com/mingturn/110929?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1pbmd0dXJuIiwiYXJ0aWNsZUlkIjoxMTA5MjksImlzc3VlZEF0IjoxNzk2MjYwMjI1NDc2fQ._TYAr8gBvbBRqGoaiEDqEZM-4fsufKtEtECIfnKXFhg&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "고유번호 : 20502 이름 : 박형숙 1. 패컬티 과제-1 나를 가장 긴장시키는 순간을 하나 정하고, 그 순간이 오기 전 30분 동안 할 일을 직접 설계해 2주 동안 실천해 보는 과제입니다. 제출물을 만드는게 목적이 아닙니다. 2주 동안 실제로 몸으로 실습해 보는 것이 과제이며, 기록지는 그 과정을 남기는 자료입니다. 1) 장면고르기: 인지움 시연 테스트",
+   "url": "https://cafe.naver.com/joohankimlab/14347?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Impvb2hhbmtpbWxhYiIsImFydGljbGVJZCI6MTQzNDcsImlzc3VlZEF0IjoxNzk2MjYwMjI1NDc2fQ.iYmQdUc3vGNrfrRFcmKBHIwpnQN6tPKAXqYnfj3fsLU&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "배생다캠프신청및 그림구입은 010 235일 일909 미국에서 배생다로 전신암 완치 https://cafe.naver.com/loveearthloveyou/81008 수술없이 자궁 혹 사라지자 의사도 배생다추천 https://naver.me/FIYnK1ap 치매완치하고 대전에서 달려오신 배생다회원분 https://naver.me/GvWvsGdy 투석안하고 배",
+   "url": "https://cafe.naver.com/loveearthloveyou/84145?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxvdmVlYXJ0aGxvdmV5b3UiLCJhcnRpY2xlSWQiOjg0MTQ1LCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3Nn0.DP49-byXKv_D2eKIQaOZehYJXhnn0PwOMOY0oMgwlqQ&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "관리 ~12/9 아이에스시 2026년 전자해석 신입/경력 채용 ~12/6 현대홈쇼핑 12월 전문직 채용 (방송FD) ~12/7 LS메카피온 서보드라이브 파워 H/W 개발 신입사원 모집 ~11/30 코오롱제약 2026년 코오롱제약 11월 수시채용(경북영업) ~채용시마감 (주)글로벌금융판매 금융권 직무체험캠프 ~12/10 SK오션플랜트 Compliance기업법",
+   "url": "https://cafe.naver.com/specup/7982454?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNwZWN1cCIsImFydGljbGVJZCI6Nzk4MjQ1NCwiaXNzdWVkQXQiOjE3OTYyNjAyMjU0NzZ9.A-yzCAbRwIOubNEf91-pu9dTgJVZ9ARQByMVT15e_X8&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "★☆ 영화DVD,뮤직DVD 팝니다 ★☆ 구매시 유의사항 (필독) 중급,중상 : 업소에서 영업했던 것이라서 스크러치 있어서 중간에 끊길수 있음 상급,최상 : 스크러치 거의 없는 개인 소장용이라 상태 양호 [수입] : 한글자막이 없습니다. DVD는 중간에 끊길수 있는점 감안하시고 상품 특성상 반품 안되는검 양해 바랍니다. (책은 속지를 꼼꼼히 확인할수 있는데 ",
+   "url": "https://cafe.naver.com/joonggonara/1138860081?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Impvb25nZ29uYXJhIiwiYXJ0aWNsZUlkIjoxMTM4ODYwMDgxLCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3Nn0.lITmWak8CKBl0eSkh5EY1BuUtjxg4rdolSl7XhyMGtE&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "간만에 이야기가 끝나는 게 아쉬워서 작가의 말을 거쳐 2차 대전에 대해 더 알고 싶으면 추천한다는 책의 리스트까지... (아버지는 치과의사로 이란에 남았습니다.) • 난민 캠프와 정착: 두바이와 이탈리아의 난민 캠프를 전전하며 수년을... 30년 넘게 아이들을 가르치며 먹고 살았어요. 바밬이 훌륭한 모범이 되어준 아버지를 떠올리며 가르치는 것에 대한 깊은.",
+   "url": "https://cafe.naver.com/readingtc/1052842?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJlYWRpbmd0YyIsImFydGljbGVJZCI6MTA1Mjg0MiwiaXNzdWVkQXQiOjE3OTYyNjAyMjU0NzZ9.DcHRRP-6bHEyanc5eNLEHQzWIBhgsOnTyR-qSOX6ZNA&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "하시며 캠프신청하셔서 대화를 해보니, 역시나... 과자빵아이스크림 즐기시는 분이네요 제가 항상 이 세가지만 피해도 큰병 안걸린다고 했던, 우유, 밀가루, 설탕폭탄 음식입니다.... me/FIYnK1ap 치매완치하고 대전에서 달려오신 배생다회원분 https://naver.me/GvWvsGdy 투석안하고 배생다로 신장 완치 한 분의 글 https://cafe.",
+   "url": "https://cafe.naver.com/loveearthloveyou/84140?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxvdmVlYXJ0aGxvdmV5b3UiLCJhcnRpY2xlSWQiOjg0MTQwLCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3Nn0.f2YbCGu9VOivuz-aTyxFhkVbqTWCauwZ0OYWoTbYADc&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "문학·책 목록에는 ‘대전 민음사 팝업’, 미술·디자인 목록에는 ‘서울대 도예 판매전’이 첫 항목으로 나옵니다. ‘서울디자인페스티벌’은 미술·디자인과 공연·전시 두 목록에 모두 있습니다. 방문... 이혼숙려캠프 2000년생 부부 갈등 강시후 골프 준우승 나 혼자 산다 675회 강시후 골프대회 준우승 카테고리 · 일상·생각 지나 복귀 근황 종근당 깨노니 퀴즈 ",
+   "url": "https://cafe.naver.com/subadd/777?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InN1YmFkZCIsImFydGljbGVJZCI6Nzc3LCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3Nn0.1lPVHuc3tZbyfhZrsEtKc92uJTNDCOu7Di-negWxI9w&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "[설명] 필름식 번호판 개정 기준은 1년 전 확정·발령되었으며, 개정 기준 반사필름은 정상적으로 공급되고 있습니다. [설명] 필름식 번호판 개정 기준은 1년 전 확정·발령되었으며, 개정 기준 반사필름은 정상적으로 공급되고 있습니다. 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다. KOREA.KR / 국토교통부2026.11.27 [보",
+   "url": "https://cafe.naver.com/jungamironware/21855?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imp1bmdhbWlyb253YXJlIiwiYXJ0aWNsZUlkIjoyMTg1NSwiaXNzdWVkQXQiOjE3OTYyNjAyMjU0Nzd9.HKEe6_ecfW4PMgHEIzIBY4XuJpTHeT8pXIUsTnyKHRA&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "안녕하세요.. 신병수료식 안내문을 포함하여 자대 전입 후 부대 생활에 빨리 적응할 수 있는 알짜정보(꿀팁)등을 알려드리는 군아들바라기 카페매니저 정종수 예비역 대령입니다. 11.02.(화)에 육군훈련소로 입영한 아드님들이 드디어 6주간의 신병기초군사훈련을 무사히 마치고 부모님ㆍ가족ㆍ여자친구들을 초청한 가운데 12.08.(화)에 신병수료식을 실시합니다. ※ ",
+   "url": "https://cafe.naver.com/armyagso/2667?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFybXlhZ3NvIiwiYXJ0aWNsZUlkIjoyNjY3LCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3N30.NcMTTbg78g8iezervuBISRST3dRFBOS2ysMUnOu5RPg&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "6만 명 정보 유출' 한국투자저축은행 현장점검 착수 뉴스1 금감원, 부적격 유사투자자문업체 108개 직권 말소 처리 동아일보 금감원장이 종목 추천?… 딥페이크 영상에 속지 마세요 뉴시스 보드게임부터... 보이스피싱 합동 차단 동아일보 전북 9~10월 보이스피싱 피해금액 78% 줄어 7. AI(보험, 업스테이지) 한국경제TV AI 부채·메모리 비용 부담에 기",
+   "url": "https://cafe.naver.com/coactuary/2405?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvYWN0dWFyeSIsImFydGljbGVJZCI6MjQwNSwiaXNzdWVkQXQiOjE3OTYyNjAyMjU0Nzd9.E9orYdX1XaLRFDUcnOmVIOW9lxiZBukvmKvqgxlIlWM&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "조지연 국회의원 페이스북> 산업부 차관과 제조업 AI 대전환 등 주요 산업 현안에 대해 논의했습니다. 아울러 지역 현안인 추가 산단 조성에 대한 문제를 짚고 해법을 함께 찾기로 했습니다. 법안심사로... 저출생·축소사회 대응을 위해 마련된 이번 포럼에서는 쌍둥이 임신과 양육 초기의 어려움, 다태아 가정의 경험, 임산부 심리지원과 아이돌봄 지원 등 다양한 정",
+   "url": "https://cafe.naver.com/jungamironware/21814?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imp1bmdhbWlyb253YXJlIiwiYXJ0aWNsZUlkIjoyMTgxNCwiaXNzdWVkQXQiOjE3OTYyNjAyMjU0Nzd9.pFQxJAO7FXOR5-RPlJArXLhqz1C-9lmoO3Zv6Ml7OjM&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "아니면 약팔이들에게 속아서 아이에게 먹이는 부모가 문제일까요? 악마는 멀리 있는게 아닙니다... 배생다캠프신청및 그림구입은 010 235일 일909 미국에서 배생다로 전신암 완치 https://cafe.naver.com/loveearthloveyou/81008 수술없이 자궁 혹 사라지자 의사도 배생다추천 https://naver.me/FIYnK1ap 치매완",
+   "url": "https://cafe.naver.com/loveearthloveyou/84128?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxvdmVlYXJ0aGxvdmV5b3UiLCJhcnRpY2xlSWQiOjg0MTI4LCJpc3N1ZWRBdCI6MTc5NjI2MDIyNTQ3N30.JZWi9-v57YOtG_X1IhZmQi9BPojKCQCvOY_UhfkIhGw&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "전문기업 ㈜에이아이티(대표 이용호)를 방문해 '도약(Jump-up) 프로그램' 참여기업들의 스케일업 성과를 점검했다. 한경협이 소속 전담디렉터의 자문 성과를 확인하고 참여기업을 격려하기 위해... KOREA.KR / 외교부2026.11.25 [보도자료] 제3회 국토대전환 미래전략 포럼 저성장 시대, 지역의 성장이 대한민국의 새로운 성장동력 - 제3회 「국토",
+   "url": "https://cafe.naver.com/jungamironware/21759?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imp1bmdhbWlyb253YXJlIiwiYXJ0aWNsZUlkIjoyMTc1OSwiaXNzdWVkQXQiOjE3OTYyNjAyMjU0Nzd9.X7LKvwS-meh5ULjk25Pa_A8_pfuEvwEc1E8OfgeKXPA&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "연말 정기공연이 있었는데 두 오케스트라가 즉, 어른들과 아이들이 함께 공연합니다. 우리 아이들에게 소중한 경험이 되리라고 생각합니다. 사실 경기도부지사 시절 안산의 다문화 오케스트라인 안녕 오게스트라 아이들이 경기도문화의전당에서 도립오케스트라와 함께 공연했는데 아이들에게 큰 힘이 되었습니다. 그래서 우리 오케스트라도 함께 하면 어떠냐는 제안을 했었습니다.^",
+   "url": "https://cafe.naver.com/jungamironware/21756?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imp1bmdhbWlyb253YXJlIiwiYXJ0aWNsZUlkIjoyMTc1NiwiaXNzdWVkQXQiOjE3OTYyNjAyMjU0Nzd9.kifhAkanOZ37H4GqoTi0hDGQoH24mutN11JihxBQp6U&q=%eb%8c%80%ec%a0%84%ec%95%84%ec%9d%b4%20%ec%ba%a0%ed%94%84&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "대전광역시 육아종합지원센터 활용 꿀팁! 정리해보면?! 아이랑 놀 곳이 필요할 때 → 놀이체험실 새 장난감을 사기 전에 빌려보고 싶을 때 → 장난감도서관 집에서 책을 보고 싶을 때 → 전자도서관 잠깐 아이를 맡겨야 할 때 → 시간제보육 육아 고민을 상담하고 싶을 때 → 부모상담·양육코칭 오늘 아이 밥 메뉴가 안 떠오를 때 → 어린이집 식단표 참고 대전에서 아",
+   "url": "https://blog.naver.com/ksooh92/224388201720",
+   "engine": "naver_web",
+   "query": "대전아이 육아종합지원센터 가족 체험 접수",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "거기에 놀이체험실과 시간제보육실도 함께 운영되고 있어서, 아이와 함께 놀거나 잠깐 맡기고 급한 일을 봐야 할 때도 활용할 수 있을 것 같아요. 부모교육 프로그램도 있다고 하니 이용 전에 한 번 연락해서 일정을 확인해보려고 해요. 대전 서구육아종합지원센터는 가정양육 쪽 지원이 알차더라고요 두 번째로 살펴본 곳은 대전 서구육아종합지원센터예요. 대전 서구... ",
+   "url": "https://blog.naver.com/micasaessucasa73/224449784269",
+   "engine": "naver_web",
+   "query": "대전아이 육아종합지원센터 가족 체험 접수",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "그래서 남은 방학과 주말에 아이와 함께 가볼 만한 곳을 찾아보다가 서울시 공공서비스예약에서 현재 신청 가능한 무료 체험 프로그램을 포스팅해보려 한다. 서울에는 생각보다 아이와 무료로 참여할 수 있는 프로그램이 정말 많다. 1. 중랑구 여름방학 가족 숲 체험 숲이 주는 선물 중랑구 봉수대공원에서 진행하며 여름 숲을 걸으면서 곤충과 식물을 관찰하고 맨발... ",
+   "url": "https://blog.naver.com/500yeon/224379547870",
+   "engine": "naver_web",
+   "query": "노동자 가족 체험 프로그램 신청 서울",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "목공 체험부터 시작해서, 아빠랑 아이가 같이 도시락 만들고, 소감 나누는 시간까지 있었는데... 제 남편도 처음엔 머쓱해하더니 끝나고 나서 ''이런거 자주하면 좋겠다''고 하더라고요 신청은 서울시육아종합지원센터 인스타나 홈페이지 통해 가능하고요 비용도 대부분 무료 또는 재료비만 부담해요 가족끼리 좋은 추억 만들수있는 기회니까, 꼭 한번 참여해보세요 :)새 ",
+   "url": "https://cafe.naver.com/wowlze/53462?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Indvd2x6ZSIsImFydGljbGVJZCI6NTM0NjIsImlzc3VlZEF0IjoxNzk2MjYwMzU1MTA0fQ.o4OUL42VwE7ONYnXHyYQ3UlVIRemzRGGWhuDhDzjvsU",
+   "engine": "naver_web",
+   "query": "노동자 가족 체험 프로그램 신청 서울",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "서울시가족센터에서 지난 9월 7일 9:00부터 '2026 아자러너UP' 참여가족 선착순 모집을 시작했습니다. 10월 10일 서울어린이대공원에서 진행되는 이번 아자러너 대면 캠페인 신청자... 보러가기 ⬇️ \" \" 서울시가족센터 서울시가족센터는 서울의 모든 가족을 응원합니다 ! : 가족을 위한 다양한 프로그램과 생활정보는 \"패밀리서울(Familyseoul)\"",
+   "url": "https://blog.naver.com/seoulfamilyc/224410891410",
+   "engine": "naver_web",
+   "query": "노동자 가족 체험 프로그램 신청 서울",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "콜라주 만들기 등’ △은평구가족센터 ‘어서와 은평은 처음이지: 목공 공예 체험, 환경교욱 등’ △중랑구가족센터 ‘아빠 놀이터: 클라이밍, 성교육 등’ 자세한 운영일정 및 프로그램 내용은 서울가족포털 패밀리서울(familyseoul.or.kr)을 통해 확인해주세요. #맞돌봄 #공동육아 #아빠효과 #요즘아빠 #추억만들기 #아빠랑함께 #아이랑놀아주기 #가족참여프",
+   "url": "https://blog.naver.com/seoulfamilyc/223812640057",
+   "engine": "naver_web",
+   "query": "노동자 가족 체험 프로그램 신청 서울",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "대전 아이와 가볼만한곳 대전시립박물관, 무료 입장 실내 역사 체험 우리놀이터 예약까지 이번 주말 아이들과 어디를... do 추천 관람시간: 약 1~2시간 추천 방문 대상: 유아 및 초등학생 자녀가 있는 가족 실내 전시시설을 중심으로 관람할 수 있어 추운 겨울이나 비가 오는 날에도 방문하기 좋은 장소입니다. 3. 대전시립박물관 운영시간 및 휴관일 대전시립박물",
+   "url": "https://blog.naver.com/tjtj2131/224494093494",
+   "engine": "naver_all",
+   "query": "대전 초등 자녀 가족 체험",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "대전평생학습관 예절교육지원센터가 가정에서부터 시작되는 인성교육과 올바른 예절문화 확산을 위해 오는 25일 ‘엄마와 함께하는 찻상머리 예절 체험’을 운영한다.이번 프로그램은 초등학생 이상 자녀와 엄마 16가족 32명을 대상으로 진행된다. 1교시에는 ‘차(茶)와 예절로 만나는 우리 집 품격 시간’을 주제로 품격 있는 언어예절과 따...새 창 열림",
+   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=900151",
+   "engine": "naver_all",
+   "query": "대전 초등 자녀 가족 체험",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "눈앞에서 펼쳐지는 신비로운 마술과 동화 속 세상 같은 비눗방울 쇼를 한자리에서 즐길 수 있는 ‘마술사 나무의 매직버블쇼’가 열립니다. 온 가족이 함께 보고 즐길 수 있는 이번 공연의 일정과 신청 방법을 확인해 보세요! 공연 안내 공연명: 마술사 나무의 매직버블쇼 일시: 2026년 10월 31일(토) 16:30 ~ 17:30 (약 60분간) 장소: 복합문화커",
+   "url": "https://blog.naver.com/ddccity/224439239315",
+   "engine": "naver_all",
+   "query": "겨울 가족매직쇼 버블쇼 예매오픈",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "사람 (가족) 가정부[18],가족[6],계모[38],고모[10],고모딸[29],고모부[14],고향동생[28],남동생[28],남매[43],누나[4]★,누이[4],당숙모[30],대가족[44],도련님[28],도우미[34] 동네언니[26],동네처녀[43],동네할머니[11],동네형[35],동생[28]★★★★★,동서[16],딸(둘일경우)[8],딸(출산)[14],딸[7",
+   "url": "https://cafe.naver.com/lotto100hak/766197?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxvdHRvMTAwaGFrIiwiYXJ0aWNsZUlkIjo3NjYxOTcsImlzc3VlZEF0IjoxNzk2MjYwNDQyOTcxfQ.rbmpVtQonFWjp3zPe95sM_OAw9HY8SIOUUV1EdNIVvQ",
+   "engine": "naver_all",
+   "query": "겨울 가족매직쇼 버블쇼 예매오픈",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "(가위바위보),반김,발뒤꿈치,밤껍질,방영,배관공,배역,백조,버블티,범죄,변비약,병기,보리목,보리쌀,보풀,본관,북한군부대,분비물,불(화재)★,브라운관,브로콜리 비(날씨)★,빨대,사금... 일가족,일당,일등병,입마개,자산,자원,잠금,잠망경,잡풀,장례식복,장물,장화,전기기능사,전선,전통가옥,전화벨,전화신호,제식훈련,조선족,좁음,종이백,종합검진,주황색★,진통,차량",
+   "url": "https://cafe.naver.com/lotto100hak/766264?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxvdHRvMTAwaGFrIiwiYXJ0aWNsZUlkIjo3NjYyNjQsImlzc3VlZEF0IjoxNzk2MjYwNDQyOTcxfQ.H2GkuO3gYBzFqSzClqj9frgKiid_vify8jTYHeyi41o",
+   "engine": "naver_all",
+   "query": "겨울 가족매직쇼 버블쇼 예매오픈",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "나와요 매직버블벌룬쇼는 버블 무대에 메가벌룬 쇼를 더한 공연이에요. 거대 비눗방울과 메가벌룬 쇼, 포그머신 퍼포먼스가... 프로그램 대표 장면 어울리는 행사 매직버블쇼 거대 비눗방울 체험 유치원·어린이집 행사 매직레이저쇼 레이저 포이, 레이저 마술 조명 조절 가능한 공간 ·강당 가족 행사 매직버블벌룬쇼 비눗방울, 메가벌룬 영유아 포함 가족 행사 4 in 1",
+   "url": "https://blog.naver.com/imp7542/224491511773",
+   "engine": "naver_all",
+   "query": "겨울 가족매직쇼 버블쇼 예매오픈",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "20주년행사는 대전공장 화재참사 등 희생자분들에 대한 애도의 뜻을 전하며 취약층 반찬봉사로 대신 하겠습니다~ 도담도담 대전맘 취약계층 반찬봉사자 모집 클릭 클릭 많은 관심 부탁드려요~ 그래도 작게나마 함께 축하하는 시간을 가져봐야겠죠^^ 스무살이 된 도담이에게 축하 메세지를 보내주세요~ 감사한 마음을 담아 선물은 도담이가 드릴게요 ^^ EVT 1 ✅ 이..",
+   "url": "https://cafe.naver.com/dodamdadam1004/2782312?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRvZGFtZGFkYW0xMDA0IiwiYXJ0aWNsZUlkIjoyNzgyMzEyLCJpc3N1ZWRBdCI6MTc5NjI2MDUyNDY2OH0.7Bh3xFCIejaPHL61uMqZvEttxyRLVtK2JcpCHUeaUo4",
+   "engine": "naver_all",
+   "query": "세종 가족 봉사 체험 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "03810 #한국어교원 #코이카 #세종학당 #국제봉사단원 #BTS아리랑투어 .......................................................................... ■ 이벤트 기간: 7월 23일(목) ~ 7월 26일(일) ■ 모집 인원: 열 분 ■ 서평단 발표 및 명단 전달 : 7월 27일(월) 명단은 다음날..",
+   "url": "https://cafe.naver.com/booknbeanstalk/1412898?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJvb2tuYmVhbnN0YWxrIiwiYXJ0aWNsZUlkIjoxNDEyODk4LCJpc3N1ZWRBdCI6MTc5NjI2MDUyNDY2OX0.Vik47ipRKINjcc13qRw7zPVdQqKbXReHBXWFJhwdgAI",
+   "engine": "naver_all",
+   "query": "세종 가족 봉사 체험 모집",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "직계가족, 형제자매도 같은 혜택을 받을 수 있다. 안전 관련 혜택도 제공한다. 대쉬캠 장착 비용을 지원하고, 내연기관과 플러그인...그레칼레 등 주요 라인업을 시승하고 이탈리아 연말 문화를 체험하는 프로그램으로 구성했다. 시승 차종은 그랜드 투어링(GT) 철학...",
+   "url": "http://v.daum.net/v/20261203100505622",
+   "engine": "daum_news",
+   "query": "대전 가족 체험 선착순",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "시민이 스포츠를 즐기고, 더 많은 아이가 더 다양한 종목을 경험하는 대전을 만들겠다”며 “대전체육이 전국체전 성적과 메달수에서...정책자문위원 등을 역임했다. 이번 선거에서는 허태정 대전시장 선거캠프 및 인수위 활동 이력을 앞세우고 있다. 최 전 의장은...",
+   "url": "http://v.daum.net/v/20261203092159322",
+   "engine": "daum_news",
+   "query": "대전아이 캠프",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "김진성 기자] “잘 생겼잖아요. 키도 크고, 여성 팬들이…” 키움 히어로즈, NC 다이노스 출신 강리호는 지난 1일 자신의 유튜브 채널...강리호의 언급에 가장 흥미로운 대목은 단연 ‘마케팅 효과’다. 그는 “구자욱이 야구 잘하지, 리더십도 있는 것 같아요...",
+   "url": "http://v.daum.net/v/20261203090204358",
+   "engine": "daum_news",
+   "query": "다키움",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
+  {
+   "title": "롯데호텔 월드에서 열린 2027 KBO 신인 드래프트. 전체 1순위로 키움 히어로즈의 지명을 받은 부산고 하현승이 소감을 말하고 있다...일이 있으면 서로 축하해 주는 사이\"라며 \"프로 무대에서 둘 다 잘 성장해 좋은 모습을 보여줬으면 좋겠다\"고 화답했다. 최근 화제...",
+   "url": "http://v.daum.net/v/20261203090109301",
+   "engine": "daum_news",
+   "query": "다키움",
+   "first_seen": "2026-12-03T10:07:49+09:00"
+  },
   {
    "title": "겨울방학, 세종공동캠퍼스 체육관에서 「스포츠 히어로즈, 나도 국가대표!」 프로그램을 시작합니다. 1월 정규 운영에 앞서 12월 13일(일) 하루, 무료체험 이벤트를 먼저 열어요. 펜싱, 플로어컬링, 리듬체조 중 한 종목을 골라 45분 동안 직접 해 볼 수 있어요. ■ 지난여름 광주에서 먼저 열렸어요 이 프로그램은 지난 8월 광주 국립아시아문화전당 어린이문.",
    "url": "https://blog.naver.com/kukdaefriends/224483671222",
@@ -20525,665 +21182,39 @@
    "engine": "naver_cafe",
    "query": "다키움",
    "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "프차 다 놓치고 딱히 성적 안쓰는 무브가 되겠죠",
-   "url": "https://cafe.naver.com/lionsball/6101643?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imxpb25zYmFsbCIsImFydGljbGVJZCI6NjEwMTY0MywiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTJ9.gb65A7YSE_MJuhyrnr25dA6mTNIz09gYlDy0Fd1tp28&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "매매는 대부분의 매매를 장세에 따라 다 하는 편입니다 지수관련주 거래를 해야 한다고 느끼면 전략을 짜서 지수 트레이딩을 하고, 주도주가 나오고 테마주가 생기는 장세에선 돌파매매를 주력으로 합니다.... 저는 11월초 300만원으로 3천 이상 수익 낸 뒤에 과거 선배님들 처럼 상패를 꼭 받고 싶었는데 키움 영웅결정전 불공정으로 수상 박탈이 되어 멘탈이 망가진",
-   "url": "https://cafe.naver.com/forstocktraders/1188?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZvcnN0b2NrdHJhZGVycyIsImFydGljbGVJZCI6MTE4OCwiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTJ9.s50Po7mJIrkti4QRYU6KfpnYq56bvU1NYctji7X0WZA&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "RE대학생 때(2004년쯤) 호텔에서 아르바이트하다가 병풍 넘어트렸는데 가격이 300만원 넘었었음... 지금 시점에서 600 만원 정도.... 혼자 있었지만 사실대로 말하고 열심히 일해서 갚겠다고 했는데 총지배인님이 2년정도 주말 알바로 충분히 열심히 했다고 그냥 손실처리하면 된",
-   "url": "https://cafe.naver.com/jihosoccer123/3810808?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImppaG9zb2NjZXIxMjMiLCJhcnRpY2xlSWQiOjM4MTA4MDgsImlzc3VlZEF0IjoxNzk2MjMyMDQyMDEyfQ.0aBkMH4Spt7wEKG4M0Ic7GWEvmrXlsfsKxE9HxEW9Hk&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "저번에 키움 특판 5.7% 3개월짜리 1천만원 넣어놨는데 윽시 만족스러웠거든예 근데 이게 끝나가니까 또 갈 데가 없어서 답답하네예 요새 발행어음이든 뭐든 5프로 넘는 거 함 찾아보는데 눈에 잘 안 띄카니 금액이랑 기간은 윽시 상관없심더 짧아도 되고 길어도 되고 다만 5프로 넘는다 카면 어디가 조건이 붙는 건지 그게 걱정이라예 첫 가입자만 되는 건지 한도가 ",
-   "url": "https://cafe.naver.com/bloger73han/1714?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJsb2dlcjczaGFuIiwiYXJ0aWNsZUlkIjoxNzE0LCJpc3N1ZWRBdCI6MTc5NjIzMjA0MjAxMn0.VZ7kq5zueo8UlatxcECT0SgJP5aOXAvCzOZ3H3_kiWU&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "연봉은 실력보다 시장규모로 측정됩니다 그리고 npb 구단들은 구단 관중 수이 비해 돈을 못 벌어요 우리나라는 NC,키움 빼면 대부분 재계 순위 1,2위 먹는 대기업이지만 일본은 대부분 모기업이 영세하고 구장계약이 노예계약이라 구장비로 돈 다 털립니다 그리고 일본이 시장에 비해 짜게 준다고 말도 많기도 하지만 요즘 s급은 다 미국가서 돈 많이 줄만한 선수도 ",
-   "url": "https://cafe.naver.com/lionsball/6101021?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imxpb25zYmFsbCIsImFydGljbGVJZCI6NjEwMTAyMSwiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTJ9.SPpqPqS3jsOQ6sOK0Imx04dD6XG3Trdsp9HFtK81hDc&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "내년 양도세 줄일려고 마이너스된거 매도 했더니 양도세 계산들어가도 바로 반영이 안되더라구요. 지켜보니 한 2~3일 지나서 반영되던데 맞나요? 이렇게 되면 정확히 얼마까지 팔아야 250만원 한도인지 계산하기 너무 어렵던데 다들 어떻게 하시나요? 키움은 팔자마자 바로 반영되서 조금씩 팔면서 확인했는데 메리츠는 다른 방법이 있을까요?",
-   "url": "https://cafe.naver.com/infinitebuying/90362?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImluZmluaXRlYnV5aW5nIiwiYXJ0aWNsZUlkIjo5MDM2MiwiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTJ9.rA-pc4Yn93ARQd4OKbxfEqmR0yb-h9c_ZCQPwOMV8Uk&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "-일시: 12월 29일 (화) 13:30 ~ 14:10 -장소: 서울 용산구 효창원로 39 (신창동) 3층 용산5호점 우리동네키움센터 --------------------------------------------------------------------------------------------------- 신청시 '신청합니다', '신청' 등 구체적으로",
-   "url": "https://cafe.naver.com/2ndfssdream/1733?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjJuZGZzc2RyZWFtIiwiYXJ0aWNsZUlkIjoxNzMzLCJpc3N1ZWRBdCI6MTc5NjIzMjA0MjAxMn0.2GjN1uvg9Pgzho-IEj7WhGLBZs31Q-a8wa4reU0l9Eo&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "- 스윙매매로 2024년 소액으로 2천만원 수익, 2025년 7천만원 수익, 2026년 5천만원 수익이였으나, 다 손실 났습니다... - 종베는 나주다 스쿨의 돌팬티님의 강의를 시작으로 감을 익혔고, 2026년 6월 부터 종베... - 종베매매(키움) 계좌도 물러서기에는 시드가 거의 메말라가고 있어 주식투자는 나와 안맞나? 전업은 역시 무리인가? 라는 후회",
-   "url": "https://cafe.naver.com/forstocktraders/1129?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZvcnN0b2NrdHJhZGVycyIsImFydGljbGVJZCI6MTEyOSwiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTN9.532KVA0BeSK5ElPDWra9I7-XE2iYz5yVHlReEIN24b0&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "듯 키움 1순위에 양키스도 뿌리쳤다고 하니 기대치가 장난 아님 투타겸업은 구단이 보는 방향에 따라 긍정적으로 생각한다고 했다는데 말은 짧아도 방망이 놓을 생각 없는 느낌임 다만 오타니급은 체력 관리가 제일 문제일 듯 투수랑 타자 둘 다 하면 회복할 시간이 없을텐데 부상 없이 오래 가는 게 먼저라고 봄 본인도 기초 체력 트레이닝부터 하겠다고 했다니 방향은 맞",
-   "url": "https://cafe.naver.com/insurance73/431?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imluc3VyYW5jZTczIiwiYXJ0aWNsZUlkIjo0MzEsImlzc3VlZEF0IjoxNzk2MjMyMDQyMDEzfQ.w-GuYhRk-MsipGU4FLllqcLtJFH5MLC3r1CGdGNSHII&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "거래일 4일만에 100만 초중반 원금(손실나서 깎인 금액)에서 440만 만들었네요 서울 4년제 대학(10위권 내)나와서 중견 들어갔다가 주식입문하고 크게 망하고 회사 때려치고 나와서 수학강사하다(낮에 일함) 이것마저도 주식에 안좋은 영향 미치길래(수업준비시간 등으로 주식 몰입 방해) 때려치고 최근 11월 말 쿠팡 야간배달 전업(순 월400만 수입)으로 직업",
-   "url": "https://cafe.naver.com/stockclassreview/9894?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InN0b2NrY2xhc3NyZXZpZXciLCJhcnRpY2xlSWQiOjk4OTQsImlzc3VlZEF0IjoxNzk2MjMyMDQyMDEzfQ.1NS7wlfd32IrJucz-hpUc_B1fTYS6egxrt7CJ7twIro&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "2차 (키움노리 7회이상 이용자) 글 보기 [충남도청] 충남육아종합지원센터 크리스마스 선물신청 1차 (키움노리 7회이상 이용자) 글 보기 12.6(일) 마감 · [홍성군] 홍성가족어울림센터 스노우 매직 버블쇼 신청 글 보기 · [충남도청] 충남육아종합지원센터 충남아이키움포털 하반기 포인트 혜택 안내 글 보기 · [예산군] 예산군가족센터 2027년 프로그램 ",
-   "url": "https://cafe.naver.com/naepoaljiyu/890?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5hZXBvYWxqaXl1IiwiYXJ0aWNsZUlkIjo4OTAsImlzc3VlZEF0IjoxNzk2MjMyMDQyMDEzfQ.2ZiIHepTW73OZLRH8XQn8jy9Ky4ww0mnmUD-yMcG_gE&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "(고척돔에서 키움경기에 203구역에서 봐도 이정도 금액은 아닐텐데...) 직관 한번 가는데 너무 비싼 비용이 아닌가 싶네요... 그래도 이번 아니면 니퍼트 선수님 경기 뛰는걸 또 언제 볼 수 있을까 싶구요... (불꽃야구 직관이라도 모든 경기에 니퍼트 선수님이 등판하는건 아니니까요...) 앞으로 있을 이벤트 경기를 기대해보며 내년도 기회를 봐야할까요.. 어",
-   "url": "https://cafe.naver.com/bearssarang/869747?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJlYXJzc2FyYW5nIiwiYXJ0aWNsZUlkIjo4Njk3NDcsImlzc3VlZEF0IjoxNzk2MjMyMDQyMDEzfQ.D3rd-5g4p1KRdkjmk0wTU8-2zsOcZE25kBed1lpYUnI&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "둘 다 직장을 다니느라 바쁜 나날을 보내다 보니 집을 장만할 때가 됐다는 생각이 들었어요 두 사람 벌이를 합쳐도 목돈이 한 번에 나가니 숨이 턱 막히더라고요 집값이 오르기 전에 서둘러야 한다는 말에... 2300만원 키움저축은행 1600만원 롯데카드 790만원 네 군데로 나눠진 돈을 갚느라 어깨가 자꾸 무거워졌죠 아름님께서 거치 기간 동안 내는 돈과 거치가",
-   "url": "https://cafe.naver.com/higher7/145170?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhpZ2hlcjciLCJhcnRpY2xlSWQiOjE0NTE3MCwiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTN9.rhzvFPzLSUvDMnxjo4L8kliqvFT4z5psCeJjvHoqp6Q&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "하다가 개인 정보 입력하면 다 털립니다. 멀쩡한 지인들도 속아서 입력했다는 사람 있네요. ㅜ.ㅜ 카페에도 가입인사 가장해서 올라온 글 있어요. 조심하세요 [관련기사] '나스닥 상장 기념 5만 원' 미끼로 개인정보·문자 인증번호 요구 실제 인증번호 입력한 피해 우려 사례까지 등장 토스, 공식 홈페이지에 사칭 주의 공지…접속 차단·법적 대응 검토 토스를 사칭한",
-   "url": "https://cafe.naver.com/cafe1535/1917784?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNhZmUxNTM1IiwiYXJ0aWNsZUlkIjoxOTE3Nzg0LCJpc3N1ZWRBdCI6MTc5NjIzMjA0MjAxM30.tkstGWvErzCAdCyPTo700XkKg_JVSW9spVieocgS8gM&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "보람동에서 16개월 아기 첫 기관 보내려는데 아직 어리다 보니 고민이 많네요 ㅠㅠ 원 분위기 따뜻하고 쌤들이 한 명 한 명 세심하게 챙겨주시는 곳으로 보내고 싶어요 보람동 맘님들 안심하고 보내시는 어린이집 있으면 정보 좀 나눠주세요",
-   "url": "https://cafe.naver.com/no1sejong/4288489?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5vMXNlam9uZyIsImFydGljbGVJZCI6NDI4ODQ4OSwiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTN9.VBJ2SNM-ogGhjEIjYFmj_ierRtSSFQR9V6eUE0N379M&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "RE물그리, 물도술 같은건 옛말같고 요즘은 걍 물속성 5성 중에서 점수 잘나오는거 찾아서 중복으로 키움 300 안정적으로 찍는건, 룬이랑 아티 체급이 좋아야됨 ㅠㅠ",
-   "url": "https://cafe.naver.com/smonwar/2719111?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNtb253YXIiLCJhcnRpY2xlSWQiOjI3MTkxMTEsImlzc3VlZEF0IjoxNzk2MjMyMDQyMDEzfQ.8dGTW1LQgMpf1piiW1sx8LvjtUjNA2nWKyvnc6lNaZc&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "7위 롯데 자이언츠 없음. 8위 NC 다이노스 없음. 9위 한화 이글스 강백호(fa 이적) 오우 사진 굿!!! 10위 키움 히어로즈 데이비슨(시즌 도중 NC에서 영입) 안치홍(2차드래프트 이적) 둘다 무난무난하네요. 삼성- 2명 크트- 3명 기아- 3명 엘지- 0명 두산- 3명 쓰윽- 1명 롯데- 0명 엔씨- 0명 한화- 1명 키움- 2명 이렇게 총 15명",
-   "url": "https://cafe.naver.com/com2usbaseball2015/2032850?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvbTJ1c2Jhc2ViYWxsMjAxNSIsImFydGljbGVJZCI6MjAzMjg1MCwiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTN9.yiaMenk2qFfh_15Eh6ycuvCSSdsTdEXvGzyqnEwOBBw&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "시립강서거점형키움센터 초등 양육자 간담회(정원 10명/대기 5명) - 마감: 12월 3일(목)까지 - 장소: 거점 6호 우리동네키움센터 (봄빛놀이터) - 대상: 성인 - 문의: 070-8898-0064 ▶ 동남권 [D-1] [송파구] (금요일) 방이생태학습관 스마트팜 체험 프로그램 - 마감: 12월 3일(목)까지 - 장소: 방이동생태경관보전지역(방이생태학습",
-   "url": "https://cafe.naver.com/wjd1109/332615?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndqZDExMDkiLCJhcnRpY2xlSWQiOjMzMjYxNSwiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTN9.pRZ4MvdtHTzYe6wm79EjrToZR35zTGccYMBMivr-Pek&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "계속 뚜드려 맞다가 10월 중순이 지나면서 '이러다가 또 깡통차겠다' 라는 생각에 예수금을 다 빼버리고 현재 300만원으로 운용중입니다. 추가입금은 할 생각이 없으며 이 300만원으로 1000만원 만들고 2000만원... 꼭 안되더라고 괜찮습니다. 카페에서라도 활동 열심히 할 생각입니다.ㅎㅎㅎ 계좌공개 한국투자증권은 현재 사용하지 않아서 현재 사용중인 키움",
-   "url": "https://cafe.naver.com/forstocktraders/1013?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZvcnN0b2NrdHJhZGVycyIsImFydGljbGVJZCI6MTAxMywiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTN9.cKmR3snHrDEoY0eb6umBRaEMFi1zJAi-xHcMCOunjWE&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "네이버 스토어홈에서 30만원 정도 구매할건데 경유적립 놓치기 아깝... 페이북도, 키움증권도, 샵백, 오케이캐시백도 없네요....????",
-   "url": "https://cafe.naver.com/skybluezw4rh/15048447?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNreWJsdWV6dzRyaCIsImFydGljbGVJZCI6MTUwNDg0NDcsImlzc3VlZEF0IjoxNzk2MjMyMDQyMDEzfQ.kIHCPqVr4j1E29plQyVZIJIuT1FQVpGoU0bRQw1-0Dg&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "아이앤유랑 태강 대출을 이번에 다 갚았어요 대출이 3건에서 2건으로 줄어드니까 확실히 낫네요 성실마스터님께는 이전에도 두 번 도움을 받았어요 처음 아이앤유에서 1000만원을 받았고, 시간이 좀... 웰컴이랑 키움, 세람저축은행 세 곳으로 접수했는데 세람저축은행 대출에서 아이앤유 1000만원을 대환하는 조건으로 1800만원 한도가 나왔어요 금리는 17.9%였",
-   "url": "https://cafe.naver.com/dalshabet1cafe/28380?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRhbHNoYWJldDFjYWZlIiwiYXJ0aWNsZUlkIjoyODM4MCwiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTN9.zdM7X1BxQJkXeyC_ni4kH3mjlNqUHJyRhmIv28TyTUA&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "영입 (키움) 오승환투수내부 잔류 김대우투수내부 잔류 강한울내야수내부 잔류 2024년 겨울 (2025 FA) 최원태투수외부 영입(LG) 류지혁내야수내부 잔류 김헌곤외야수내부 잔류 2025년 겨울 (2026 FA) 최형우외야수외부 영입(KIA) 강민호포수내부 잔류 김태훈투수내부 잔류 이승현(우)투수내부 잔류 이렇게 까지 영입 및 계약 하는 동안 이적은 단 2",
-   "url": "https://cafe.naver.com/lionsball/6099896?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imxpb25zYmFsbCIsImFydGljbGVJZCI6NjA5OTg5NiwiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTN9.qNrnrpPM6zl3BR-E6416egdJBNCmPcJg_pT5QVBd6NU&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "그정도면 연평균연봉이 키움구단전체랑 거의 맞먹습니다 엔씨처럼 샐켑 널널해서 지르는게 아니고서야 우리팀은 구자욱 잡고 선수들 우승해서 연봉올려줘야되며 내년 김지찬까지 생각해야될 팀이니 썰이맞으면 사실상 충성심으로 남기에는 뛰어넘은금액이죠 어떻게 될지 모르지만 이적한다고 선수욕하거나 팀욕하지는 않았으면 좋겟네요",
-   "url": "https://cafe.naver.com/lionsball/6099667?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imxpb25zYmFsbCIsImFydGljbGVJZCI6NjA5OTY2NywiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTN9.NcE1wABCj_v8Zfgq90b6VVj-1IxxOYbt1sekqP2uB9k&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "회사로 키움 평생 유일한 사업 동반자 찰리 멍거와 60년 넘게 함께 (멍거는 2023년 별세) 2006 재산의 99% 기부를 약속, 지금까지 600억 달러 넘게(약 80조원) 기부 2008 금융위기로 모두가 겁낼 때... 수익을 다 먹음 위험부터 묻기 회사를 살 때 실적보다 그 사업을 망칠 수 있는 위험을 먼저 끝까지 물었음(에이블, 1999년 미드아메리칸",
-   "url": "https://cafe.naver.com/stocktraining/1230291?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InN0b2NrdHJhaW5pbmciLCJhcnRpY2xlSWQiOjEyMzAyOTEsImlzc3VlZEF0IjoxNzk2MjMyMDQyMDEzfQ.EYrwg-mh_8sSStETqKm98TvSCRn_vcDAsN5rg02h4ns&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "2026년 12월 2일(수) 코스피 4거래일 연속 상승 5284선·11월 수출 1216억달러 역대 최대·호르무즈 유조선 피격에 유가 5%↑·예산안 협상 불발·김정은 방중 #오늘소식 #오소 #뉴스요약정리 #경제시사소식 #정치외교안보 #국제 #기업증권소식 #부동산소식 (출처: 카톡채널, 오픈채팅 오늘소식) ■ 시사·경제·사회 - 산업통상부, 11월 수출 121",
-   "url": "https://cafe.naver.com/englishmaster/23585?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImVuZ2xpc2htYXN0ZXIiLCJhcnRpY2xlSWQiOjIzNTg1LCJpc3N1ZWRBdCI6MTc5NjIzMjA0MjAxM30.oX57IDlo_ceQjfqLxQMu5w-B05OKR-4Bdl33wP5TVnw&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "아이키움지원금(가족돌봄수당) 지원사업」… 2026 청소년 스포츠 축제 | 청소년·청년 롱보드… 엄마·아이 임신 사전건강관리 지원 안내 안산시, 제4기 통합지원협의체 출범…내년도 통합돌봄… 보건소 · 접종·검진 안내 상록수보건소 일반진료실 휴진일 안내 교육지원청 소식 12/1 안산시 중학교 신입생 재배정 안내 체육시설 접수·휴관 제2026-13호 수영·체육사",
-   "url": "https://cafe.naver.com/diabetes11/25?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRpYWJldGVzMTEiLCJhcnRpY2xlSWQiOjI1LCJpc3N1ZWRBdCI6MTc5NjIzMjA0MjAxM30.WgdF-FuaYMqRowzjPGUCTPgTt4V1if1k5mtw05xvbfw&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "② 키움저축은행 2가지 각각 1,580만 원, 1,700만 원 ③ 상상인저축은행 자동차대출 900만 원 입니다 마지막으로 대출 받은지 1년이 경과되었고 예전보다는 신용점수도 올랐고 기대출도 1,000만 원 이상... 연봉보다 단 몇백만원이 높아도 대출이 아예 안되는 걸까요? 예외조건으로 가능한 건 없을까요? 이대로라면 신용점수가 올라도 여전히 부채를 저금리",
-   "url": "https://cafe.naver.com/aa37/114244?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFhMzciLCJhcnRpY2xlSWQiOjExNDI0NCwiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTN9.3nrFlQBHGSa3w13CeV-lKc3zuKeFin0FLWkrdvZVTQI&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "전 울산평생교육진흥원 시민·지식강사단 임명, 울산·울주 국공립도서관 지정과목 강사, 초등학교 방과후 강사, 울산YWCA 꿈키움멘토단 등으로 활동하며 지역 사회 교육에 참여했습니다. 환경 및 사회복지 봉사. 환경부장관 위촉 환경강사, (자)지구환경나라사랑국민운동본부 발기인 등으로 환경 보호 운동을 펼쳤으며, 사회복지 및 보육 전공 지식을 바탕으로 울산 지역 ",
-   "url": "https://cafe.naver.com/knnu117/934?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtubnUxMTciLCJhcnRpY2xlSWQiOjkzNCwiaXNzdWVkQXQiOjE3OTYyMzIwNDIwMTN9.n0_xzhzEqK_uBeT_szQwu6jyrddglpPNXB4OSs-D9ng&q=%eb%8b%a4%ed%82%a4%ec%9b%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "논산 연산중, 문화예술 체험으로 감수성과 창의력 키워! 미술 전시부터 국악 공연, 로봇 만들기까지… 예술과 과학으로 만나는 특별한 하루 - 충청메시지",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GVFc5SExMVE1PSnFNVjlzVUNQQWUzQ2MtTE4ycGpoSlZmaHJCZnhYdkMtV3Y3bTF0cXUzX1RNbkE3X2FtWld2X0ZSTWNvQkdKU0dUVllTTFhEbXR1Zi12RGUzX1RodGJTTlY0?oc=5",
-   "pub": "Thu, 26 Nov 2026 00:19:12 GMT",
-   "engine": "gnews",
-   "query": "대전시립미술관 교육 접수",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "공연·전시/ 대전예당 장사익소리판 ‘길’ 외 - 동양일보",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BNllEZkhtX1R5SDB1UFZaWXIxdkIxQzl1LWVqclRvMzVPLVJrSWlWcGhkeGFtNmM2TmVKbEl1eWlBa1E5WkRFa3FSVkstaXk5VHlNZzhRbXBpbkYzZHlnZUlGajFTRmk3WEdV?oc=5",
-   "pub": "Tue, 01 Dec 2026 09:22:39 GMT",
-   "engine": "gnews",
-   "query": "대전시립미술관 교육 접수",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "연산중, 미술·국악·로봇 체험으로 배움의 폭 넓혀 - 놀뫼신문",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFemc3YVRXdDMzdFNmRTJoVFkyQ0pXY3FxTXpncEZaUC1XUG5WV1o3QVl0NzNnOFFtLVA5ZmlNRHhuOUg5Vl9YeE9hMVpFSVJPdkJYTFNwbU05ZnE1TWc?oc=5",
-   "pub": "Thu, 26 Nov 2026 02:03:54 GMT",
-   "engine": "gnews",
-   "query": "대전시립미술관 교육 접수",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "계룡대실초, 4학년 전체 학생이 함께 만든 특별한 예술 공간 「우리들의 미술관」 개관식 - 엠뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tVVYzZjFlN01Pai1GaWpRdlZaWEtfNGhuQ3dNOGNyQkVGWTBnUFg1eVNVajZUUktmLVBTNHgwX1o4SzJNbDZKMFU1WG5JcE11dllSX2J4Z01Fd1RZUnJTbDlrR0tHUQ?oc=5",
-   "pub": "Wed, 02 Dec 2026 10:49:14 GMT",
-   "engine": "gnews",
-   "query": "대전시립미술관 교육 접수",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "[당진소식] 시립미술관 건립 학술심포지엄 4일 개최 외 - 데일리한국",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KcUJPTU9BNUc5TnpzNjJGeGQ0cFlCWU9iZ0tWb2laLUl2MG1NV0Zqb3pta25BbllJSER3NjlLeEt6d0NZU0FhSDZ1UDRfdmxDRksxX1hMQ2UyUDJ3eWRzYTVhQ1loYmdST1ZKNWlPY9IBc0FVX3lxTE4xVXFwSm5ycmFvQmNob1g5LUVka1NjYkd3NHlDejd6RjVPcC1HbHlSSVA3SFNHRmtBS0VjY01tSmdyekd6enUyRUpJSG9KNXg2WVNRZ1dUR05IUF9WMHlaYXRpOGo5TXJEVmNqdFdDaThIc1U?oc=5",
-   "pub": "Mon, 30 Nov 2026 22:35:24 GMT",
-   "engine": "gnews",
-   "query": "대전시립미술관 교육 접수",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "[2026풀뿌리자치대상자랑스런충청인상] 명예의 자리 - 놀뫼신문",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RQmd4Y0NIT0pBTHd4YUJPdzQzMEdpaGRZWkctZHpmTWZxMTh6NmdRaXQtVVV5OF9TelhiVmI2NGJGQUV1a2JmR2F2NEpoRENCMEdmVzNlY0FfdFQ2VlE?oc=5",
-   "pub": "Wed, 02 Dec 2026 03:13:15 GMT",
-   "engine": "gnews",
-   "query": "대전시립미술관 교육 접수",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "극장에서 어린이 뮤지컬 ‘조선판 호두까기인형’을 공연한다고 밝혔다. ‘조선판 호두까기인형’은 차이콥스키의 고전 발레 ‘호두까기인형’을 1890년대 안동을 배경으로 재해석한 창작 가족 뮤지컬이다. 서양의 크리스마스 이야기에 조선시대 인물과 전통문화를...",
-   "url": "http://v.daum.net/v/20261201142754895",
-   "engine": "daum_news",
-   "query": "산성어린이도서관 가족 공감 프로그램 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=d6b4d0f6d14922c580a9d8f4c136e5ff&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=25c49c713074cfe67c00c807d1f6c861&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=d8b96170f367b0196ce597bffa9a4463&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=38e42096b52ee562e6f62c390da818dd&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=90c05108e8ca4215521c73188a1560b0&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=116375377c65854e548b016bd51e72f9&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=51d3740701a74f806ba57899a9010556&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=995dd655883c037521fd7aa874fe4d8a&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=e8d234236c92fa47babf04b5c38c2b30&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=0a1a996e82c327eb98893a3b4477e27b&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=221ee8e6496577e8f4ca33033daafc1a&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=3b223d7d5bbc2d54761e59a12420337c&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=125e89db6ace76036b89e2a221fa447e&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=338e01cbe79815660fe0c513060c5943&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=35619788c1648fd769c083465c86d9c6&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일2026 꿈의오케스트라 '유성' 음악감독 최종합격자 공고유성행복누리2026-08-252026년 문화예술단체 및 문화예술동아리 지원사업 관련서식유성행복누리2026-03-182026 어궁동 ART STEP UP 공연일정유성행복누리2026-09-16새 창 열림",
-   "url": "https://www.ys-happy.or.kr/culture/board/index?md_id=culture_notice&page=1",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "제목작성자작성일[제2026-19호] 임원(이사) 선임결과 공고유성행복누리2026-10-02[양식] 유성구행복누리재단 각종 신청서 및 서식 안내유성행복누리2026-09-04[양식] 현물 시설·기관용 인수증, 명단유성행복누리2026-10-19새 창 열림",
-   "url": "http://www.ys-happy.or.kr/app/board/index?md_id=notice&category_code=&csrf_token_name=eb663098652696b6f2217bc81508576a&keyword=",
-   "engine": "naver_web",
-   "query": "유성구행복누리재단 가족 모집",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "주말에 어디 갈까 하다가 겨울 아기랑 갈만한 곳으로 추천되는 곳에 다녀왔어요. 오픈한 지 얼마 되지 않은 곳이라... 외 국립대구과학관 입장권 지참 시 입장료 50% 할인 받을 수 있답니다. 로비에서부터 시선 집중 커다란 전광판에 시설소개... 다만 화면이 양옆과 중앙에서 동시에 펼쳐지다 보니 어지러움이 꽤 심했어요. 계속 보고 있자니 속까지 울렁거려서 화",
-   "url": "https://blog.naver.com/guswn6638/224501918313",
-   "engine": "naver_blog",
-   "query": "국립중앙과학관 주말과학교실",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "09:00~21:00 (주말 09:00~18:00) 일반자료실(2층) : 09:00~21:00 (주말 09:00~18:00) 디지털열람석(2층) : 09:00~18:00 미디어열람석(2층)... 세종중앙공원 국립세종수목원 식물원 정부세종청사 대통령기록관 세종컨벤션센터 세종메리어트호텔 등 다양한... 사회과학, 순수과학, 기술과학, 예술, 언어, 문학, 역사",
-   "url": "https://blog.naver.com/qmk1axk/224501532336",
-   "engine": "naver_blog",
-   "query": "국립중앙과학관 주말과학교실",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "한눈에 보기 ● 예전에는 '최소 기능 제품(MVP)' 하나에도 수천만 원과 몇 달이 들었습니다. 이제는 AI로 거의 0원, 이틀이면 됩니다. 실제 하루 반나절 걸립니다 ● 더 중요한 건 \"사람들이 정말 이걸 원하나?\"입니다. 만들기 전에 AI로 시장을 먼저 읽고, '가상 버튼'으로 반응을 시험합니다. 이 과정을 필자가 준비 중인 '말힘' 프로젝트로 직접 따",
-   "url": "https://blog.naver.com/visionfield/224501515139",
-   "engine": "naver_blog",
-   "query": "국립중앙과학관 주말과학교실",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "[최중증교실 12월 활동 소식지] 최중증교실에서는 오늘도 다양한 활동을 통해 즐거운 시간을 보냈습니다! [같은 그림... [국립중앙박물관 관람] 실내 활동을 넘어 국립중앙박물관으로 나들이를 떠나 의미 있는 관람 시간을 보냈습니다. 커다란... [색이 변하는 물 관찰하기] 투명한 컵 속 액체의 변화를 빨대로 저으며 살펴보는 과학·감각 관찰 활동도 함께했습니다",
-   "url": "https://blog.naver.com/saram2323/224501508247",
-   "engine": "naver_blog",
-   "query": "국립중앙과학관 주말과학교실",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "국립 중앙박물관의 '모던 아트의 탄생'을 보구 왔다. 2026년 11월 27일부터 2027년 4월 18일까지 특별전시실1에서 전시될 예정이다. 미리 예약하고 가면 편하지만 현장에서 구매해도 큰 무리는 없다. 주말에는 어떨지 몰라도... 스위스 취리히에 있는... 되고 과학이 급속도로 발전하고 이후 아인슈타인의 특수상대성 이론이 나왔다. 1880년 니체는 '",
-   "url": "https://blog.naver.com/hwa1875/224501503245",
-   "engine": "naver_blog",
-   "query": "국립중앙과학관 주말과학교실",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "종 · 맘스위드무비 CGV 종촌 10:00 감쪽같은 그녀 · (2019-12-02 ~ 2019-12-10)새 창 열림",
-   "url": "https://sejong.familynet.or.kr/center/lay1/program/S295T322C323/receipt/calendar.do?year=2019&month=11",
-   "engine": "naver_all",
-   "query": "세종 육아종합지원센터 12월 프로그램 가족",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "한눈에 보기 궁금한 것 답 언제 3~4월에 가장 많아요. 수능 직후인 12~1월, 2학기 등록금 지원은 8~11월에 나와요 얼마(2026년) 시·도는 100만~360만 원, 시·군은 축하금 100만~200만 원부터... 재능키움 대학생 200만 원 충남사랑은 2구간 이하, 재능키움은 성적과 진로 계획, 봉사 전북 전북특별자치도평생교육장학진흥원 향토인재 장학",
-   "url": "https://blog.naver.com/isg0608s/224502008422",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "최근 커뮤니티 글들을 보니까 저처럼 기본 수수료 다 내고 거래하는 사람들을 보고 \"기부 천사\"라고 부르기도 해서 좀 씁쓸했어요. 알고 보니 협의 수수료라는 걸 신청하면 2.3달러에서... 게다가 키움증권 같은 곳은 11월 10일이랑 25일에도 상품별 증거금을 계속 변경 고지하면서 리스크 관리를 하고 있더라고요. 이렇게 수시로 바뀌는 증거금 현황을 체크하는 ",
-   "url": "https://blog.naver.com/dalddiyoung/224502006465",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "정보 없이 아무 데나 계좌 만들었다가는 ㄹㅇ 수익 다 갉아먹기 딱 좋은 구조더라고요. 협의수수료의 비밀 협의수수료의 비밀 거래량이 좀 되는 분들이라면 절대 놓치면 안 되는 게 바로 '협의수수료' 제도거든요. 키움증권 같은 곳은 월 3,000계약 이상 거래하는 큰손 고객들을 위해서 별도의 신청을 받아 수수료를 확 낮춰주고 있었어요. 일반 상품 기준으로 3.0",
-   "url": "https://blog.naver.com/wow971121/224501990229",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "\"남들 다 낸다고 그냥 내지 마세요\"...해외선물 수수료, 모르면 나만 손해 보는 구조 해외선물 처음 시작할 때 다들 수익에만 집중하느라 수수료는 대수롭지 않게 넘기곤 하잖아요. 저도... 키움증권 같은 경우는 비대면 계좌 대상으로 마이크로 수수료 1달러 이벤트를 진행 중이었고, 미래에셋증권도 이벤트 요율 2.3달러를 제시하면서 업계 최저 수준으로 맞불을 ",
-   "url": "https://blog.naver.com/wjswpsl/224501989022",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "저도 \"이러다 소액 투자자들은 다 쫓겨나는 거 아니야?\"라는 걱정을 했었거든요. 하지만 다행히도 이런 흐름을 깨뜨릴 반전이 지난달부터 시작되었더라고요. 나노 지수의 등장 나노... 예를 들어 키움증권은 매주 화요일마다 증거금 변경 공지를 올리는데, 11월 10일에도 주요 종목들 증거금을 조정했었죠. 미래에셋증권 같은 곳도 기초자산 변동성을 근거로... 새 ",
-   "url": "https://blog.naver.com/theshuim_hee/224501986236",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "가령 두 자리에서 490이닝과 50이닝을 뛴 선수는 합계 540이닝을 채워도 자리 수가 부족하고, 세 자리에서 50이닝씩 뛴 선수는 자리 수를 채워도 합계가 150이닝이라 두 경우 다 후보에 들지 못해요. 유틸리티에서 뽑힌 선수가 다른 수비상 부문에서도 수상하면 그해 유틸리티 시상은 생략돼요. 구본혁의 수비상 후보 자료에 적힌 2루수 208이닝, 3루수 3",
-   "url": "https://blog.naver.com/plainsheet/224501981387",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "그리고 다 떨어져버린 가을과 마주한 어느 출근길. 이게 단풍놀이지 뭐~~~~ 내가 빵빵 쏜 #서울호떡 뜨끈하고 맛있어요. 이번엔 안흘리고 먹은줄 알았는데 스카프에도 책상에도 소매에도 설탕범벅 ^.^... 공연하러가는것 x 친구공연 축하해주러가는것o 화려한 까까의 퇴근길 #키움참치마포 고래왕 복귀... 진짜 몸이 계속 안좋아서 참치초밥을 먹어봄. 치료는 안되",
-   "url": "https://blog.naver.com/ms_potato/224501976432",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "실제로 키움저축은행이 우대조건 없이 2억원까지 연 3.3%(첫 거래 시 최고 연 3.4%)를 적용하고, 대신저축은행도 2억원까지 최고 연 3.4%를 제시하는 등 2억원 한도 경쟁이 확산 하는... 그래도 예금자 보호 한도가 금융사당 1억원이니 2억원을 한 곳에 다 넣을 때는 신중해야겠어요. 수시입출금 한도 확대와 기부 연계 혜택은 매력적이지만, 구간별 차등",
-   "url": "https://blog.naver.com/omg8803/224501860130",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "원) • 키움(미국 직투 / 3,771만 원): 나스닥 조정 속 QLD 수량 집중 확대(151주), SPYM(+10.1%)과 SCHD(+9.6%)가 수익률... 9%로 크게 반등하며 계좌 방어에 효자 역할 • 키움(연금 / 350만 원): S&P500 위주로 추가 매수하며 삼총사 꾸준히... 10월 말 대비 종목별 수량 변화 (QLD 저가 매수 & 계좌 정",
-   "url": "https://blog.naver.com/spymqld/224501962250",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "아시아쿼터까지 다 합치면 키움에 이어서 현재까지 10개 구단 중 두번째로 내년시즌 외국인구성을 모두 끝마쳤습니다 작년 트리플A에서는 107경기 나와서 타율 0.302 / 24HR / 83타점 / 21도루 / OPS 0.921 의 성적을 기록하면서 20-20을 달성했습니다 올시즌 트리플A에서는 76경기 나와서 15개의 홈런을 때려냈고 14개의 도루를 성공시켰",
-   "url": "https://blog.naver.com/yulha0312/224501961515",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "또, 한 번에 다 사지 않고 여러 번 나눠서 진입하며 평균 단가를 관리하고, 시장 반응에 따라 비중을 조절하는 습관을 들이는 것도 제가 추천하는 방법이랍니다. 해외선물 계좌, 어떻게 개설하고 거래할까? **마이크로 크루드오일 해외선물**을 거래하려면 해외선물 거래가 가능한 증권사 계좌를 먼저 만들어야 해요. NH선물, 미래에셋증권, 키움증권 같은 국내...",
-   "url": "https://blog.naver.com/pjy891113/224501956909",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "결론은 7세까지 다닐수 있는 어린이집에 첫째둘째 같이 가기로!!!!했어요 집근처에 인기많은 단설도 합격했고 내후년에 들어갈 집 근처 사립어린이집도 합격했지만 다 포기하고... 대형버스 도서관체험, 아이키움놀이터, 아이신나놀이터, 노인복지관 전래놀이(매주월), 4차산업혁명 창의융합과학체험교육(AI,AR,XR) 6. 소풍갈때 준비물없음 7. 체험,박물관,키즈카",
-   "url": "https://blog.naver.com/sy0147258/224501953260",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "내리사랑… 우리 외할머니는 거진 계모인데 이모가 엄마를 딸처럼 키움 오늘 도착한 맛난 사과 덕존 생성 나 이제 두닷 북스탠드만 사면 방정리 끝 그리고 의자 바꿔야 하는데 컴퓨터... 데를 다 버려야 된대 편찮으신 날의 내가 먹은 씨유 #한입초코찰떡 옛날버전이 더 맛있는데 뒤에 초코모찌가 있었는데 너무 크길래 자제하고 안먹음 이게 다 요거트찹쌀떡 딱 하나만.",
-   "url": "https://blog.naver.com/supaaaa/224501953020",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "뉴스의 +1.19%와 앱의 -0.62%는 둘 다 맞는 숫자이고, 삼성전자의 공식 종가는 19만 5,500원이다. 저녁 가격으로 환산한 코스피 기여가 +62.90포인트에서 -3.97포인트(추정)로... 코스닥도 749.84(+2.48%)까지 올랐다가 오름폭을 거의 다 내주고 0.07% 상승으로 끝났다. 등락 종목 상승 보합 하락 코스피 466 55 387 코",
-   "url": "https://blog.naver.com/kdm2725/224501945543",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "키움증권도 비슷한 결론이에요. 이차전지 투자의견을 '중립'에서 '비중확대'로 올리면서도, 양극재는 리튬 가격 바닥을 확인하고 접근하라고 했어요. 실제로 2027년... 긴 글 읽어주셔서 감사합니다 :) 자료: 신한투자증권 2차전지 '성장의 중심은 ESS로' · 대신증권 2027 산업전망 · KB증권 2027 산업전망 · 키움증권 이차전지 · 이투데이... ",
-   "url": "https://blog.naver.com/dudfly/224501939887",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "상태 됨 음료랑 맥주도 1인당 1개씩 사서 먹고 나 샤인머스켓 좋아하는데(내가 다 먹긴 함,,) 정세가 집에서 가져와주었당 ••!!!!! 꺄 행복해 그리고 빵도 삼 ㅋㅋㅋ 헤헤 먹으려고 간거 맞다 치 얼 스 키움 유니폼 입고 응원하기 선발투수 안우진 ㅠㅠ 알고보니 나 안우진 보고싶었나봐,, 너무 오랜만에 안우진 선발 경기보러 옴 1회초부터 1점 먹고 만루였",
-   "url": "https://blog.naver.com/97906/224501725314",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "크립토를 키움 달러에 1대1로 묶인 스테이블코인을 키우면 발행사가 받은 돈만큼 현금과 예금과 단기국채 같은 준비자산을 쌓아야 함 (달러 스테이블코인: 준비자산을 두고 1달러에 값을 맞추려는 코인) 2025년 7월 지니어스법이 그 길을 열었음 스테이블코인은 만기 93일 이하 미국 국채 같은 자산으로 받쳐야 한다는 법임 미국 재무장관 베센트는 스테이블코인...",
-   "url": "https://blog.naver.com/1000ma-dosa/224501920155",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "ㅎ 굿키움 영유아검진은 예약 필수 1차 영유아검진 옷은 위 아래 다 보실거라서 베넷저고리+바지 간단히 입혔어요! 내리자마자 왼쪽으로 쭉 가면 되요. 상당히 깨끗하고, 반짝반짝거려서 믿음이 한 층 업업! 끝까지 가면 영유아 검진실이 있어요. 방이 따로 있던데 좀 더 크면 저기서 검사받겠죠? 아기는 밖에서 기다리는 주웅 ㅎ 그러다 키와 몸무게를 재고 신생아 관",
-   "url": "https://blog.naver.com/gonnine/224501911186",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "키움 DRX도 많이 바뀌었다. 원래 멤버였던 마코, 프랑, 베인, 현민, 용, 플리커 중 용만 남고 나머지는 다 방출 당하거나 타 팀에 갔다. 결국 yong, Flicker, XoNs, apeX, NGen이 되었다. 09, 08, 07의 라인업이라 그런지 확실히 단단하진 않지만 강력할 땐 정말 강력해졌다. 많은 경험을 통해 더 나은 KRX가 되길! ( 제 ",
-   "url": "https://blog.naver.com/haneul_0420/224501901199",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "세포가 이미 내용물을 다 쏟아 냈기 때문임. 13. 이미 비운 사물함은 문을 열어도 아무것도 나오지 않는 것과 같음. 14. 세포의 상처를 보는 효소가 있다면, 담즙이 막힌... 세크레틴은 담관 세포가 중탄산염과 물을 만들게 해 담즙 양을 늘리고 흐름을 키움. 36. 지방이 섞인 미즙(chyme)이 십이지장에 들어오면 콜레시스토키닌(CCK, cholecys",
-   "url": "https://blog.naver.com/grintechpethealth/224501888853",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "0~6세만 받는 곳이 있고 4~10세만 받는 곳이 있어서, 형제가 있으면 둘 다 들어갈 수 있는 지점을 먼저 찾아야 해요. 예약은 모두 '우리동네키움포털'(탄생육아 몽땅정보통)에서 해요. 한눈에 보기 항목 내용 예약 우리동네키움포털 (umppa.seoul.go.kr) 예약 열림 매주 화요일, 자치구에 따라 09:00·11:00·13:00·15:00 예약 범",
-   "url": "https://blog.naver.com/romy_b/224501886001",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "키움과 NC에서 뛰었던 강리호가 12월 1일 자기 유튜브 채널 '포볼왕 강윤구'에서 내놓은 예상이다. 그런데 이 숫자가 이렇게 크게 퍼진 데는 이유가 있다. 구자욱은 FA 최대어로 꼽히고, 원태인은 첫 FA에 나온 토종 에이스다. 둘 다 삼성의 12년 만의 우승을 이끈 대구 로컬보이라 삼성 팬들 눈에는 숫자 하나하나가 예사롭지 않다. 출처 : 포볼왕 강윤구",
-   "url": "https://blog.naver.com/sportian777/224501879588",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "식물에 분갈이 할 흙을 만드는 건 이거저것 좋다는거 다 넣고.. 펄라이트 많이 넣고.. 바크도 많이 넣고... 영양제, 해충방지제... 요소... 기타등등... 막 넣고.. 막섞는다.. ㅋㅋㅋ 시행착오가 될수도 있지만,, 결국에는 통기성좋게... 이렇게 하든.. 저렇게 하든.. 뿌리가 숨을 쉴수 있게.. 물이 고이지 않게... 식물키움에 대전제이다... 안",
-   "url": "https://blog.naver.com/ljk19050/224501878093",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "노시환은 둘 다 갈아치웠습니다. 지난해 3억 3000만 원을 받던 타자가 올해 연봉 10억 원을 받았고, 이제 평균 약 28억 원 시대로 넘어갑니다. 3년 만에 연봉이 8배 넘게 뛰는... 경향신문은 작년 키움이 송성문과 6년 120억 원 비FA 다년계약을 하면서 해외 진출 길을 열어둔 것과 같은 설계라고 지적했습니다. 송성문은 포스팅을 거쳐 샌디에이고와 ",
-   "url": "https://blog.naver.com/jbe0810/224501875758",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "딸을 키움)이 전화가 와서 자기 블루라벨 조니워커 사러 가는 중인데 살 거냐고 물어보더라고요 술? 굳이? 가격도 비싸고 해서 아니 우리는 괜찮아라고 했는데 울 애기 것도... 12.2일 기준 수도권 내 말띠 에디션 있는 곳이 유일하게 동두천 지점이었어요 지금 확인해도 말띠/양띠 에디션 둘 다 재고 있네요 롯데마트 구매가격은 말띠 에디션이 389,000 양띠",
-   "url": "https://blog.naver.com/minyk2002/224501872900",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "우리가 다 아는 대기업 계란도 다 먹어 봤고, 난각번호 1번, 2번도 번갈아 가며 먹어 보고, 신상(?) 브랜드가 나오면 또 사 보고. 그렇다고 상하농원이 최고다, 뭐 이런 이야기는 아니다.... 계란 보관 팁 ▷뾰족한 부분이 아래로 가게 ▷냉장고 문 말고 안쪽에 ▷물에 씻지 말고 보관 난각번호 사육환경 기준 (식약처) 1번: 방사 (방목장에서 자유롭게 다",
-   "url": "https://blog.naver.com/oh_dish_oh/224501862372",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "세상풍파 다 겪은 선수생활 30년 노장 현역선수 같다능 애가 얼마나 그동안 맘고생을 해쓰면.... 사실 2년전 그래 2년전 풋풋했지.. 들이대며 하2 潘展乐 哥哥 하니깐 흠칫 놀라는 판잔러 오빠 뜬금포 판잔러 고양이 소개 ㅋㅋㅋㅋㅋ 이름은 여름이 한마리는 까먹음 그리고 햄찌도 한마리 키움 이름은.... Summer dinner... 무..무슨 뜻이냥.. 코",
-   "url": "https://blog.naver.com/fruhlingsnacht_/224501855676",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "박동원과 홍창기를 다 잡느냐, 둘 다 보내느냐에 따라 LG가 쓸 수 있는 돈이 30억 원 벌어진다(필자 계산). 차 단장이 \"경쟁은 안 한다\"고 말할 수 있는 배경도 이 숫자에 있다. 1. 65억 포수의 4년, 숫자로 보면 박동원은 2009년 2차 3라운드 전체 19번으로 넥센 히어로즈(현 키움)에 입단했다. 2022년 트레이드로 KIA 유니폼을 입었고, ",
-   "url": "https://blog.naver.com/ulsan_oneshot/224501854581",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "10) 새 많이 키움. 도심 어디서든 숲처럼 새소리 들림. 11) 기대 1도 안 했지만, Thang Long 수상 인형극, 성요셉 성당, 여성박물관, 문묘, 호치민 관저 등 흥미로운 볼거리 수두룩. 12) 프랑스풍 건물 다수. 중국풍 베트남식 문화와 뒤섞여 레트로 풍미. 13) 올드 타운 정취 + 트렌디한 감성이 뒤섞여 힙지로 느낌. 14) 젊음의 도시. ",
-   "url": "https://blog.naver.com/nicemonk/224501842011",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "IRP는 대출이 있다면 그 은행 계좌를 추천하고 그 외에는 은행과 증권사 둘 다 괜찮아요. 증권사가 좀 더 매매가 쉽지만 주식계좌처럼 계속 들여다보게 되어 오히려 신경이 쓰이고 은행 계좌일 때는 가끔 확인하면 수익률이 올라서 기분이 좋았었어요. 장기투자이기 때문에 은행 계좌도 괜찮아요. 증권계좌는 키움증권 사용하고 있어요! #연금저축 #연금저축펀드 #IRP",
-   "url": "https://blog.naver.com/ss901104/224501840557",
-   "engine": "naver_blog",
-   "query": "다키움",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "대전광역시청새 창 열림",
-   "url": "https://www.daejeon.go.kr/",
-   "engine": "naver_web",
-   "query": "다함께돌봄 캠프 대전",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "사업명사업내용아이돌봄 통합정보 플랫폼 (대전아이) 운영돌봄기관 예약 및 신청, 양육정보 영상 제공 등돌봄활동가 양성 및 파견돌봄활동가 양성 후 지역내 방과후 돌봄기관, 초등돌봄교실 등에 파견하여 아동과 부모에게 놀이프로그램 및 교육 제공거점온돌방 조성주민자율형 돌봄공동체의 형성과 마을돌봄 활성화를 위한 공간 운영새 창 열림",
-   "url": "https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=7183",
-   "engine": "naver_web",
-   "query": "다함께돌봄 캠프 대전",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "시설분야채용 제목모집인원기타[대전광역시다함께돌봄원스톱통합지원센터] 2027년 기간제 계약직 채용 공고2명다함께돌봄센터센터장 공개채용1다함께돌봄센터돌봄교사 공개채용1새 창 열림",
-   "url": "https://www.daejeoni.or.kr/dolbom/sosig/joJbhnt/jo/list.do",
-   "engine": "naver_web",
-   "query": "다함께돌봄 캠프 대전",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "공공데이터포털새 창 열림",
-   "url": "https://www.data.go.kr/",
-   "engine": "naver_web",
-   "query": "다함께돌봄 캠프 대전",
-   "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "본 자료는 「다함께돌봄사업 운영지침」 등에 근거하여 대전광역시 서구 관내에서 운영 중인 다함께돌봄센터의 운영현황을 수록한 공공데이터입니다.해당 자료는 지역 아동 돌봄 공백 해소와 맞벌이 가정 지원 등을 목적으로 설치·운영 중인 다함께돌봄센터의 시설 및 운영 정보를 포함하고 있으며, 순번, 시설명, 행정동 및 법정동(코드 포함), 지번주소 및 도로명주소...",
-   "url": "https://www.data.go.kr/data/15104110/fileData.do",
-   "engine": "naver_web",
-   "query": "다함께돌봄 캠프 대전",
-   "first_seen": "2026-12-03T02:07:50+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 278
+ "errors": [
+  "gnews '유성구행복누리재단 가족 모집': HTTP Error 429: Too Many Requests",
+  "gnews '대전아이 육아종합지원센터 가족 체험 접수': HTTP Error 503: Service Unavailable",
+  "gnews '산성어린이도서관 가족 공감 프로그램 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대덕특구 주말개방': HTTP Error 503: Service Unavailable",
+  "gnews '세종 어린이 스포츠 무료체험 추첨': HTTP Error 503: Service Unavailable",
+  "gnews '남세종종합청소년센터 가족': HTTP Error 503: Service Unavailable",
+  "gnews '대전 반려견 동반 가족 행사 모집': HTTP Error 503: Service Unavailable",
+  "gnews '숲체원 가족 캠프': HTTP Error 503: Service Unavailable",
+  "gnews '대전아이 캠프': HTTP Error 503: Service Unavailable",
+  "gnews '세종시 문화유산 체험 참가자 모집': HTTP Error 503: Service Unavailable",
+  "gnews '세종공공스포츠클럽 무료체험': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족 체험 선착순': HTTP Error 503: Service Unavailable",
+  "gnews '대전 목공 체험 가족': HTTP Error 503: Service Unavailable",
+  "gnews '대전 동구 가족 체험': HTTP Error 503: Service Unavailable",
+  "gnews '대전 초등 자녀 가족 체험': HTTP Error 503: Service Unavailable",
+  "gnews '세종 가족 체험 네이버폼 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 아빠 참여 프로그램': HTTP Error 503: Service Unavailable",
+  "gnews '대전 미술관 초등 주말 교육 무료': HTTP Error 503: Service Unavailable",
+  "gnews '세종 청소년센터 가족 프로그램 모집': HTTP Error 503: Service Unavailable",
+  "gnews '김장 체험 가족 참가자 모집': HTTP Error 503: Service Unavailable",
+  "gnews '국립중앙과학관 교육 접수 선착순': HTTP Error 503: Service Unavailable",
+  "gnews '대전 서구 통합예약 체험': HTTP Error 503: Service Unavailable",
+  "gnews '대전 어린이 체험 접수': HTTP Error 503: Service Unavailable",
+  "gnews '대전 돌봄 페스티벌': HTTP Error 503: Service Unavailable",
+  "gnews '세종 가족 봉사 체험 모집': HTTP Error 503: Service Unavailable",
+  "gnews '다키움': HTTP Error 503: Service Unavailable",
+  "gnews '대전 청소년수련관 가족 체험 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족 프로그램 모집': HTTP Error 503: Service Unavailable",
+  "gnews '세종 가족 체험 모집': HTTP Error 503: Service Unavailable",
+  "gnews '세종 육아종합지원센터 12월 프로그램 가족': HTTP Error 503: Service Unavailable"
+ ],
+ "skipped_for_time": 79
 }
