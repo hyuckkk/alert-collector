@@ -174,5 +174,89 @@
    "want": "최근 7일 안의 새 글 중 공식 공고·예약 링크가 있는 것(제목, 날짜·시간, 장소, 대상, 비용, 신청 방법, 원문 한 줄, 공식 링크)",
    "job": "job10"
   }
- ]
+ ],
+ "social": {
+  "note": "인스타·페북. discover 검색으로 새 공식 계정을 찾으면 accounts에 자동 추가(맥북 aside_publish.py). 계정은 최대 60개.",
+  "want": "오늘 이후 대전·세종(근교 포함) 어린이·가족이 참여하는 행사·체험·모집(제목, 날짜·시간, 장소, 대상 연령, 비용, 신청 기간·방법, 원문 한 줄)",
+  "discover": [
+   {
+    "id": "sns-in-01",
+    "platform": "instagram",
+    "query": "#대전아이랑"
+   },
+   {
+    "id": "sns-in-02",
+    "platform": "instagram",
+    "query": "#대전어린이체험"
+   },
+   {
+    "id": "sns-in-03",
+    "platform": "instagram",
+    "query": "#대전가족체험"
+   },
+   {
+    "id": "sns-in-04",
+    "platform": "instagram",
+    "query": "#세종아이랑"
+   },
+   {
+    "id": "sns-in-05",
+    "platform": "instagram",
+    "query": "#대전작은도서관"
+   },
+   {
+    "id": "sns-in-06",
+    "platform": "instagram",
+    "query": "#유성구아이랑"
+   },
+   {
+    "id": "sns-in-07",
+    "platform": "instagram",
+    "query": "대전 어린이 프로그램 모집"
+   },
+   {
+    "id": "sns-in-08",
+    "platform": "instagram",
+    "query": "세종 어린이 체험 모집"
+   },
+   {
+    "id": "sns-fa-09",
+    "platform": "facebook",
+    "query": "대전 어린이 체험 모집"
+   },
+   {
+    "id": "sns-fa-10",
+    "platform": "facebook",
+    "query": "대전 가족 프로그램 참가자 모집"
+   },
+   {
+    "id": "sns-fa-11",
+    "platform": "facebook",
+    "query": "세종 어린이 프로그램 모집"
+   },
+   {
+    "id": "sns-fa-12",
+    "platform": "facebook",
+    "query": "대전 작은도서관 어린이"
+   }
+  ],
+  "accounts": [
+   {
+    "id": "acct-in-florling-atelier",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/florling_atelier",
+    "name": "florling_atelier",
+    "why": "대전 그림책꽃놀이의 12월 수업·예약 안내를 반복 게시하는 유아 창의·감성교육 공방 계정.",
+    "added": "2026-12-04"
+   },
+   {
+    "id": "acct-in-namutomak",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/_namutomak",
+    "name": "나무토막공방",
+    "why": "대청호 생태여행·주말 가족체험·김장체험 등 가족 프로그램을 반복 게시하는 대전 공방 계정.",
+    "added": "2026-12-04"
+   }
+  ]
+ }
 }

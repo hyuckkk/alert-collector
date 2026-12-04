@@ -42,3 +42,9 @@ status: ok            # ok | blocked(로그인·캡차 등, 사유 한 줄) | er
 - `hits` 는 최근 7일분만 남긴다(이전 파일의 `first_seen` 은 유지, 새 hit 만 새 시각).
 - `official_url` 은 글에 공식 공고·예약 링크가 있을 때만. 없으면 생략.
 - 개인 정보(가족 나이·주소 등)는 넣지 않는다. 공개 저장소다.
+
+## 인스타·페북 (2026-12-04 추가)
+`targets.json`의 `social`: `discover`(사이트 안 검색어)와 `accounts`(주최 측 계정). Aside에 로그인된 상태로 읽는다.
+- 결과는 `snapshots/discover/aside.json` hits에 들어가며 `engine`이 `aside_instagram`·`aside_facebook`, `job`은 Aside가 job1(공연)·job10(체험·모집)으로 붙인다.
+- discover 검색에서 행사를 정기적으로 올리는 주최 측 계정을 찾으면 맥북 `aside_publish.py`가 `accounts`에 자동 추가한다(최대 60개, 중복 제외).
+- 읽기만 한다(좋아요·팔로우·댓글 없음). 계정 잠김을 피하려고 하루 1회.
