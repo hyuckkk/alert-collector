@@ -43,8 +43,10 @@ status: ok            # ok | blocked(로그인·캡차 등, 사유 한 줄) | er
 - `official_url` 은 글에 공식 공고·예약 링크가 있을 때만. 없으면 생략.
 - 개인 정보(가족 나이·주소 등)는 넣지 않는다. 공개 저장소다.
 
-## 인스타·페북 (2026-12-04 추가)
-`targets.json`의 `social`: `discover`(사이트 안 검색어)와 `accounts`(주최 측 계정). Aside에 로그인된 상태로 읽는다.
-- 결과는 `snapshots/discover/aside.json` hits에 들어가며 `engine`이 `aside_instagram`·`aside_facebook`, `job`은 Aside가 job1(공연)·job10(체험·모집)으로 붙인다.
-- discover 검색에서 행사를 정기적으로 올리는 주최 측 계정을 찾으면 맥북 `aside_publish.py`가 `accounts`에 자동 추가한다(최대 60개, 중복 제외).
-- 읽기만 한다(좋아요·팔로우·댓글 없음). 계정 잠김을 피하려고 하루 1회.
+## 인스타·페북 (2026-12-05 바꿈)
+맥북 `aside_sns.py`(launchd 매시 17분)가 Aside 브라우저를 직접 조작해(에이전트 없음) **`watch/queries.json`·research.json·이 파일의 모든 검색어**로
+인스타(키워드 검색)·페북(최근 게시물 검색)을 검색한다. 한 번에 1/24씩 돌아 하루에 전체 한 바퀴(계정 잠김 방지).
+- 결과: `snapshots/discover/aside_sns.json` hits(최근 7일). 필드: title, url(게시물), text(본문), query, job, engine(aside_instagram|aside_facebook), author, author_url, posted, first_seen.
+- 체험단·협찬·광고·공구 글은 버린다. 돈 받지 않은 개인 글은 남긴다.
+- 좋은 글을 2번 이상 올린 계정은 `social.accounts`에 자동 추가(개수 제한 없음)하고, 그 계정 새 글도 매일 읽는다.
+- 읽기만 한다(좋아요·팔로우·댓글 없음). 로그인이 풀리면 `blocked`에 적고 사용자에게 푸시.
