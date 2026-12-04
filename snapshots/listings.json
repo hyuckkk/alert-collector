@@ -212,7 +212,7 @@
    "selection": "선착순",
    "event_period": "2026-12-05 ~ 2026-12-05",
    "apply_period": "2026-11-18 11:00 ~ 2026-12-04 23:41",
-   "capacity": "3/8",
+   "capacity": "4/8",
    "waiting": "대기 0/2",
    "status": "접수중"
   },
@@ -224,7 +224,7 @@
    "selection": "선착순",
    "event_period": "2026-12-05 ~ 2026-12-05",
    "apply_period": "2026-11-18 11:00 ~ 2026-12-04 23:41",
-   "capacity": "3/8",
+   "capacity": "4/8",
    "waiting": "대기 0/2",
    "status": "접수중"
   },
@@ -236,125 +236,131 @@
    "selection": "선착순",
    "event_period": "2026-12-05 ~ 2026-12-05",
    "apply_period": "2026-11-18 11:00 ~ 2026-12-04 23:41",
-   "capacity": "3/8",
+   "capacity": "4/8",
    "waiting": "대기 0/2",
    "status": "접수중"
   },
   {
    "source": "yuseong-lib-lecture-list",
    "list_url": "https://lib.yuseong.go.kr/web/program/lectureList.do",
+   "title": "[노은] 반짝반짝 크리스마스 키캡 만들기 (초등 1~2학년)",
+   "event_period": "2026. 12. 19. ~ 2026. 12. 19.",
+   "tags": [
+    "노은",
+    "어린이"
+   ],
+   "target": "관내 초등 1~2학년",
+   "status": "접수마감",
+   "apply_period": "2026. 12. 2. ~ 2026. 12. 20.",
+   "capacity": "8/8 명 (대기자수 : 5/5 명)"
+  },
+  {
+   "source": "yuseong-lib-lecture-list",
+   "list_url": "https://lib.yuseong.go.kr/web/program/lectureList.do",
    "title": "[전민] 2026년 청소년 북스타트 책꾸러미 배부 안내",
-   "event_period": "",
+   "event_period": "2026. 12. 8. ~ 2026. 12. 20.",
    "tags": [
     "전민",
     "청소년"
    ],
-   "target": "",
+   "target": "중등 1~3학년",
    "status": "접수마감",
-   "apply_period": ""
+   "apply_period": "2026. 12. 1. ~ 2026. 12. 10.",
+   "capacity": "80/80 명 (대기자수 : 20/20 명)"
   },
   {
    "source": "yuseong-lib-lecture-list",
    "list_url": "https://lib.yuseong.go.kr/web/program/lectureList.do",
    "title": "[구즉] 애니메이션 OST로 만나는 재즈음악회",
-   "event_period": "",
+   "event_period": "2026. 12. 12. ~ 2026. 12. 12.",
    "tags": [
     "구즉",
     "누구나"
    ],
-   "target": "",
+   "target": "만5세이상 가족단위 관람객",
    "status": "접수종료",
-   "apply_period": ""
+   "apply_period": "2026. 11. 25. ~ 2026. 12. 3.",
+   "capacity": "10/10 명 (대기자수 : 4/4 명)"
   },
   {
    "source": "yuseong-lib-lecture-list",
    "list_url": "https://lib.yuseong.go.kr/web/program/lectureList.do",
    "title": "[용산] 크리스마스 스트링 아트 만들기 (초등1~2학년)",
-   "event_period": "",
+   "event_period": "2026. 12. 6. ~ 2026. 12. 6.",
    "tags": [
     "용산",
     "어린이"
    ],
-   "target": "",
+   "target": "초등 1~2학년",
    "status": "접수종료",
-   "apply_period": ""
+   "apply_period": "2026. 11. 25. ~ 2026. 12. 3.",
+   "capacity": "12/12 명 (대기자수 : 4/5 명)"
   },
   {
    "source": "yuseong-lib-lecture-list",
    "list_url": "https://lib.yuseong.go.kr/web/program/lectureList.do",
    "title": "[용산] 크리스마스 스트링아트 만들기 (초등3~4학년)",
-   "event_period": "",
+   "event_period": "2026. 12. 6. ~ 2026. 12. 6.",
    "tags": [
     "용산",
     "어린이"
    ],
-   "target": "",
+   "target": "초등 3~4학년",
    "status": "접수마감",
-   "apply_period": ""
+   "apply_period": "2026. 11. 20. ~ 2026. 12. 4.",
+   "capacity": "0/0 명 (대기자수 : 0/0 명)"
   },
   {
    "source": "yuseong-lib-lecture-list",
    "list_url": "https://lib.yuseong.go.kr/web/program/lectureList.do",
    "title": "[전민] (방문 접수) 2026 지역 커뮤니티 활동 연장 신청 안내",
-   "event_period": "",
+   "event_period": "2027. 1. 2. ~ 2027. 12. 31.",
    "tags": [
     "전민",
     "성인"
    ],
-   "target": "",
-   "apply_period": ""
+   "target": "2026 기존 참여 커뮤니티",
+   "apply_period": "2026. 11. 19. ~ 2026. 12. 4.",
+   "capacity": "40/40 명 (대기자수 : 5/10 명)"
   },
   {
    "source": "yuseong-lib-lecture-list",
    "list_url": "https://lib.yuseong.go.kr/web/program/lectureList.do",
    "title": "[아가랑도서관 부부특강] 잘 통하는 부부의 소통법",
-   "event_period": "",
+   "event_period": "2026. 12. 5. ~ 2026. 12. 5.",
    "tags": [
     "아가랑",
     "성인"
    ],
-   "target": "",
+   "target": "(예비)부부 및 성인",
    "status": "접수종료",
-   "apply_period": ""
+   "apply_period": "2026. 11. 10. ~ 2026. 11. 10.",
+   "capacity": "0/0 명 (대기자수 : 0/0 명)"
   },
   {
    "source": "yuseong-lib-lecture-list",
    "list_url": "https://lib.yuseong.go.kr/web/program/lectureList.do",
    "title": "2026 유성 독서대전 북큐레이션 다시보기",
-   "event_period": "",
+   "event_period": "2026. 11. 10. ~ 2026. 12. 15.",
    "tags": [
     "공통",
     "누구나"
    ],
    "target": "",
    "status": "접수종료",
-   "apply_period": ""
+   "apply_period": "2026. 11. 17. ~ 2026. 11. 27.",
+   "capacity": "10/10 명 (대기자수 : 2/5 명)"
   },
   {
    "source": "yuseong-lib-lecture-list",
    "list_url": "https://lib.yuseong.go.kr/web/program/lectureList.do",
    "title": "[관평] 초등학생을 위한 인공지능 활용 교육 \"이야기꾼 모여라!\"",
-   "event_period": "",
+   "event_period": "2026. 12. 1. ~ 2026. 12. 4.",
    "tags": [
     "관평",
     "어린이"
    ],
-   "target": "",
-   "status": "접수마감",
-   "apply_period": ""
-  },
-  {
-   "source": "yuseong-lib-lecture-list",
-   "list_url": "https://lib.yuseong.go.kr/web/program/lectureList.do",
-   "title": "[노은] 하반기 특화주제 특강 \"트렌드 코리아 2027\"",
-   "event_period": "",
-   "tags": [
-    "노은",
-    "누구나",
-    "청소년",
-    "성인"
-   ],
-   "target": ""
+   "target": "초등 1~3학년"
   }
  ]
 }
