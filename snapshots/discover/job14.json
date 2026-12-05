@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:05:41+09:00",
+ "updated": "2026-12-06T02:16:38+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
  "new_this_run": 5,
  "hits": [
@@ -9,7 +9,7 @@
    "pub": "Wed, 02 Dec 2026 03:49:37 GMT",
    "engine": "gnews",
    "query": "대한항공 미주 특가",
-   "first_seen": "2026-12-06T02:05:41+09:00"
+   "first_seen": "2026-12-06T02:16:38+09:00"
   },
   {
    "title": "[에어 라이브] 대한항공ㆍ제주항공ㆍ진에어ㆍ트리니티ㆍ에어프레미아ㆍ에어부산 - 대한경제",
@@ -17,7 +17,7 @@
    "pub": "Wed, 02 Dec 2026 04:25:18 GMT",
    "engine": "gnews",
    "query": "대한항공 미주 특가",
-   "first_seen": "2026-12-06T02:05:41+09:00"
+   "first_seen": "2026-12-06T02:16:38+09:00"
   },
   {
    "title": "통합 대한항공 첫 사장에 송보영 선임...25명 규모 정기 임원인사 단행 - 전자신문",
@@ -25,7 +25,7 @@
    "pub": "Thu, 03 Dec 2026 07:46:24 GMT",
    "engine": "gnews",
    "query": "대한항공 미주 특가",
-   "first_seen": "2026-12-06T02:05:41+09:00"
+   "first_seen": "2026-12-06T02:16:38+09:00"
   },
   {
    "title": "“제주 2만원, 하와이 80만원대”…크리스마스 앞두고 항공권 할인 ‘빅매치’ - 세계일보",
@@ -33,15 +33,15 @@
    "pub": "Fri, 04 Dec 2026 06:34:44 GMT",
    "engine": "gnews",
    "query": "대한항공 미주 특가",
-   "first_seen": "2026-12-06T02:05:41+09:00"
+   "first_seen": "2026-12-06T02:16:38+09:00"
   },
   {
    "title": "미식 콘텐츠로 겨울 여행 수요 공략…놀유니버스 NOL, 국내외 테마 기획전 운영 - 청년일보",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40NUFyX2RURnhwTjVQaGxtRDZFTlZqa0x1VDhpZlRpVmhQRHhNQkM2bE84YzhWVjBDeXkwcTZOcm1qMW9WWEo2aVhNMmdnYXBPRlRQdVkwVk9ld2hTQWFMbm5lWXh5cWc?oc=5",
    "pub": "Mon, 30 Nov 2026 08:22:09 GMT",
    "engine": "gnews",
-   "query": "에어캐나다 특가",
-   "first_seen": "2026-12-06T02:05:41+09:00"
+   "query": "에어캐나다 항공권 기획전 여행사 미국",
+   "first_seen": "2026-12-06T02:16:38+09:00"
   },
   {
    "title": "현대제철, 한수원과 탄소 포집·청정수소 협력... 포스코홀딩스, 자사주 2500억원 매입 결정 외 [시경Today-소재·항공] - 시장경제신문",
@@ -21036,6 +21036,8 @@
   }
  ],
  "errors": [
+  "gnews '에어캐나다 특가': HTTP Error 429: Too Many Requests",
+  "gnews '에어캐나다 할인 이벤트 카드': HTTP Error 503: Service Unavailable",
   "naver_news '유나이티드항공 한국 출발 프로모션': HTTP Error 403: Forbidden"
  ],
  "skipped_for_time": 0
