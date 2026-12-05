@@ -153,7 +153,7 @@ def main() -> int:
     import threading
     # 2026-11-21: 검색어가 650개를 넘어 한 회차가 30분 제한을 넘기고 취소되며 결과를 하나도 저장하지 못했다
     # (11/20~21 discover 23회 취소, 05:32 이후 미갱신). 시간 예산이 지나면 새 요청을 시작하지 않고 모은 결과만 저장한다.
-    deadline = time.monotonic() + float(os.environ.get("DISCOVER_BUDGET_SEC", "1320"))
+    deadline = time.monotonic() + float(os.environ.get("DISCOVER_BUDGET_SEC", "3000"))
     skipped = {}
     naver_lane = threading.Lock()
     naver_blocked = threading.Event()
@@ -187,8 +187,15 @@ def main() -> int:
 
     results: dict[str, list[dict]] = {}
     errors: dict[str, list[str]] = {}
-    with ThreadPoolExecutor(max_workers=int(os.environ.get("DISCOVER_WORKERS", "8"))) as ex:
-        for job, eng, hits, err in ex.map(run, tasks):
+    # 2026-12-05: 네이버는 한 줄(naver_lane)로만 보내는데, 같은 일꾼 풀에 섞여 있으면 일꾼 8개가 그 줄을 기다리느라
+    # 다음·구글 검색까지 멈춰 회차마다 약 3,400개(65%)가 시간 초과로 빠졌다. 네이버는 전용 일꾼 1개, 나머지는 따로.
+    naver_tasks = [t for t in tasks if t[2].startswith("naver")]
+    other_tasks = [t for t in tasks if not t[2].startswith("naver")]
+    with ThreadPoolExecutor(max_workers=1) as nx, \
+            ThreadPoolExecutor(max_workers=int(os.environ.get("DISCOVER_WORKERS", "8"))) as ex:
+        fn = nx.map(run, naver_tasks)
+        fo = ex.map(run, other_tasks)
+        for job, eng, hits, err in list(fo) + list(fn):
             results.setdefault(job, []).extend(hits)
             if err:
                 errors.setdefault(job, []).append(err)
