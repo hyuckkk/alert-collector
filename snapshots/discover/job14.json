@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-05T20:07:53+09:00",
+ "updated": "2026-12-05T21:07:47+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 239,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "[항공 뉴스브리핑] 진에어·에어부산·에어서울, 어린이재활병원서 재능기부 - 아시아타임즈",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DTGFkcDVsRV8wMlowR0tRUlJjWklvYTB3VGZxb1hBLVN2WlBic3Q4S2FteXlUSGRwOGlUN2pPVFRCY2p2Uk42azIzUUE2YXFWZ0pVY2JOT3lmLW9WeFE?oc=5",
+   "pub": "Fri, 04 Dec 2026 08:30:00 GMT",
+   "engine": "gnews",
+   "query": "파라타항공 미주 프로모션",
+   "first_seen": "2026-12-05T21:07:47+09:00"
+  },
   {
    "title": "제주행 2만원대부터…항공사들 겨울·연말 여행객 잡기 할인전 - 스트레이트뉴스",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCQmUxdDZBeE5ycFZLTnkxNHRZSkVoVlRoSVdHMXhGTXM1Y2VyMV9zLXdZc2x5OTViZVMyc1pxQXpYUVpoNHRFYjQwdXd6VTdGM1pMY3ViekVJY3YyanlacXV1c09SVDZBd2htcHVhZXVfaHFzRDNN0gF3QVVfeXFMUEJCZTF0NkF4TnJwVktOeTE0dFlKRWhWVGhJV0cxeEZNczVjZXIxX3Mtd1lzbHk5NWJlUzJzWnFBelhRWmg0dEViNDB1d3pVN0YzWkxjdWJ6RUljdjJqeVpxdXVzT1JUNkF3aG1wdWFldV9ocXNEM00?oc=5",
@@ -21025,25 +21033,10 @@
    "engine": "naver_cafe",
    "query": "유나이티드항공 할인코드 인천",
    "first_seen": "2026-12-04T21:07:50+09:00"
-  },
-  {
-   "title": "(신규) [대상한정] 에어서울 왕복 3,200엔 할인 (12/15까지) · 대상 : 도쿄(나리타)-서울(인천) · 할인코드 : RSKTOKOREA · 기간 : 구매 11/16~12/15 · 탑승 11/16~2027.2/15 · 적용 범위 : 도쿄(나리타)~서울(인천) 왕복 항공권 한정 · 구매 : 공식 홈페이지 · 조건 : - 프로모션 코드 RSKTOKOR",
-   "url": "https://cafe.naver.com/loyaltylife/373839?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxveWFsdHlsaWZlIiwiYXJ0aWNsZUlkIjozNzM4MzksImlzc3VlZEF0IjoxNzk2Mzg3Mzg5Nzc0fQ.cQ0kLXQChrx2KfQ4Ny4HACyTzZYV778i_hObZjBCIIQ&q=%ec%9c%a0%eb%82%98%ec%9d%b4%ed%8b%b0%eb%93%9c%ed%95%ad%ea%b3%b5%20%ed%95%a0%ec%9d%b8%ec%bd%94%eb%93%9c%20%ec%9d%b8%ec%b2%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유나이티드항공 할인코드 인천",
-   "first_seen": "2026-12-04T21:07:50+09:00"
   }
  ],
  "errors": [
-  "gnews 'United Airlines Korea sale': HTTP Error 503: Service Unavailable",
-  "gnews 'ANA 미주 특가 한국 출발': HTTP Error 503: Service Unavailable",
-  "gnews '미국행 항공권 특가 카드 할인': HTTP Error 503: Service Unavailable",
-  "gnews '유나이티드항공 할인코드 인천': HTTP Error 503: Service Unavailable",
-  "gnews '대한항공 미주 특가': HTTP Error 503: Service Unavailable",
-  "gnews '델타항공 프로모션 코드 한국': HTTP Error 503: Service Unavailable",
-  "gnews '델타항공 인천 출발 특가': HTTP Error 503: Service Unavailable",
-  "gnews 'Delta Korea promo': HTTP Error 503: Service Unavailable",
-  "gnews '대한항공 미주 프로모션 2027': HTTP Error 503: Service Unavailable"
+  "gnews '파라타항공 LA 특가 탑승기간': HTTP Error 429: Too Many Requests"
  ],
- "skipped_for_time": 15
+ "skipped_for_time": 0
 }

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T20:07:53+09:00",
+ "updated": "2026-12-05T21:07:47+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 7,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "18m X 5문 - 최대방류량 7,584m³/초(PMF유입시) 500만 충청도민의 젖줄과도 같은 대청다목적댐에 보조여수로 준공으로 홍수 방어능력과 댐 안전성이 획기적으로 높아져 대청호는 관광, 휴식, 레저명소가 되었다. 대청댐 보조여수로는 기상이변에... 보조댐으로 대청댐 홍수방어 능력과 안정성을 향상시키는 역할하는 수로다. 보조여수를 횡단하는 미호교를 건",
@@ -2655,6 +2655,8 @@
    "first_seen": "2026-11-28T21:07:53+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 2
+ "errors": [
+  "gnews 'site:geumriver.go.kr 대청댐 방류 승인': HTTP Error 503: Service Unavailable"
+ ],
+ "skipped_for_time": 0
 }
