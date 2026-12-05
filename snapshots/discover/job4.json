@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-05T13:07:48+09:00",
+ "updated": "2026-12-05T14:07:47+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 264,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "세종시, 내년도 국비 1조 8,438억 원 확보…출범 이후 역대 최대 - 경충일보",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TRWVBTUxHYXJoQ0xzMUlGeGpGSmFLVkl0WlB3OUlCWVprMGxheWJpdUwzSG9Bbm9heGNPVXN4UXh6UEotUjIxYnc4SnhOc2NLOWZ2RnZGeWc?oc=5",
+   "pub": "Thu, 03 Dec 2026 13:58:19 GMT",
+   "engine": "gnews",
+   "query": "세종 낙화놀이 예산",
+   "first_seen": "2026-12-05T14:07:47+09:00"
+  },
   {
    "title": "연출을 맡아 스페셜 앨범 'IM HERO 10' 전곡 무대와 드론쇼, 불꽃놀이를 스크린으로 옮겼다. 개봉 17일째인 4일에는 하루 2,029명이...몰·홍대)과 수도권·지방(광주상무·대구·대구스타디움·대전터미널·동수원·부천·서면·야탑·울산삼산·의정부·인천·일산...",
    "url": "http://v.daum.net/v/20261205125122309",
@@ -21016,18 +21024,14 @@
    "engine": "naver_cafe",
    "query": "대전 축제 개막식 불꽃놀이",
    "first_seen": "2026-12-04T02:07:49+09:00"
-  },
-  {
-   "title": "끝나고 맛있게 먹는데 갑자기 사이렌 울려서 전원 대탈출 체험 그리고 세진언니가 무려 대전에서 요키롤 갖다쥼.. 아 대전수저... 초능력야구 이러면서 주자 없애버리고 벤치클리어링 한다면서 1ㄷ1 몸빵 대결하고,, 콜라 빨리 먹는 팀에 1점 주고,, 뇌 빼고 보는 순수 웃긴 경기가 얼마 만이야 •••• 불꽃놀이도 야무지게 해줘서 재밋엇움 핫팩 줘서 너무 고마워",
-   "url": "https://blog.naver.com/kdam__/224503325864",
-   "engine": "naver_blog",
-   "query": "대전 야구 불꽃 피날레",
-   "first_seen": "2026-12-04T02:07:49+09:00"
   }
  ],
  "errors": [
-  "gnews '공주 불꽃놀이': HTTP Error 429: Too Many Requests",
-  "naver_all '세종 낙화축제': HTTP Error 403: Forbidden"
+  "gnews '유성국화축제 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '대전 불꽃놀이': HTTP Error 503: Service Unavailable",
+  "gnews 'site:council.sejong.go.kr 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '엑스포다리 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '동구동락 불꽃': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }

@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-05T13:07:48+09:00",
+ "updated": "2026-12-05T14:07:47+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 321,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "과정에서 기술보증기금 출연 2000억 원, 지역신용보증재단 재보증 출연 714억 원, 소상공인 융자 3000억 원, 온누리상품권 추가 발행 및 특별 환급행사 768억 원 등을 정부안보다 증액했다. 20일 서울 마포구 SVC에서 모두의 창업 2기 출범식이 열리고 있다...",
+   "url": "http://v.daum.net/v/20261204170019050",
+   "engine": "daum_news",
+   "query": "온누리상품권 환급 행사",
+   "first_seen": "2026-12-05T14:07:47+09:00"
+  },
   {
    "title": "일주일 만에 1억 8천만 원 환급…'구미형 온누리페이백' 흥행몰이 - 뉴스미터",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jSGt5OUpLWVg0MWhHVmNSb1RNWjFWcXdqb3cxUHFPRU9Ld2syRmlPUnk0b2diWlRXeEVzWHJfSGZCM0ZmelJOSi1KeHhrUFFN?oc=5",
@@ -21126,17 +21133,16 @@
    "engine": "naver_blog",
    "query": "수산대전 온라인 쿠폰 마트 중복 할인",
    "first_seen": "2026-12-04T19:07:48+09:00"
-  },
-  {
-   "title": "퀀텀(QTUM) 코인의 개요 퀀텀(QTUM)은 비트코인의 안정적인 거래 처리 구조와 이더리움의 스마트 계약 기능을 결합하여... 스마트 계약, 탈중앙화 애플리케이션, 디지털 자산 발행, 기업용 블록체인 서비스 등 다양한 분야에서 활용되는 것을 목표로 만들어졌습니다. QTUM은 퀀텀 블록체인에서 사용되는 기본 가상자산으로, 네트워크 거래 수수료 지급, 스마트",
-   "url": "https://blog.naver.com/yusds134/224504174031",
-   "engine": "naver_blog",
-   "query": "수산대전 온라인 쿠폰 마트 중복 할인",
-   "first_seen": "2026-12-04T19:07:48+09:00"
   }
  ],
  "errors": [
-  "gnews 'site:fsale.kr 환급 참여시장': HTTP Error 429: Too Many Requests"
+  "gnews '수산대전 연말 굴 숭어 할인': HTTP Error 429: Too Many Requests",
+  "gnews '전통시장 수산물 온누리 환급 12월': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전': HTTP Error 503: Service Unavailable",
+  "gnews '대형마트 수산대전 연장 행사 12월': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전 12월 특별전': HTTP Error 503: Service Unavailable",
+  "gnews '수산물직매장 할인쿠폰 행사': HTTP Error 503: Service Unavailable",
+  "gnews '제로페이 수산 이벤트': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
