@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T16:07:48+09:00",
+ "updated": "2026-12-05T16:55:40+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 133,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "이 두 사건은 군국주의를 시민의식과, 복종을 시민적 미덕과, 목숨을 바치려는 의지를 최고의 애국심으로 여기는 군사화된 공교육을 여실히 보여준다. 이러한 교육적 폭력은 순진한 아이들의 얼굴을 하고 있다는 점에서 더욱 충격적이다. 웃는 아이들의 모습 뒤에는 갱스터 자본주의의 부패에 물들지 않은 품위 있는 미래를 위한 물질적 조건을 젊은이들에게서 점점 더 박탈하",
@@ -21123,12 +21123,12 @@
  ],
  "errors": [
   "gnews '유등천 정화 활동 참여자 모집': HTTP Error 503: Service Unavailable",
-  "gnews '대전 유기동물보호소 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 가족봉사단 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 유기동물보호소 가족 봉사': HTTP Error 429: Too Many Requests",
+  "gnews '대전 가족봉사단 모집': HTTP Error 429: Too Many Requests",
   "gnews '세종 가족봉사단 모집': HTTP Error 503: Service Unavailable",
   "gnews '대전 플로깅 가족 참여': HTTP Error 503: Service Unavailable",
   "gnews '대전 자원봉사센터 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 가족 자원봉사 초등학생': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족 자원봉사 초등학생': HTTP Error 429: Too Many Requests",
   "gnews '1365 대전 가족 봉사': HTTP Error 503: Service Unavailable",
   "gnews '대전 복지관 가족 봉사 프로그램': HTTP Error 503: Service Unavailable"
  ],
