@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T01:07:48+09:00",
+ "updated": "2026-12-06T02:05:41+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 318,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "가운데 12월부터 이듬해 2월까지 발생한 사례는 143건으로 전체의 약 52%를 차지했다. 굴 먹기 전에 이것 확인해야 특히 익히지 않은 생굴은 노로바이러스 감염의 주요 매개 식품이다. 굴은 바닷물을 빨아들여 플랑크톤과 유기물 등을 걸러 먹는데, 이 과정에서...",
@@ -21129,9 +21129,6 @@
    "first_seen": "2026-12-05T12:07:47+09:00"
   }
  ],
- "errors": [
-  "gnews '디지털 온누리 특별할인 캐시백 한도': HTTP Error 429: Too Many Requests",
-  "gnews '이마트 대한민국 수산대전 행사 기간': HTTP Error 429: Too Many Requests"
- ],
- "skipped_for_time": 16
+ "errors": [],
+ "skipped_for_time": 0
 }
