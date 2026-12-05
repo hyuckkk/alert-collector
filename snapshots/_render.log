@@ -1,55 +1,61 @@
-[ticketlink-notice] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/help/notice']' timed out after 75 seconds
-[blog-nanviolet-info-224501555398] rendered 5062 chars CHANGED
-[blog-candleyh-224501729472] rendered 6423 chars CHANGED
-[blog-five95-ak-sejong-fireworks] rendered 5507 chars CHANGED
-[blog-ymillall-wyd-concert-the-way] rendered 5427 chars CHANGED
-[sejong-council-minutes-latest] rendered 1323 chars CHANGED
-[blog-lse900-hanbat-100th-concert] rendered 1840 chars CHANGED
-[yuseong-round-event] rendered 1329 chars CHANGED
-[mokwon-events] rendered 732 chars same
-[science-reservation] rendered 1075 chars CHANGED
-[khs-notice] rendered 309 chars same
-[kopis-time-beyond-daejeon] rendered 8087 chars same
-[seogu-event-list] rendered 799 chars CHANGED
-[seogu-edu-list] rendered 805 chars CHANGED
-[daejeon-its-board] rendered 3394 chars CHANGED
-[zeropay-events] rendered 572 chars CHANGED
-[chuncheon-festival-news] rendered 896 chars CHANGED
-[chuncheon-festival-news-459539] rendered 801 chars CHANGED
-[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[naver-cafe-everandon-main] rendered 495 chars CHANGED
+[naver-cafe-everandon-252] rendered 2913 chars CHANGED
+[leis-cbsports-notice-view-12315] rendered 1019 chars CHANGED
+[taean-halftour-notice] rendered 660 chars CHANGED
+[cheongju-ticket-exprn-key10-svc02] rendered 2331 chars CHANGED
+[cheongju-ticket-exprn-key9-svc01] rendered 5445 chars CHANGED
+[ticketlink-facility-product-67375] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
+  - navigating to "https://facility.ticketlink.co.kr/product/67375", waiting until "domcontentloaded"
 
-[melon-artist-songsohee] RENDER ERROR Error: Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://ticket.melon.com/artist/index.htm?artistId=672059
+[emart-event-progress-list] rendered 279 chars CHANGED
+[ticketlink-facility-product-67360] rendered 222174 chars same
+[leis-xcworks-race-view-20] rendered 2505 chars CHANGED
+[leis-xcworks-race-list] rendered 1000 chars CHANGED
+[yes24-perf-61477] rendered 199 chars CHANGED
+[seogu-yeyak] rendered 2821 chars CHANGED
+[geumriver-dam] rendered 4513 chars CHANGED
+[chuncheon-festival-news-464131] rendered 1061 chars CHANGED
+[pyeongtaek-news-board] rendered 3170 chars CHANGED
+[pyeongtaek-festival-alrimi] rendered 2284 chars CHANGED
+[pyeongtaek-gosi] rendered 1675 chars CHANGED
+[hanbat-library-culture] rendered 1903 chars CHANGED
+[chuncheon-festival-news-465019] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=465019&flag=view
 Call log:
-  - navigating to "https://ticket.melon.com/artist/index.htm?artistId=672059", waiting until "domcontentloaded"
-
-[interpark-artist-leejuck] rendered 10133 chars CHANGED
-[yctf-show] rendered 417 chars CHANGED
-[sejong-notice-science-concert] RENDER ERROR rendered but too little text (15 chars)
-[sejong-notice-science-jiphyeonjeon] RENDER ERROR rendered but too little text (15 chars)
-[sejong-notice-hangeul-firefly] RENDER ERROR rendered but too little text (15 chars)
-[yangyang-cafe-balloon-15331-m] rendered 31239 chars CHANGED
-[hanbat-gongdong-science-form] rendered 711 chars CHANGED
-[bok-press-list] rendered 720 chars CHANGED
-[blog-seogu-artfest-fringe-cvovz] rendered 5821 chars CHANGED
-[blog-seogu-artfest-blu2sky7] rendered 6625 chars CHANGED
-[kwater-realtime-sumun] rendered 2311 chars CHANGED
-[cnu-jsh-schedule-178-2026-11] rendered 2383 chars CHANGED
-[cnu-jsh-schedule-178-2026-12] rendered 3954 chars CHANGED
-[kmusic-calendar-2026-11] rendered 1571 chars CHANGED
-[leis-spectator-archery-current] rendered 8340 chars CHANGED
-[vol-djv1365-notice-411] rendered 671 chars CHANGED
-[vol-djv1365-bongsadan] rendered 877 chars CHANGED
-[yes24-mobile-notice-list] rendered 196 chars CHANGED
-[yes24-notice-18875] rendered 195 chars CHANGED
-[naver-booking-kids-circus-daejeon] rendered 4473 chars CHANGED
-[smart-science-exhibitions-list] RENDER ERROR rendered but too little text (55 chars)
-[sejong-citylib-main] RENDER ERROR Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://library.sejong.go.kr/
+  - navigating to "https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=465019&flag=view", waiting until "
+[pyoungsong-event-nunkkot] rendered 454 chars same
+[pyoungsong-event-piglets] rendered 484 chars same
+[pyoungsong-event-sandmagic] rendered 498 chars same
+[pyoungsong-event-stonesoup] rendered 335 chars same
+[donghae-dhdmo-program] rendered 1805 chars CHANGED
+[daejeon-okr-edu] rendered 1553 chars same
+[daejeon-okr-hanbatlib] rendered 1639 chars same
+[science-edu-reservation] rendered 2218 chars same
+[sejong-notice] RENDER ERROR rendered but too little text (15 chars)
+[daejeon-cafe-dodam-2801968] rendered 9155 chars CHANGED
+[cnu-jsh-schedule-178] rendered 3954 chars CHANGED
+[dmzforest-main] rendered 6274 chars CHANGED
+[sejong-notice-dance-free] RENDER ERROR rendered but too little text (15 chars)
+[sejong-notice-family-magic-play] RENDER ERROR rendered but too little text (15 chars)
+[melon-christmas-carol-212575] RENDER ERROR Error: Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://ticket.melon.com/performance/index.htm?prodId=212575
 Call log:
-  - navigating to "https://library.sejong.go.kr/", waiting until "domcontentloaded"
+  - navigating to "https://ticket.melon.com/performance/index.htm?prodId=212575", waiting until "domcontentloaded"
 
-[leis-cycling-speedagency] rendered 337 chars CHANGED
-[kywa-camp-reservation-list] rendered 3664 chars same
-[blog-mandoodad-224482518648] rendered 3963 chars CHANGED
-[ticketlink-product-64315] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/product/64315']' timed out after 75 seconds
+[woorisb-tok7-product] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://m.woorisavingsbank.com/product/deposite/view.do?prdSn=325", waiting until "domcontentloaded"
+
+[mommom-sandmagic-a] rendered 95 chars CHANGED
+[mommom-sandmagic-b] rendered 95 chars CHANGED
+[sejong-notice-imnansu-play] RENDER ERROR rendered but too little text (15 chars)
+[icheon-ricefestival-schedule] rendered 2530 chars CHANGED
+[nol-product-kongsuni-daejeon] rendered 2556 chars CHANGED
+[kmusic-calendar-2026-12] rendered 1311 chars CHANGED
+[kmusic-calendar-year] rendered 6355 chars CHANGED
+[nol-product-26001112] rendered 3997 chars CHANGED
+[clipservice-dad-and-me-daejeon] RENDER ERROR rendered but too little text (0 chars)
+[foresttrip-notice] rendered 141 chars same
+[donggu-yeyak-exprn-list] rendered 1342 chars CHANGED
+[djac-perf-5603] rendered 3277 chars CHANGED
+[djac-perf-5606] rendered 3496 chars CHANGED
+[djac-perf-5441] rendered 3470 chars CHANGED
