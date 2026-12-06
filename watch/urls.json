@@ -2889,5 +2889,13 @@
   "note": "세종시가족센터 프로그램 신청 목록 (JOB10) — 가족 공연·체험(한겨울밤의 콘서트 등) | 2026-12-06 JOB10 추가. 상세 view.do 주소에서 list.do로 바꾼 주소, 미검증",
   "disabled": true,
   "disabled_reason": "2026-12-06 추가 시 비활성: familynet 가족센터 목록이 수집기에서 HTTP 400 반복 — Aside 열람 대상"
+ },
+ {
+  "id": "vol-djjunggu-familycenter-programs",
+  "url": "https://daejeonjunggu.familynet.or.kr/center/lay1/program/S295T322C451/recruitReceipt/list.do",
+  "render": true,
+  "note": "대전중구가족센터 프로그램 신청 목록 (JOB15) — 가족봉사단 모집(풍선아트·지구를 지켜가(家) 등) | 2026-12-06 JOB15 추가(discover로만 발견, 세션에서 접속 불가)",
+  "disabled": true,
+  "disabled_reason": "2026-12-06 추가 시 비활성: familynet 가족센터 목록이 수집기에서 HTTP 400 반복 — Aside 열람 대상"
  }
 ]
