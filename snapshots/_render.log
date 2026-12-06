@@ -1,54 +1,69 @@
-[zeropay-events] rendered 568 chars CHANGED
-[chuncheon-festival-news] rendered 896 chars CHANGED
-[chuncheon-festival-news-459539] rendered 801 chars CHANGED
-[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[daejeon-okr-edu] rendered 1553 chars same
+[daejeon-okr-hanbatlib] rendered 1639 chars same
+[science-edu-reservation] rendered 2208 chars same
+[sejong-notice] RENDER ERROR rendered but too little text (15 chars)
+[sejong-notice-greenfamily] RENDER ERROR rendered but too little text (15 chars)
+[sejong-notice-birdwatch] RENDER ERROR rendered but too little text (15 chars)
+[yangyang-cafe-balloon-15331] rendered 5098 chars CHANGED
+[komsco-shop-medal] rendered 245 chars CHANGED
+[komsco-shop-coin] rendered 246 chars CHANGED
+[komsco-shop-bar] rendered 245 chars CHANGED
+[komsco-shop-card] rendered 245 chars CHANGED
+[komsco-shop-currency-set] rendered 246 chars CHANGED
+[cnu-jsh-schedule] rendered 1069 chars same
+[bok-commemorative-coin-news] rendered 634 chars CHANGED
+[daejeon-cafe-100papa-40250] rendered 5403 chars CHANGED
+[sejong-notice-hangeulday-book] RENDER ERROR rendered but too little text (15 chars)
+[nol-notice-10111] rendered 9479 chars CHANGED
+[naver-entertain-018-0006379428] rendered 45740 chars CHANGED
+[hanbat-gongdong-science-form] rendered 711 chars CHANGED
+[daejeon-cafe-dodam-2801968] rendered 8169 chars CHANGED
+[cnu-jsh-schedule-178] rendered 3821 chars CHANGED
+[dmzforest-main] rendered 6274 chars CHANGED
+[sejong-notice-dance-free] RENDER ERROR rendered but too little text (15 chars)
+[sejong-notice-family-magic-play] RENDER ERROR rendered but too little text (15 chars)
+[melon-christmas-carol-212575] RENDER ERROR Error: Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://ticket.melon.com/performance/index.htm?prodId=212575
 Call log:
-  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
+  - navigating to "https://ticket.melon.com/performance/index.htm?prodId=212575", waiting until "domcontentloaded"
 
-[chuncheon-festival-news-464131] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view
+[ssg-fsale-coupon] rendered 2833 chars CHANGED
+[nol-product-26011246] rendered 2013 chars CHANGED
+[naver-booking-joyculture-daejeon] rendered 2674 chars CHANGED
+[namwon-missiontour] rendered 809 chars CHANGED
+[oworld-notice-list] rendered 983 chars CHANGED
+[naver-blog-kaist-chorus-39th] rendered 10651 chars CHANGED
+[dmak-main] rendered 533 chars CHANGED
+[vol-djv1365-notice] rendered 1458 chars CHANGED
+[ulibrary-event-list] rendered 1531 chars CHANGED
+[ticketlink-facility-notice] RENDER ERROR Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[swissmintshop-gold-coins] rendered 744 chars same
+[swissmint-latest-news] rendered 1177 chars CHANGED
+[vol-commonz042-notice] rendered 1255 chars CHANGED
+[leis-cbsports-notice] rendered 1051 chars CHANGED
+[djac-perf-5653] rendered 3525 chars CHANGED
+[leis-ski-kssa-notices] RENDER ERROR rendered but too little text (76 chars)
+[leis-ski-kssa-season-class-580] RENDER ERROR rendered but too little text (76 chars)
+[leis-runningon-justrun10-sejong-2027] rendered 2945 chars CHANGED
+[leis-run-runten-main] rendered 6268 chars CHANGED
+[leis-run-runten-justrun10-sejong-2027] rendered 928 chars CHANGED
+[nmcik-reserve-main] rendered 394 chars CHANGED
+[yuseong-youthcenter-program] rendered 664 chars CHANGED
+[asiana-event-popular-routes] rendered 1046 chars same
+[sejong-upcycle-allprogram] rendered 401 chars CHANGED
+[nol-product-26003896] rendered 2116 chars CHANGED
+[daejeon-cardnews-gallery] rendered 1015 chars CHANGED
+[dctf] rendered 1515 chars same
+[nol-family] rendered 3918 chars CHANGED
+[yes24-notice] rendered 196 chars CHANGED
+[oworld-notice] rendered 1703 chars same
+[baekje-schedule] rendered 1512 chars CHANGED
+[gcfct-schedule] rendered 371 chars CHANGED
+[royal-khs-events] rendered 1207 chars same
+[expo-park] rendered 734 chars CHANGED
+[nol-upcoming-notice] rendered 9474 chars CHANGED
+[nol-notice-kotgumeong-daejeon] rendered 9493 chars CHANGED
+[ticketlink-notice-mobile] rendered 302034 chars CHANGED
+[woorisb-tok7-product] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view", waiting until "
-[pyeongtaek-news-board] rendered 3170 chars CHANGED
-[pyeongtaek-festival-alrimi] rendered 2284 chars CHANGED
-[pyeongtaek-gosi] rendered 1661 chars CHANGED
-[hanbat-library-culture] rendered 1903 chars CHANGED
-[chuncheon-festival-news-465019] rendered 1225 chars CHANGED
-[pyoungsong-event-nunkkot] rendered 454 chars same
-[pyoungsong-event-piglets] rendered 484 chars same
-[pyoungsong-event-sandmagic] rendered 498 chars same
-[pyoungsong-event-stonesoup] rendered 335 chars same
-[melon-artist-songsohee] rendered 2191 chars CHANGED
-[interpark-artist-leejuck] rendered 10133 chars CHANGED
-[yctf-show] rendered 417 chars CHANGED
-[sejong-notice-science-concert] RENDER ERROR rendered but too little text (15 chars)
-[sejong-notice-science-jiphyeonjeon] RENDER ERROR rendered but too little text (15 chars)
-[sejong-notice-hangeul-firefly] RENDER ERROR rendered but too little text (15 chars)
-[yangyang-cafe-balloon-15331-m] rendered 31674 chars CHANGED
-[vol-djv1365-main] rendered 8645 chars CHANGED
-[leis-cycling-kcf] rendered 2191 chars CHANGED
-[sje-life-events] rendered 54819 chars CHANGED
-[leis-spectator-archery] rendered 3992 chars CHANGED
-[visitkorea-travelmonth-local-all] rendered 1813 chars CHANGED
-[visitkorea-travelmonth-benefit] rendered 6281 chars CHANGED
-[hueandwork-busan-seogu-workation] rendered 2206 chars same
-[royalmint-lotr] rendered 5052 chars CHANGED
-[sejong-youth-prog-list] rendered 3056 chars CHANGED
-[djkids-main] rendered 2254 chars CHANGED
-[djkids-program-notice] rendered 1215 chars CHANGED
-[kaist-orchestra-appassionato-booking] rendered 4559 chars CHANGED
-[onsejong-localo-family] rendered 154 chars CHANGED
-[sooperang-event-board] rendered 1413 chars CHANGED
-[thekpop-itzy-schedule] rendered 21146 chars CHANGED
-[thekpop-a2olite-schedule] rendered 20861 chars CHANGED
-[jbto-swiper2] rendered 8625 chars CHANGED
-[djac-performance-2026-12-p3] rendered 4158 chars CHANGED
-[djac-perf-1196656259] rendered 3698 chars CHANGED
-[bac-perf-253033] rendered 1752 chars CHANGED
-[bac-perf-253035] rendered 1778 chars CHANGED
-[swissmint-25-franc-gold-coin] rendered 2722 chars CHANGED
-[swissmintshop-25-franc-proof] rendered 706 chars same
-[oworld-performance] rendered 426 chars CHANGED
-[pyoungsong] rendered 870 chars same
-[djkids-musical] rendered 1679 chars CHANGED
-[djkids-notice] rendered 1028 chars CHANGED
-[donghae-dhdmo-program] rendered 1805 chars CHANGED
+  - navigating to "https://m.woorisavingsbank.com/product/deposite/view.do?prdSn=325", waiting until "domcontentloaded"
+
