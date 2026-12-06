@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T08:58:51+09:00",
+ "updated": "2026-12-06T09:49:42+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 292,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "제주행 2만원대부터…항공사들 겨울·연말 여행객 잡기 할인전 - 스트레이트뉴스",
@@ -21035,8 +21035,16 @@
   }
  ],
  "errors": [
-  "gnews 'Delta Korea promo': HTTP Error 429: Too Many Requests",
-  "gnews '유나이티드항공 할인코드 인천': HTTP Error 503: Service Unavailable"
+  "gnews '델타항공 프로모션 코드 한국': HTTP Error 503: Service Unavailable",
+  "gnews '인천 덴버 항공권 특가': HTTP Error 503: Service Unavailable",
+  "gnews 'site:aircanada.com ICN DEN June 2027 sale': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 카드 할인 이벤트 현대카드 신한카드 삼성카드': HTTP Error 503: Service Unavailable",
+  "gnews 'Delta Korea promo': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 할인 이벤트 카드': HTTP Error 503: Service Unavailable",
+  "gnews '미국행 항공권 특가 카드 할인': HTTP Error 503: Service Unavailable",
+  "gnews '에어프레미아 프로모션 LA': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 한국 블랙프라이데이 탑승기간 제외일': HTTP Error 503: Service Unavailable",
+  "gnews 'Air Canada promo code Seoul': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 13
+ "skipped_for_time": 0
 }
