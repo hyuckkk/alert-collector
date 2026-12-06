@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-07T07:07:49+09:00",
+ "updated": "2026-12-07T08:07:49+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 153,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "한국은행 집계에서 10월 예금은행 신규 주택담보대출 평균금리는 9월보다 0.10%포인트 오른 연 4.98%였습니다. 시장 영향: 대출 기준금리가 오르면 변동금리로 빌린... kr/news/view/1721496/ → 국토교통부 10월 주택통계에서 서울의 1~10월 주택 인허가는 5만 894가구로 전년 같은 기간보다 44.3% 늘었습니다. 공사를 마친 주택은",
+   "url": "https://blog.naver.com/timulys/224499346880",
+   "engine": "naver_blog",
+   "query": "에어캐나다 한국 블랙프라이데이 탑승기간 제외일",
+   "first_seen": "2026-12-07T08:07:49+09:00"
+  },
   {
    "title": "글제목 규칙 : 말머리 선택 후 '대한항공 / 1.18~1.30 / 120만원 항공예약후기' ⭐출국일-귀국일 → 2.19~2.27 ⭐출발지-도착지 → 인천 - JFK ⭐경유지,대기시간(예:홍콩,2시간 or 직항) → 직항 ⭐총 금액 → 964,500원 (유료)가방갯수 (미국내선이나 LCC일 경우) → 23kg 2개 ⭐항공사 → 아시아나 ⭐구매처 → 네이버 ",
    "url": "https://cafe.naver.com/nyctourdesign/1163667?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im55Y3RvdXJkZXNpZ24iLCJhcnRpY2xlSWQiOjExNjM2NjcsImlzc3VlZEF0IjoxNzk2NTk1MTQ1OTU5fQ.CGevn1zmrlR6fxvzlxUdmksueIg6TZsLq9UMiP-oJZg",
@@ -21024,17 +21031,8 @@
    "engine": "naver_all",
    "query": "에어캐나다 밴쿠버 경유 덴버",
    "first_seen": "2026-12-06T12:07:48+09:00"
-  },
-  {
-   "title": "싼만큼 경유가 두번 있습니다. 원래 미국 시골촌동네에 살아서 경유를 무조건 한번은 해야하는지라 경유 한번 더한다고... 그리고 환승하는곳도 제3국인 캐나다에서 합니다. 궁금한점은 이렇습니다! 미국에서 한국으로 갈 때, 이름은 에어캐나다이지만 유나이티드 항공으로 캔자스시티에서 덴버, 그리고 덴버에서 밴쿠버까지 간다고 적혀있습니다. 그렇다면 덴버에서... 새 ",
-   "url": "https://cafe.naver.com/waateam/139221?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndhYXRlYW0iLCJhcnRpY2xlSWQiOjEzOTIyMSwiaXNzdWVkQXQiOjE3OTY1MjY1NDMxODZ9.CKf5DWtISYyCG1D9woO83QKTtKDsu4fOUMb4i6sgH1c",
-   "engine": "naver_all",
-   "query": "에어캐나다 밴쿠버 경유 덴버",
-   "first_seen": "2026-12-06T12:07:48+09:00"
   }
  ],
- "errors": [
-  "gnews 'site:aircanada.com/ko-kr 프로모션 약관': HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "skipped_for_time": 0
 }

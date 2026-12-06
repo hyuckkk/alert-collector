@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T07:07:49+09:00",
+ "updated": "2026-12-07T08:07:49+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 151,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "강릉, 대전터미널, 대구스타디움, 광주상무, 부산 서면·센텀시티 등이 참여한다. 이 상영회를 본 관객은 '영웅이 말랑이 키링'을 받는다. 임영웅 영화와 SCREENX LED관, 7일 여의도에서 먼저 문 연다 앙코르 상영회 참여 지점에 새로 들어온 CGV여의도는 12월 7...",
@@ -21034,6 +21034,8 @@
    "first_seen": "2026-12-06T05:08:03+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '세종 불꽃 행사 용역 과업지시서': HTTP Error 429: Too Many Requests"
+ ],
  "skipped_for_time": 0
 }
