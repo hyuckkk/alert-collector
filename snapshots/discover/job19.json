@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T23:07:50+09:00",
+ "updated": "2026-12-08T00:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 144,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "'엄마 아빠는 옛날에 얼음 낚시도 해봤어'…정말 현실 되나 - 네이트",
@@ -9355,8 +9355,6 @@
    "first_seen": "2026-12-07T14:25:41+09:00"
   }
  ],
- "errors": [
-  "gnews '청양 알프스마을 얼음분수축제': HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "skipped_for_time": 0
 }
