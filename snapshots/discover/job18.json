@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T16:53:42+09:00",
+ "updated": "2026-12-07T17:44:36+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 87,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "제부모세길의 시점인 송교리와 안고렴섬, 고렴산을 잇는 삼각관광벨트 의 중심에 자리한 이곳은 전체 해상공원 정식 개방(2027년 4월... 고렴산 해상공원 출렁다리 풍경/출처:온라인 커뮤니티 왕복 체험 코스로 운영: 아직 다리 건너편 섬 쪽의 연결 해안산책로와 1구간, 전용... 가장 추천하는 조합은 전곡항 승강장에서 ‘서해랑 제부도 해상 케이블카’를 타고 ",
@@ -1437,7 +1437,11 @@
   }
  ],
  "errors": [
-  "gnews '갯벌 체험 어촌계 개장': HTTP Error 429: Too Many Requests"
+  "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable",
+  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable",
+  "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable",
+  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable",
+  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 3
 }
