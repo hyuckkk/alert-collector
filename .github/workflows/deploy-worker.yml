@@ -14,11 +14,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: 재발송 판정 시험
         run: node worker/test/decide.mjs
+      - name: 경기 달력 시험
+        run: node worker/test/sports.mjs
       - name: Upload worker/worker.js to Cloudflare (keeps existing secrets/vars)
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           SCRIPT: telegram-relay
+          SPORTS_ADMIN_KEY: ${{ secrets.SPORTS_ADMIN_KEY }}
         run: |
           if [ -z "$CF_API_TOKEN" ]; then echo "CF_API_TOKEN secret not set"; exit 1; fi
           if [ -z "$CF_ACCOUNT_ID" ]; then
@@ -36,6 +39,13 @@ jobs:
             -F "worker.js=@worker/worker.js;type=application/javascript+module")
           echo "script HTTP $code"; python3 -c "import json;d=json.load(open('resp.json'));print('success:',d.get('success'));print(d.get('errors'))"
           case "$code" in 2*) ;; *) exit 1;; esac
+          # 경기 달력 소유자 링크 확인용 키(맥북 키체인 kr-sports-admin-key 와 같은 값). 없으면 건너뜀.
+          if [ -n "$SPORTS_ADMIN_KEY" ]; then
+            python3 -c "import json,os;print(json.dumps({'name':'SPORTS_ADMIN_KEY','text':os.environ['SPORTS_ADMIN_KEY'],'type':'secret_text'}))" > sec.json
+            code3=$(curl -sS -o resp3.json -w "%{http_code}" -X PUT "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/workers/scripts/$SCRIPT/secrets" \
+              -H "Authorization: Bearer $CF_API_TOKEN" -H "Content-Type: application/json" --data @sec.json)
+            rm -f sec.json; echo "sports key HTTP $code3"
+          fi
           code2=$(curl -sS -o resp2.json -w "%{http_code}" -X PUT \
             "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/workers/scripts/$SCRIPT/schedules" \
             -H "Authorization: Bearer $CF_API_TOKEN" -H "Content-Type: application/json" \

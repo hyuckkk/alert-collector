@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-10-30-sender-v10b-safemerge";
+const BUILD = "2026-12-07-sports-v1";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -536,7 +536,8 @@ async function handleMessage(env, cat, m) {
   const text = (m.text || "").trim(); if (!text) return;
   if (!isOwner(env, from)) {
     if (await isExtraFor(env, cat, from)) {
-      if (text.startsWith("/start") || text.startsWith("/help")) await tg(tok, "sendMessage", { chat_id: chat, text: "이 봇의 알림을 받고 있습니다. 알림의 [✅ 확인] [🚫 관심없음] 버튼을 누르면 본인 기준으로 반영됩니다(다시 누르면 취소)." });
+      if (await sportsCommand(env, tok, chat, from, text)) return;
+      if (text.startsWith("/start") || text.startsWith("/help")) await tg(tok, "sendMessage", { chat_id: chat, text: "이 봇의 알림을 받고 있습니다. 알림의 [✅ 확인] [🚫 관심없음] 버튼을 누르면 본인 기준으로 반영됩니다(다시 누르면 취소). /sports 를 보내면 대전 경기 달력 개인 링크가 옵니다." });
       return;
     }
     await saveReaction(env, { kind: "join", category: cat, from_id: from, username: (m.from && m.from.username) || null,
@@ -545,8 +546,9 @@ async function handleMessage(env, cat, m) {
     return;
   }
   if (String(chat) !== String(env.CHAT_ID)) return;
+  if (await sportsCommand(env, tok, chat, from, text)) return;
   if (text.startsWith("/start") || text.startsWith("/help")) {
-    await tg(tok, "sendMessage", { chat_id: chat, text: "버튼 [✅ 확인] [🚫 관심없음]을 누르면 즉시 반영됩니다. 다시 누르면 취소됩니다.\n텍스트 명령: 확인 / ㄴㄴ / 확인 2 / ㄴㄴ 2 (알림에 답장하면 그 메시지 기준), /unmute [n], /status, /muted, /acknowledged\n텍스트 명령은 5분 안에 처리되고 답장이 옵니다." });
+    await tg(tok, "sendMessage", { chat_id: chat, text: "버튼 [✅ 확인] [🚫 관심없음]을 누르면 즉시 반영됩니다. 다시 누르면 취소됩니다.\n텍스트 명령: 확인 / ㄴㄴ / 확인 2 / ㄴㄴ 2 (알림에 답장하면 그 메시지 기준), /unmute [n], /status, /muted, /acknowledged, /sports(경기 달력 링크)\n텍스트 명령은 5분 안에 처리되고 답장이 옵니다." });
     return;
   }
   const ok = await saveReaction(env, { kind: "message", category: cat, text, reply_to_message_id: m.reply_to_message ? m.reply_to_message.message_id : null,
@@ -636,6 +638,254 @@ async function mergeClaudeBranches(env) {
   }
   return { at: nowIso(), calls, out };
 }
+// ---------------------------------------------------------------- 경기 달력(/sports) — 2026-12-07
+// 대전·계룡 경기장에서 열리는 홈경기·대회만. 자료는 맥북 ~/work/scripts/kr_sports.py 가 공식 출처에서 모아
+// 이 공개 저장소 sports-feed/games.json 에 올린다. '멀다' 동네 목록은 sports-feed/far_areas.json 하나.
+// 개인 링크(?k=)는 HOOK_SECRET 으로 만든 서명 번호라 따로 저장하지 않는다. 소유자·한국 봇 수신자(state/recipients.json)만 열리고,
+// 수신자 목록에서 빠지면 그 사람 링크도 바로 막힌다. 사람·채팅 번호는 이 공개 코드와 자료에 넣지 않는다.
+const SPORTS_FEED = "https://raw.githubusercontent.com/hyuckkk/alert-collector/main/sports-feed/";
+const SP_NOINDEX = { "X-Robots-Tag": "noindex, nofollow, noarchive" };
+const SP_LEVELS = new Set(["elementary", "middle", "high", "university", "minor", "pro", "event"]);
+const SP_DATE = /^\d{4}-\d{2}-\d{2}$/;
+const SP_MONTH = /^\d{4}-(0[1-9]|1[0-2])$/;
+const SP_MARTIAL = /태권도|유도|씨름|킥복싱|복싱|주짓수|MMA|로드FC|검도|레슬링|우슈|합기도|무에타이|가라테|특공무술|격투/i;
+const spStr = (v, n = 200) => String(v ?? "").replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, n);
+const seoulToday = () => new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+function spMonthShift(m, by) { const [y, n] = m.split("-").map(Number); return new Date(Date.UTC(y, n - 1 + by, 1)).toISOString().slice(0, 7); }
+export async function sportsToken(env, id) {
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode("sports-calendar:" + String(env.HOOK_SECRET || "")), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const sig = new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode("sports:" + String(id))));
+  return btoa(String.fromCharCode(...sig)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "").slice(0, 24);
+}
+async function sportsLink(env, origin, id) { return `${origin}/sports?k=${await sportsToken(env, id)}`; }
+let spRecipients = { at: 0, ids: [] };
+async function sportsRecipientIds(env) {
+  if (Date.now() - spRecipients.at < 300000) return spRecipients.ids;
+  try {
+    const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/contents/state/recipients.json`, {
+      headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github.raw+json", "user-agent": "telegram-relay-worker" } });
+    if (!r.ok) return spRecipients.ids;
+    const rec = await r.json(), ids = new Set();
+    for (const list of Object.values(rec || {})) for (const x of (Array.isArray(list) ? list : [])) if (x && x.chat_id) ids.add(String(x.chat_id));
+    spRecipients = { at: Date.now(), ids: [...ids] };
+  } catch {}
+  return spRecipients.ids;
+}
+async function isSportsMember(env, id) { return isOwner(env, id) || (await sportsRecipientIds(env)).includes(String(id)); }
+async function sportsAccess(env, url) {
+  const k = url.searchParams.get("k") || "";
+  if (!env.HOOK_SECRET || !/^[A-Za-z0-9_-]{24}$/.test(k)) return null;
+  if (env.CHAT_ID && k === await sportsToken(env, env.CHAT_ID)) return String(env.CHAT_ID);
+  for (const id of await sportsRecipientIds(env)) if (k === await sportsToken(env, id)) return id;
+  return null;
+}
+function sportsDenied() {
+  const html = '<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>경기 달력</title><style>body{font-family:system-ui,sans-serif;background:#f4f6fa;color:#172234;margin:0;padding:40px 18px}.b{max-width:440px;margin:auto;background:#fff;border-radius:16px;padding:24px;border:1px solid #dce4ef}</style></head><body><div class="b"><h2>개인 링크로 열어 주세요</h2><p>이 경기 달력은 가족 알림 텔레그램 봇 사용자만 볼 수 있습니다. 봇에 <b>/sports</b> 를 보내면 본인 전용 링크가 옵니다. 그 링크는 즐겨찾기해 두셔도 됩니다.</p></div></body></html>';
+  return new Response(html, { status: 403, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", ...SP_NOINDEX } });
+}
+async function spFeed(name) {
+  const r = await fetch(SPORTS_FEED + name + "?t=" + Math.floor(Date.now() / 600000), { cf: { cacheTtl: 600, cacheEverything: true } });
+  if (!r.ok) throw new Error(`${name} HTTP ${r.status}`);
+  return r.json();
+}
+// far_areas.json: {"areas":[{"label":"동구","gu":"동구"},{"label":"관평·용산·탑립·구즉","gu":"유성구","dongs":["관평동",…]}],"venues":["이름에 들어가면 멀다"]}
+// dongs 는 법정동·행정동 이름 어느 쪽이든 맞으면 된다(맥북이 경기장마다 둘 다 적어 둠).
+export function farLabel(far, g) {
+  const loc = String(g.location || ""), addr = String(g.address || "");
+  const names = [g.dong, g.hdong].filter(Boolean);
+  for (const a of (far && far.areas) || []) {
+    const inGu = g.gu ? g.gu === a.gu : addr.includes(a.gu);
+    if (!inGu) continue;
+    if (!a.dongs || !a.dongs.length) return a.label || a.gu;
+    if (names.some((d) => a.dongs.includes(d)) || a.dongs.some((d) => addr.includes(d))) return a.label || a.gu;
+  }
+  for (const v of (far && far.venues) || []) if (v && loc.includes(v)) return "먼 경기장";
+  return "";
+}
+function spPrice(raw) {
+  const t = String(raw || "");
+  if (/무료|free/i.test(t) && !/유료|\d[\d,]*\s*원/.test(t)) return "free";
+  if (/유료|\d[\d,]*\s*원|예매/.test(t)) return "paid";
+  return "unknown";
+}
+export function sportsRow(g, far) {
+  const level = SP_LEVELS.has(g.level) ? g.level : "event";
+  const sport = spStr(g.sport, 30) || "종목 미확인";
+  const home = spStr(g.home, 60), away = spStr(g.away, 60);
+  const title = spStr(g.title, 140) || (home && away ? `${home} vs ${away}` : sport + " 대회");
+  const lat = Number(g.lat), lng = Number(g.lng);
+  return {
+    id: [g.date, spStr(g.source, 20), title].join("|").toLowerCase().slice(0, 200),
+    date: g.date, end_date: SP_DATE.test(String(g.end_date || "")) ? g.end_date : g.date,
+    grade: level, sport, martial: SP_MARTIAL.test(sport), title, home, away,
+    meet: !(home && away),
+    time: spStr(g.time, 30) || "시간 미확인",
+    location: spStr(g.location, 120) || "장소 미확인",
+    address: spStr(g.address, 160),
+    ...(Number.isFinite(lat) && Number.isFinite(lng) && lat ? { lat, lng } : {}),
+    cost: spStr(g.cost, 80) || "입장료 미확인", price: spPrice(g.cost),
+    url: /^https?:\/\//.test(String(g.url || "")) ? spStr(g.url, 500) : "",
+    org: spStr(g.org, 80), source: spStr(g.source, 20),
+    verification: spStr(g.source_name, 60) || "공식 일정",
+    far: farLabel(far, g),
+  };
+}
+async function sportsEvents(env, url) {
+  const H = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "private, max-age=300", ...SP_NOINDEX };
+  const start = url.searchParams.get("month") || seoulToday().slice(0, 7);
+  if (!SP_MONTH.test(start) || +start.slice(0, 4) < 2026 || +start.slice(0, 4) > 2030) return new Response(JSON.stringify({ ok: false, error: "month must be YYYY-MM" }), { status: 400, headers: H });
+  const from = start + "-01", to = spMonthShift(start, 2) + "-01";
+  let feed, far;
+  try { [feed, far] = await Promise.all([spFeed("games.json"), spFeed("far_areas.json").catch(() => ({ areas: [] }))]); }
+  catch (e) { return new Response(JSON.stringify({ ok: false, error: "자료 파일을 못 읽음: " + String(e.message).slice(0, 80) }), { status: 502, headers: H }); }
+  const seen = new Set(), events = [];
+  for (const g of (Array.isArray(feed.games) ? feed.games : []).slice(0, 8000)) {
+    if (!g || !SP_DATE.test(String(g.date))) continue;
+    const endD = SP_DATE.test(String(g.end_date || "")) ? g.end_date : g.date;
+    if (g.date >= to || endD < from) continue;
+    const rec = sportsRow(g, far);
+    if (seen.has(rec.id)) continue;
+    seen.add(rec.id); events.push(rec);
+  }
+  events.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+  return new Response(JSON.stringify({ ok: true, month: start, through: spMonthShift(start, 1), generated_at: new Date().toISOString(), updated: feed.updated || null,
+    events, report: Array.isArray(feed.report) ? feed.report.slice(0, 60) : [], far_areas: ((far && far.areas) || []).map((a) => a.label || a.gu) }), { headers: H });
+}
+const SPORTS_PAGE = String.raw`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><title>대전 | 학교·대학·프로 스포츠 경기 달력</title><style>
+:root{font-family:system-ui,-apple-system,Segoe UI,Apple SD Gothic Neo,sans-serif;color:#172234;background:#f4f6fa}*{box-sizing:border-box}body{margin:0}.wrap{max-width:1170px;margin:0 auto;padding:26px 18px 50px}
+h1{font-size:27px;letter-spacing:-.9px;margin:5px 0}p{margin:5px 0;line-height:1.6}.top{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin-bottom:18px}
+.eyebrow{font-size:12px;letter-spacing:1.5px;font-weight:800;color:#275899}.subtitle{color:#66738a;font-size:13px}.share{background:#fff;border:1px solid #d9e2ef;padding:10px 15px;border-radius:11px;font-size:13px}
+.filters{background:white;border:1px solid #dce4ef;border-radius:16px;padding:16px;margin-bottom:15px;display:grid;grid-template-columns:1.3fr 1.6fr .8fr;gap:15px;box-shadow:0 4px 20px #163b6620}
+fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-size:12px;font-weight:750;color:#526078;margin-bottom:9px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid #dce4ee;background:#f8fafc;color:#3b4a62;padding:8px 11px;border-radius:9px;cursor:pointer;font-size:13px}.chip.selected{background:#e6f1fc;border-color:#3c82ce;color:#13538d;font-weight:800}.chip.group{border-style:dashed}
+.farbtn{border:1px solid #e0c48c;background:#fff8ea;color:#7a5410;padding:9px 13px;border-radius:10px;cursor:pointer;font-size:13px;font-weight:750}.farbtn.on{background:#7a5410;color:#fff;border-color:#7a5410}
+.toolbar{display:flex;justify-content:space-between;align-items:center;margin:15px 1px 10px;gap:10px;flex-wrap:wrap}.toolbar strong{font-size:14px}.toolbar .muted{color:#738198;font-size:12px}.nav{display:flex;align-items:center;gap:7px}.nav button{border:1px solid #d7e0ed;background:#fff;border-radius:9px;padding:8px 10px;cursor:pointer}.nav span{font-weight:750;font-size:13px;white-space:nowrap}
+.months{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.month{background:#fff;border:1px solid #dce4ed;border-radius:16px;padding:18px;min-width:0;box-shadow:0 6px 20px #163b660e}.month h2{font-size:16px;margin:0 0 15px}.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.day-head{color:#7a8799;font-weight:650;text-align:center;font-size:11px;padding:0 0 7px}.day-head:first-child{color:#df6565}.day-head:nth-child(7){color:#466fc3}
+.day{border:1px solid transparent;background:#f6f8fb;border-radius:9px;min-height:75px;padding:6px;cursor:pointer;text-align:left;color:#364458;display:flex;flex-direction:column;gap:4px;overflow:hidden}.day:not(:disabled):hover{border-color:#96badb}.day.out{opacity:.3;cursor:default}.day.today{border-color:#f0a35e}.day.chosen{border-color:#2c80c5;background:#ecf5ff}.day .num{font-size:12px;font-weight:750}.day .events{font-size:10px;color:#23639a;background:#dbeaf9;padding:4px;border-radius:5px;line-height:1.4;overflow:hidden;text-overflow:ellipsis;max-width:100%;white-space:nowrap}.day .more{font-size:10px;color:#6a7180}.day.noevents .num{color:#aab4c2}
+.day-panel{background:#fff;border:1px solid #dce4ef;border-radius:16px;margin-top:15px;padding:17px}.day-panel h3{margin:0 0 11px;font-size:16px}.item{border:1px solid #e2e8f0;border-radius:11px;padding:13px;margin:8px 0;cursor:pointer;display:flex;gap:12px;justify-content:space-between}.item:hover{border-color:#94bfe5;background:#fafcff}.item strong{font-size:14px}.item p{font-size:12px;color:#647286;margin-top:5px}.tag{font-size:11px;color:#275b95;background:#e9f2fc;border-radius:6px;padding:3px 7px;display:inline-block;margin:0 5px 4px 0}.tag.far{color:#7a5410;background:#fdf1d8}.free{color:#20764b;background:#e5f6ed}.paid{color:#aa6320;background:#fcf0e1}.unknown{color:#727a88;background:#eff1f4}
+.notice{color:#697991;font-size:12px;line-height:1.65;margin-top:12px}.empty{color:#78879c;background:#f7f9fc;padding:25px;text-align:center;border-radius:10px;font-size:13px}.src{font-size:12px;color:#536179;line-height:1.7}.src b{color:#2c3a52}
+.map-panel{background:#fff;border:1px solid #dce4ef;border-radius:16px;margin-top:15px;padding:15px}.map-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px}.map-head button{border:1px solid #d7e0ed;background:#f8fafc;border-radius:9px;padding:7px 10px;cursor:pointer;font-size:13px}#gmap{height:420px;border-radius:12px;z-index:0}.map-note{color:#697991;font-size:12px;margin:8px 0 0}.pin{display:flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-weight:800;font-size:12px;border:2px solid #fff;box-shadow:0 1px 4px #0006}.pop b{display:block;margin-bottom:4px}.pop li{margin:2px 0}.pop ul{padding-left:16px;margin:4px 0}.pop-act a,.nv{display:inline-block;padding:7px 10px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;background:#03c75a;color:#fff;margin:6px 0}
+@media(max-width:730px){#gmap{height:320px}}dialog{border:0;border-radius:18px;width:min(520px,94vw);padding:24px;box-shadow:0 24px 80px #142a4b55}dialog::backdrop{background:#15284690}dialog h3{margin:8px 0 18px;font-size:21px}dialog dl{display:grid;grid-template-columns:80px 1fr;gap:11px 10px;font-size:14px}dt{color:#718096}dd{margin:0;overflow-wrap:anywhere}.actions{display:flex;justify-content:flex-end;gap:9px;margin-top:22px}.actions button,.actions a{background:#eaf0f7;color:#254666;border:0;text-decoration:none;padding:10px 12px;border-radius:9px;font-weight:700;font-size:13px;cursor:pointer}.actions a{background:#246eac;color:white}
+@media(max-width:730px){.top{flex-direction:column}.filters{grid-template-columns:1fr}.months{grid-template-columns:1fr}.month{padding:13px}.day{min-height:64px}.day .events{font-size:9px}.wrap{padding:18px 12px}}
+</style></head><body><main class="wrap"><div class="top"><div><div class="eyebrow">DAEJEON · GYERYONG · SPORTS</div><h1>대전 스포츠 경기 달력</h1><p class="subtitle">초·중·고·대학·프로 2군/하부·1군 경기와 체육 대회 | 대전·계룡 경기장 홈경기만 | 이번 달·다음 달 | 한국 시간</p></div><span class="share">🔒 개인 링크 · 다른 사람에게 보내지 마세요</span></div>
+<section class="filters" aria-label="경기 필터"><fieldset><legend>구분</legend><div class="chips" id="grades"></div></fieldset><fieldset><legend>종목</legend><div class="chips" id="sports"></div></fieldset><fieldset><legend>입장료 · 거리</legend><div class="chips" id="prices"></div><div style="margin-top:10px"><button type="button" class="farbtn" id="farbtn"></button></div></fieldset></section>
+<div class="toolbar"><div><strong id="status">경기 자료 불러오는 중…</strong><div class="muted" id="source-note"></div></div><div class="nav"><button id="prev" aria-label="이전 달">‹</button><span id="period"></span><button id="next" aria-label="다음 달">›</button><button id="reset">이번 달</button></div></div>
+<div id="months" class="months"></div><section class="map-panel"><div class="map-head"><strong id="map-title">경기 장소 지도</strong><button id="locate" type="button">📍 내 위치 표시</button></div><div id="gmap"></div><p class="map-note" id="map-note"></p></section><section class="day-panel" id="details"><h3>날짜를 선택해 주세요</h3><p class="subtitle">달력의 날짜를 누르면 그날 경기의 팀·시각·장소를 볼 수 있습니다.</p></section>
+<section class="day-panel"><h3>자료 출처</h3><div class="src" id="sources">불러오는 중…</div></section>
+<p class="notice">* 공식 일정(구단·리그·협회·체육회)에 올라온 경기·대회 중 경기장 주소가 대전광역시·계룡시인 것만 보여 줍니다. 종목 제한 없음(격투기·개인 종목은 대회 단위 한 줄). '멀다'는 부사동 일대(야구장·충무체육관·한밭), 유성구 관평·용산·탑립·구즉, 대덕구, 동구 경기장이며 위 버튼으로 한 번에 숨길 수 있습니다. 시즌이 아니거나 아직 일정이 안 올라온 리그는 빈 날짜로 보일 수 있습니다. 시간·장소·입장료는 바뀔 수 있으니 가기 전에 공식 링크를 확인해 주세요.</p>
+</main><dialog id="modal"><div id="modal-body"></div><div class="actions"><button id="close">닫기</button><a id="official" target="_blank" rel="noopener noreferrer" href="#">공식 일정 확인 ↗</a></div></dialog><script>
+(function(){
+"use strict";
+var KEYK=__SPORTS_K__;
+var state={month:"",data:[],grade:"all",sports:[],martial:false,price:"all",hideFar:false,selected:"",loading:false,kinds:[]};
+var GL={elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군·하부",pro:"1군",event:"대회·행사"};
+var grades=[["all","전체"],["elementary","초등"],["middle","중등"],["high","고등"],["university","대학"],["minor","2군·하부"],["pro","1군"],["event","대회·행사"]];
+var prices=[["all","전체"],["free","무료"],["paid","유료"],["unknown","요금 미확인"]];
+var COLORS={elementary:"#e8833a",middle:"#8e44ad",high:"#2c6fd1",university:"#2e9e5b",minor:"#d4a017",pro:"#c0392b",event:"#6b5b95"};
+var names=["일","월","화","수","목","금","토"];
+try{state.hideFar=localStorage.getItem("kr-sports-hidefar")==="1"}catch(e){}
+function el(tag,cls,text){var x=document.createElement(tag);if(cls)x.className=cls;if(text!=null)x.textContent=String(text);return x}
+function node(id){return document.getElementById(id)}
+function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function monthAdd(v,n){var a=v.split("-").map(Number);return new Date(Date.UTC(a[0],a[1]-1+n,1)).toISOString().slice(0,7)}
+function seoulDay(){return new Date(Date.now()+9*3600000).toISOString().slice(0,10)}
+function label(m){return m.replace("-","년 ")+"월"}
+function dStr(y,m,d){return y+"-"+String(m).padStart(2,"0")+"-"+String(d).padStart(2,"0")}
+function onDay(x,d){return x.date<=d&&(x.end_date||x.date)>=d}
+function naver(v){var q=String(v.location||"");if(!/대전|계룡/.test(q))q=(/계룡/.test(v.address||"")?"계룡 ":"대전 ")+q;return "https://map.naver.com/p/search/"+encodeURIComponent(q)}
+function setChips(id,options,key){var root=node(id);root.replaceChildren();options.forEach(function(a){var b=el("button","chip"+(state[key]===a[0]?" selected":""),a[1]);b.type="button";b.setAttribute("aria-pressed",state[key]===a[0]);b.onclick=function(){state[key]=a[0];setChips(id,options,key);render()};root.appendChild(b)})}
+function paintFar(){var b=node("farbtn"),n=state.data.filter(function(x){return x.far}).length;b.className="farbtn"+(state.hideFar?" on":"");b.textContent=state.hideFar?"🚗 먼 곳 빼는 중 ("+n+"경기 숨김) · 다시 보기":"🚗 먼 곳 빼기 ("+n+"경기)";b.setAttribute("aria-pressed",state.hideFar)}
+node("farbtn").onclick=function(){state.hideFar=!state.hideFar;try{localStorage.setItem("kr-sports-hidefar",state.hideFar?"1":"0")}catch(e){}paintFar();render()};
+function sportOk(x){if(!state.sports.length&&!state.martial)return true;return state.sports.indexOf(x.sport)>=0||(state.martial&&x.martial)}
+function filtered(){return state.data.filter(function(x){return (state.grade==="all"||x.grade===state.grade)&&sportOk(x)&&(state.price==="all"||x.price===state.price)&&!(state.hideFar&&x.far)})}
+function monthView(month,items){
+ var a=month.split("-").map(Number),year=a[0],mon=a[1],first=new Date(Date.UTC(year,mon-1,1)).getUTCDay(),days=new Date(Date.UTC(year,mon,0)).getUTCDate(),today=seoulDay();
+ var section=el("section","month");section.appendChild(el("h2","",label(month)));var grid=el("div","days");names.forEach(function(n){grid.appendChild(el("div","day-head",n))});
+ for(var i=0;i<Math.ceil((first+days)/7)*7;i++){
+  var day=i-first+1,valid=day>=1&&day<=days,date=valid?dStr(year,mon,day):"";
+  var xs=valid?items.filter(function(x){return onDay(x,date)}):[];
+  var b=el("button","day"+(valid?"":" out")+(date===state.selected?" chosen":"")+(date===today?" today":"")+(xs.length?"":" noevents"));b.type="button";b.disabled=!valid;if(valid)b.setAttribute("aria-label",date+" "+xs.length+"경기");
+  b.appendChild(el("span","num",valid?day:""));
+  if(xs.length){b.appendChild(el("span","events",(xs[0].sport||"경기")+" · "+(xs[0].home||xs[0].title)));if(xs.length>1)b.appendChild(el("span","more","+"+(xs.length-1)+"건"))}
+  if(valid)(function(d){b.onclick=function(){state.selected=state.selected===d?"":d;render()}})(date);
+  grid.appendChild(b)}
+ section.appendChild(grid);return section}
+function paintList(items){var root=node("details");root.replaceChildren();var today=seoulDay();var x=state.selected?items.filter(function(a){return onDay(a,state.selected)}):items.filter(function(a){return (a.end_date||a.date)>=today}).slice(0,15);
+ root.appendChild(el("h3","",state.selected?state.selected+" · "+x.length+"경기":"다가오는 경기 · "+items.filter(function(a){return (a.end_date||a.date)>=today}).length+"건"));
+ if(!x.length){root.appendChild(el("div","empty",state.selected?"이 날짜에 등록된 경기 정보가 없습니다.":"현재 필터에 해당하는 경기 자료가 없습니다."));return}
+ x.forEach(function(v){var card=el("div","item");card.tabIndex=0;card.setAttribute("role","button");var body=el("div");
+  body.appendChild(el("span","tag",GL[v.grade]||"경기"));body.appendChild(el("span","tag",v.sport));if(v.far)body.appendChild(el("span","tag far","멀다 · "+v.far));
+  body.appendChild(el("strong","",v.title));body.appendChild(el("p","",(v.end_date&&v.end_date!==v.date?v.date+" ~ "+v.end_date.slice(5):v.date)+" · "+v.time+" · "+v.location));card.appendChild(body);
+  card.appendChild(el("span","tag "+v.price,({free:"무료",paid:"유료",unknown:"요금 미확인"})[v.price]));card.onclick=function(){show(v)};card.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();show(v)}};root.appendChild(card)})}
+function show(v){var body=node("modal-body");body.replaceChildren();body.appendChild(el("div","eyebrow",v.sport+" · "+(GL[v.grade]||"")));body.appendChild(el("h3","",v.title));
+ var dl=el("dl");[v.meet?["대회",v.title]:["대진",v.home+" vs "+v.away+" (홈: "+v.home+")"],["날짜",v.end_date&&v.end_date!==v.date?v.date+" ~ "+v.end_date:v.date],["시간",v.time],["장소",v.location+(v.address?" ("+v.address+")":"")],["거리",v.far?"멀다 · "+v.far:"가까운 편"],["입장료",v.cost],["주최",v.org||"-"],["출처",v.verification]].forEach(function(a){dl.appendChild(el("dt","",a[0]));dl.appendChild(el("dd","",a[1]))});body.appendChild(dl);
+ if(v.location&&!/미확인/.test(v.location)){var a=el("a","nv","🟢 네이버 지도에서 보기");a.href=naver(v);a.target="_blank";a.rel="noopener noreferrer";body.appendChild(a)}
+ var link=node("official");link.href=v.url||"#";link.hidden=!v.url;node("modal").showModal()}
+var gmap=null,glayer=null;
+function paintMap(items){if(!window.L){node("map-note").textContent="지도를 불러오지 못했습니다.";return}
+ if(!gmap){gmap=L.map("gmap",{scrollWheelZoom:false}).setView([36.35,127.39],11);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(gmap);glayer=L.layerGroup().addTo(gmap)}
+ glayer.clearLayers();var list=state.selected?items.filter(function(a){return onDay(a,state.selected)}):items;var groups={},off=0;
+ list.forEach(function(v){if(typeof v.lat!=="number"||v.lat<35.9||v.lat>36.7||v.lng<127.0||v.lng>127.7){off++;return}var k=v.lat.toFixed(4)+","+v.lng.toFixed(4);(groups[k]=groups[k]||[]).push(v)});
+ var pts=[],A='target="_blank" rel="noopener noreferrer"';Object.keys(groups).forEach(function(k){var g=groups[k],v=g[0],n=g.length,size=Math.min(22+n*2,44);pts.push([v.lat,v.lng]);
+  var html='<div class="pop"><b>'+esc(v.location)+(v.far?' <span class="tag far">멀다</span>':'')+'</b><div class="pop-act"><a '+A+' href="'+esc(naver(v))+'">🟢 네이버 지도</a></div><ul>'+g.slice(0,8).map(function(x){return "<li>"+esc(x.date.slice(5)+" "+(x.time==="시간 미확인"?"":x.time+" ")+"· "+GL[x.grade]+" · "+x.title)+"</li>"}).join("")+"</ul>"+(n>8?"외 "+(n-8)+"경기":"")+"</div>";
+  var icon=L.divIcon({className:"",iconSize:[size,size],html:'<div class="pin" style="width:'+size+'px;height:'+size+'px;background:'+(COLORS[v.grade]||"#7f8c8d")+(v.far?';opacity:.65':'')+'">'+n+"</div>"});
+  L.marker([v.lat,v.lng],{icon:icon,title:v.location}).bindPopup(html,{maxWidth:320}).addTo(glayer)});
+ if(pts.length)gmap.fitBounds(pts,{padding:[30,30],maxZoom:13});
+ node("map-title").textContent=(state.selected?state.selected+" ":"")+"경기 장소 "+pts.length+"곳 · "+(list.length-off)+"경기";
+ node("map-note").textContent="숫자는 그 장소의 경기 수, 색은 구분(초등 주황·중등 보라·고등 파랑·대학 초록·2군 금색·1군 빨강·대회 남보라)입니다. 흐린 핀은 '멀다'. 핀을 누르면 경기 목록과 네이버 지도 링크가 나옵니다."+(off?" 좌표를 못 찾은 "+off+"경기는 지도에서 빠져 있습니다.":"")}
+node("locate").onclick=function(){if(!navigator.geolocation||!gmap)return;navigator.geolocation.getCurrentPosition(function(p){var c=[p.coords.latitude,p.coords.longitude];L.circleMarker(c,{radius:9,color:"#fff",weight:3,fillColor:"#e0245e",fillOpacity:1}).bindPopup("내 위치").addTo(gmap);gmap.setView(c,12)},function(){node("map-note").textContent="위치 권한이 없어 내 위치를 표시하지 못했습니다."})};
+function paintSports(){var root=node("sports");root.replaceChildren();var all=el("button","chip"+(state.sports.length||state.martial?"":" selected"),"전체");all.type="button";all.onclick=function(){state.sports=[];state.martial=false;paintSports();render()};root.appendChild(all);
+ if(state.data.some(function(x){return x.martial})){var m=el("button","chip group"+(state.martial?" selected":""),"🥋 격투기");m.type="button";m.title="태권도·유도·씨름·복싱·킥복싱·주짓수·MMA·검도·레슬링 등";m.onclick=function(){state.martial=!state.martial;paintSports();render()};root.appendChild(m)}
+ state.kinds.forEach(function(k){var on=state.sports.indexOf(k)>=0,b=el("button","chip"+(on?" selected":""),k);b.type="button";b.setAttribute("aria-pressed",on);b.onclick=function(){var i=state.sports.indexOf(k);if(i>=0)state.sports.splice(i,1);else state.sports.push(k);paintSports();render()};root.appendChild(b)})}
+function short(t){t=String(t).replace(/https?:\/\/\S+/g,"").replace(/\s+/g," ").trim();return t.length>70?t.slice(0,70)+"…":t}
+function paintSources(p){var root=node("sources");root.replaceChildren();var rep=p.report||[];if(!rep.length){root.textContent="출처 기록 없음";return}
+ var ok=rep.filter(function(r){return r.ok}),bad=rep.filter(function(r){return !r.ok});
+ var a=el("p");a.appendChild(el("b","","넣은 곳: "));a.appendChild(document.createTextNode(ok.map(function(r){return (r.name||r.source)+" "+r.count+"건"+(r.note&&r.count===0?"("+short(r.note)+")":"")}).join(" · ")||"없음"));root.appendChild(a);
+ if(bad.length){var b=el("p");b.appendChild(el("b","","못 넣은 곳: "));b.appendChild(document.createTextNode(bad.map(function(r){return (r.name||r.source)+"("+short(r.note||"이유 미상")+")"}).join(" · ")));root.appendChild(b)}
+ root.appendChild(el("p","","자료 갱신: "+(p.updated||"-")+" (맥북이 매일 공식 출처를 읽어 올림)"))}
+function render(){var items=filtered().sort(function(a,b){return a.date.localeCompare(b.date)||a.time.localeCompare(b.time)});
+ node("status").textContent=state.loading?"경기 일정 확인 중…":"현재 필터: "+items.length+"경기";
+ node("period").textContent=label(state.month)+" — "+label(monthAdd(state.month,1));
+ var root=node("months");root.replaceChildren();root.appendChild(monthView(state.month,items));root.appendChild(monthView(monthAdd(state.month,1),items));paintList(items);paintMap(items);paintFar()}
+async function load(){state.loading=true;render();try{
+ var res=await fetch("/sports/events?k="+encodeURIComponent(KEYK)+"&month="+encodeURIComponent(state.month),{cache:"no-store"});var payload=await res.json();if(!res.ok||!payload.ok)throw Error(payload.error||("HTTP "+res.status));
+ state.data=payload.events||[];state.kinds=Array.from(new Set(state.data.map(function(a){return a.sport}))).sort();state.sports=state.sports.filter(function(x){return state.kinds.indexOf(x)>=0});paintSports();paintSources(payload);
+ node("source-note").textContent="두 달 경기 "+state.data.length+"건 · 자료 갱신 "+String(payload.updated||"-").slice(0,16).replace("T"," ");
+ }catch(e){state.data=[];node("source-note").textContent="자료 불러오기 실패: "+e.message+" · 새로고침 후 다시 시도해 주세요"}finally{state.loading=false;render()}}
+function go(m){state.month=m;state.selected="";history.replaceState(null,"","?k="+encodeURIComponent(KEYK)+"&month="+m);load()}
+node("prev").onclick=function(){go(monthAdd(state.month,-1))};node("next").onclick=function(){go(monthAdd(state.month,1))};node("reset").onclick=function(){go(seoulDay().slice(0,7))};
+node("close").onclick=function(){node("modal").close()};
+setChips("grades",grades,"grade");setChips("prices",prices,"price");
+var urlMonth=new URLSearchParams(location.search).get("month");state.month=/^\d{4}-(0[1-9]|1[0-2])$/.test(urlMonth||"")?urlMonth:seoulDay().slice(0,7);load();
+})();
+</script></body></html>`;
+async function sportsPage(env, url) {
+  if (!(await sportsAccess(env, url))) return sportsDenied();
+  return new Response(SPORTS_PAGE.replace("__SPORTS_K__", JSON.stringify(url.searchParams.get("k"))), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "strict-origin-when-cross-origin", ...SP_NOINDEX } });
+}
+export async function sportsRoute(request, env, url) {
+  const p = url.pathname;
+  if (p === "/robots.txt") return new Response("User-agent: *\nDisallow: /\n", { headers: { "Content-Type": "text/plain" } });
+  if (p === "/sports" || p === "/sports/") return sportsPage(env, url);
+  if (p === "/sports/events") {
+    if (!(await sportsAccess(env, url))) return new Response(JSON.stringify({ ok: false, error: "개인 링크가 필요합니다" }), { status: 403, headers: { "Content-Type": "application/json; charset=utf-8", ...SP_NOINDEX } });
+    return sportsEvents(env, url);
+  }
+  // 맥북 점검용: 소유자 링크(키는 맥북 키체인 kr-sports-admin-key 와 워커 비밀값 SPORTS_ADMIN_KEY 에만)
+  if (p === "/sports/link" && request.method === "GET") {
+    const auth = request.headers.get("authorization") || "";
+    if (!env.SPORTS_ADMIN_KEY || auth !== "Bearer " + env.SPORTS_ADMIN_KEY) return new Response("forbidden", { status: 403 });
+    return new Response(JSON.stringify({ ok: true, link: await sportsLink(env, url.origin, env.CHAT_ID) }), { headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...SP_NOINDEX } });
+  }
+  return null;
+}
+async function sportsCommand(env, tok, chat, from, text) {
+  if (!/^\/sports(@\w+)?$/i.test(text) && text !== "경기" && text !== "경기달력") return false;
+  if (!(await isSportsMember(env, from))) return false;
+  await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true,
+    text: "📅 대전 스포츠 경기 달력(개인 링크)\n" + (await sportsLink(env, lastOrigin || env.ORIGIN || "", from)) + "\n\n초·중·고·대학·프로 경기와 체육 대회를 이번 달·다음 달로 보여 줍니다. '먼 곳 빼기' 버튼으로 먼 경기장을 숨길 수 있습니다. 링크는 다른 사람에게 보내지 마세요." });
+  return true;
+}
+
 let lastMerge = null;
 let lastTick = null;
 let lastStatus = null;
@@ -660,6 +910,10 @@ export default {
     if (url.pathname === "/run" && url.searchParams.get("key") === env.HOOK_SECRET) {
       const r = await run(env).catch((e) => ({ error: String(e && e.message) })); lastStatus = r;
       return new Response(JSON.stringify(r, null, 2), { headers: { "content-type": "application/json" } });
+    }
+    if (url.pathname === "/robots.txt" || url.pathname.startsWith("/sports")) {
+      const res = await sportsRoute(request, env, url);
+      if (res) return res;
     }
     const m = url.pathname.match(/^\/hook\/(show|sale|military|fireworks|dam|invest|leisure)$/);
     if (m && request.method === "POST") {
