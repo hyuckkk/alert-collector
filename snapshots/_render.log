@@ -1,60 +1,57 @@
-[nol-product-26017385] rendered 2944 chars CHANGED
-[cheongju-ticket-exprn-key9-svc01] rendered 2305 chars CHANGED
-[blog-ymillall-wyd-concert-the-way] rendered 5307 chars CHANGED
-[sejong-council-minutes-latest] rendered 1325 chars CHANGED
-[sj1388-program-board] rendered 2139 chars same
-[dctf] rendered 1515 chars same
-[nol-family] rendered 4132 chars CHANGED
-[yes24-notice] rendered 196 chars CHANGED
-[oworld-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[chuncheon-festival-news-464131] rendered 1061 chars CHANGED
+[leis-ski-snowon-youth] rendered 766 chars CHANGED
+[leis-ski-skiland-lessons] rendered 599 chars CHANGED
+[nol-product-26015783] rendered 3174 chars CHANGED
+[nol-product-26016080] rendered 3123 chars CHANGED
+[leis-cycling-cbsports-list] rendered 1012 chars same
+[epost-fsale-coupon] rendered 1333 chars CHANGED
+[sejong-notice-gogohak-festa] rendered 1256 chars CHANGED
+[kfruit-main] rendered 9100 chars CHANGED
+[chungju-halftour] rendered 3429 chars CHANGED
+[bac-perf-253034] rendered 1770 chars CHANGED
+[djsiseol-sajeong-inline-kids-class] rendered 1568 chars same
+[emart-event-progress-list] rendered 279 chars CHANGED
+[blog-nanviolet-info-224496243765] rendered 5058 chars CHANGED
+[leis-ski-areumdree-notices] RENDER ERROR rendered but too little text (79 chars)
+[ticketlink-facility-product-67360] RENDER ERROR Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[leis-xcworks-race-view-20] rendered 2526 chars CHANGED
+[blog-lse900-hanbat-100th-concert] rendered 1840 chars CHANGED
+[nol-notice-kotgumeong-daejeon] rendered 15972 chars CHANGED
+[ticketlink-notice-mobile] rendered 261890 chars CHANGED
+[hanbat-library-culture] rendered 1903 chars CHANGED
+[chuncheon-festival-news-465019] rendered 1225 chars CHANGED
+[pyoungsong-event-nunkkot] rendered 454 chars same
+[pyoungsong-event-piglets] rendered 484 chars same
+[pyoungsong-event-sandmagic] rendered 498 chars same
+[pyoungsong-event-stonesoup] rendered 335 chars same
+[donghae-dhdmo-program] rendered 1805 chars CHANGED
+[daejeon-okr-edu] rendered 1553 chars same
+[daejeon-okr-hanbatlib] rendered 1640 chars CHANGED
+[science-edu-reservation] rendered 2208 chars CHANGED
+[sejong-notice] rendered 1834 chars CHANGED
+[sejong-notice-greenfamily] rendered 1799 chars CHANGED
+[sejong-notice-birdwatch] rendered 1339 chars CHANGED
+[yangyang-cafe-balloon-15331] rendered 5234 chars CHANGED
+[komsco-shop-medal] rendered 243 chars CHANGED
+[komsco-shop-coin] rendered 244 chars CHANGED
+[komsco-shop-bar] rendered 243 chars CHANGED
+[komsco-shop-card] rendered 243 chars CHANGED
+[komsco-shop-currency-set] rendered 244 chars CHANGED
+[cnu-jsh-schedule] rendered 1069 chars CHANGED
+[bok-commemorative-coin-news] rendered 634 chars CHANGED
+[daejeon-cafe-100papa-40250] rendered 5571 chars CHANGED
+[sejong-notice-hangeulday-book] rendered 1170 chars CHANGED
+[nol-notice-10111] rendered 15992 chars CHANGED
+[naver-entertain-018-0006379428] rendered 45317 chars CHANGED
+[melon-artist-songsohee] RENDER ERROR Error: Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://ticket.melon.com/artist/index.htm?artistId=672059
 Call log:
-  - navigating to "https://www.oworld.kr/", waiting until "domcontentloaded"
+  - navigating to "https://ticket.melon.com/artist/index.htm?artistId=672059", waiting until "domcontentloaded"
 
-[baekje-schedule] rendered 1512 chars CHANGED
-[pyeongtaek-main] rendered 18096 chars CHANGED
-[gcfct-schedule] rendered 372 chars CHANGED
-[royal-khs-events] rendered 1209 chars same
-[expo-park] rendered 761 chars CHANGED
-[nol-upcoming-notice] rendered 16015 chars CHANGED
-[galleria-timeworld-culture] rendered 2172 chars CHANGED
-[chuncheon-festival-news-464131] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view", waiting until "domcontentloaded"
-
-[pyeongtaek-news-board] rendered 3170 chars CHANGED
-[pyeongtaek-festival-alrimi] rendered 2396 chars CHANGED
-[pyeongtaek-gosi] rendered 1677 chars CHANGED
-[nol-product-26012487] rendered 1752 chars CHANGED
-[hanbat-library-media-friend] rendered 506 chars CHANGED
-[kopis-place-pyoungsong-small] rendered 10049 chars CHANGED
-[yuseong-cultprfr-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.yuseong.go.kr/prog/cultprfr/tour/sub04_04/list.do", waiting until "domcontentloaded"
-
-[khs-main] rendered 1710 chars CHANGED
-[khs-eventinfo] rendered 1144 chars CHANGED
-[kopis-pf302030] rendered 7840 chars same
-[blog-gotaekmusicfesta-224428285877] rendered 2925 chars CHANGED
-[blog-gotaekmusicfesta-224426135103] rendered 3651 chars CHANGED
-[leis-ski-snowon-youth] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.snowon.or.kr/program/list.php?ca_id=20", waiting until "domcontentloaded"
-
-[leis-ski-muju-school] rendered 1394 chars CHANGED
-[leis-ski-skiland-lessons] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://skiland.kr/lessons", waiting until "domcontentloaded"
-
-[leis-ski-mentor-lessons] rendered 4746 chars CHANGED
-[leis-ski-jb-sports] rendered 1262 chars CHANGED
-[leis-ski-sejong-sports] rendered 810 chars CHANGED
-[leis-ski-snowon-lifestyle] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.snowon.or.kr/program/list.php?ca_id=10", waiting until "domcontentloaded"
-
-[koreanair-promo-2610prg] rendered 52801 chars CHANGED
-[koreanair-promo-list] rendered 57921 chars CHANGED
-[djac-perf-5487] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5487&yyyymm=202612&type=image&listCondition=&pageIndex=1", waiting until "domcontentloaded"
-
+[interpark-artist-leejuck] rendered 10149 chars CHANGED
+[yctf-show] rendered 417 chars CHANGED
+[sejong-notice-science-concert] rendered 1017 chars CHANGED
+[sejong-notice-science-jiphyeonjeon] rendered 1172 chars CHANGED
+[sejong-notice-hangeul-firefly] rendered 1494 chars CHANGED
+[yangyang-cafe-balloon-15331-m] rendered 31487 chars CHANGED
+[hanbat-gongdong-science-form] rendered 711 chars CHANGED
+[daejeon-cafe-dodam-2801968] rendered 7472 chars CHANGED
