@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-07-sports-v2-weekly";
+const BUILD = "2026-12-07-sports-v3-multi";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -767,7 +767,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-size:12px;font-weig
 @media(max-width:730px){#gmap{height:320px}}dialog{border:0;border-radius:18px;width:min(520px,94vw);padding:24px;box-shadow:0 24px 80px #142a4b55}dialog::backdrop{background:#15284690}dialog h3{margin:8px 0 18px;font-size:21px}dialog dl{display:grid;grid-template-columns:80px 1fr;gap:11px 10px;font-size:14px}dt{color:#718096}dd{margin:0;overflow-wrap:anywhere}.actions{display:flex;justify-content:flex-end;gap:9px;margin-top:22px}.actions button,.actions a{background:#eaf0f7;color:#254666;border:0;text-decoration:none;padding:10px 12px;border-radius:9px;font-weight:700;font-size:13px;cursor:pointer}.actions a{background:#246eac;color:white}
 @media(max-width:730px){.top{flex-direction:column}.filters{grid-template-columns:1fr}.months{grid-template-columns:1fr}.month{padding:13px}.day{min-height:64px}.day .events{font-size:9px}.wrap{padding:18px 12px}}
 </style></head><body><main class="wrap"><div class="top"><div><div class="eyebrow">DAEJEON · GYERYONG · SPORTS</div><h1>대전 스포츠 경기 달력</h1><p class="subtitle">초·중·고·대학·프로 2군/하부·1군 경기와 체육 대회 | 대전·계룡 경기장 홈경기만 | 이번 달·다음 달 | 한국 시간</p></div><span class="share">🔒 개인 링크 · 다른 사람에게 보내지 마세요</span></div>
-<section class="filters" aria-label="경기 필터"><fieldset><legend>구분</legend><div class="chips" id="grades"></div></fieldset><fieldset><legend>종목</legend><div class="chips" id="sports"></div></fieldset><fieldset><legend>입장료 · 거리</legend><div class="chips" id="prices"></div><div style="margin-top:10px"><button type="button" class="farbtn" id="farbtn"></button></div></fieldset></section>
+<section class="filters" aria-label="경기 필터"><fieldset><legend>구분 (여러 개 선택 가능)</legend><div class="chips" id="grades"></div></fieldset><fieldset><legend>종목 (여러 개 선택 가능)</legend><div class="chips" id="sports"></div></fieldset><fieldset><legend>입장료 · 거리</legend><div class="chips" id="prices"></div><div style="margin-top:10px"><button type="button" class="farbtn" id="farbtn"></button></div></fieldset></section>
 <div class="toolbar"><div><strong id="status">경기 자료 불러오는 중…</strong><div class="muted" id="source-note"></div></div><div class="nav"><button id="prev" aria-label="이전 달">‹</button><span id="period"></span><button id="next" aria-label="다음 달">›</button><button id="reset">이번 달</button></div></div>
 <div id="months" class="months"></div><section class="map-panel"><div class="map-head"><strong id="map-title">경기 장소 지도</strong><button id="locate" type="button">📍 내 위치 표시</button></div><div id="gmap"></div><p class="map-note" id="map-note"></p></section><section class="day-panel" id="details"><h3>날짜를 선택해 주세요</h3><p class="subtitle">달력의 날짜를 누르면 그날 경기의 팀·시각·장소를 볼 수 있습니다.</p></section>
 <section class="day-panel"><h3>자료 출처</h3><div class="src" id="sources">불러오는 중…</div></section>
@@ -776,7 +776,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-size:12px;font-weig
 (function(){
 "use strict";
 var KEYK=__SPORTS_K__;
-var state={month:"",data:[],grade:"all",sports:[],martial:false,price:"all",hideFar:false,selected:"",loading:false,kinds:[]};
+var state={month:"",data:[],grade:[],sports:[],martial:false,price:[],hideFar:false,selected:"",loading:false,kinds:[]};
 var GL={elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군·하부",pro:"1군",event:"대회·행사"};
 var grades=[["all","전체"],["elementary","초등"],["middle","중등"],["high","고등"],["university","대학"],["minor","2군·하부"],["pro","1군"],["event","대회·행사"]];
 var prices=[["all","전체"],["free","무료"],["paid","유료"],["unknown","요금 미확인"]];
@@ -792,11 +792,11 @@ function label(m){return m.replace("-","년 ")+"월"}
 function dStr(y,m,d){return y+"-"+String(m).padStart(2,"0")+"-"+String(d).padStart(2,"0")}
 function onDay(x,d){return x.date<=d&&(x.end_date||x.date)>=d}
 function naver(v){var q=String(v.location||"");if(!/대전|계룡/.test(q))q=(/계룡/.test(v.address||"")?"계룡 ":"대전 ")+q;return "https://map.naver.com/p/search/"+encodeURIComponent(q)}
-function setChips(id,options,key){var root=node(id);root.replaceChildren();options.forEach(function(a){var b=el("button","chip"+(state[key]===a[0]?" selected":""),a[1]);b.type="button";b.setAttribute("aria-pressed",state[key]===a[0]);b.onclick=function(){state[key]=a[0];setChips(id,options,key);render()};root.appendChild(b)})}
+function setChips(id,options,key){var root=node(id);root.replaceChildren();options.forEach(function(a){var sel=state[key],on=a[0]==="all"?!sel.length:sel.indexOf(a[0])>=0;var b=el("button","chip"+(on?" selected":""),a[1]);b.type="button";b.setAttribute("aria-pressed",on);b.onclick=function(){if(a[0]==="all")state[key]=[];else{var i=sel.indexOf(a[0]);if(i>=0)sel.splice(i,1);else sel.push(a[0]);if(sel.length===options.length-1)state[key]=[]}setChips(id,options,key);render()};root.appendChild(b)})}
 function paintFar(){var b=node("farbtn"),n=state.data.filter(function(x){return x.far}).length;b.className="farbtn"+(state.hideFar?" on":"");b.textContent=state.hideFar?"🚗 먼 곳 빼는 중 ("+n+"경기 숨김) · 다시 보기":"🚗 먼 곳 빼기 ("+n+"경기)";b.setAttribute("aria-pressed",state.hideFar)}
 node("farbtn").onclick=function(){state.hideFar=!state.hideFar;try{localStorage.setItem("kr-sports-hidefar",state.hideFar?"1":"0")}catch(e){}paintFar();render()};
 function sportOk(x){if(!state.sports.length&&!state.martial)return true;return state.sports.indexOf(x.sport)>=0||(state.martial&&x.martial)}
-function filtered(){return state.data.filter(function(x){return (state.grade==="all"||x.grade===state.grade)&&sportOk(x)&&(state.price==="all"||x.price===state.price)&&!(state.hideFar&&x.far)})}
+function filtered(){return state.data.filter(function(x){return (!state.grade.length||state.grade.indexOf(x.grade)>=0)&&sportOk(x)&&(!state.price.length||state.price.indexOf(x.price)>=0)&&!(state.hideFar&&x.far)})}
 function monthView(month,items){
  var a=month.split("-").map(Number),year=a[0],mon=a[1],first=new Date(Date.UTC(year,mon-1,1)).getUTCDay(),days=new Date(Date.UTC(year,mon,0)).getUTCDate(),today=seoulDay();
  var section=el("section","month");section.appendChild(el("h2","",label(month)));var grid=el("div","days");names.forEach(function(n){grid.appendChild(el("div","day-head",n))});
