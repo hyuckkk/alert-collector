@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-07T13:07:48+09:00",
+ "updated": "2026-12-07T14:05:02+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 58,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "에어프레미아, 미주·아시아 전 노선 할인코드 운영… 이코노미 25%·와이드 프리미엄 20% - 한국면세뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pVEtiNjkzRGkzRm5PNE95VVYxZ3hjekhvZWNpM1FGOHIxRGZGakVaVXdXWHJiTE1tQ3FCZExiNEVGWXBpSElaR0owOUstWWlPRnR2NGdpbE05Q3RuMTI1TWF6a054bmtwaGc?oc=5",
+   "pub": "Fri, 04 Dec 2026 02:05:05 GMT",
+   "engine": "gnews",
+   "query": "파라타항공 LA 특가 탑승기간",
+   "first_seen": "2026-12-07T14:05:02+09:00"
+  },
   {
    "title": "오늘부터 시작합니다..... 링크 걸어둡니다.... https://www.airpremia.com/event/promotionDetail?detailId=409",
    "url": "https://cafe.naver.com/loyaltylife/374682?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxveWFsdHlsaWZlIiwiYXJ0aWNsZUlkIjozNzQ2ODIsImlzc3VlZEF0IjoxNzk2NjE2NDc2NTEyfQ.04grzLs-7M0P2gCnsVwA8ZamENbte0FLE1kzBC8Z978&q=%ec%97%90%ec%96%b4%ed%94%84%eb%a0%88%eb%af%b8%ec%95%84%20%ed%94%84%eb%a1%9c%eb%aa%a8%ec%85%98%20LA&tc=naver_search",
@@ -21023,15 +21031,39 @@
    "engine": "naver_cafe",
    "query": "델타항공 인천 출발 특가",
    "first_seen": "2026-12-06T19:07:54+09:00"
-  },
-  {
-   "title": "보통 인천공항에서 푸꾸옥까지 직항으로는 6시간 내외로 걸려요. 그런데 새벽이나 이른 오전에 현지에 닿는 항공편이 많아서 도착했을 때... 항공권과 모닝투어 2가지를 소개해 드릴게요. 푸꾸옥 항공권 준비 푸꾸옥 여행을 계획할 때 일정과 예산을 좌우하는 가장 중요한 출발점... 푸꾸옥 항공권 특가를 찾을 수 있어요. 항공권 변경과 취소, 환불 조건까지 확인하셔",
-   "url": "https://cafe.naver.com/vinpearl/580107?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InZpbnBlYXJsIiwiYXJ0aWNsZUlkIjo1ODAxMDcsImlzc3VlZEF0IjoxNzk2NTUzODYzMzM5fQ.ytPGbY0bdjL1UBxtsFJLzeck228U7W4NE3JmWnunS1A&q=%eb%8d%b8%ed%83%80%ed%95%ad%ea%b3%b5%20%ec%9d%b8%ec%b2%9c%20%ec%b6%9c%eb%b0%9c%20%ed%8a%b9%ea%b0%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "델타항공 인천 출발 특가",
-   "first_seen": "2026-12-06T19:07:54+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '인천 덴버 항공권 특가': HTTP Error 503: Service Unavailable",
+  "gnews '아시아나 인기 노선 특가 탑승기간': HTTP Error 503: Service Unavailable",
+  "gnews 'Air Canada Korea origin USA June 2027 promo code': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 KB국민카드 연말연시 행사 미국행 편도': HTTP Error 503: Service Unavailable",
+  "gnews 'Air Canada promo code Seoul': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 할인 이벤트 카드': HTTP Error 503: Service Unavailable",
+  "gnews 'site:aircanada.com ICN DEN June 2027 sale': HTTP Error 503: Service Unavailable",
+  "gnews '에어프레미아 미주 특가': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 항공권 기획전 여행사 미국': HTTP Error 503: Service Unavailable",
+  "gnews '델타항공 인천 출발 특가': HTTP Error 503: Service Unavailable",
+  "gnews 'Korean Air US sale': HTTP Error 503: Service Unavailable",
+  "gnews '대한항공 미주 특가': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 카드 할인 이벤트 현대카드 신한카드 삼성카드': HTTP Error 503: Service Unavailable",
+  "gnews 'United Airlines Korea sale': HTTP Error 503: Service Unavailable",
+  "gnews '일본항공 미주 특가 인천': HTTP Error 503: Service Unavailable",
+  "gnews '유나이티드항공 한국 출발 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews '에어프레미아 프로모션 LA': HTTP Error 503: Service Unavailable",
+  "gnews '델타항공 프로모션 코드 한국': HTTP Error 429: Too Many Requests",
+  "gnews '유나이티드항공 할인코드 인천': HTTP Error 503: Service Unavailable",
+  "gnews 'KB국민카드 에어캐나다 유학 워킹홀리데이 탑승기간': HTTP Error 503: Service Unavailable",
+  "gnews '대한항공 특가 라이브 12월 미주': HTTP Error 503: Service Unavailable",
+  "gnews 'Air Canada sale Korea': HTTP Error 503: Service Unavailable",
+  "gnews '알래스카항공 한국 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews '파라타항공 미주 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews 'Delta Korea promo': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 한국 출발 미국 할인코드 2027 6월': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 특가': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 인천 덴버 편도 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews '대한항공 미주 프로모션 2027': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 밴쿠버 경유 덴버': HTTP Error 503: Service Unavailable"
+ ],
  "skipped_for_time": 0
 }
