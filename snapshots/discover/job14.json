@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T02:08:01+09:00",
+ "updated": "2026-12-08T03:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 183,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "Challenge) 항공사 및 프로그램 동맹체 주요 조건 및 탑승 요건 혜택 기간 신청 링크 델타항공 (스카이마일스)... 거주자 (한국 거주자 신청 가능) 유지 기간: 해당 연도 12월 31일까지 (또는 승인일 기준 12개월) 핵심 포인트 & 팁: 동맹체는 없으나 루프트한자, 터키항공, 아시아나 등과의 코드셰어 및 개별 제휴 노선 활용 가능. 호텔 티어.",
@@ -21037,9 +21037,7 @@
   }
  ],
  "errors": [
-  "gnews '에어캐나다 특가': HTTP Error 503: Service Unavailable",
-  "gnews '파라타항공 미주 프로모션': HTTP Error 503: Service Unavailable",
-  "gnews '에어프레미아 미주 특가': HTTP Error 503: Service Unavailable"
+  "gnews '에어프레미아 미주 특가': HTTP Error 429: Too Many Requests"
  ],
- "skipped_for_time": 23
+ "skipped_for_time": 0
 }

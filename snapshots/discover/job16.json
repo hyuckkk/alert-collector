@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T02:08:01+09:00",
+ "updated": "2026-12-08T03:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 834,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "대전광역시 - 대전광역시청",
@@ -21151,14 +21151,10 @@
   }
  ],
  "errors": [
-  "gnews 'SNOW ON 겨울방학 계절수업 스키 모집': HTTP Error 503: Service Unavailable",
-  "gnews '검도 대회 일정 대전 세종 공주 계룡 논산 옥천 금산 관람 공식': HTTP Error 503: Service Unavailable",
-  "gnews '양궁 대회 일정 대전 세종 공주 계룡 논산 옥천 금산 관람 공식': HTTP Error 503: Service Unavailable",
-  "gnews 'JUST RUN10 런텐 세종 2027 접수': HTTP Error 503: Service Unavailable",
-  "gnews '콩쿠르 공개관람 세종 대전 주최 관람 안내': HTTP Error 503: Service Unavailable",
-  "gnews '대덕구 정월대보름 쥐불놀이 실제불 어린이 안전구역': HTTP Error 503: Service Unavailable",
-  "gnews '자전거 대회 충청': HTTP Error 503: Service Unavailable",
-  "gnews '공공체육시설 월별 어린이 초급강습 선착순': HTTP Error 503: Service Unavailable"
+  "gnews '대전 세종 어린이 유격 장애물 코스 예약': HTTP Error 429: Too Many Requests",
+  "gnews '스포츠강좌이용권 스키 단기 스포츠체험 모집': HTTP Error 429: Too Many Requests",
+  "gnews '2026 2027 어린이 스키교실 선착순 모집': HTTP Error 429: Too Many Requests",
+  "gnews '경기체조 대회 일정 대전 세종 공주 계룡 논산 옥천 금산 관람 공식': HTTP Error 429: Too Many Requests"
  ],
- "skipped_for_time": 59
+ "skipped_for_time": 0
 }

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T02:08:01+09:00",
+ "updated": "2026-12-08T03:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 275,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "“지수추종 상품 매달 적립, 韓-美 ETF 장기 투자가 최선” - 동아일보",
@@ -21043,11 +21043,7 @@
   }
  ],
  "errors": [
-  "gnews 'US Mint DC 코믹 아트 은메달 금화': HTTP Error 503: Service Unavailable",
-  "gnews '한국은행 기념주화': HTTP Error 503: Service Unavailable",
-  "gnews '중국인민은행 기념주화 국내 출시': HTTP Error 503: Service Unavailable",
-  "gnews '특판 적금 고금리': HTTP Error 503: Service Unavailable",
-  "gnews 'Swissmint 25프랑 금화 출시': HTTP Error 503: Service Unavailable"
+  "gnews '판다 금화 국내 판매': HTTP Error 429: Too Many Requests"
  ],
- "skipped_for_time": 29
+ "skipped_for_time": 0
 }

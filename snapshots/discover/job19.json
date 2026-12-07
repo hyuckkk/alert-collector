@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T02:08:01+09:00",
+ "updated": "2026-12-08T03:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 105,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "평창 한옥 호텔 추천 5곳: 고즈넉한 겨울 힐링 여행 - 네이트뷰",
@@ -11043,8 +11043,6 @@
    "first_seen": "2026-12-07T14:25:41+09:00"
   }
  ],
- "errors": [
-  "gnews '얼음낚시 축제 개막': HTTP Error 503: Service Unavailable"
- ],
- "skipped_for_time": 7
+ "errors": [],
+ "skipped_for_time": 0
 }
