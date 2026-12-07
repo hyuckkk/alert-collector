@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-07-sports-v1";
+const BUILD = "2026-12-07-sports-v2-weekly";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -886,6 +886,37 @@ async function sportsCommand(env, tok, chat, from, text) {
   return true;
 }
 
+// 매주 토요일 09:13(KST) 베네핏봇(sale)으로 소유자·수신자 각자에게 경기 달력 개인 링크(2026-12-07 사용자 지시, 미국 토요일 안내와 같은 방식)
+export const SPORTS_WEEKLY_CRON = "13 0 * * 6";
+export async function sportsWeekly(env) {
+  if (env.SENDER_PAUSED === "1") return { skipped: "paused" };
+  const origin = env.ORIGIN || lastOrigin || "https://telegram-relay.jinhyuck77-b13.workers.dev";
+  const tok = token(env, "sale");
+  if (!tok || !env.HOOK_SECRET) return { skipped: "no token" };
+  let n = 0;
+  try {
+    const month = seoulToday().slice(0, 7), to = spMonthShift(month, 2) + "-01";
+    const feed = await spFeed("games.json");
+    n = (feed.games || []).filter((g) => g && g.date < to && (g.end_date || g.date) >= seoulToday()).length;
+  } catch {}
+  let ids = [String(env.CHAT_ID)];
+  try {
+    const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/contents/state/recipients.json`, {
+      headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github.raw+json", "user-agent": "telegram-relay-worker" } });
+    if (r.ok) for (const x of ((await r.json()).sale || [])) if (x && x.chat_id) ids.push(String(x.chat_id));
+  } catch {}
+  ids = [...new Set(ids.filter((x) => x && x !== "undefined"))];
+  let sent = 0, failed = 0;
+  for (const id of ids) {
+    const text = "📅 대전 스포츠 경기 달력 (주간 안내)\n\n" + (n ? `이번 달·다음 달 남은 경기·대회 ${n}건이 올라와 있습니다.\n` : "") +
+      "초·중·고·대학·프로 경기와 체육 대회를 종목·구분별로 고르고, '먼 곳 빼기'로 먼 경기장을 숨길 수 있습니다.\n\n" +
+      "내 경기 달력(개인 링크): " + (await sportsLink(env, origin, id)) + "\n\n링크는 다른 사람에게 보내지 마세요. 개별 경기는 따로 알리지 않습니다.";
+    const r = await tg(tok, "sendMessage", { chat_id: id, text, disable_web_page_preview: true });
+    if (r.ok) sent++; else failed++;
+  }
+  return { at: nowIso(), sent, failed, events: n };
+}
+let lastSportsWeekly = null;
 let lastMerge = null;
 let lastTick = null;
 let lastStatus = null;
@@ -895,6 +926,7 @@ export default {
       if (event.cron === "2 * * * *") { SUB = 0; await ensureWebhooks(env); return; } // hourly, own invocation
       if (event.cron === "17,47 * * * *") { lastTick = await tickCollector(env, "fetch").catch((e) => ({ error: String(e) })); return; }
       if (event.cron === "1-59/5 * * * *") { lastMerge = await mergeClaudeBranches(env).catch((e) => ({ error: String(e) })); return; }
+      if (event.cron === SPORTS_WEEKLY_CRON) { SUB = 0; lastSportsWeekly = await sportsWeekly(env).catch((e) => ({ error: String(e) })); return; }
       if (event.cron === "7 * * * *") { lastTick = await tickCollector(env, "discover").catch((e) => ({ error: String(e) })); return; }
       try { lastStatus = await run(env); } catch (e) { lastStatus = { build: BUILD, at: nowIso(), error: String(e && e.message).slice(0, 200) }; }
     })());
@@ -904,7 +936,7 @@ export default {
     lastOrigin = url.origin;
     if (url.pathname === "/health") {
       const full = env.HOOK_SECRET && url.searchParams.get("key") === env.HOOK_SECRET;
-      const body = full ? { ok: true, build: BUILD, last: lastStatus, tick: lastTick, merge: lastMerge } : { ok: true, build: BUILD };
+      const body = full ? { ok: true, build: BUILD, last: lastStatus, tick: lastTick, merge: lastMerge, sports_weekly: lastSportsWeekly } : { ok: true, build: BUILD };
       return new Response(JSON.stringify(body), { headers: { "content-type": "application/json" } });
     }
     if (url.pathname === "/run" && url.searchParams.get("key") === env.HOOK_SECRET) {

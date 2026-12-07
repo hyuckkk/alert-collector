@@ -51,3 +51,22 @@ const ln = await (await go("/sports/link", { headers: { authorization: "Bearer a
 if (!ln.link.endsWith("/sports?k=" + kOwner)) fail("소유자 링크", ln);
 if (!(await (await go("/robots.txt")).text()).includes("Disallow: /")) fail("robots");
 console.log("ok sports");
+// 주간 안내: 베네핏봇(sale) 토큰으로 소유자+sale 수신자 각자 링크, 다른 봇 수신자에겐 안 감
+{
+  const sent = [];
+  const wenv = { ...env, TOKEN_SALE: "tok", GH_REPO: "x/y" };
+  globalThis.fetch = async (u, o) => {
+    u = String(u);
+    if (u.includes("recipients.json")) return new Response(JSON.stringify({ sale: [{ chat_id: 222 }], show: [{ chat_id: 333 }] }));
+    if (u.includes("games.json")) return new Response(JSON.stringify({ games: [{ date: "2099-01-01" }] }));
+    if (u.includes("api.telegram.org/bottok/sendMessage")) { sent.push(JSON.parse(o.body)); return new Response(JSON.stringify({ ok: true, result: {} })); }
+    return new Response("nf", { status: 404 });
+  };
+  const res = await W.sportsWeekly(wenv);
+  const ids = sent.map((x) => String(x.chat_id)).sort();
+  if (res.sent !== 2 || ids.join() !== "111,222") fail("주간 안내 받는 사람", { res, ids });
+  if (!sent[0].text.includes("/sports?k=" + (await W.sportsToken(wenv, sent[0].chat_id)))) fail("각자 본인 링크", sent[0].text);
+  if (W.SPORTS_WEEKLY_CRON !== "13 0 * * 6") fail("토요일 09:13 KST");
+  if ((await W.sportsWeekly({ ...wenv, SENDER_PAUSED: "1" })).skipped !== "paused") fail("발송 멈춤이면 안 보냄");
+  console.log("ok sports weekly");
+}
