@@ -876,6 +876,13 @@ export async function sportsRoute(request, env, url) {
     if (!env.SPORTS_ADMIN_KEY || auth !== "Bearer " + env.SPORTS_ADMIN_KEY) return new Response("forbidden", { status: 403 });
     return new Response(JSON.stringify({ ok: true, link: await sportsLink(env, url.origin, env.CHAT_ID) }), { headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...SP_NOINDEX } });
   }
+  // 소유자에게만 주간 안내 시험 발송(관리 키)
+  if (p === "/sports/weekly-test" && request.method === "POST") {
+    const auth = request.headers.get("authorization") || "";
+    if (!env.SPORTS_ADMIN_KEY || auth !== "Bearer " + env.SPORTS_ADMIN_KEY) return new Response("forbidden", { status: 403 });
+    lastOrigin = url.origin;
+    return new Response(JSON.stringify(await sportsWeekly(env, true)), { headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
+  }
   return null;
 }
 async function sportsCommand(env, tok, chat, from, text) {
@@ -889,7 +896,7 @@ async function sportsCommand(env, tok, chat, from, text) {
 // 매주 토요일 09:02(KST) 베네핏봇(sale)으로 소유자·수신자 각자에게 경기 달력 개인 링크(2026-12-07 사용자 지시, 미국 토요일 안내와 같은 방식)
 // 무료 요금제 예약 5개 한도라 따로 예약을 만들지 않고 매시 2분 예약 안에서 토요일 00시(UTC)=09시(KST)일 때만 보낸다.
 export const isSportsWeeklyTime = (d = new Date()) => d.getUTCDay() === 6 && d.getUTCHours() === 0;
-export async function sportsWeekly(env) {
+export async function sportsWeekly(env, ownerOnly = false) {
   if (env.SENDER_PAUSED === "1") return { skipped: "paused" };
   const origin = env.ORIGIN || lastOrigin || "https://telegram-relay.jinhyuck77-b13.workers.dev";
   const tok = token(env, "sale");
@@ -901,7 +908,7 @@ export async function sportsWeekly(env) {
     n = (feed.games || []).filter((g) => g && g.date < to && (g.end_date || g.date) >= seoulToday()).length;
   } catch {}
   let ids = [String(env.CHAT_ID)];
-  try {
+  if (!ownerOnly) try {
     const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/contents/state/recipients.json`, {
       headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github.raw+json", "user-agent": "telegram-relay-worker" } });
     if (r.ok) for (const x of ((await r.json()).sale || [])) if (x && x.chat_id) ids.push(String(x.chat_id));
@@ -909,7 +916,7 @@ export async function sportsWeekly(env) {
   ids = [...new Set(ids.filter((x) => x && x !== "undefined"))];
   let sent = 0, failed = 0;
   for (const id of ids) {
-    const text = "📅 대전 스포츠 경기 달력 (주간 안내)\n\n" + (n ? `이번 달·다음 달 남은 경기·대회 ${n}건이 올라와 있습니다.\n` : "") +
+    const text = (ownerOnly ? "🧪 시험 발송\n" : "") + "📅 대전 스포츠 경기 달력 (주간 안내)\n\n" + (n ? `이번 달·다음 달 남은 경기·대회 ${n}건이 올라와 있습니다.\n` : "") +
       "초·중·고·대학·프로 경기와 체육 대회를 종목·구분별로 고르고, '먼 곳 빼기'로 먼 경기장을 숨길 수 있습니다.\n\n" +
       "내 경기 달력(개인 링크): " + (await sportsLink(env, origin, id)) + "\n\n링크는 다른 사람에게 보내지 마세요. 개별 경기는 따로 알리지 않습니다.";
     const r = await tg(tok, "sendMessage", { chat_id: id, text, disable_web_page_preview: true });
