@@ -1,48 +1,55 @@
-[blog-namuac21-224427113169] rendered 4849 chars CHANGED
-[royal-khs-notice] rendered 1276 chars CHANGED
-[taean-halftour-apply] rendered 3911 chars CHANGED
-[seocheon-halftour-apply] rendered 1414 chars CHANGED
-[komsco-shop-cate2284] rendered 246 chars CHANGED
-[mcst-culture-71983] rendered 1098 chars CHANGED
-[aircanada-korea] rendered 22799 chars CHANGED
-[aircanada-kr-so-hub] rendered 2604 chars CHANGED
-[aircanada-kr-kbcard] rendered 26667 chars CHANGED
-[aircanada-kr-moretotravel] rendered 3045 chars CHANGED
-[nol-product-magickids-daejeon] rendered 2478 chars CHANGED
-[nol-product-bubblemagic-daejeon] rendered 2004 chars CHANGED
-[ticketlink-product-65585] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/product/65585']' timed out after 75 seconds
-[yes24-perf-60278] rendered 198 chars CHANGED
-[chuncheon-notice-announcement] rendered 3482 chars CHANGED
-[foresttrip-main] rendered 7371 chars CHANGED
-[nol-product-ghibli-love-daejeon-2027] rendered 3167 chars CHANGED
-[nol-product-ghibli-disney-daejeon-2027] rendered 3535 chars CHANGED
-[nol-product-dorothy-oz-sejong] rendered 2309 chars CHANGED
-[miraeasset-kids-economic-class] rendered 102 chars same
-[aircanada-kr-flights-from-korea] rendered 24326 chars CHANGED
-[yes24-notice-18875] rendered 196 chars CHANGED
-[naver-booking-kids-circus-daejeon] rendered 2960 chars CHANGED
-[smart-science-exhibitions-list] RENDER ERROR rendered but too little text (55 chars)
-[sejong-citylib-main] RENDER ERROR Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://library.sejong.go.kr/
+[chuncheon-municipal-news] rendered 1733 chars CHANGED
+[yuseong-lib-lecture-12604] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://library.sejong.go.kr/", waiting until "domcontentloaded"
+  - navigating to "https://lib.yuseong.go.kr/web/program/lectureDetail.do?lectureIdx=12604", waiting until "domcontentloaded"
 
-[leis-cycling-speedagency] rendered 337 chars CHANGED
-[kywa-camp-reservation-list] rendered 3664 chars same
-[blog-mandoodad-224482518648] rendered 3901 chars CHANGED
-[ticketlink-product-64315] rendered 272870 chars CHANGED
-[naver-cafe-everandon-main] rendered 495 chars CHANGED
-[naver-cafe-everandon-252] rendered 2915 chars CHANGED
-[leis-cbsports-notice-view-12315] rendered 1019 chars CHANGED
-[taean-halftour-notice] rendered 660 chars CHANGED
-[cheongju-ticket-exprn-key10-svc02] rendered 2331 chars CHANGED
-[ticketlink-facility-product-67375] rendered 175285 chars CHANGED
-[blog-nanviolet-info-224501555398] rendered 4962 chars CHANGED
-[blog-candleyh-224501729472] rendered 6373 chars CHANGED
-[blog-five95-ak-sejong-fireworks] rendered 5829 chars CHANGED
-[geumriver-dam] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[yuseong-lib-lecture-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.geumriver.go.kr/html/sumun/dm_cnf.jsp", waiting until "domcontentloaded"
+  - navigating to "https://lib.yuseong.go.kr/web/program/lectureList.do", waiting until "domcontentloaded"
 
-[woosongart-schedule] rendered 599 chars CHANGED
-[gongjeon-kids] rendered 482 chars CHANGED
-[chuncheon-notice-announcement-76219] rendered 2136 chars CHANGED
+[blog-gotaekmusicfesta-224426168539] rendered 2685 chars CHANGED
+[nol-nutcracker-daejeon] rendered 5357 chars CHANGED
+[mara1080-goldrun-geumsan] rendered 4302 chars CHANGED
+[runningon-schedule-open] rendered 9391 chars CHANGED
+[leis-ski-snowon] rendered 653 chars CHANGED
+[leis-ski-snowon-notices] rendered 1022 chars CHANGED
+[cwg-dmz-crane-notice] rendered 908 chars CHANGED
+[sslib-sanseong-lecture] rendered 1668 chars CHANGED
+[daejeoni-parent-edu-list] rendered 3219 chars CHANGED
+[ktostay-special-disaster-stay] rendered 2080 chars CHANGED
+[kspo-svoucher-notice] rendered 1909 chars CHANGED
+[oasis-fsale-coupon] rendered 6007 chars CHANGED
+[nol-product-christmas-film-carol-festa-daejeon] rendered 3869 chars CHANGED
+[nol-product-stagem-christmas-carol-daejeon] rendered 2455 chars CHANGED
+[nol-product-lab-concert-daejeon] rendered 5559 chars CHANGED
+[djac-performance-2026-12-p2] rendered 4957 chars CHANGED
+[nol-product-melon-disney-ghibli-christmas-daejeon] rendered 3170 chars CHANGED
+[usmint-product-schedule-2026] rendered 160 chars CHANGED
+[djbea-biz-pbnc] rendered 2235 chars CHANGED
+[chungbuk-picturebookgarden-programs] rendered 2662 chars CHANGED
+[naver-cafe-everandon-251] rendered 2741 chars CHANGED
+[jeonju-board-jeollagamyeong] rendered 1930 chars CHANGED
+[onsejong-localo-main] rendered 2512 chars CHANGED
+[perthmint-upcoming-releases] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.perthmint.com/collector-coins/information-for-coin-collectors/upcoming-coin-releases/?Page=1", waiting until "domcontentloaded"
+
+[ticketlink-product-64605] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.ticketlink.co.kr/product/64605", waiting until "domcontentloaded"
+
+[sslib-sanseong-notice] rendered 1289 chars CHANGED
+[sslib-sanseong-lect-list] rendered 2113 chars CHANGED
+[belift-illit-schedule] rendered 8797 chars CHANGED
+[thekpop-illit-schedule] rendered 21093 chars CHANGED
+[thekpop-yena-schedule] rendered 20923 chars CHANGED
+[daumcafe-yena-schedule] rendered 1072 chars same
+[dcinside-illit-schedule] rendered 2942 chars CHANGED
+[foresttrip-notice-280206] rendered 8198 chars CHANGED
+[yes24-perf-61277] rendered 198 chars CHANGED
+[nol-product-26010436] rendered 1869 chars CHANGED
+[cheongju-ticket-exprn-key9-svc01] rendered 2305 chars CHANGED
+[blog-ymillall-wyd-concert-the-way] rendered 4876 chars CHANGED
+[sejong-council-minutes-latest] rendered 1325 chars CHANGED
+[sj1388-program-board] rendered 2145 chars same
+[pyoungsong] rendered 870 chars same
