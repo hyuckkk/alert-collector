@@ -66,7 +66,7 @@ console.log("ok sports");
   const ids = sent.map((x) => String(x.chat_id)).sort();
   if (res.sent !== 2 || ids.join() !== "111,222") fail("주간 안내 받는 사람", { res, ids });
   if (!sent[0].text.includes("/sports?k=" + (await W.sportsToken(wenv, sent[0].chat_id)))) fail("각자 본인 링크", sent[0].text);
-  if (W.SPORTS_WEEKLY_CRON !== "13 0 * * 6") fail("토요일 09:13 KST");
+  if (!W.isSportsWeeklyTime(new Date("2026-12-12T00:02:00Z")) || W.isSportsWeeklyTime(new Date("2026-12-12T01:02:00Z")) || W.isSportsWeeklyTime(new Date("2026-12-13T00:02:00Z"))) fail("토요일 09시(KST) 한 번만");
   if ((await W.sportsWeekly({ ...wenv, SENDER_PAUSED: "1" })).skipped !== "paused") fail("발송 멈춤이면 안 보냄");
   console.log("ok sports weekly");
 }

@@ -886,8 +886,9 @@ async function sportsCommand(env, tok, chat, from, text) {
   return true;
 }
 
-// 매주 토요일 09:13(KST) 베네핏봇(sale)으로 소유자·수신자 각자에게 경기 달력 개인 링크(2026-12-07 사용자 지시, 미국 토요일 안내와 같은 방식)
-export const SPORTS_WEEKLY_CRON = "13 0 * * 6";
+// 매주 토요일 09:02(KST) 베네핏봇(sale)으로 소유자·수신자 각자에게 경기 달력 개인 링크(2026-12-07 사용자 지시, 미국 토요일 안내와 같은 방식)
+// 무료 요금제 예약 5개 한도라 따로 예약을 만들지 않고 매시 2분 예약 안에서 토요일 00시(UTC)=09시(KST)일 때만 보낸다.
+export const isSportsWeeklyTime = (d = new Date()) => d.getUTCDay() === 6 && d.getUTCHours() === 0;
 export async function sportsWeekly(env) {
   if (env.SENDER_PAUSED === "1") return { skipped: "paused" };
   const origin = env.ORIGIN || lastOrigin || "https://telegram-relay.jinhyuck77-b13.workers.dev";
@@ -923,10 +924,13 @@ let lastStatus = null;
 export default {
   async scheduled(event, env, ctx) {
     ctx.waitUntil((async () => {
-      if (event.cron === "2 * * * *") { SUB = 0; await ensureWebhooks(env); return; } // hourly, own invocation
+      if (event.cron === "2 * * * *") {
+        SUB = 0; await ensureWebhooks(env);
+        if (isSportsWeeklyTime(new Date(event.scheduledTime || Date.now()))) { SUB = 0; lastSportsWeekly = await sportsWeekly(env).catch((e) => ({ error: String(e) })); }
+        return;
+      } // hourly, own invocation
       if (event.cron === "17,47 * * * *") { lastTick = await tickCollector(env, "fetch").catch((e) => ({ error: String(e) })); return; }
       if (event.cron === "1-59/5 * * * *") { lastMerge = await mergeClaudeBranches(env).catch((e) => ({ error: String(e) })); return; }
-      if (event.cron === SPORTS_WEEKLY_CRON) { SUB = 0; lastSportsWeekly = await sportsWeekly(env).catch((e) => ({ error: String(e) })); return; }
       if (event.cron === "7 * * * *") { lastTick = await tickCollector(env, "discover").catch((e) => ({ error: String(e) })); return; }
       try { lastStatus = await run(env); } catch (e) { lastStatus = { build: BUILD, at: nowIso(), error: String(e && e.message).slice(0, 200) }; }
     })());
