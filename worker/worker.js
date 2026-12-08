@@ -534,7 +534,7 @@ async function handleCallback(env, cat, cq) {
 async function handleMessage(env, cat, m) {
   const tok = token(env, cat); const from = m.from && m.from.id; const chat = m.chat && m.chat.id;
   const text = (m.text || "").trim(); if (!text) return;
-  if (cat === "sale" && (await cardPerfCommand(env, tok, chat, from, text))) return;
+  if (await cardPerfCommand(env, tok, cat, chat, from, text)) return;
   if (!isOwner(env, from)) {
     if (await isExtraFor(env, cat, from)) {
       if (await sportsCommand(env, tok, chat, from, text)) return;
@@ -558,7 +558,7 @@ async function handleMessage(env, cat, m) {
 }
 
 // ---------------------------------------------------------------- 카드 실적 (2026-12-08 사용자 지시)
-// 베네핏봇(sale)에서 "카드 실적" 등을 보내면 맥북이 하루 3번 계산해 올린 state/card_perf.json 을 읽어 답한다.
+// 모든 봇(12-08 변경, 처음엔 베네핏봇만)에서 "카드"·"카드 실적" 등을 보내면 맥북이 하루 3번 계산해 올린 state/card_perf.json 을 읽어 답한다.
 // 답하는 사람은 소유자(CHAT_ID)와 그 파일의 allow(chat_id 목록, 맥북이 넣음: 아내)뿐(12-08 사용자: 본인 질문도 답). 다른 사람은 아무 반응 없이 평소 처리로 넘어간다.
 export const CARD_PERF_RE = /^(\/card(@\w+)?|\/?카드(\s*실적)?|카드\s*실적(\s*확인)?|카드\s*한도|카드\s*실적\s*한도|실적\s*확인|실적)$/i;
 export function cardPerfReply(data, from, now = Date.now(), owner = "") {
@@ -568,8 +568,10 @@ export function cardPerfReply(data, from, now = Date.now(), owner = "") {
   if (hrs > 14) t += `\n\n⚠️ 마지막 확인이 ${Math.round(hrs)}시간 전입니다. 카드사 로그인이 끊겼을 수 있어 진혁 씨가 다시 로그인해야 합니다.`;
   return t;
 }
-async function cardPerfCommand(env, tok, chat, from, text) {
-  if (!CARD_PERF_RE.test(text.replace(/[\s?？!.~]+$/u, ""))) return false;
+async function cardPerfCommand(env, tok, cat, chat, from, text) {
+  const t = text.replace(/[\s?？!.~]+$/u, "");
+  // (12-08 사용자) 아무 봇에서나 답. 단 "실적"·"실적 확인"만 쓴 말은 투자 봇 등에서 다른 뜻일 수 있어 베네핏봇에서만.
+  if (!CARD_PERF_RE.test(t) || (cat !== "sale" && !/카드|card/i.test(t))) return false;
   let data = null;
   try {
     const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/contents/state/card_perf.json`, {
