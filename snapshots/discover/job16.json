@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-09T01:07:54+09:00",
+ "updated": "2026-12-09T02:07:53+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 76,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "강동구, 천호자전거거리 특화사업으로 국토교통부장관상 수상 - 산경일보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tVlBtT2FaMWtlZmlZQk4zckZ5bFkzSm5VWUJmTENXMnNPMDlFYUswd1QtVUM5V0F1ODNaVXVfdFRFSHBYQlBudFNQbTRtZ09mTzl2ckRuUTA3dWg4d05OTldPTjU3V2YyZUllNHdIN0g?oc=5",
+   "pub": "Tue, 08 Dec 2026 01:54:17 GMT",
+   "engine": "gnews",
+   "query": "자전거 대회 대전",
+   "first_seen": "2026-12-09T02:07:53+09:00"
+  },
   {
    "title": "AI 직업 탐색부터 스키캠프까지…서울시, 겨울방학 프로그램 130개 운영 - 뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84ejUzanFnTzRia2xxRGZ2UTA0OW5LREJGbVM5NXY5QTYwSWh2NWlkUWFHcDRPU0l5NjVwcTVCM3ZPdkJQcXlIZTAtZTkwQ1k?oc=5",
@@ -21123,15 +21131,11 @@
    "engine": "naver_cafe",
    "query": "공공 겨울 무료 스키체험 강습 모집",
    "first_seen": "2026-12-08T22:07:50+09:00"
-  },
-  {
-   "title": "모의유엔 체험 무료 청소년몽땅에 게시된 참가비 기준이며, 재료비나 추가 비용은 개별 모집 공고를 확인하셔야 합니다. 겨울방학 프로그램 신청 방법 청소년몽땅 홈페이지를 이용하면 지역과 대상 학년... 대상 겨울방학 과학특강을 운영할 예정이에요. 12월 10일 오전 10시부터 선착순 접수가 시작됩니다. 서울시 공공서비스예약 과학특강 신청 페이지 신청하기 전 꼭",
-   "url": "https://cafe.naver.com/govern1004/11696?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdvdmVybjEwMDQiLCJhcnRpY2xlSWQiOjExNjk2LCJpc3N1ZWRBdCI6MTc5NjczNzY0NjQ1Mn0.rqkNamLYa1nE4AkKnuF8xW_TQJ4oGNh-fQsIVUZEvBw&q=%ea%b3%b5%ea%b3%b5%20%ea%b2%a8%ec%9a%b8%20%eb%ac%b4%eb%a3%8c%20%ec%8a%a4%ed%82%a4%ec%b2%b4%ed%97%98%20%ea%b0%95%ec%8a%b5%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공공 겨울 무료 스키체험 강습 모집",
-   "first_seen": "2026-12-08T22:07:50+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '금산 송년 무료 초청 마라톤 2026 접수': HTTP Error 429: Too Many Requests",
+  "gnews '세종 마라톤 대회 10km': HTTP Error 429: Too Many Requests"
+ ],
  "skipped_for_time": 0
 }

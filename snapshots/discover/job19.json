@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-09T01:07:54+09:00",
+ "updated": "2026-12-09T02:07:53+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 10,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "따뜻한 겨울, 사라진 일감 - 서울신문",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02dWo5WE45aE1yUjY5eVVaeEt0dFJpRGVVYUoyNjN0Tmd5NzJhLVVHbnZWOTJGZkplQng0eDBMVTVIcFAxRndrODFLU3JYbmhRTXkwYWY2cTZiWkM3SWdPb0VZNFlmVDFncmRhWHc0WQ?oc=5",
+   "pub": "Tue, 08 Dec 2026 15:51:33 GMT",
+   "engine": "gnews",
+   "query": "평창 송어축제",
+   "first_seen": "2026-12-09T02:07:53+09:00"
+  },
   {
    "title": "“겨울 없는 나라에 얼음낚시를 팔다”…화천산천어축제의 이유 있는 역발상 - 투어코리아",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wNDMyQkxJaEJ5SmdCSkt5cUNMUV9lRFd2dGhuMjNDQ2xjLUhEZUlkV1JrUVpWb2hOeXBYckNOLTl3Tk5Ra1BoV1hxS21fNVR2T1p1VkNCM3lqeHk0a09tRUU1ZzQ0a29kaTI1bC1n?oc=5",
@@ -21036,15 +21044,10 @@
    "engine": "naver_cafe",
    "query": "얼음낚시 취소 얼음 두께",
    "first_seen": "2026-12-07T19:07:56+09:00"
-  },
-  {
-   "title": "RE내년이 너무 걱정되요 겨울에 춥지않으면 벌래들이 안죽어요 이상고온으로 벌들이 월동하러 들어갔다가 낯에 따뜻하면 나와 돌아다니다가 저녁이되면 추워져서 날개짓을 못하고 얼어죽어요 벌들과 꽃 벌래들이 죽으면 인간도 살기 어렵습니다.",
-   "url": "https://cafe.naver.com/teamjobfishing/20567?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRlYW1qb2JmaXNoaW5nIiwiYXJ0aWNsZUlkIjoyMDU2NywiaXNzdWVkQXQiOjE3OTY2MzgzOTU4MDh9.7KtLQpZQL3N4Nt2VFXWLRQQC_TtwpVt83-6b4lXt0aw&q=%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b7%a8%ec%86%8c%20%ec%96%bc%ec%9d%8c%20%eb%91%90%ea%bb%98&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "얼음낚시 취소 얼음 두께",
-   "first_seen": "2026-12-07T19:07:56+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '영양 꽁꽁 겨울축제': HTTP Error 429: Too Many Requests"
+ ],
  "skipped_for_time": 0
 }
