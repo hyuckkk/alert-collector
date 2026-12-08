@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-08T14:07:49+09:00",
+ "updated": "2026-12-08T15:07:49+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 153,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "진천군민이 밝힌 열망의 불꽃…공공기관 2차 이전 한목소리 - www.hkilbo.kr",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pR256a3cwT0dhdms0N21nN19vYThySFoweFZ6M0IxOHdrWGQ4WEpxdjBINVJrZmFDLWJ5N2psb1lIZzJxU0lqN0cySm8wQ0lYTWpRRzByTWZlWUgzQVI5aElMNkRIa1U?oc=5",
+   "pub": "Tue, 08 Dec 2026 05:41:20 GMT",
+   "engine": "gnews",
+   "query": "세종 불꽃",
+   "first_seen": "2026-12-08T15:07:49+09:00"
+  },
   {
    "title": "대전 빵축제 불꽃놀이는 언제 하나요? A. 올해는 하지 않습니다. 17일 갑천변에 예정돼 있던 불꽃쇼가 교통 혼잡과 안전관리 여건을 이유로 취소됐습니다. 같은 자리의 버스킹 공연은 예정대로 열립니다. Q. 개막식에는 누가 나오나요? A. 위드유싱어즈와 독특크루, 붐비트 브라스밴드, 효린이 개막축하공연에 출연합니다. 17일 오후 6시 30분부터 엑스포과학공원",
    "url": "https://cafe.naver.com/specup/7942163?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNwZWN1cCIsImFydGljbGVJZCI6Nzk0MjE2MywiaXNzdWVkQXQiOjE3OTY3MDY1NDAxODR9.eRfcAJ0CWyIARE0kELgk5YkpP8S2EHMPU-m0tVLMN8E",
@@ -21015,18 +21023,10 @@
    "engine": "naver_all",
    "query": "대전 구 축제 불꽃 시간표",
    "first_seen": "2026-12-07T10:07:51+09:00"
-  },
-  {
-   "title": "엔비디아 사태가 공화당 강경파의 계기 4일 공개된 황 CEO 비공개 청문회 회의록: \"기억나지 않는다\" 138회, \"모른다\" 122회. 중국 정보기관 연계 추정 앨리스 황과의 메시지는 자동삭제 또는 직접 삭제했다고 답변(매경 보도) 트럼프는 황 CEO를 베이브 루스에 빗대 옹호. 의원들은 NDAA에 대중 AI 칩 수출 제한, 반도체 위치추적 의무화, 동맹국",
-   "url": "https://blog.naver.com/bomo4life/224506770165",
-   "engine": "naver_blog",
-   "query": "세종 불꽃 예산 사업계획 회의록",
-   "first_seen": "2026-12-07T10:07:51+09:00"
   }
  ],
  "errors": [
-  "gnews '오월드 불꽃쇼': HTTP Error 429: Too Many Requests",
-  "gnews 'site:council.sejong.go.kr 불꽃': HTTP Error 429: Too Many Requests"
+  "naver_all '엑스포다리 불꽃': HTTP Error 403: Forbidden"
  ],
- "skipped_for_time": 20
+ "skipped_for_time": 0
 }
