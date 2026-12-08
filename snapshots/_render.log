@@ -1,44 +1,61 @@
-[aircanada-kr-moretotravel] rendered 3135 chars CHANGED
-[nol-product-magickids-daejeon] rendered 2311 chars CHANGED
-[nol-product-bubblemagic-daejeon] rendered 2004 chars CHANGED
-[ticketlink-product-65585] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/product/65585']' timed out after 75 seconds
-[yes24-perf-60278] rendered 198 chars CHANGED
-[blog-seogu-artfest-blu2sky7] rendered 7943 chars CHANGED
-[kwater-realtime-sumun] rendered 2276 chars CHANGED
-[cnu-jsh-schedule-178-2026-11] rendered 2383 chars CHANGED
-[cnu-jsh-schedule-178-2026-12] rendered 3468 chars CHANGED
-[kmusic-calendar-2026-11] rendered 1571 chars CHANGED
-[kmusic-calendar-2026-12] rendered 1316 chars CHANGED
-[visitkorea-travelmonth-benefit] rendered 6281 chars CHANGED
-[hueandwork-busan-seogu-workation] rendered 2206 chars same
-[royalmint-lotr] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[ncrc-gap-care-guide] rendered 1157 chars CHANGED
+[ncrc-gap-care-center-list] rendered 670 chars CHANGED
+[katc-schedule] rendered 749 chars CHANGED
+[kopis-time-beyond-daejeon] rendered 8087 chars same
+[seogu-event-list] rendered 799 chars CHANGED
+[seogu-edu-list] rendered 805 chars CHANGED
+[daejeon-its-board] rendered 3395 chars CHANGED
+[zeropay-events] rendered 568 chars CHANGED
+[chuncheon-festival-news] rendered 887 chars CHANGED
+[chuncheon-festival-news-459539] rendered 801 chars CHANGED
+[chuncheon-notice-announcement] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/notice-announcement/
 Call log:
-  - navigating to "https://www.royalmint.com/shop/limited-editions/the-lord-of-the-rings/", waiting until "domcontentloaded"
+  - navigating to "https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/notice-announcement/", waiting until "domcontentloaded"
 
-[sejong-youth-prog-list] rendered 3114 chars CHANGED
-[ssg-fsale-coupon] rendered 2075 chars CHANGED
-[nol-product-26011246] rendered 2051 chars CHANGED
-[naver-booking-joyculture-daejeon] rendered 2674 chars CHANGED
-[namwon-missiontour] rendered 809 chars CHANGED
-[oworld-notice-list] rendered 986 chars CHANGED
-[sejong-notice-gogohak-festa-alt] rendered 1256 chars CHANGED
-[kopis-perf-kids-circus-daejeon-2027] rendered 7787 chars same
-[sejong-notice-yeondong-storyfest] rendered 2167 chars CHANGED
-[djkids-main] rendered 2297 chars CHANGED
-[djkids-program-notice] rendered 1215 chars CHANGED
-[kaist-orchestra-appassionato-booking] rendered 4559 chars CHANGED
-[naver-blog-kaist-chorus-39th] rendered 10983 chars CHANGED
-[dmak-main] rendered 533 chars CHANGED
-[vol-djv1365-notice] rendered 1459 chars CHANGED
-[onsejong-localo-family] rendered 154 chars CHANGED
-[sooperang-event-board] rendered 1413 chars CHANGED
-[thekpop-itzy-schedule] rendered 21146 chars CHANGED
-[thekpop-a2olite-schedule] rendered 20861 chars CHANGED
-[jbto-swiper2] rendered 8778 chars CHANGED
-[djac-performance-2026-12-p3] rendered 4142 chars CHANGED
-[djac-perf-1196656259] rendered 3698 chars CHANGED
-[leis-xcworks-race-view-20] rendered 7207 chars CHANGED
-[sejong-council-minutes-latest] rendered 1326 chars CHANGED
-[blog-lse900-hanbat-100th-concert] rendered 1840 chars CHANGED
-[sj1388-program-board] rendered 2139 chars CHANGED
-[nol-product-26017385] rendered 2902 chars CHANGED
+[chuncheon-notice-announcement-76219] rendered 2136 chars CHANGED
+[chuncheon-municipal-news] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/municipal-news
+Call log:
+  - navigating to "https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/municipal-news", waiting until "domcontentloaded"
+
+[mokwon-general-notice] rendered 732 chars same
+[templestay-main] rendered 2635 chars CHANGED
+[hwadong-main] rendered 8951 chars CHANGED
+[mokpo-harborfestival-main] rendered 8982 chars CHANGED
+[kmusic-calendar-year] rendered 6360 chars CHANGED
+[nol-product-26001112] rendered 3997 chars CHANGED
+[blog-daedeokgu-224432911721] rendered 2669 chars CHANGED
+[blog-namuac21-224424725714] rendered 4598 chars CHANGED
+[blog-youneed4613-224436099074] rendered 4578 chars CHANGED
+[nol-product-26008375] rendered 2077 chars CHANGED
+[englishegg-eggshow] RENDER ERROR rendered but too little text (13 chars)
+[pyoungsong-tribe-events-api-p2] rendered 140482 chars same
+[kopis-pf297232] rendered 7859 chars same
+[dgdr-festival] rendered 203 chars CHANGED
+[yuseong-lib-lecture-12604] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://lib.yuseong.go.kr/web/program/lectureDetail.do?lectureIdx=12604", waiting until "domcontentloaded"
+
+[bac-perf-253033] rendered 1752 chars CHANGED
+[bac-perf-253035] rendered 1778 chars CHANGED
+[swissmint-25-franc-gold-coin] rendered 2722 chars CHANGED
+[swissmintshop-25-franc-proof] rendered 706 chars same
+[ulibrary-event-list] rendered 1532 chars CHANGED
+[ticketlink-facility-notice] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://facility.ticketlink.co.kr/help/notice']' timed out after 75 seconds
+[swissmintshop-gold-coins] rendered 747 chars CHANGED
+[swissmint-latest-news] rendered 1177 chars CHANGED
+[vol-commonz042-notice] rendered 1238 chars CHANGED
+[leis-cbsports-notice] rendered 1051 chars CHANGED
+[leis-ski-kssa-notices] RENDER ERROR rendered but too little text (76 chars)
+[leis-ski-kssa-season-class-580] RENDER ERROR rendered but too little text (76 chars)
+[leis-runningon-justrun10-sejong-2027] rendered 3110 chars CHANGED
+[leis-run-runten-main] rendered 6268 chars CHANGED
+[leis-run-runten-justrun10-sejong-2027] rendered 928 chars CHANGED
+[nmcik-reserve-main] rendered 394 chars CHANGED
+[cheongju-ticket-exprn-key62] rendered 2904 chars CHANGED
+[dmcc-main] rendered 423 chars CHANGED
+[dmcc-notice] rendered 555 chars CHANGED
+[wegive-event-800-daejeon-seogu] rendered 5577 chars CHANGED
+[oworld-event-list] rendered 1055 chars CHANGED
+[leis-xcworks-race-list] rendered 1081 chars CHANGED
+[blog-oh_sis-224503798348] rendered 4323 chars CHANGED
+[blog-leeseojae1-224497311286] rendered 5608 chars CHANGED
