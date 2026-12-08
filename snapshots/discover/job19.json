@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-08T20:07:50+09:00",
+ "updated": "2026-12-08T21:07:49+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 148,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "▲서울랜드 빙어낚시 체험 서울랜드가 겨울 시즌을 맞아 빙어낚시 체험장을 열고 크리스마스 특별 이벤트와 공연, 할인 프로모션 등 다채로운 즐길 거리를 선보인다. 서울랜드는 삼천리동산 연꽃분수에 겨울철 대표 체험 콘텐츠인 빙어낚시 체험장을 마련했다고 밝혔다. 멀리 산간 지역으로 이동하지 않고도... 새 창 열림",
+   "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215915",
+   "engine": "naver_news",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-08T21:07:49+09:00"
+  },
   {
    "title": "가격표새 창 열림",
    "url": "https://festival700.or.kr/user/menu",
@@ -21040,15 +21047,11 @@
    "engine": "naver_blog",
    "query": "빙어 얼음낚시 체험 마을",
    "first_seen": "2026-12-07T14:25:41+09:00"
-  },
-  {
-   "title": "자료 대표 이미지는 원문의 안내용 일러스트이며 실제 사진이나 공식 포스터가 아닙니다. #인제빙어축제 #인제빙어축제2027 #인제여행 #빙어호 #소양호 #빙어낚시 #겨울축제 #강원도겨울여행 #얼음낚시 #겨울가족여행 #양평빙송어축제 #실내빙어체험 #평창송어축제 #화천산천어축제 #인제가볼만한곳 #1월여행 #겨울체험 #아이와가볼만한곳 #겨울여행준비 #축제일정새 창",
-   "url": "https://blog.naver.com/tailnote_/224506829038",
-   "engine": "naver_blog",
-   "query": "인제 빙어축제",
-   "first_seen": "2026-12-07T14:25:41+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 9
+ "errors": [
+  "gnews '화천 산천어축제 얼음낚시': HTTP Error 429: Too Many Requests",
+  "gnews '홍천강 꽁꽁축제': HTTP Error 429: Too Many Requests"
+ ],
+ "skipped_for_time": 0
 }
