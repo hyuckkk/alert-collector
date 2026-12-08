@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-08T16:07:48+09:00",
+ "updated": "2026-12-08T16:37:08+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 245,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "등 군용기 창정비 및 성능개량, 항공전자체계 통합 역량도 부각했다. 전시 첫날인 8일에는 HD현대중공업과 '수출 함정용 무인기 개발 및 사업 협력을 위한 업무협약(MOU)'을 체결하며 해양 무인체계 시장 공략에도 시동을 걸었다. 박희돈 대한항공 경영전략 부문...",
+   "url": "http://v.daum.net/v/20261208162631667",
+   "engine": "daum_news",
+   "query": "군용기 탑승 체험",
+   "first_seen": "2026-12-08T16:37:08+09:00"
+  },
   {
    "title": "문경시, 국군체육부대 시민 대상 재능기부 및 시설 개방 - 국제i저널",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ebzc1QTBCUzM4QjdDOEhLZnlxQmJVOUNBR0hSOHR6RjgwcGM3U3NiNThiSWc1aWM1YlAtVV9taFA3bWRSVWcycHJYWWhjVENTUHdtZkJCYVVaTG91SVkzZGV3dEhhRlk?oc=5",
@@ -21138,19 +21145,39 @@
    "engine": "naver_cafe",
    "query": "겨울 해병대 캠프 신청",
    "first_seen": "2026-12-08T09:07:56+09:00"
-  },
-  {
-   "title": "이재명 정부 구독자 3,004명이슈 시작일 2024.12.04 SNS 보내기 AI 요약 AI가 생성한 요약으로 정확하지 않을 수 있어요. 이 대통령 기업 저평가 제거 상속·증여세법 개정 통해 주가 누르기 방지 및 자본시장 선진화 추진 李대통령 “국가 역량 총동원해 기업 저평가 요인 신속 제거” 2026.12.06. 12:01댓글 10이상+ #이재명#대통령#",
-   "url": "https://cafe.naver.com/greenb0k6k/202869?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMjg2OSwiaXNzdWVkQXQiOjE3OTY2ODk3OTY2Mjh9.CG_flP1edPQlBwBE5FzeDi9_hm0hH46IloVVOw2JTZM&q=%ea%b2%a8%ec%9a%b8%20%ed%95%b4%eb%b3%91%eb%8c%80%20%ec%ba%a0%ed%94%84%20%ec%8b%a0%ec%b2%ad&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "겨울 해병대 캠프 신청",
-   "first_seen": "2026-12-08T09:07:56+09:00"
   }
  ],
  "errors": [
-  "gnews '군 축제 헬기 탑승 현장 선착순': HTTP Error 429: Too Many Requests",
-  "gnews '함정 공개 행사': HTTP Error 429: Too Many Requests",
-  "gnews '군 부교 체험': HTTP Error 429: Too Many Requests"
+  "gnews 'DMZ 개방 체험 사전예약': HTTP Error 429: Too Many Requests",
+  "gnews '해군 기지 개방 축제 신청': HTTP Error 503: Service Unavailable",
+  "gnews '병영체험 가족': HTTP Error 503: Service Unavailable",
+  "gnews '군 축제 2026 개최 확정 체험 프로그램': HTTP Error 503: Service Unavailable",
+  "gnews '헬기 탑승 네이버폼': HTTP Error 503: Service Unavailable",
+  "gnews '사단 부대개방 일반 시민': HTTP Error 503: Service Unavailable",
+  "gnews '해병대 헬기 탑승 체험': HTTP Error 503: Service Unavailable",
+  "gnews '안보견학 함정 공개 가족': HTTP Error 503: Service Unavailable",
+  "gnews '민통선 철새 탐조 투어 운영': HTTP Error 503: Service Unavailable",
+  "gnews '축제 헬기 탑승 선발': HTTP Error 503: Service Unavailable",
+  "gnews '항해체험 사전신청': HTTP Error 503: Service Unavailable",
+  "gnews '잠수함 공개': HTTP Error 429: Too Many Requests",
+  "gnews '용산기지 둘레길 산책 신청 안내': HTTP Error 503: Service Unavailable",
+  "gnews '함정 승선 체험 구글폼': HTTP Error 503: Service Unavailable",
+  "gnews '철원 DMZ 평화관광 운영안내': HTTP Error 503: Service Unavailable",
+  "gnews 'K-밀리터리 페스티벌 체험': HTTP Error 503: Service Unavailable",
+  "gnews '지상군 페스티벌 체험': HTTP Error 503: Service Unavailable",
+  "gnews '함정 공개 행사': HTTP Error 503: Service Unavailable",
+  "gnews '해병대 문화축제 2026 일정': HTTP Error 503: Service Unavailable",
+  "gnews '민간인통제구역 특별개방': HTTP Error 503: Service Unavailable",
+  "gnews '열기구 탑승 체험 신청': HTTP Error 503: Service Unavailable",
+  "gnews '해군 함정 공개 신청': HTTP Error 503: Service Unavailable",
+  "gnews '밀리터리 페스티벌 리플릿 시간표': HTTP Error 503: Service Unavailable",
+  "gnews '헬기 탑승 체험 모집': HTTP Error 503: Service Unavailable",
+  "gnews '민통선 탐조 프로그램 신청': HTTP Error 503: Service Unavailable",
+  "gnews '통제구역 출입 체험 모집': HTTP Error 503: Service Unavailable",
+  "gnews '활주로축제 한국항공대': HTTP Error 503: Service Unavailable",
+  "gnews '함대 부대개방 축제': HTTP Error 503: Service Unavailable",
+  "gnews '군용기 탑승 체험': HTTP Error 503: Service Unavailable",
+  "gnews '헬기 체험 비행 신청 연령 보호자': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }

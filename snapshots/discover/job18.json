@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T16:07:48+09:00",
+ "updated": "2026-12-08T16:37:08+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 7,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "배준영 의원, 영종구 덕교항 어촌뉴딜300사업 준공 환영 총사업비 약 130억 원…용유지역 4개 어촌계에 어업·관광시설 조성 - 일간대한뉴스",
@@ -3862,6 +3862,13 @@
    "first_seen": "2026-12-07T15:16:51+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable",
+  "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable",
+  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
+  "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable",
+  "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable",
+  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable"
+ ],
  "skipped_for_time": 0
 }
