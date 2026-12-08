@@ -559,10 +559,10 @@ async function handleMessage(env, cat, m) {
 
 // ---------------------------------------------------------------- 카드 실적 (2026-12-08 사용자 지시)
 // 베네핏봇(sale)에서 "카드 실적" 등을 보내면 맥북이 하루 3번 계산해 올린 state/card_perf.json 을 읽어 답한다.
-// 답하는 사람은 그 파일의 allow(chat_id 목록, 맥북이 넣음: 아내만)뿐. 다른 사람은 아무 반응 없이 평소 처리로 넘어간다.
-export const CARD_PERF_RE = /^(\/card(@\w+)?|카드\s*실적(\s*확인)?|카드\s*한도|카드\s*실적\s*한도|실적\s*확인|실적)$/i;
-export function cardPerfReply(data, from, now = Date.now()) {
-  if (!data || !(data.allow || []).map(String).includes(String(from))) return null;
+// 답하는 사람은 소유자(CHAT_ID)와 그 파일의 allow(chat_id 목록, 맥북이 넣음: 아내)뿐(12-08 사용자: 본인 질문도 답). 다른 사람은 아무 반응 없이 평소 처리로 넘어간다.
+export const CARD_PERF_RE = /^(\/card(@\w+)?|\/카드(\s*실적)?|카드\s*실적(\s*확인)?|카드\s*한도|카드\s*실적\s*한도|실적\s*확인|실적)$/i;
+export function cardPerfReply(data, from, now = Date.now(), owner = "") {
+  if (!data || ![...(data.allow || []), owner].filter(Boolean).map(String).includes(String(from))) return null;
   const at = Date.parse(data.at || ""); const hrs = isFinite(at) ? (now - at) / 3600000 : 999;
   let t = data.text || "아직 확인한 실적이 없습니다.";
   if (hrs > 14) t += `\n\n⚠️ 마지막 확인이 ${Math.round(hrs)}시간 전입니다. 카드사 로그인이 끊겼을 수 있어 진혁 씨가 다시 로그인해야 합니다.`;
@@ -576,7 +576,7 @@ async function cardPerfCommand(env, tok, chat, from, text) {
       headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github.raw+json", "user-agent": "telegram-relay-worker" } });
     if (r.ok) data = await r.json();
   } catch {}
-  const reply = cardPerfReply(data, from);
+  const reply = cardPerfReply(data, from, Date.now(), env.CHAT_ID);
   if (reply === null) return false;
   await tg(tok, "sendMessage", { chat_id: chat, text: reply });
   return true;
