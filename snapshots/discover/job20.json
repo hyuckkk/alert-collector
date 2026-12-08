@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T00:07:59+09:00",
+ "updated": "2026-12-09T01:07:54+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 272,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "좋아하는 공룡 화석 및 모형존! 지구가 어떻게 만들어졌는지 영상과 모형으로 쉽게 설명해 두어 교육 효과도 만점입니다. 2층: 강화도의 생태계와 살아 숨 쉬는 자연 (제2전시실) 계단을 따라 2층으로 올라가면 우리 주변과 강화도의 자연환경을... 있어, 박물관을 나서며 보게 될 강화도의 바다가 한층 더 특별하게 느껴집니다. #4. 강화자연사박물관 총평 지구의",
@@ -21068,17 +21068,6 @@
    "first_seen": "2026-12-08T06:58:44+09:00"
   }
  ],
- "errors": [
-  "gnews '공룡 엑스포': HTTP Error 429: Too Many Requests",
-  "gnews '가족 래프팅 체험 지자체': HTTP Error 503: Service Unavailable",
-  "gnews '열기구 탑승 체험': HTTP Error 503: Service Unavailable",
-  "gnews '열기구 축제': HTTP Error 503: Service Unavailable",
-  "gnews '천문대 관측회 가족': HTTP Error 503: Service Unavailable",
-  "gnews '반딧불이 관찰 체험 예약': HTTP Error 503: Service Unavailable",
-  "gnews '화석 발굴 체험': HTTP Error 503: Service Unavailable",
-  "gnews '물고기잡기 체험 사전예약': HTTP Error 503: Service Unavailable",
-  "gnews '송어 맨손잡기 체험 가족': HTTP Error 503: Service Unavailable",
-  "gnews '사격장 가족 체험의 날': HTTP Error 503: Service Unavailable"
- ],
- "skipped_for_time": 11
+ "errors": [],
+ "skipped_for_time": 0
 }
