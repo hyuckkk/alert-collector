@@ -1,8 +1,23 @@
 {
- "updated": "2026-12-08T16:37:08+09:00",
+ "updated": "2026-12-08T17:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 1,
+ "new_this_run": 2,
  "hits": [
+  {
+   "title": "강화도 밥집 방문을 위한 최신 2026 겨울 여행 가이드 - 네이트뷰",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82dmwwYmdtWFNlcjF0WUZSa1J0T1JpUE84eG84LU5UWDNLOENkc0R5ekczcGZ6ZTFrdTRnc2FSM05CVG5uMzJ4bU1qTU9nVkNnSEVicGJzeFDSAVhBVV95cUxPNnZsMGJnbVhTZXIxdFlGUmtSdE9SaVBPOHhvOC1OVFgzSzhDZHNEeXpHM3BmemUxa3U0Z3NhUjNOQlRubjMyeG1Nak1PZ1ZDZ0hFYnBic3hQ?oc=5",
+   "pub": "Sun, 06 Dec 2026 04:09:00 GMT",
+   "engine": "gnews",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-08T17:07:51+09:00"
+  },
+  {
+   "title": "부교와 안전 펜스를 설치해 결빙 상태에 따른 운영 차질을 최소화할 방침입니다. 다음달 1일 개막 예정인 평창송어축제는 개막 연기까지 검토하고 있습니다. 평창군 관계자는 8일 \"얼음 낚시터가 조성되는 진부면 오대천이 30㎝는 얼어야 하는데 상황을 지켜보고...",
+   "url": "http://v.daum.net/v/20261208165850224",
+   "engine": "daum_news",
+   "query": "평창 송어축제",
+   "first_seen": "2026-12-08T17:07:51+09:00"
+  },
   {
    "title": "포근한 겨울 예보에 강원 겨울축제 얼음 비상 : 날씨 - 재경일보",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPSzBWWm1sMldodVBIaW0zY1RJbVQ0T0cxSy1sTFhFUUdJSnpXWVNmYUh0eWNnRURnN1FaeGM1N0Eyb3hwcUo5QzBWNA?oc=5",
@@ -20032,17 +20047,19 @@
   }
  ],
  "errors": [
-  "gnews '홍천강 꽁꽁축제': HTTP Error 503: Service Unavailable",
+  "gnews '강화 양오 빙어축제': HTTP Error 503: Service Unavailable",
   "gnews '영양 꽁꽁 겨울축제': HTTP Error 503: Service Unavailable",
-  "gnews '안성 동막골 빙어축제': HTTP Error 503: Service Unavailable",
-  "gnews '얼음낚시 취소 얼음 두께': HTTP Error 503: Service Unavailable",
-  "gnews '빙어축제 결빙 연기': HTTP Error 503: Service Unavailable",
-  "gnews '평창 송어축제': HTTP Error 503: Service Unavailable",
-  "gnews '얼음낚시터 개장 저수지': HTTP Error 503: Service Unavailable",
-  "gnews '빙어낚시 어린이 가족': HTTP Error 503: Service Unavailable",
-  "gnews '빙어낚시 축제': HTTP Error 503: Service Unavailable",
   "gnews '빙어 얼음낚시 체험 마을': HTTP Error 503: Service Unavailable",
-  "gnews '강화 양오 빙어축제': HTTP Error 503: Service Unavailable"
+  "gnews '빙어 얼음낚시 개장': HTTP Error 503: Service Unavailable",
+  "gnews '안동 암산얼음축제': HTTP Error 503: Service Unavailable",
+  "gnews '빙어축제 결빙 연기': HTTP Error 503: Service Unavailable",
+  "gnews '얼음낚시터 개장 저수지': HTTP Error 503: Service Unavailable",
+  "gnews '포천 동장군축제': HTTP Error 429: Too Many Requests",
+  "gnews '얼음낚시 축제 개막': HTTP Error 503: Service Unavailable",
+  "gnews '안성 동막골 빙어축제': HTTP Error 503: Service Unavailable",
+  "gnews '인제 빙어축제': HTTP Error 503: Service Unavailable",
+  "gnews '홍천강 꽁꽁축제': HTTP Error 503: Service Unavailable",
+  "gnews '빙어낚시 어린이 가족': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
