@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T03:07:50+09:00",
+ "updated": "2026-12-09T04:07:49+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 111,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "최상기 인제군수 시정연설... 인제의 미래 100년 성장 청사진 제시 - https://www.kgdm.kr/",
@@ -21047,8 +21047,6 @@
    "first_seen": "2026-12-07T21:07:49+09:00"
   }
  ],
- "errors": [
-  "gnews '안동 암산얼음축제': HTTP Error 429: Too Many Requests"
- ],
- "skipped_for_time": 6
+ "errors": [],
+ "skipped_for_time": 0
 }

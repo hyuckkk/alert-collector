@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T03:07:50+09:00",
+ "updated": "2026-12-09T04:07:49+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 419,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "전통시장의 한 점포는 가맹점으로 표시됐지만 직원이 결제 방법을 바로 알지 못해 QR 결제 화면을 다시 열어야 했습니다. 농할상품권 구매 방법과 구매절차 농할상품권 구매 방법은 지원 앱의 상품권... · 사용 대상: 국산 과일, 채소, 육류, 수산물 등 신선 농축산물 · 구매 지역과 결제 지역이 다르면 사용 제한 · 전액 환불: 구매 후 15일 이내 미사용 ",
@@ -21090,12 +21090,6 @@
    "first_seen": "2026-12-08T12:07:50+09:00"
   }
  ],
- "errors": [
-  "gnews '컬리 수산대전 할인': HTTP Error 429: Too Many Requests",
-  "gnews '온누리상품권 페이백 재가동 군': HTTP Error 429: Too Many Requests",
-  "gnews '우체국쇼핑 수산페스타 쿠폰 주차': HTTP Error 429: Too Many Requests",
-  "gnews '모바일 농할상품권 20% 할인 판매': HTTP Error 429: Too Many Requests",
-  "gnews '수산대전 온라인 쿠폰 마트 중복 할인': HTTP Error 429: Too Many Requests"
- ],
- "skipped_for_time": 18
+ "errors": [],
+ "skipped_for_time": 0
 }
