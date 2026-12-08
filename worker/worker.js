@@ -534,6 +534,7 @@ async function handleCallback(env, cat, cq) {
 async function handleMessage(env, cat, m) {
   const tok = token(env, cat); const from = m.from && m.from.id; const chat = m.chat && m.chat.id;
   const text = (m.text || "").trim(); if (!text) return;
+  if (cat === "sale" && (await cardPerfCommand(env, tok, chat, from, text))) return;
   if (!isOwner(env, from)) {
     if (await isExtraFor(env, cat, from)) {
       if (await sportsCommand(env, tok, chat, from, text)) return;
@@ -554,6 +555,31 @@ async function handleMessage(env, cat, m) {
   const ok = await saveReaction(env, { kind: "message", category: cat, text, reply_to_message_id: m.reply_to_message ? m.reply_to_message.message_id : null,
     message_id: m.message_id, update_id: m._update_id, from_id: from, at: nowIso() });
   if (ok !== true) await tg(tok, "sendMessage", { chat_id: chat, reply_to_message_id: m.message_id, text: `⚠️ 저장에 실패했습니다 (GitHub ${ok.status}). 잠시 후 다시 보내주세요.` });
+}
+
+// ---------------------------------------------------------------- 카드 실적 (2026-12-08 사용자 지시)
+// 베네핏봇(sale)에서 "카드 실적" 등을 보내면 맥북이 하루 3번 계산해 올린 state/card_perf.json 을 읽어 답한다.
+// 답하는 사람은 그 파일의 allow(chat_id 목록, 맥북이 넣음: 아내만)뿐. 다른 사람은 아무 반응 없이 평소 처리로 넘어간다.
+export const CARD_PERF_RE = /^(\/card(@\w+)?|카드\s*실적(\s*확인)?|카드\s*한도|카드\s*실적\s*한도|실적\s*확인|실적)$/i;
+export function cardPerfReply(data, from, now = Date.now()) {
+  if (!data || !(data.allow || []).map(String).includes(String(from))) return null;
+  const at = Date.parse(data.at || ""); const hrs = isFinite(at) ? (now - at) / 3600000 : 999;
+  let t = data.text || "아직 확인한 실적이 없습니다.";
+  if (hrs > 14) t += `\n\n⚠️ 마지막 확인이 ${Math.round(hrs)}시간 전입니다. 카드사 로그인이 끊겼을 수 있어 진혁 씨가 다시 로그인해야 합니다.`;
+  return t;
+}
+async function cardPerfCommand(env, tok, chat, from, text) {
+  if (!CARD_PERF_RE.test(text.replace(/[\s?？!.~]+$/u, ""))) return false;
+  let data = null;
+  try {
+    const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/contents/state/card_perf.json`, {
+      headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github.raw+json", "user-agent": "telegram-relay-worker" } });
+    if (r.ok) data = await r.json();
+  } catch {}
+  const reply = cardPerfReply(data, from);
+  if (reply === null) return false;
+  await tg(tok, "sendMessage", { chat_id: chat, text: reply });
+  return true;
 }
 
 async function ensureWebhooks(env) {

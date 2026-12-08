@@ -16,6 +16,8 @@ jobs:
         run: node worker/test/decide.mjs
       - name: 경기 달력 시험
         run: node worker/test/sports.mjs
+      - name: 카드 실적 시험
+        run: node worker/test/card.mjs
       - name: Upload worker/worker.js to Cloudflare (keeps existing secrets/vars)
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
