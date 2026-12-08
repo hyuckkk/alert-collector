@@ -52,11 +52,10 @@
 "/new/customer/faq/FAQList.jsp",
 "https://blog.naver.com/poongsan_hwadong",
 "/new/customer/purchaseCurrency.jsp",
-"https://www.hwadong.com/new/product/curr_RecommendGoodsList.jsp?planId=100002534",
-"https://www.hwadong.com/new/product/goodsCategory.jsp?STEP=10000,10010&CTG_ID=10010",
-"https://www.hwadong.com/new/product/curr_RecommendGoodsList.jsp?planId=100002532",
-"https://www.hwadong.com/new/product/goodsDetail.jsp?Good_id=100121627",
 "https://www.hwadong.com/new/product/curr_RecommendGoodsList.jsp?planId=100002533",
+"https://www.hwadong.com/new/product/goodsCategory.jsp?STEP=10000,10010&CTG_ID=10010",
+"https://www.hwadong.com/new/product/curr_RecommendGoodsList.jsp?planId=100002534",
+"https://www.hwadong.com/new/product/curr_RecommendGoodsList.jsp?planId=100002532",
 "https://www.hwadong.com/new/product/curr_RecommendGoodsList.jsp?planId=100002537",
 "https://www.hwadong.com/new/product/curr_RecommendGoodsList.jsp?planId=100002536",
 "https://www.hwadong.com/new/product/goodsDetail.jsp?Good_id=100121611",
@@ -398,5 +397,6 @@
 "javascript:onBasketRegister('100121639');",
 "#none",
 "javascript:jsGoodsDetail('100121640');",
-"javascript:jsGoodsDetail('100121640');"
+"javascript:jsGoodsDetail('100121640');",
+"javascript:onOrderRegister('100121640');"
 ]
