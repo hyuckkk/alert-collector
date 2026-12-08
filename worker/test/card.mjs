@@ -5,7 +5,7 @@ const dir = mkdtempSync(join(tmpdir(), "cp-")); const f = join(dir, "w.mjs");
 writeFileSync(f, readFileSync(new URL("../worker.js", import.meta.url), "utf8"));
 const W = await import(f);
 const fail = (m, x) => { console.error("FAIL", m, x ?? ""); process.exit(1); };
-for (const t of ["/카드", "/카드 실적", "카드 실적", "카드실적", "카드 한도", "/card", "실적", "카드 실적 확인"]) if (!W.CARD_PERF_RE.test(t)) fail("명령 인식", t);
+for (const t of ["카드", "/카드", "/카드 실적", "카드 실적", "카드실적", "카드 한도", "/card", "실적", "카드 실적 확인"]) if (!W.CARD_PERF_RE.test(t)) fail("명령 인식", t);
 for (const t of ["카드 실적 알려줘 그리고 다른 것", "확인", "/sports"]) if (W.CARD_PERF_RE.test(t)) fail("다른 말은 아님", t);
 const now = Date.parse("2026-12-08T10:00:00+09:00");
 const d = { allow: ["111"], at: "2026-12-08T07:47:00+09:00", text: "KB 카드 실적" };

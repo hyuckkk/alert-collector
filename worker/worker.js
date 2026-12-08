@@ -560,7 +560,7 @@ async function handleMessage(env, cat, m) {
 // ---------------------------------------------------------------- 카드 실적 (2026-12-08 사용자 지시)
 // 베네핏봇(sale)에서 "카드 실적" 등을 보내면 맥북이 하루 3번 계산해 올린 state/card_perf.json 을 읽어 답한다.
 // 답하는 사람은 소유자(CHAT_ID)와 그 파일의 allow(chat_id 목록, 맥북이 넣음: 아내)뿐(12-08 사용자: 본인 질문도 답). 다른 사람은 아무 반응 없이 평소 처리로 넘어간다.
-export const CARD_PERF_RE = /^(\/card(@\w+)?|\/카드(\s*실적)?|카드\s*실적(\s*확인)?|카드\s*한도|카드\s*실적\s*한도|실적\s*확인|실적)$/i;
+export const CARD_PERF_RE = /^(\/card(@\w+)?|\/?카드(\s*실적)?|카드\s*실적(\s*확인)?|카드\s*한도|카드\s*실적\s*한도|실적\s*확인|실적)$/i;
 export function cardPerfReply(data, from, now = Date.now(), owner = "") {
   if (!data || ![...(data.allow || []), owner].filter(Boolean).map(String).includes(String(from))) return null;
   const at = Date.parse(data.at || ""); const hrs = isFinite(at) ? (now - at) / 3600000 : 999;
