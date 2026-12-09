@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T07:07:51+09:00",
+ "updated": "2026-12-10T08:07:52+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 19,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "트램폴린과 풋살장, 족구장, 오락실, 노래방까지 있어 하루 종일 숙소 안에서도 지루하지 않아요. 물이 빠지면 바지락 캐기 같은 갯벌체험도 할 수 있어요. 예약 전에는 객실 종류별 입실 시간을 확인하세요. 밤 10시 이후는 매너타임이고, 기준 인원을 넘으면 추가 요금이 붙어요. 여름 성수기에는 빨리 마감되니 일정이 정해지면 서둘러 잡는 게 좋아요.",
@@ -7493,6 +7493,12 @@
    "first_seen": "2026-12-07T15:16:51+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
+  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable",
+  "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable",
+  "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable",
+  "gnews '고창 하전 갯벌체험': HTTP Error 429: Too Many Requests"
+ ],
  "skipped_for_time": 0
 }
