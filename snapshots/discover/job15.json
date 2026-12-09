@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-10T04:08:04+09:00",
+ "updated": "2026-12-10T05:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 156,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "[경남소식]하이트진로 마산공장, 보훈가족에 위문품 등 전달 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56V21hRFFiYmhvWDBWSU5GYjVSUkdwdHYyN2lVV1dqT1Q5aUpxM3NBbzFhWlotSnF4RUtnbkRNNTBqemhhOEVfeURMRkpheFAzaV85MzhmM0pWVkRvMGo4dtIBeEFVX3lxTFB0UHRxR3RfTlppeDBEbkI0cy1OUHdZa0hROFdsbUxhU21JYVpHQURlekN1R1ZiOGtMZ0RhNi0tVVhpUHFTY1VRVjlMb3RzR0g2NEdYamlNMmJPejVQSnp4dFpOOXl6SDl6TXJIYkdGbXB1SWZUYkJvYg?oc=5",
+   "pub": "Wed, 09 Dec 2026 13:37:14 GMT",
+   "engine": "gnews",
+   "query": "대전 김장 나눔 가족 봉사",
+   "first_seen": "2026-12-10T05:07:50+09:00"
+  },
   {
    "title": "사랑가족봉사단, 소외된 이웃 겨울나기 위한 김장 나눔 - KBC광주방송",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CTzd5N2FMdE51ZmFleEp3aFFjazIwTFRlS2I0YWVnV2RhUlhJMlB6WENNb0lZVHdtUlYxVjdGMG52RlpLeFFfQzZyY1hxVEd2eDZ3Zy1FcXdNTVZNTnBDbg?oc=5",
@@ -21112,15 +21120,10 @@
    "engine": "naver_cafe",
    "query": "대전 유기동물보호소 가족 봉사",
    "first_seen": "2026-12-08T20:07:50+09:00"
-  },
-  {
-   "title": "소중한 생명들의 행복한 일상과 새로운 시작을 함께하는 동물보육원 부산지부입니다. 반려동물은 단순히 함께 생활하는 동물이 아닌 우리에게 사랑과 위로를 전해주는 소중한 가족입니다. 함께 산책하는... 오늘은 동물보육원 부산지부의 반려동물 입소 및 파양 상담, 유기동물 구조, 무료입양에 대해 안내해 드리겠습니다. 동물보육원 부산지부 ☎ 상담 문의 : 010-**",
-   "url": "https://cafe.naver.com/koonya11/9859?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imtvb255YTExIiwiYXJ0aWNsZUlkIjo5ODU5LCJpc3N1ZWRBdCI6MTc5NjczMDQxMTQyNX0.6yH-rgPQTpYPGVY1Bhq9ntUHykeDHclfn77e_LdJtqo&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-08T20:07:50+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 6
+ "errors": [
+  "gnews '세종 가족봉사단 모집': HTTP Error 429: Too Many Requests"
+ ],
+ "skipped_for_time": 0
 }
