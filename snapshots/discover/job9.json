@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-09T23:07:54+09:00",
+ "updated": "2026-12-10T00:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 0,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "재난문자 안내에 따라 지정 대피소(학교·주민센터 등)로 신속히 대피하고, 침수된 도로나 교량·지하차도는 절대 진입하지 말아야 합니다. 5. 호우·태풍 시 하천 이용 및 재난 대비 주의사항 3가지 상류에 비가 내리면 하류는 맑아도 수위가 급상승할 수 있습니다: 낙동강처럼 유역 면적이 넓은 하천은 상류 지역(경북 내륙 등)에 내린 폭우가 수 시간 뒤 하류 지역",
+   "url": "https://cafe.naver.com/skybluen0v9c/317?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNreWJsdWVuMHY5YyIsImFydGljbGVJZCI6MzE3LCJpc3N1ZWRBdCI6MTc5NjgzMTg1MDU5M30.uXrKy6jXsI-KLihSXKZ8p8jsO-ZwTfj3IJMbiMS2t3U&q=%eb%8c%80%ec%b2%ad%eb%8c%90%20%ed%99%8d%ec%88%98%eb%b0%a9%eb%a5%98%20%ec%9e%ac%eb%82%9c%eb%ac%b8%ec%9e%90&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대청댐 홍수방류 재난문자",
+   "first_seen": "2026-12-10T00:07:51+09:00"
+  },
   {
    "title": "1980년 – 대청다목적댐 준공: 충청권의 식수와 농업·공업용수 공급, 홍수 조절 및 수력발전을 담당하는 대청댐이 착공 5년여 만에 준공되었습니다. 세계사 1804년 – 나폴레옹 1세, 프랑스 황제 즉위: 파리 노트르담 대성당에서 열린 대관식에서 나폴레옹 보나파르트가 교황 비오 7세가 지켜보는 가운데 스스로 제관을 머리에 쓰며 프랑스 제1제국의 황제 자리에",
    "url": "https://cafe.naver.com/pinksxwo8/874?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBpbmtzeHdvOCIsImFydGljbGVJZCI6ODc0LCJpc3N1ZWRBdCI6MTc5NjgxNTA5ODUxNH0.hcYlSsXZ8OmdI30J4G9hxYIq7cVftCX0oky4HZJO6g4&q=%eb%8c%80%ec%b2%ad%eb%8c%90%20%ed%99%8d%ec%88%98%ec%a1%b0%ec%a0%88&tc=naver_search",
@@ -2868,20 +2875,12 @@
    "engine": "naver_web",
    "query": "대청댐 여수로 방류 예정 변경 취소",
    "first_seen": "2026-12-03T02:07:50+09:00"
-  },
-  {
-   "title": "세종시설공단, 문체부·KSPO 체육시설 안전·경영 우수사례 공모전 ‘최우수상’수상 - SNS 타임즈",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaWI5WlhPY1RUV1pzMk04emIxV2RRRm56SVh1R01TdHRJM3FGdVRxTW55WEc0Rl9BRFNfQ0hLcE5VOWtrNmxGSXYyVXc0Y3BSLWs2X21QRkZyVzh6Sk9ZLXdMZWM5clFHNkVPUUVwNU9mZkkydnQ1S2xmbjVkOFpBVVNORXJ5VHhkUEh3c3JCQ1IyZ0RiTUpKMHZpcFFndGlEOUxiaU5uQ1RuR3A2bk44Q3FrUnJFdW9VQjg2a21ldDdyVWt4Q1Y0?oc=5",
-   "pub": "Tue, 01 Dec 2026 06:56:40 GMT",
-   "engine": "gnews",
-   "query": "대청댐 방류",
-   "first_seen": "2026-12-03T00:07:49+09:00"
   }
  ],
  "errors": [
-  "gnews '대청댐 홍수방류 재난문자': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 수문': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 여수로 방류 예정 변경 취소': HTTP Error 429: Too Many Requests"
+  "gnews '대청댐 수문': HTTP Error 429: Too Many Requests",
+  "gnews '대청댐 홍수조절': HTTP Error 503: Service Unavailable",
+  "gnews '대청댐 방류': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 0
+ "skipped_for_time": 7
 }
