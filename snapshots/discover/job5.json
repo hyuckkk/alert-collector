@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T08:07:50+09:00",
+ "updated": "2026-12-09T09:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 59,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "한화오션, 칠레 맞춤형 호위함·잠수함 공개… 남미 방산시장 공략 - 브릿지경제",
@@ -21138,6 +21138,37 @@
    "first_seen": "2026-12-08T22:07:50+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 0
+ "errors": [
+  "daum_cafe '병영캠프 가족 모집': <urlopen error timed out>",
+  "daum_web '밀리터리 페스티벌 탑승 체험': <urlopen error timed out>",
+  "daum_news '지상군 페스티벌 체험': <urlopen error timed out>",
+  "daum_news '함정 공개 행사': <urlopen error timed out>",
+  "daum_web '축제 헬기 탑승 선발': <urlopen error timed out>",
+  "daum_news '군문화축제 탑승체험 운영시간': <urlopen error timed out>",
+  "daum_cafe '길이길이여행 탐조': <urlopen error timed out>",
+  "daum_blog '수리온 탑승': <urlopen error timed out>",
+  "daum_cafe '통제구역 출입 체험 모집': <urlopen error timed out>",
+  "daum_blog '해병대 캠프 모집 접수': <urlopen error timed out>",
+  "daum_blog '해병대 헬기 탑승 체험': <urlopen error timed out>",
+  "daum_news '전차 장갑차 기동 탑승 사전예약': <urlopen error timed out>",
+  "daum_web '수리온 탑승': <urlopen error timed out>",
+  "daum_blog '철원 DMZ 두루미 탐방 현장접수': <urlopen error timed out>",
+  "daum_web '용산기지 둘레길 산책 신청 안내': <urlopen error timed out>",
+  "daum_cafe '용산공원 미개방부지 투어 신청': <urlopen error timed out>",
+  "daum_web '민통선 탐조 프로그램 신청': <urlopen error timed out>",
+  "daum_news '춘천대첩 수리온 탑승': <urlopen error timed out>",
+  "daum_cafe '논산 딸기엑스포 헬기 탑승 체험 신청': <urlopen error timed out>",
+  "daum_web '공군기지 견학 신청': <urlopen error timed out>",
+  "daum_cafe '군문화축제 탑승체험 운영시간': <urlopen error timed out>",
+  "daum_cafe '열기구 탑승 체험 신청': <urlopen error timed out>",
+  "daum_web '밀리터리 페스티벌 리플릿 시간표': <urlopen error timed out>",
+  "daum_cafe '전승행사 장비탑승 운영시간': <urlopen error timed out>",
+  "daum_cafe '군 부교 체험': <urlopen error timed out>",
+  "daum_cafe '캠프 험프리스 시민 개방': <urlopen error timed out>",
+  "daum_web '사단 부대개방 일반 시민': <urlopen error timed out>",
+  "daum_web '통제구역 출입 체험 모집': <urlopen error timed out>",
+  "daum_blog '활주로축제 한국항공대': <urlopen error timed out>",
+  "daum_news '해군 함정 항해체험 시민 신청': <urlopen error timed out>"
+ ],
+ "skipped_for_time": 258
 }

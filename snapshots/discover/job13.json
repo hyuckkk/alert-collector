@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T08:07:50+09:00",
+ "updated": "2026-12-09T09:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 16,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "예금금리 연 4%대 등장…목돈 짧게 맡기라는 은행들 - 비즈워치",
@@ -21063,7 +21063,36 @@
   }
  ],
  "errors": [
-  "gnews '한국은행 특수번호 은행권 경매 일정': HTTP Error 429: Too Many Requests"
+  "daum_cafe '십이간지 실버바': <urlopen error timed out>",
+  "gnews '유럽 조폐국 기념주화 국내 예약판매': HTTP Error 429: Too Many Requests",
+  "daum_news '판다 금화 국내 판매': <urlopen error timed out>",
+  "daum_news '해외 조폐국 기념주화 국내 공식 판매': <urlopen error timed out>",
+  "daum_news '퍼스민트 신제품 출시': <urlopen error timed out>",
+  "daum_blog '조폐공사 한정판 금화': <urlopen error timed out>",
+  "daum_blog '영국 왕립조폐국 기념주화 한정': <urlopen error timed out>",
+  "daum_blog 'Swissmint 25프랑 금화 출시': <urlopen error timed out>",
+  "daum_news '조폐공사 실버바 출시': <urlopen error timed out>",
+  "daum_blog '조폐공사 쇼핑몰 신상품 실버바 판매 개시': <urlopen error timed out>",
+  "daum_blog '조폐공사 골드바 실버바 신규 출시 가격': <urlopen error timed out>",
+  "daum_web '한국은행 기념주화': <urlopen error timed out>",
+  "daum_web '조폐공사 골드바 실버바 신규 출시 가격': <urlopen error timed out>",
+  "daum_web '미국 조폐국 트럼프 주화 판매': <urlopen error timed out>",
+  "daum_news '중국 기념주화 국내 판매': <urlopen error timed out>",
+  "daum_news '십이간지 실버바': <urlopen error timed out>",
+  "daum_news '프루프 민트 세트 한정 실버바': <urlopen error timed out>",
+  "daum_cafe '로열민트 반지의 제왕 주화': <urlopen error timed out>",
+  "daum_cafe '기념은행권 발행': <urlopen error timed out>",
+  "daum_news '개인투자용 국채 청약': <urlopen error timed out>",
+  "daum_cafe '해외 조폐국 기념주화 국내 공식 판매': <urlopen error timed out>",
+  "daum_news '기념주화 한정판매': <urlopen error timed out>",
+  "daum_news '풍산화동양행 기념주화 판매': <urlopen error timed out>",
+  "daum_web '한국은행 특수번호 은행권 경매 일정': <urlopen error timed out>",
+  "daum_blog '미국 조폐국 신상품 판매 시작 한국 배송': <urlopen error timed out>",
+  "daum_blog '중국인민은행 기념주화 국내 출시': <urlopen error timed out>",
+  "daum_blog '풍산화동양행 신상품': <urlopen error timed out>",
+  "daum_cafe '한국은행 기념주화 발행 보도자료': <urlopen error timed out>",
+  "daum_web '조폐공사 예약판매 콜라보': <urlopen error timed out>",
+  "daum_web '조폐공사 수교 기념메달 출시': <urlopen error timed out>"
  ],
- "skipped_for_time": 0
+ "skipped_for_time": 204
 }

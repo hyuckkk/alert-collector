@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T08:07:50+09:00",
+ "updated": "2026-12-09T09:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 55,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "평송청소년문화센터, '2026 평송 아카이브 성과보고회' 성황리 개최 - 모빅경제",
@@ -21110,8 +21110,36 @@
   }
  ],
  "errors": [
-  "gnews '관저문예회관 어린이 뮤지컬': HTTP Error 429: Too Many Requests",
-  "naver_news '대전 캐릭터 공연': HTTP Error 403: Forbidden"
+  "daum_cafe '대전 소극장 어린이 뮤지컬': <urlopen error timed out>",
+  "daum_web '대전 어린이 뮤지컬 티켓오픈 안내': <urlopen error timed out>",
+  "daum_cafe '연정국악원 가족 공연 예매': <urlopen error timed out>",
+  "daum_cafe '대전 가족공연 추가회차 취소': <urlopen error timed out>",
+  "daum_news '대전 어린이 매직 페인팅쇼 드로잉쇼': <urlopen error timed out>",
+  "daum_blog '대전예술의전당 OST 오케스트라 콘서트 가족': <urlopen error timed out>",
+  "daum_cafe '충남대 백마홀 가족뮤지컬': <urlopen error timed out>",
+  "daum_news '대전 산타 뮤지컬 티켓오픈': <urlopen error timed out>",
+  "daum_cafe '대전 무료 공연 선착순 어린이': <urlopen error timed out>",
+  "daum_news '대전 전래동화 뮤지컬': <urlopen error timed out>",
+  "daum_blog '송촌도서관 공연': <urlopen error timed out>",
+  "daum_web '대전 도서관 어린이 공연 시간표': <urlopen error timed out>",
+  "daum_cafe '평송 크리스마스 뮤지컬': <urlopen error timed out>",
+  "daum_cafe '대전 어린이 공연 무료 예약': <urlopen error timed out>",
+  "daum_news '대전 발레 가족 공연 11월': <urlopen error timed out>",
+  "daum_cafe '대전 캐릭터 공연': <urlopen error timed out>",
+  "daum_news '연정국악원 가족 공연 예매': <urlopen error timed out>",
+  "daum_web '오월드 가족뮤지컬 11월': <urlopen error timed out>",
+  "daum_cafe '대전 12월 어린이 공연 예매': <urlopen error timed out>",
+  "daum_cafe '대전예술의전당 지브리 콘서트': <urlopen error timed out>",
+  "daum_news '평송 어울림홀 어린이 공연': <urlopen error timed out>",
+  "daum_cafe '평송 어울림홀 어린이 공연': <urlopen error timed out>",
+  "daum_web '대전 마술쇼 가족': <urlopen error timed out>",
+  "daum_news '대전시립예술단 화목한 문화산책': <urlopen error timed out>",
+  "daum_web '조이컬처 대전 뮤지컬': <urlopen error timed out>",
+  "daum_blog '조이마루아트홀': <urlopen error timed out>",
+  "daum_web '대전 가족 뮤지컬 티켓오픈': <urlopen error timed out>",
+  "daum_news '대전 어린이 참여공연 초등학생 가족 예매': <urlopen error timed out>",
+  "daum_blog '대전예술의전당 가족 발레 11월': <urlopen error timed out>",
+  "daum_news '송촌도서관 공연': <urlopen error timed out>"
  ],
- "skipped_for_time": 0
+ "skipped_for_time": 266
 }

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T08:07:50+09:00",
+ "updated": "2026-12-09T09:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 2,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "호반건설, 주거 브랜드 고급화 본격화…위례에 첫 '호반써밋 에디션' - 한국면세뉴스",
@@ -21045,7 +21045,36 @@
   }
  ],
  "errors": [
-  "gnews '에어프레미아 프로모션 LA': HTTP Error 429: Too Many Requests"
+  "daum_blog '아시아나 인기 노선 특가 탑승기간': <urlopen error timed out>",
+  "daum_web 'site:aircanada.com/ko-kr 프로모션 약관': <urlopen error timed out>",
+  "daum_news '파라타항공 미주 프로모션': <urlopen error timed out>",
+  "daum_blog '에어캐나다 한국 블랙프라이데이 탑승기간 제외일': <urlopen error timed out>",
+  "daum_cafe '파라타항공 미주 프로모션': <urlopen error timed out>",
+  "daum_news '에어캐나다 한국 출발 미국 할인코드 2027 6월': <urlopen error timed out>",
+  "daum_cafe '일본항공 미주 특가 인천': <urlopen error timed out>",
+  "daum_news '에어캐나다 밴쿠버 경유 덴버': <urlopen error timed out>",
+  "daum_cafe 'Air Canada Korea origin USA June 2027 promo code': <urlopen error timed out>",
+  "daum_blog '유나이티드항공 한국 출발 프로모션': <urlopen error timed out>",
+  "daum_news '인천 덴버 항공권 특가': <urlopen error timed out>",
+  "daum_news 'Delta Korea promo': <urlopen error timed out>",
+  "daum_blog '에어캐나다 인천 덴버 편도 프로모션': <urlopen error timed out>",
+  "daum_news 'KB국민카드 에어캐나다 유학 워킹홀리데이 탑승기간': <urlopen error timed out>",
+  "daum_news 'Korean Air US sale': <urlopen error timed out>",
+  "daum_news '일본항공 미주 특가 인천': <urlopen error timed out>",
+  "daum_cafe '대한항공 미주 프로모션 2027': <urlopen error timed out>",
+  "daum_cafe '에어캐나다 한국 블랙프라이데이 탑승기간 제외일': <urlopen error timed out>",
+  "daum_web '에어프레미아 미주 특가': <urlopen error timed out>",
+  "daum_web '대한항공 미주 특가': <urlopen error timed out>",
+  "daum_news '유나이티드항공 할인코드 인천': <urlopen error timed out>",
+  "daum_blog 'Air Canada promo code Seoul': <urlopen error timed out>",
+  "daum_news 'Air Canada Korea origin USA June 2027 promo code': <urlopen error timed out>",
+  "daum_web '에어프레미아 프로모션 LA': <urlopen error timed out>",
+  "daum_web 'United Airlines Korea sale': <urlopen error timed out>",
+  "daum_web '에어캐나다 카드 할인 이벤트 현대카드 신한카드 삼성카드': <urlopen error timed out>",
+  "daum_cafe '미국행 항공권 특가 카드 할인': <urlopen error timed out>",
+  "daum_blog 'Korean Air US sale': <urlopen error timed out>",
+  "daum_news '알래스카항공 한국 프로모션': <urlopen error timed out>",
+  "daum_web '에어캐나다 할인 이벤트 카드': <urlopen error timed out>"
  ],
- "skipped_for_time": 0
+ "skipped_for_time": 119
 }
