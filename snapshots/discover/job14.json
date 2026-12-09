@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T10:50:07+09:00",
+ "updated": "2026-12-09T11:29:46+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 119,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "다만, ANA를 포함한 일본 항공사들은 유효기간이 매우 짧기 때문에 유지가 가능할지 의문인 상황이네요. 또한 최근 JAL 학생카드는 심사에서 거절당했습니다. 제가 드리고 싶은 질문은, 1. 지금 제 상황... 1년간 티어 유지를 위한 금액은 어느정도 드시는지? 3. 상위 티어를 유지하시는 주된 목적은? 4. ANA/JAL은 짧은 유효기간임에도 유지할 가치가",
@@ -21045,8 +21045,14 @@
   }
  ],
  "errors": [
-  "gnews '에어캐나다 카드 할인 이벤트 현대카드 신한카드 삼성카드': HTTP Error 429: Too Many Requests",
-  "gnews '대한항공 특가 라이브 12월 미주': HTTP Error 429: Too Many Requests"
+  "gnews 'KB국민카드 에어캐나다 유학 워킹홀리데이 탑승기간': HTTP Error 503: Service Unavailable",
+  "gnews '에어프레미아 미주 특가': HTTP Error 503: Service Unavailable",
+  "gnews '아시아나 인기 노선 특가 탑승기간': HTTP Error 503: Service Unavailable",
+  "gnews '미국행 항공권 특가 카드 할인': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 항공권 기획전 여행사 미국': HTTP Error 503: Service Unavailable",
+  "gnews '알래스카항공 한국 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews '대한항공 미주 특가': HTTP Error 503: Service Unavailable",
+  "gnews '대한항공 특가 라이브 12월 미주': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
