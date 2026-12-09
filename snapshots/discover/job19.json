@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T05:40:16+09:00",
+ "updated": "2026-12-10T06:31:11+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 144,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "✨ 현장 방문과 방한 준비 팁 강원 평창 지역은 한겨울 체감온도가 크게 낮아질 수 있어 보온에 각별히 신경 써야 합니다. 미끄럼 방지 신발과 따뜻한 겉옷, 장갑 등을 챙기면 현장에서... 평창 송어축제 2026 개막일과 예약은 어디서 확인할 수 있나요? A. 정확한 개막일과 예약 오픈 시기, 이용 방법은 축제 공식 안내 채널과 주관 기관 공지사항에서 확인하",
@@ -21075,6 +21075,11 @@
    "first_seen": "2026-12-08T19:07:56+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 10
+ "errors": [
+  "gnews '얼음낚시 취소 얼음 두께': HTTP Error 503: Service Unavailable",
+  "gnews '빙어낚시 어린이 가족': HTTP Error 503: Service Unavailable",
+  "gnews '홍천강 꽁꽁축제': HTTP Error 503: Service Unavailable",
+  "gnews '빙어 얼음낚시 개장': HTTP Error 503: Service Unavailable"
+ ],
+ "skipped_for_time": 0
 }
