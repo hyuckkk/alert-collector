@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T11:29:46+09:00",
+ "updated": "2026-12-09T12:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 1,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "해상공원과 궁평리 해변을 연계하면 바다 위를 걷는 체험과 백사장, 갯벌, 낙조를 함께 즐길 수 있는 관광 동선도 마련될 전망이다...며 “안고렴섬까지 보행길을 연결하고 전곡항과 제부도를 잇는 서해안 해양관광 벨트를 완성하겠다”고 말했다. 이어 “관광...",
@@ -9,13 +9,6 @@
    "engine": "daum_news",
    "query": "제부도 갯벌체험",
    "first_seen": "2026-12-09T11:29:46+09:00"
-  },
-  {
-   "title": "벌교꼬막왕자 — 보성군 벌교읍 벌교 참꼬막 | 벌교 앞바다에서 꼬막을 채취하며 살아가는 어민의 이야기. 갯벌과 함께 살아온 어촌 사람들의 삶과 벌교 꼬막의 가치를 소개한 곳. 208회 가볼 만한 곳... 산티아고 커피농장 — 고흥군 과역면 고흥 커피·커피 체험 | 우리나라에서 커피나무를 재배하는 특별한 농장. 국산 커피 생산을 위해 고흥으로 귀촌한 가족이 ",
-   "url": "https://cafe.naver.com/kfair/738?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtmYWlyIiwiYXJ0aWNsZUlkIjo3MzgsImlzc3VlZEF0IjoxNzk2Nzc4NzEyMjg3fQ.-wMOYfgwne-vOdDsH3x4mR1PeZzx9XqHnnMAo5I8Xd4&q=%ea%bc%ac%eb%a7%89%20%ec%b2%b4%ed%97%98%20%eb%b2%8c%ea%b5%90&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "꼬막 체험 벌교",
-   "first_seen": "2026-12-09T09:59:09+09:00"
   },
   {
    "title": "네이버뉴스새 창 열림",
@@ -79,6 +72,13 @@
    "engine": "naver_all",
    "query": "제부도 갯벌체험",
    "first_seen": "2026-12-09T10:50:07+09:00"
+  },
+  {
+   "title": "벌교꼬막왕자 — 보성군 벌교읍 벌교 참꼬막 | 벌교 앞바다에서 꼬막을 채취하며 살아가는 어민의 이야기. 갯벌과 함께 살아온 어촌 사람들의 삶과 벌교 꼬막의 가치를 소개한 곳. 208회 가볼 만한 곳... 산티아고 커피농장 — 고흥군 과역면 고흥 커피·커피 체험 | 우리나라에서 커피나무를 재배하는 특별한 농장. 국산 커피 생산을 위해 고흥으로 귀촌한 가족이 ",
+   "url": "https://cafe.naver.com/kfair/738?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtmYWlyIiwiYXJ0aWNsZUlkIjo3MzgsImlzc3VlZEF0IjoxNzk2Nzc4NzEyMjg3fQ.-wMOYfgwne-vOdDsH3x4mR1PeZzx9XqHnnMAo5I8Xd4&q=%ea%bc%ac%eb%a7%89%20%ec%b2%b4%ed%97%98%20%eb%b2%8c%ea%b5%90&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "꼬막 체험 벌교",
+   "first_seen": "2026-12-09T09:59:09+09:00"
   },
   {
    "title": "한시름 놓을 수 있을 것 같다\"고 말했다. 고렴산 출렁다리와 궁평리 해변을 연결하는 관광 효과도 기대된다. 바다 위를 걷는 체험을 즐긴 관광객이 차량으로 10여 분 거리에 있는 궁평리에서 갯벌과 낙조를 감상하는 관광 동선이 만들어질 수 있기 때문이다. 인근...",
@@ -5354,9 +5354,6 @@
    "first_seen": "2026-12-07T15:16:51+09:00"
   }
  ],
- "errors": [
-  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
-  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable"
- ],
+ "errors": [],
  "skipped_for_time": 0
 }
