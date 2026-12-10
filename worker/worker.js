@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-10-outings-v1";
+const BUILD = "2026-12-10-outings-v2";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -1067,7 +1067,7 @@ async function load(){try{var r=await fetch("/outings/places?k="+encodeURICompon
  chips("phases",[["live","진행·예정 전체"],["open","지금 운영 중"],["off","취소·끝남"]],"phase",false);
  chips("when",[["all","언제든"],["weekend","이번 주말"],["month","30일 안"]],"when",false);
  chips("dist",[["all","거리 전체"],["near","2시간 이내"],["far","2시간 넘음(1박 고려)"]],"dist",false);
- $("notice").textContent="* 판정 루틴이 하루 두 번 공식 공지·보도를 확인해 고칩니다(자료 갱신 "+String(p.updated||"-").slice(0,16).replace("T"," ")+"). 얼음낚시는 결빙에 따라 당일 바뀔 수 있으니 출발 전 공식 링크를 꼭 확인해 주세요. 차로 시간은 알림을 만들 때 확인한 값이고, 없으면 직선거리로 '2시간 이내'를 어림합니다. 개장 확정·연기·취소처럼 계획이 바뀌는 소식만 텔레그램으로 따로 알립니다.";
+ $("notice").textContent="* 판정 루틴이 하루 두 번 공식 공지·보도를 확인해 고칩니다(자료 갱신 "+String(p.updated||"-").slice(0,16).replace("T"," ")+"). 얼음낚시는 결빙에 따라 당일 바뀔 수 있으니 출발 전 공식 링크를 꼭 확인해 주세요. 차로 시간은 알림을 만들 때 확인한 값이고, 없으면 직선거리로 '2시간 이내'를 어림합니다. 빙어·얼음낚시 소식은 텔레그램으로 따로 보내지 않고 이 지도에만 올립니다.";
  render()}catch(e){$("list").replaceChildren(el("div","empty","자료를 불러오지 못했습니다: "+e.message))}}
 load();
 })();
