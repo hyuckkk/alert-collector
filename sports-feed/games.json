@@ -1,6 +1,6 @@
 {
  "schema": "kr-sports-feed/1",
- "updated": "2026-12-10T06:24+09:00",
+ "updated": "2026-12-10T22:25+09:00",
  "range": [
   "2026-12-01",
   "2027-07-01"
@@ -8,7 +8,7 @@
  "count": {
   "elementary": 1,
   "pro": 28,
-  "event": 13,
+  "event": 14,
   "high": 1
  },
  "report": [
@@ -72,14 +72,14 @@
    "source": "djsc",
    "ok": true,
    "count": 16,
-   "note": "월별 엑셀 내보내기 2026-12:16, 2027-01:0, 2027-02:0, 2027-03:0, 2027-04:0, 2027-05:0, 2027-06:0 (https://www.djsc.or.kr/calendar/competition_schedule_excel_list/default",
+   "note": "월별 엑셀 내보내기 2026-12:목록16·엑셀16·넣음16, 2027-01:목록0·엑셀0·넣음0, 2027-02:목록0·엑셀0·넣음0, 2027-03:목록0·엑셀0·넣음0, 2027-04:목록0·엑셀0·넣음0, 2027-05:목록0·엑셀0·넣음0, 2027-06:목록0·엑셀0·넣음0 ",
    "name": "대전시체육회 행사일정"
   },
   {
    "source": "mcst",
    "ok": true,
    "count": 0,
-   "note": "월별 전체 목록에서 장소로 거름 2026-12:전체41, 2027-01:전체0, 2027-02:전체0, 2027-03:전체0, 2027-04:전체0, 2027-05:전체0, 2027-06:전체0 (https://www.mcst.go.kr/site/s_culture/sports/sport",
+   "note": "월별 전체 목록에서 장소로 거름 2026-12:전체44, 2027-01:전체0, 2027-02:전체0, 2027-03:전체0, 2027-04:전체0, 2027-05:전체0, 2027-06:전체0 (https://www.mcst.go.kr/site/s_culture/sports/sport",
    "name": "문화체육관광부 체육행사일정"
   },
   {
@@ -93,7 +93,7 @@
    "source": "roadrun",
    "ok": true,
    "count": 0,
-   "note": "POST syear_key·area_key(EUC-KR), 요일 맞는 것만 2026대전:18, 2026충남:32, 2027대전:0, 2027충남:5 (http://www.roadrun.co.kr/schedule/list.php)",
+   "note": "POST syear_key·area_key(EUC-KR), 요일 맞는 것만 2026대전:18, 2026충남:32, 2027대전:0, 2027충남:6 (http://www.roadrun.co.kr/schedule/list.php)",
    "name": "roadrun"
   },
   {
@@ -112,9 +112,9 @@
   },
   {
    "source": "ssireum",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "note": "2026년 일정 8건 중 대전·계룡 (http://kpso.co.kr/ksa/Schedule/YearSchedule, 연도 선택은 화면 기본값=최신 연도)",
+   "note": "HTTPError: HTTP Error 404: Not Found",
    "name": "ssireum"
   },
   {
@@ -130,13 +130,6 @@
    "count": 0,
    "note": "대전시설관리공단 행사안내 게시판(https://www.djsiseol.or.kr/portal/sub020101_02.asp?homepage_id=phy)은 강습·추첨·휴장 공지뿐(최근 글 2026-02), 대관현황(https://www.djsiseol.or.kr/res/www/121)은",
    "name": "djsiseol"
-  },
-  {
-   "source": "region",
-   "name": "대전·계룡 밖·주소 미확인 제외",
-   "ok": true,
-   "count": 1,
-   "note": "대덕정(1)"
   }
  ],
  "games": [
@@ -184,6 +177,27 @@
    "lng": 127.430452,
    "gu": "중구",
    "dong": "대사동",
+   "hdong": ""
+  },
+  {
+   "date": "2026-12-05",
+   "end_date": "",
+   "time": "",
+   "level": "event",
+   "sport": "궁도",
+   "title": "제29회 대전광역시협회장기 남녀 궁도대회",
+   "home": "",
+   "away": "",
+   "location": "대덕정",
+   "address": "",
+   "url": "https://www.djsc.or.kr/calendar/competition_schedule_view/default/827?year=2026&month=12",
+   "source": "djsc",
+   "cost": "",
+   "org": "",
+   "source_name": "대전시체육회 행사일정",
+   "_mod": "events",
+   "gu": "",
+   "dong": "",
    "hdong": ""
   },
   {
