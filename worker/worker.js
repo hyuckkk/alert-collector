@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-07-sports-v3-multi";
+const BUILD = "2026-12-10-outings-v1";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -538,7 +538,7 @@ async function handleMessage(env, cat, m) {
   if (!isOwner(env, from)) {
     if (await isExtraFor(env, cat, from)) {
       if (await sportsCommand(env, tok, chat, from, text)) return;
-      if (text.startsWith("/start") || text.startsWith("/help")) await tg(tok, "sendMessage", { chat_id: chat, text: "이 봇의 알림을 받고 있습니다. 알림의 [✅ 확인] [🚫 관심없음] 버튼을 누르면 본인 기준으로 반영됩니다(다시 누르면 취소). /sports 를 보내면 대전 경기 달력 개인 링크가 옵니다." });
+      if (text.startsWith("/start") || text.startsWith("/help")) await tg(tok, "sendMessage", { chat_id: chat, text: "이 봇의 알림을 받고 있습니다. 알림의 [✅ 확인] [🚫 관심없음] 버튼을 누르면 본인 기준으로 반영됩니다(다시 누르면 취소). '달력'을 보내면 대전 경기 달력, '지도'를 보내면 나들이 지도(빙어·체험) 개인 링크가 옵니다." });
       return;
     }
     await saveReaction(env, { kind: "join", category: cat, from_id: from, username: (m.from && m.from.username) || null,
@@ -549,7 +549,7 @@ async function handleMessage(env, cat, m) {
   if (String(chat) !== String(env.CHAT_ID)) return;
   if (await sportsCommand(env, tok, chat, from, text)) return;
   if (text.startsWith("/start") || text.startsWith("/help")) {
-    await tg(tok, "sendMessage", { chat_id: chat, text: "버튼 [✅ 확인] [🚫 관심없음]을 누르면 즉시 반영됩니다. 다시 누르면 취소됩니다.\n텍스트 명령: 확인 / ㄴㄴ / 확인 2 / ㄴㄴ 2 (알림에 답장하면 그 메시지 기준), /unmute [n], /status, /muted, /acknowledged, /sports(경기 달력 링크)\n텍스트 명령은 5분 안에 처리되고 답장이 옵니다." });
+    await tg(tok, "sendMessage", { chat_id: chat, text: "버튼 [✅ 확인] [🚫 관심없음]을 누르면 즉시 반영됩니다. 다시 누르면 취소됩니다.\n텍스트 명령: 확인 / ㄴㄴ / 확인 2 / ㄴㄴ 2 (알림에 답장하면 그 메시지 기준), /unmute [n], /status, /muted, /acknowledged, 달력(경기 달력 링크), 지도(나들이 지도 링크)\n텍스트 명령은 5분 안에 처리되고 답장이 옵니다." });
     return;
   }
   const ok = await saveReaction(env, { kind: "message", category: cat, text, reply_to_message_id: m.reply_to_message ? m.reply_to_message.message_id : null,
@@ -913,12 +913,182 @@ export async function sportsRoute(request, env, url) {
   }
   return null;
 }
+// 봇에 짧은 말로 링크 받기(2026-12-10 사용자 지시): 운동·달력·경기 → 경기 달력, 지도·빙어·낚시·체험·나들이 → 나들이 지도.
+// 알림 답장(확인·ㄴㄴ 등)과 섞이지 않게 띄어쓰기 뺀 15자 이하 말만 본다. 둘 다 들어 있으면 둘 다 보낸다.
+export function linkKinds(text) {
+  const t = String(text || "").replace(/\s+/g, "").replace(/@\w+$/, "");
+  if (!t || t.length > 15) return [];
+  const out = [];
+  if (/^\/sports$/i.test(t) || /운동|달력|경기|스포츠/.test(t)) out.push("sports");
+  if (/^\/(outings|map)$/i.test(t) || /지도|빙어|낚시|체험|나들이/.test(t)) out.push("outings");
+  return out;
+}
 async function sportsCommand(env, tok, chat, from, text) {
-  if (!/^\/sports(@\w+)?$/i.test(text) && text !== "경기" && text !== "경기달력") return false;
+  const kinds = linkKinds(text);
+  if (!kinds.length) return false;
   if (!(await isSportsMember(env, from))) return false;
-  await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true,
-    text: "📅 대전 스포츠 경기 달력(개인 링크)\n" + (await sportsLink(env, lastOrigin || env.ORIGIN || "", from)) + "\n\n초·중·고·대학·프로 경기와 체육 대회를 이번 달·다음 달로 보여 줍니다. '먼 곳 빼기' 버튼으로 먼 경기장을 숨길 수 있습니다. 링크는 다른 사람에게 보내지 마세요." });
+  const origin = lastOrigin || env.ORIGIN || "";
+  if (kinds.includes("sports")) await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true,
+    text: "📅 대전 스포츠 경기 달력(개인 링크)\n" + (await sportsLink(env, origin, from)) + "\n\n초·중·고·대학·프로 경기와 체육 대회를 이번 달·다음 달로 보여 줍니다. '먼 곳 빼기' 버튼으로 먼 경기장을 숨길 수 있습니다. 링크는 다른 사람에게 보내지 마세요." });
+  if (kinds.includes("outings")) await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true,
+    text: "🗺️ 나들이 지도(개인 링크)\n" + (await outingsLink(env, origin, from)) + "\n\n전국 빙어·얼음낚시와 아이 체험 행사를 지도에 모았습니다. 운영 중·결빙 대기·취소 상태와 대전에서 걸리는 시간을 함께 보여 줍니다. 링크는 다른 사람에게 보내지 마세요." });
   return true;
+}
+
+// ---------------------------------------------------------------- 나들이 지도(/outings) — 2026-12-10
+// 전국 빙어·얼음낚시(JOB19)와 아이 체험(JOB20)·갯벌(JOB18)을 지도 한 장에. 건건이 텔레그램으로 보내던 것을 대신한다.
+// 자료는 비공개 상태 저장소(env.GH_REPO) state/outings.json — 판정 루틴이 고친다(규칙 ops/jobs/outings.md).
+// 링크 번호는 경기 달력과 같은 개인 번호(sportsToken)를 쓴다.
+const OUT_KINDS = { icefish: "🎣 빙어·얼음낚시", handfish: "🐟 맨손잡기", canoe: "🛶 카누·래프팅", shooting: "🎯 사격", stars: "✨ 반딧불이·별", balloon: "🎈 열기구·연", dino: "🦖 공룡·화석", tidal: "🦀 갯벌", etc: "📍 기타 체험" };
+const OUT_STATUS = new Set(["planned", "open", "waiting", "postponed", "cancelled", "ended", "permanent"]);
+const DAEJEON = { lat: 36.3504, lng: 127.3845 }; // 대전시청(출발 기준, 공공 좌표)
+let outCache = { at: 0, data: null };
+async function outingsFeed(env) {
+  if (outCache.data && Date.now() - outCache.at < 300000) return outCache.data;
+  const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/contents/state/outings.json`, {
+    headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github.raw+json", "user-agent": "telegram-relay-worker" } });
+  if (!r.ok) { if (outCache.data) return outCache.data; throw new Error("outings.json HTTP " + r.status); }
+  outCache = { at: Date.now(), data: await r.json() };
+  return outCache.data;
+}
+export function outKm(lat, lng) {
+  const R = 6371, t = Math.PI / 180, dLa = (lat - DAEJEON.lat) * t, dLo = (lng - DAEJEON.lng) * t;
+  const a = Math.sin(dLa / 2) ** 2 + Math.cos(DAEJEON.lat * t) * Math.cos(lat * t) * Math.sin(dLo / 2) ** 2;
+  return Math.round(2 * R * Math.asin(Math.sqrt(a)));
+}
+// "약 2시간 30분" → 150, "약 1시간" → 60, "50분" → 50, 모르면 null
+export function outDriveMin(s) {
+  const t = String(s || ""), h = t.match(/(\d+)\s*시간/), m = t.match(/(\d+)\s*분/);
+  if (!h && !m) return null;
+  return (h ? +h[1] * 60 : 0) + (m ? +m[1] : 0);
+}
+// 지금 상태: 루틴이 적은 status + 날짜로 계산
+export function outPhase(p, today) {
+  const s = OUT_STATUS.has(p.status) ? p.status : "planned";
+  if (s === "cancelled") return "cancelled";
+  if (s === "permanent") return "permanent";
+  if (p.end && p.end < today) return "ended";
+  if (s === "ended") return "ended";
+  if (s === "postponed" || s === "waiting") return s;
+  if (s === "open") return "open";
+  if (p.start && p.start > today) return "planned";
+  return "unconfirmed"; // 기간은 시작됐는데 개장 확인 전
+}
+export function outingsRow(p, today) {
+  const lat = Number(p.lat), lng = Number(p.lng);
+  const ok = Number.isFinite(lat) && Number.isFinite(lng) && lat > 33 && lat < 39 && lng > 124 && lng < 132;
+  const drive = spStr(p.drive, 40) || "미확인";
+  return {
+    id: spStr(p.id, 120), kind: OUT_KINDS[p.kind] ? p.kind : "etc", title: spStr(p.title, 140) || "이름 미확인",
+    place: spStr(p.place, 80), region: spStr(p.region, 40), address: spStr(p.address, 160),
+    ...(ok ? { lat, lng, km: outKm(lat, lng) } : {}),
+    start: SP_DATE.test(String(p.start || "")) ? p.start : "", end: SP_DATE.test(String(p.end || "")) ? p.end : "",
+    phase: outPhase(p, today), status_note: spStr(p.status_note, 300),
+    fish: spStr(p.fish, 40), smelt: p.smelt === true ? true : p.smelt === false ? false : null,
+    drive, drive_min: outDriveMin(drive), cost: spStr(p.cost, 200) || "미확인", kids: spStr(p.kids, 200) || "미확인",
+    url: /^https?:\/\//.test(String(p.url || "")) ? spStr(p.url, 500) : "", source: spStr(p.source, 160), checked: spStr(p.checked, 20),
+  };
+}
+async function outingsPlaces(env) {
+  const H = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "private, max-age=120", ...SP_NOINDEX };
+  let feed;
+  try { feed = await outingsFeed(env); }
+  catch (e) { return new Response(JSON.stringify({ ok: false, error: "자료 파일을 못 읽음: " + String(e.message).slice(0, 80) }), { status: 502, headers: H }); }
+  const today = seoulToday();
+  const places = (Array.isArray(feed.places) ? feed.places : []).slice(0, 500).filter((p) => p && p.id).map((p) => outingsRow(p, today));
+  return new Response(JSON.stringify({ ok: true, today, updated: feed.updated || null, home: DAEJEON, kinds: OUT_KINDS, places }), { headers: H });
+}
+const OUTINGS_PAGE = String.raw`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><title>나들이 지도</title><style>
+:root{font-family:system-ui,-apple-system,Segoe UI,Apple SD Gothic Neo,sans-serif;color:#172234;background:#f4f6fa}*{box-sizing:border-box}body{margin:0}.wrap{max-width:1100px;margin:0 auto;padding:22px 16px 50px}
+h1{font-size:26px;letter-spacing:-.8px;margin:4px 0}p{margin:5px 0;line-height:1.6}.eyebrow{font-size:12px;letter-spacing:1.5px;font-weight:800;color:#1f7a5a}.subtitle{color:#66738a;font-size:13px}.share{display:inline-block;background:#fff;border:1px solid #d9e2ef;padding:8px 12px;border-radius:10px;font-size:12px;margin-top:8px}
+.filters{background:#fff;border:1px solid #dce4ef;border-radius:16px;padding:14px;margin:14px 0;display:grid;grid-template-columns:1.4fr 1.2fr 1fr;gap:14px}fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-size:12px;font-weight:750;color:#526078;margin-bottom:8px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid #dce4ee;background:#f8fafc;color:#3b4a62;padding:8px 11px;border-radius:9px;cursor:pointer;font-size:13px}.chip.selected{background:#e3f5ec;border-color:#2f9a6b;color:#17603f;font-weight:800}
+#map{height:480px;border-radius:14px;z-index:0;border:1px solid #dce4ef}.legend{font-size:12px;color:#5a6a80;margin:8px 2px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 10px;vertical-align:-1px}
+.pin{display:flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-size:15px;border:2px solid #fff;box-shadow:0 1px 5px #0007;width:32px;height:32px}.pin.dim{opacity:.55}.home{background:#e0245e;width:16px;height:16px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 4px #0007}
+.list{margin-top:14px}.list h3{font-size:16px;margin:4px 2px 10px}.item{background:#fff;border:1px solid #e0e7f0;border-radius:13px;padding:13px 14px;margin:9px 0;cursor:pointer}.item:hover{border-color:#8fcbb0}.item strong{font-size:15px}.item p{font-size:12.5px;color:#55647a;margin-top:4px}
+.tag{font-size:11px;border-radius:6px;padding:3px 7px;display:inline-block;margin:0 5px 4px 0;background:#eef2f7;color:#3d4c63}.st-open{background:#dff5e9;color:#17703f}.st-planned{background:#e4eefc;color:#22579b}.st-unconfirmed{background:#eef0fb;color:#4b4f9e}.st-waiting,.st-postponed{background:#fdf0d9;color:#8a5a0c}.st-cancelled,.st-ended{background:#eceff3;color:#6b7686}.st-permanent{background:#efe8fb;color:#5b3e99}.smelt-y{background:#dcf2fb;color:#0c6b8e}.smelt-n{background:#f6e6e6;color:#8e2f2f}
+.pop b{display:block;font-size:14px;margin-bottom:4px}.pop p{margin:3px 0;font-size:12.5px}.acts a{display:inline-block;padding:7px 10px;border-radius:8px;font-weight:700;font-size:12.5px;text-decoration:none;margin:6px 6px 0 0;color:#fff;background:#03c75a}.acts a.off{background:#2b6cb0}
+.notice{color:#697991;font-size:12px;line-height:1.65;margin-top:14px}.empty{color:#78879c;background:#fff;padding:22px;text-align:center;border-radius:12px;font-size:13px;border:1px solid #e0e7f0}
+@media(max-width:760px){.filters{grid-template-columns:1fr}#map{height:360px}h1{font-size:22px}.wrap{padding:16px 12px 40px}}
+</style></head><body><main class="wrap"><div class="eyebrow">KOREA · FAMILY OUTINGS</div><h1>나들이 지도</h1><p class="subtitle">전국 빙어·얼음낚시와 아이 체험 행사 | 대전에서 걸리는 시간 함께 표시</p><span class="share">🔒 개인 링크 · 다른 사람에게 보내지 마세요</span>
+<section class="filters"><fieldset><legend>종류</legend><div class="chips" id="kinds"></div></fieldset><fieldset><legend>상태</legend><div class="chips" id="phases"></div></fieldset><fieldset><legend>시기 · 거리</legend><div class="chips" id="when"></div><div class="chips" id="dist" style="margin-top:6px"></div></fieldset></section>
+<div id="map"></div><div class="legend" id="legend"></div>
+<section class="list" id="list"><h3>불러오는 중…</h3></section>
+<p class="notice" id="notice"></p></main><script>
+(function(){
+"use strict";
+var KEYK=__OUT_K__;
+var PH={open:["운영 중","#1e9e5e"],unconfirmed:["기간 중 · 개장 확인 전","#5b62c9"],planned:["개장 예정","#2c6fd1"],waiting:["결빙 대기","#e08a12"],postponed:["연기","#e08a12"],cancelled:["취소","#8a94a3"],ended:["끝남","#8a94a3"],permanent:["상시","#7b52c7"]};
+var st={data:[],kinds:{},kind:[],phase:"live",when:"all",dist:"all",today:""};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=String(x);return e}
+function $(i){return document.getElementById(i)}
+function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function md(d){return d?+d.slice(5,7)+"/"+ +d.slice(8,10):""}
+function period(v){return v.start&&v.end?md(v.start)+" ~ "+md(v.end):(v.start?md(v.start)+" ~":"기간 미확인")}
+function addDays(d,n){var x=new Date(d+"T00:00:00Z");x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)}
+function weekend(){var t=st.today,dow=new Date(t+"T00:00:00Z").getUTCDay(),sat=dow===0?addDays(t,-1):addDays(t,6-dow);return [sat,addDays(sat,1)]}
+function naver(v){return "https://map.naver.com/p/search/"+encodeURIComponent((v.region||"")+" "+(v.place||v.title))}
+function mins(v){return v.drive_min!=null?v.drive_min:(v.km!=null?Math.round(v.km*1.35/70*60):null)}
+function driveTxt(v){return (v.drive&&v.drive!=="미확인"?"대전에서 차로 "+v.drive:"차로 시간 미확인")+(v.km!=null?" · 직선 "+v.km+"km":"")}
+function smeltTag(v){return v.kind!=="icefish"?null:v.smelt===true?["smelt-y","빙어 있음"]:v.smelt===false?["smelt-n","빙어 없음"+(v.fish?" · "+v.fish:"")]:["","빙어 미확인"]}
+function chips(id,opts,key,multi){var r=$(id);r.replaceChildren();opts.forEach(function(o){var on=multi?(o[0]==="all"?!st[key].length:st[key].indexOf(o[0])>=0):st[key]===o[0];var b=el("button","chip"+(on?" selected":""),o[1]);b.type="button";b.setAttribute("aria-pressed",on);
+ b.onclick=function(){if(multi){if(o[0]==="all")st[key]=[];else{var i=st[key].indexOf(o[0]);if(i>=0)st[key].splice(i,1);else st[key].push(o[0])}}else st[key]=o[0];chips(id,opts,key,multi);render()};r.appendChild(b)})}
+function ok(v){if(st.kind.length&&st.kind.indexOf(v.kind)<0)return false;
+ var live=v.phase!=="cancelled"&&v.phase!=="ended";if(st.phase==="live"&&!live)return false;if(st.phase==="open"&&v.phase!=="open"&&v.phase!=="permanent")return false;if(st.phase==="off"&&live)return false;
+ if(st.when==="weekend"){var w=weekend();if(!(v.phase==="permanent"||((!v.start||v.start<=w[1])&&(!v.end||v.end>=w[0]))))return false}
+ if(st.when==="month"){var e=addDays(st.today,30);if(!(v.phase==="permanent"||((!v.start||v.start<=e)&&(!v.end||v.end>=st.today))))return false}
+ var m=mins(v);if(st.dist==="near"&&!(m!=null&&m<=120))return false;if(st.dist==="far"&&!(m==null||m>120))return false;return true}
+var map=null,layer=null;
+function pop(v){var p=PH[v.phase]||["",""],s=smeltTag(v);var h='<div class="pop"><b>'+esc(v.title)+'</b><p><span class="tag st-'+v.phase+'">'+esc(p[0])+'</span>'+(s?'<span class="tag '+s[0]+'">'+esc(s[1])+'</span>':'')+'</p>'+
+ '<p>📅 '+esc(period(v))+'</p><p>📍 '+esc((v.region?v.region+" · ":"")+(v.place||""))+'</p><p>🚗 '+esc(driveTxt(v))+'</p>'+(v.status_note?'<p>🧊 '+esc(v.status_note)+'</p>':'')+'<p>🎟 '+esc(v.cost)+'</p><p>👨‍👩‍👧‍👦 '+esc(v.kids)+'</p>'+
+ '<p style="color:#7a8699">확인 '+esc(v.checked||"-")+' · '+esc(v.source||"")+'</p><div class="acts"><a target="_blank" rel="noopener noreferrer" href="'+esc(naver(v))+'">🟢 네이버 지도</a>'+(v.url?'<a class="off" target="_blank" rel="noopener noreferrer" href="'+esc(v.url)+'">공식·출처 ↗</a>':'')+'</div></div>';return h}
+var marks={};
+function paintMap(xs){if(!window.L){$("legend").textContent="지도를 불러오지 못했습니다.";return}
+ if(!map){map=L.map("map",{scrollWheelZoom:false}).setView([36.4,127.8],7);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map);layer=L.layerGroup().addTo(map);
+  L.marker([st.home.lat,st.home.lng],{icon:L.divIcon({className:"",iconSize:[16,16],html:'<div class="home"></div>'}),title:"대전(출발 기준)"}).bindPopup("대전 (거리·시간 기준점)").addTo(map)}
+ layer.clearLayers();marks={};var pts=[[st.home.lat,st.home.lng]];
+ xs.forEach(function(v){if(v.lat==null)return;var p=PH[v.phase]||["","#888"],ic=(st.kinds[v.kind]||"📍").split(" ")[0];
+  var m=L.marker([v.lat,v.lng],{title:v.title,icon:L.divIcon({className:"",iconSize:[32,32],html:'<div class="pin'+(v.phase==="cancelled"||v.phase==="ended"?" dim":"")+'" style="background:'+p[1]+'">'+ic+'</div>'})}).bindPopup(pop(v),{maxWidth:280,maxHeight:230,autoPanPadding:[12,12]});m.addTo(layer);marks[v.id]=m;pts.push([v.lat,v.lng])});
+ if(pts.length>1)map.fitBounds(pts,{padding:[30,30],maxZoom:10});
+ $("legend").innerHTML=["open","unconfirmed","planned","waiting","cancelled"].map(function(k){return '<span class="dot" style="background:'+PH[k][1]+'"></span>'+PH[k][0]}).join("")+'<span class="dot" style="background:#e0245e"></span>대전'}
+function paintList(xs){var r=$("list");r.replaceChildren();var off=xs.filter(function(v){return v.lat==null}).length;
+ r.appendChild(el("h3","",xs.length+"곳 · 대전에서 가까운 순"+(off?" (좌표 없는 "+off+"곳은 목록에만)":"")));
+ if(!xs.length){r.appendChild(el("div","empty","지금 조건에 맞는 곳이 없습니다. 위 필터를 바꿔 보세요."));return}
+ xs.forEach(function(v){var c=el("div","item");c.tabIndex=0;var p=PH[v.phase]||["",""],s=smeltTag(v);
+  c.appendChild(el("span","tag",st.kinds[v.kind]||v.kind));c.appendChild(el("span","tag st-"+v.phase,p[0]));if(s)c.appendChild(el("span","tag "+s[0],s[1]));
+  c.appendChild(el("div","",""));c.lastChild.appendChild(el("strong","",v.title));
+  c.appendChild(el("p","","📅 "+period(v)+" · 📍 "+(v.region||"")+" · 🚗 "+driveTxt(v)));if(v.status_note)c.appendChild(el("p","","🧊 "+v.status_note));
+  c.onclick=function(){var m=marks[v.id];if(m){map.setView(m.getLatLng(),9,{animate:false});setTimeout(function(){m.openPopup()},50);window.scrollTo({top:$("map").offsetTop-10,behavior:"smooth"})}else window.open(naver(v),"_blank","noopener")};
+  c.onkeydown=function(e){if(e.key==="Enter")c.onclick()};r.appendChild(c)})}
+function render(){var xs=st.data.filter(ok).sort(function(a,b){var x=mins(a),y=mins(b);return (x==null?9999:x)-(y==null?9999:y)});paintMap(xs);paintList(xs)}
+async function load(){try{var r=await fetch("/outings/places?k="+encodeURIComponent(KEYK),{cache:"no-store"});var p=await r.json();if(!r.ok||!p.ok)throw Error(p.error||("HTTP "+r.status));
+ st.data=p.places||[];st.kinds=p.kinds||{};st.today=p.today;st.home=p.home;
+ var ks=Object.keys(st.kinds).filter(function(k){return st.data.some(function(v){return v.kind===k})});
+ chips("kinds",[["all","전체"]].concat(ks.map(function(k){return [k,st.kinds[k]]})),"kind",true);
+ chips("phases",[["live","진행·예정 전체"],["open","지금 운영 중"],["off","취소·끝남"]],"phase",false);
+ chips("when",[["all","언제든"],["weekend","이번 주말"],["month","30일 안"]],"when",false);
+ chips("dist",[["all","거리 전체"],["near","2시간 이내"],["far","2시간 넘음(1박 고려)"]],"dist",false);
+ $("notice").textContent="* 판정 루틴이 하루 두 번 공식 공지·보도를 확인해 고칩니다(자료 갱신 "+String(p.updated||"-").slice(0,16).replace("T"," ")+"). 얼음낚시는 결빙에 따라 당일 바뀔 수 있으니 출발 전 공식 링크를 꼭 확인해 주세요. 차로 시간은 알림을 만들 때 확인한 값이고, 없으면 직선거리로 '2시간 이내'를 어림합니다. 개장 확정·연기·취소처럼 계획이 바뀌는 소식만 텔레그램으로 따로 알립니다.";
+ render()}catch(e){$("list").replaceChildren(el("div","empty","자료를 불러오지 못했습니다: "+e.message))}}
+load();
+})();
+</script></body></html>`;
+async function outingsLink(env, origin, id) { return `${origin}/outings?k=${await sportsToken(env, id)}`; }
+export async function outingsRoute(request, env, url) {
+  const p = url.pathname;
+  if (p === "/outings" || p === "/outings/") {
+    if (!(await sportsAccess(env, url))) return sportsDenied();
+    return new Response(OUTINGS_PAGE.replace("__OUT_K__", JSON.stringify(url.searchParams.get("k"))), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "strict-origin-when-cross-origin", ...SP_NOINDEX } });
+  }
+  if (p === "/outings/places") {
+    if (!(await sportsAccess(env, url))) return new Response(JSON.stringify({ ok: false, error: "개인 링크가 필요합니다" }), { status: 403, headers: { "Content-Type": "application/json; charset=utf-8", ...SP_NOINDEX } });
+    return outingsPlaces(env);
+  }
+  if (p === "/outings/link" && request.method === "GET") {
+    const auth = request.headers.get("authorization") || "";
+    if (!env.SPORTS_ADMIN_KEY || auth !== "Bearer " + env.SPORTS_ADMIN_KEY) return new Response("forbidden", { status: 403 });
+    return new Response(JSON.stringify({ ok: true, link: await outingsLink(env, url.origin, env.CHAT_ID) }), { headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...SP_NOINDEX } });
+  }
+  return null;
 }
 
 // 매주 토요일 09:02(KST) 베네핏봇(sale)으로 소유자·수신자 각자에게 경기 달력 개인 링크(2026-12-07 사용자 지시, 미국 토요일 안내와 같은 방식)
@@ -946,7 +1116,8 @@ export async function sportsWeekly(env, ownerOnly = false) {
   for (const id of ids) {
     const text = (ownerOnly ? "🧪 시험 발송\n" : "") + "📅 대전 스포츠 경기 달력 (주간 안내)\n\n" + (n ? `이번 달·다음 달 남은 경기·대회 ${n}건이 올라와 있습니다.\n` : "") +
       "초·중·고·대학·프로 경기와 체육 대회를 종목·구분별로 고르고, '먼 곳 빼기'로 먼 경기장을 숨길 수 있습니다.\n\n" +
-      "내 경기 달력(개인 링크): " + (await sportsLink(env, origin, id)) + "\n\n링크는 다른 사람에게 보내지 마세요. 개별 경기는 따로 알리지 않습니다.";
+      "내 경기 달력(개인 링크): " + (await sportsLink(env, origin, id)) + "\n\n🗺️ 나들이 지도(빙어·얼음낚시·아이 체험): " + (await outingsLink(env, origin, id)) +
+      "\n\n링크는 다른 사람에게 보내지 마세요. 개별 경기는 따로 알리지 않습니다. 봇에 '달력' 또는 '지도'라고 보내면 언제든 링크가 다시 옵니다.";
     const r = await tg(tok, "sendMessage", { chat_id: id, text, disable_web_page_preview: true });
     if (r.ok) sent++; else failed++;
   }
@@ -984,6 +1155,10 @@ export default {
     }
     if (url.pathname === "/robots.txt" || url.pathname.startsWith("/sports")) {
       const res = await sportsRoute(request, env, url);
+      if (res) return res;
+    }
+    if (url.pathname.startsWith("/outings")) {
+      const res = await outingsRoute(request, env, url);
       if (res) return res;
     }
     const m = url.pathname.match(/^\/hook\/(show|sale|military|fireworks|dam|invest|leisure)$/);

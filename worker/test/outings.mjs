@@ -1,0 +1,43 @@
+// 12-10 나들이 지도(/outings)와 봇 짧은 말 링크
+import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { tmpdir } from "node:os"; import { join } from "node:path";
+const dir = mkdtempSync(join(tmpdir(), "out-")); const f = join(dir, "w.mjs");
+writeFileSync(f, readFileSync(new URL("../worker.js", import.meta.url), "utf8"));
+const W = await import(f);
+const fail = (m, x) => { console.error("FAIL", m, x ?? ""); process.exit(1); };
+const K = (t) => W.linkKinds(t).join(",");
+if (K("운동") !== "sports" || K("달력") !== "sports" || K("경기") !== "sports" || K("/sports") !== "sports" || K("운동 달력") !== "sports") fail("운동·달력 → 경기 달력");
+if (K("지도") !== "outings" || K("빙어") !== "outings" || K("낚시") !== "outings" || K("체험") !== "outings" || K("빙어낚시 어디") !== "outings" || K("/outings") !== "outings") fail("지도·빙어·낚시·체험 → 나들이 지도");
+if (K("달력 지도") !== "sports,outings") fail("둘 다면 둘 다");
+if (K("확인") || K("ㄴㄴ 2") || K("/status") || K("이번 주 빙어낚시 축제 일정이 바뀌었는지 알려 주세요 부탁")) fail("다른 말·긴 문장은 안 잡음");
+const T = "2026-12-10";
+if (W.outPhase({ status: "planned", start: "2026-12-24", end: "2027-02-14" }, T) !== "planned") fail("예정");
+if (W.outPhase({ status: "planned", start: "2026-12-05", end: "2027-03-07" }, T) !== "unconfirmed") fail("기간 중 확인 전");
+if (W.outPhase({ status: "waiting", start: "2026-12-05", end: "2027-03-07" }, T) !== "waiting") fail("결빙 대기");
+if (W.outPhase({ status: "open", start: "2026-12-05", end: "2026-12-09" }, T) !== "ended") fail("기간 지나면 끝남");
+if (W.outPhase({ status: "cancelled", end: "2027-01-01" }, T) !== "cancelled") fail("취소");
+if (W.outDriveMin("약 2시간 30분") !== 150 || W.outDriveMin("약 1시간 10분") !== 70 || W.outDriveMin("약 3시간 (1박 권장)") !== 180 || W.outDriveMin("미확인") !== null) fail("차로 시간 읽기");
+const km = W.outKm(36.41248, 126.92097); if (km < 35 || km > 50) fail("청양 직선거리", km);
+const row = W.outingsRow({ id: "a", kind: "icefish", title: "x", lat: 36.4, lng: 126.9, smelt: true, drive: "약 1시간", start: "2026-12-24", end: "2027-02-14", url: "javascript:alert(1)" }, T);
+if (row.url !== "" || row.drive_min !== 60 || row.smelt !== true || row.phase !== "planned" || row.kind !== "icefish") fail("행 정리", row);
+if (W.outingsRow({ id: "b", kind: "zzz", lat: 0, lng: 0 }, T).lat !== undefined || W.outingsRow({ id: "b", kind: "zzz" }, T).kind !== "etc") fail("좌표·종류 이상값");
+// 링크·접근
+const env = { HOOK_SECRET: "s3cret", CHAT_ID: "111", GH_REPO: "x/y", GH_TOKEN: "t", SPORTS_ADMIN_KEY: "adm" };
+const feed = JSON.parse(readFileSync(new URL("./outings_sample.json", import.meta.url), "utf8"));
+globalThis.fetch = async (u) => {
+  u = String(u);
+  if (u.includes("recipients.json")) return new Response(JSON.stringify({ sale: [{ chat_id: 222 }] }));
+  if (u.includes("outings.json")) return new Response(JSON.stringify(feed));
+  return new Response("nf", { status: 404 });
+};
+const go = (path, init) => W.outingsRoute(new Request("https://w.example" + path, init), env, new URL("https://w.example" + path));
+if ((await go("/outings")).status !== 403) fail("번호 없으면 403");
+if ((await go("/outings/places?k=AAAAAAAAAAAAAAAAAAAAAAAA")).status !== 403) fail("틀린 번호 403");
+const kOwner = await W.sportsToken(env, "111"), kRec = await W.sportsToken(env, "222");
+const page = await go("/outings?k=" + kOwner);
+if (page.status !== 200 || !(await page.text()).includes(JSON.stringify(kOwner))) fail("소유자 화면");
+const pl = await (await go("/outings/places?k=" + kRec)).json();
+if (!pl.ok || pl.places.length !== feed.places.length || !pl.places.every((p) => p.lat && p.km)) fail("수신자 자료", pl);
+if ((await go("/outings/link", { headers: { authorization: "Bearer adm" } })).status !== 200) fail("관리 링크");
+if ((await go("/outings/link")).status !== 403) fail("관리 키 없으면 403");
+console.log("outings ok", pl.places.length);
