@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T15:07:49+09:00",
+ "updated": "2026-12-10T16:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 1,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "체험단에 선정되어서 클립을 올렸기 때문에 블로그 포스팅 의무가 있는 건 아니지만 강릉에서만 맛볼 수 있는 이색적인 김밥 메뉴를 만나볼 수 있고 피크닉용으로 좋아보여서 도움이... 꼬막김밥은 오동통하고 신선한 벌교꼬막살, 매콤달콤한 양념장이 들어가서 마찬가지로 느끼하지 않게 먹을 수 있어요. 꼬막김밥의 경우 다른 곳에서 맛보기 힘든 메뉴라 강릉역맛집... 새",
@@ -7997,10 +7997,6 @@
    "first_seen": "2026-12-07T15:16:51+09:00"
   }
  ],
- "errors": [
-  "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable",
-  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
-  "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable"
- ],
- "skipped_for_time": 6
+ "errors": [],
+ "skipped_for_time": 0
 }
