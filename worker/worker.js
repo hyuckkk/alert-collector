@@ -823,7 +823,7 @@ h1{font-size:22px;letter-spacing:-.6px;margin:0}.head{display:flex;justify-conte
 details.more{margin-top:14px;font-size:12px;color:#5d6b82}details.more summary{cursor:pointer;font-weight:700;color:#4a5a72;padding:6px 0}.src{line-height:1.7}.src b{color:#2c3a52}.lock{color:#8a95a6;font-size:11px;margin-top:10px}
 dialog{border:0;border-radius:18px;width:min(520px,94vw);padding:20px;box-shadow:0 24px 80px #142a4b55}dialog::backdrop{background:#15284690}dialog h3{margin:6px 0 14px;font-size:19px}dialog dl{display:grid;grid-template-columns:70px 1fr;gap:9px 10px;font-size:14px}dt{color:#718096}dd{margin:0;overflow-wrap:anywhere}.actions{display:flex;justify-content:flex-end;gap:9px;margin-top:18px}.actions button,.actions a{background:#eaf0f7;color:#254666;border:0;text-decoration:none;padding:10px 12px;border-radius:9px;font-weight:700;font-size:13px;cursor:pointer}.actions a{background:#246eac;color:#fff}.eb{font-size:12px;color:#4b6a91;font-weight:700}
 #sheet{position:fixed;inset:auto 0 0 0;margin:0 auto;width:100%;max-width:760px;border-radius:18px 18px 0 0;max-height:82vh;overflow:auto;padding:16px 16px 22px}#sheet h3{margin:0 0 12px;font-size:17px;display:flex;justify-content:space-between}fieldset{border:0;margin:0 0 14px;padding:0}legend{font-size:12px;font-weight:750;color:#526078;margin-bottom:8px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid #dce4ee;background:#f8fafc;color:#3b4a62;padding:7px 10px;border-radius:9px;cursor:pointer;font-size:13px}.chip.selected{background:#e6f1fc;border-color:#3c82ce;color:#13538d;font-weight:800}.chip.group{border-style:dashed}
-.sheetbtns{display:flex;gap:8px;margin-top:6px}.sheetbtns button{flex:1;border:0;border-radius:10px;padding:11px;font-size:14px;font-weight:700;cursor:pointer}#fclear{background:#eef2f7;color:#3b4a62}#fdone{background:#24456b;color:#fff}
+.sheetbtns{display:flex;gap:8px;margin-top:6px}.sheetbtns button{flex:1;border:0;border-radius:10px;padding:11px;font-size:14px;font-weight:700;cursor:pointer}#fclear{background:#eef2f7;color:#3b4a62}#fdone{background:#24456b;color:#fff}.clr{border:1px solid #cfd9e6;background:#fff;border-radius:7px;padding:2px 8px;font-size:12px;font-weight:700;color:#24456b;cursor:pointer;margin-left:6px}
 </style></head><body><main class="wrap">
 <div class="head"><div><h1>대전 스포츠 경기</h1><div class="sub" id="sub">불러오는 중…</div></div><button class="fbtn" id="fbtn" type="button">필터</button></div>
 <nav class="tabs" role="tablist"><button type="button" data-tab="list" class="on">목록</button><button type="button" data-tab="cal">달력</button><button type="button" data-tab="map">지도</button></nav>
@@ -851,6 +851,7 @@ var prices=[["all","전체"],["free","무료"],["paid","유료"],["unknown","요
 var COLORS={elementary:"#e8833a",middle:"#8e44ad",high:"#2c6fd1",university:"#2e9e5b",minor:"#d4a017",pro:"#c0392b",event:"#6b5b95"};
 var WD=["일","월","화","수","목","금","토"];
 try{state.hideFar=localStorage.getItem("kr-sports-hidefar")==="1"}catch(e){}
+try{var SV=JSON.parse(localStorage.getItem("kr-sports-filter")||"null");if(SV){state.grade=SV.grade||[];state.price=SV.price||[];state.sports=SV.sports||[];state.martial=!!SV.martial}}catch(e){}
 function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=String(x);return n}
 function node(i){return document.getElementById(i)}
 function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
@@ -909,15 +910,15 @@ function short(t){t=String(t).replace(/https?:\/\/\S+/g,"").replace(/\s+/g," ").
 function paintSources(p){var root=node("sources");root.replaceChildren();var rep=p.report||[];if(!rep.length){root.textContent="출처 기록 없음";return}
  var ok=rep.filter(function(r){return r.ok}),bad=rep.filter(function(r){return !r.ok});var a=el("p");a.appendChild(el("b","","넣은 곳: "));a.appendChild(document.createTextNode(ok.map(function(r){return (r.name||r.source)+" "+r.count+"건"}).join(" · ")||"없음"));root.appendChild(a);
  if(bad.length){var b=el("p");b.appendChild(el("b","","못 넣은 곳: "));b.appendChild(document.createTextNode(bad.map(function(r){return (r.name||r.source)+"("+short(r.note||"이유 미상")+")"}).join(" · ")));root.appendChild(b)}}
-function render(){var items=filtered(),k=nf();var fb=node("fbtn");fb.textContent=k?"필터 "+k:"필터";fb.className="fbtn"+(k?" on":"");
- node("active").textContent=k?("필터 적용 중: "+[state.hideFar?"먼 곳 빼기":"",state.grade.map(function(g){return GL[g]}).join("·"),state.price.map(function(p){return({free:"무료",paid:"유료",unknown:"요금 미확인"})[p]}).join("·"),state.martial?"격투기":"",state.sports.join("·")].filter(Boolean).join(" / ")):"";
+function render(){try{localStorage.setItem("kr-sports-filter",JSON.stringify({grade:state.grade,price:state.price,sports:state.sports,martial:state.martial}))}catch(e){}var items=filtered(),k=nf();var fb=node("fbtn");fb.textContent=k?"필터 "+k:"필터";fb.className="fbtn"+(k?" on":"");
+ node("active").textContent=k?("필터 적용 중: "+[state.hideFar?"먼 곳 빼기":"",state.grade.map(function(g){return GL[g]}).join("·"),state.price.map(function(p){return({free:"무료",paid:"유료",unknown:"요금 미확인"})[p]}).join("·"),state.martial?"격투기":"",state.sports.join("·")].filter(Boolean).join(" / ")):"";var ac=node("active");if(k){var cb=el("button","clr","해제");cb.type="button";cb.onclick=function(){node("fclear").onclick()};ac.appendChild(cb)}
  if(state.loading){node("v-list").replaceChildren(el("div","empty","경기 일정 불러오는 중…"));return}
  if(state.tab==="list")paintList(items);if(state.tab==="cal")paintCal(items);if(state.tab==="map")paintMap(items);paintFar()}
 function setTab(t){state.tab=t;document.querySelectorAll(".tabs button").forEach(function(b){b.className=b.dataset.tab===t?"on":""});node("v-list").hidden=t!=="list";node("v-cal").hidden=t!=="cal";node("v-map").hidden=t!=="map";render()}
 document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){setTab(b.dataset.tab)}});
 async function load(){state.loading=true;render();try{
  var res=await fetch("/sports/events?k="+encodeURIComponent(KEYK)+"&month="+encodeURIComponent(state.month),{cache:"no-store"});var p=await res.json();if(!res.ok||!p.ok)throw Error(p.error||("HTTP "+res.status));
- state.data=p.events||[];state.kinds=Array.from(new Set(state.data.map(function(a){return a.sport}))).sort();paintSports();paintSources(p);
+ state.data=p.events||[];state.kinds=Array.from(new Set(state.data.map(function(a){return a.sport}))).sort();state.sports=state.sports.filter(function(x){return state.kinds.indexOf(x)>=0});paintSports();paintSources(p);
  node("sub").textContent="대전·계룡 홈경기 · 두 달 "+state.data.length+"건 · 갱신 "+String(p.updated||"-").slice(5,16).replace("T"," ");
  }catch(e){state.data=[];node("sub").textContent="자료 불러오기 실패: "+e.message}finally{state.loading=false;render()}}
 node("prev").onclick=function(){var m=monthAdd(state.calMonth,-1);if(m<state.month)return;state.calMonth=m;state.selected="";render()};
@@ -1062,7 +1063,7 @@ details.off{margin:0 2px 12px;font-size:13px;color:#5d6b82}details.off summary{c
 details.more{margin-top:14px;font-size:12px;color:#5d6b82;line-height:1.7}details.more summary{cursor:pointer;font-weight:700;color:#4a5a72;padding:6px 0}.lock{color:#8a95a6;font-size:11px;margin-top:10px}
 dialog{border:0;border-radius:18px;width:min(520px,94vw);padding:20px;box-shadow:0 24px 80px #142a4b55}dialog::backdrop{background:#15284690}.close{display:flex;justify-content:flex-end;margin-top:12px}.close button{background:#eaf0f7;color:#254666;border:0;padding:10px 14px;border-radius:9px;font-weight:700;font-size:13px;cursor:pointer}
 #sheet{position:fixed;inset:auto 0 0 0;margin:0 auto;width:100%;max-width:760px;border-radius:18px 18px 0 0;max-height:82vh;overflow:auto;padding:16px 16px 22px}#sheet h3{margin:0 0 12px;font-size:17px;display:flex;justify-content:space-between}fieldset{border:0;margin:0 0 14px;padding:0}legend{font-size:12px;font-weight:750;color:#526078;margin-bottom:8px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid #dce4ee;background:#f8fafc;color:#3b4a62;padding:7px 10px;border-radius:9px;cursor:pointer;font-size:13px}.chip.selected{background:#e3f5ec;border-color:#2f9a6b;color:#17603f;font-weight:800}
-.sheetbtns{display:flex;gap:8px;margin-top:6px}.sheetbtns button{flex:1;border:0;border-radius:10px;padding:11px;font-size:14px;font-weight:700;cursor:pointer}#fclear{background:#eef2f7;color:#3b4a62}#fdone{background:#1f5c45;color:#fff}
+.sheetbtns{display:flex;gap:8px;margin-top:6px}.sheetbtns button{flex:1;border:0;border-radius:10px;padding:11px;font-size:14px;font-weight:700;cursor:pointer}#fclear{background:#eef2f7;color:#3b4a62}#fdone{background:#1f5c45;color:#fff}.clr{border:1px solid #cfd9e6;background:#fff;border-radius:7px;padding:2px 8px;font-size:12px;font-weight:700;color:#1f5c45;cursor:pointer;margin-left:6px}
 </style></head><body><main class="wrap">
 <div class="head"><div><h1>나들이 지도</h1><div class="sub" id="sub">불러오는 중…</div></div><button class="fbtn" id="fbtn" type="button">필터</button></div>
 <nav class="tabs" role="tablist"><button type="button" data-tab="list" class="on">목록</button><button type="button" data-tab="gantt">일정</button><button type="button" data-tab="map">지도</button></nav>
@@ -1083,6 +1084,7 @@ dialog{border:0;border-radius:18px;width:min(520px,94vw);padding:20px;box-shadow
 var KEYK=__OUT_K__;
 var PH={open:["낚시·운영 중","#1e9e5e"],unconfirmed:["기간 중 · 낚시 확인 전","#5b62c9"],planned:["개장 예정","#2c6fd1"],waiting:["결빙 대기","#e08a12"],postponed:["연기","#e08a12"],cancelled:["취소","#8a94a3"],ended:["끝남","#8a94a3"],permanent:["상시","#7b52c7"]};
 var st={data:[],kinds:{},kind:[],dist:"all",today:"",home:null,tab:"list"};
+try{var SV=JSON.parse(localStorage.getItem("kr-outings-filter")||"null");if(SV){st.kind=SV.kind||[];st.dist=SV.dist||"all"}}catch(e){}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=String(x);return e}
 function $(i){return document.getElementById(i)}
 function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
@@ -1136,8 +1138,8 @@ function paintMap(xs){if(!window.L){$("legend").textContent="지도를 불러오
 function chips(id,opts,key,multi){var r=$(id);r.replaceChildren();opts.forEach(function(o){var on=multi?(o[0]==="all"?!st[key].length:st[key].indexOf(o[0])>=0):st[key]===o[0];var b=el("button","chip"+(on?" selected":""),o[1]);b.type="button";
  b.onclick=function(){if(multi){if(o[0]==="all")st[key]=[];else{var i=st[key].indexOf(o[0]);if(i>=0)st[key].splice(i,1);else st[key].push(o[0])}}else st[key]=o[0];chips(id,opts,key,multi);render()};r.appendChild(b)})}
 var DIST=[["all","거리 전체"],["near","2시간 이내"],["far","2시간 넘음(1박 고려)"]],KOPTS=[];
-function render(){var xs=st.data.filter(ok),k=st.kind.length+(st.dist!=="all"?1:0),fb=$("fbtn");fb.textContent=k?"필터 "+k:"필터";fb.className="fbtn"+(k?" on":"");
- $("active").textContent=k?"필터 적용 중: "+[st.dist!=="all"?DIST.filter(function(d){return d[0]===st.dist})[0][1]:"",st.kind.map(function(x){return st.kinds[x]||x}).join("·")].filter(Boolean).join(" / "):"";
+function render(){try{localStorage.setItem("kr-outings-filter",JSON.stringify({kind:st.kind,dist:st.dist}))}catch(e){}var xs=st.data.filter(ok),k=st.kind.length+(st.dist!=="all"?1:0),fb=$("fbtn");fb.textContent=k?"필터 "+k:"필터";fb.className="fbtn"+(k?" on":"");
+ $("active").textContent=k?"필터 적용 중: "+[st.dist!=="all"?DIST.filter(function(d){return d[0]===st.dist})[0][1]:"",st.kind.map(function(x){return st.kinds[x]||x}).join("·")].filter(Boolean).join(" / "):"";var ac=$("active");if(k){var cb=el("button","clr","해제");cb.type="button";cb.onclick=function(){$("fclear").onclick()};ac.appendChild(cb)}
  if(st.tab==="list")paintList(xs);if(st.tab==="gantt")paintGantt(xs);if(st.tab==="map")paintMap(xs)}
 function setTab(t){st.tab=t;document.querySelectorAll(".tabs button").forEach(function(b){b.className=b.dataset.tab===t?"on":""});$("v-list").hidden=t!=="list";$("v-gantt").hidden=t!=="gantt";$("v-map").hidden=t!=="map";render()}
 document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){setTab(b.dataset.tab)}});
@@ -1145,7 +1147,7 @@ $("fbtn").onclick=function(){$("sheet").showModal()};$("fx").onclick=$("fdone").
 $("fclear").onclick=function(){st.kind=[];st.dist="all";chips("dist",DIST,"dist",false);chips("kinds",KOPTS,"kind",true);render()};$("close").onclick=function(){$("modal").close()};
 async function load(){try{var r=await fetch("/outings/places?k="+encodeURIComponent(KEYK),{cache:"no-store"});var p=await r.json();if(!r.ok||!p.ok)throw Error(p.error||("HTTP "+r.status));
  st.data=p.places||[];st.kinds=p.kinds||{};st.today=p.today;st.home=p.home;
- var ks=Object.keys(st.kinds).filter(function(k){return st.data.some(function(v){return v.kind===k})});KOPTS=[["all","전체"]].concat(ks.map(function(k){return [k,st.kinds[k]]}));
+ var ks=Object.keys(st.kinds).filter(function(k){return st.data.some(function(v){return v.kind===k})});st.kind=st.kind.filter(function(x){return ks.indexOf(x)>=0});KOPTS=[["all","전체"]].concat(ks.map(function(k){return [k,st.kinds[k]]}));
  chips("kinds",KOPTS,"kind",true);chips("dist",DIST,"dist",false);
  var lv=st.data.filter(live).length;$("sub").textContent="빙어·얼음낚시·아이 체험 · "+lv+"곳 · 갱신 "+String(p.updated||"-").slice(5,16).replace("T"," ");
  $("notice").textContent="판정 루틴이 하루 두 번 공식 공지·보도를 확인해 고칩니다. '낚시·운영 중'은 축제 개막이 아니라 얼음낚시·체험이 실제로 열린 것이 확인된 곳입니다. 얼음은 당일 바뀔 수 있으니 출발 전 공식 링크를 확인해 주세요. 차로 시간이 없으면 직선거리로 어림합니다.";
