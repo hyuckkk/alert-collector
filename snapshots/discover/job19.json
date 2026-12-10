@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-10T11:07:52+09:00",
+ "updated": "2026-12-10T12:07:52+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 100,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "최상기 인제군수 시정연설... 인제의 미래 100년 성장 청사진 제시 - 경기뉴스원",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IbTJEQXR5UTdlQlpxRWhsZkNLeW9GcmtpUVRMOTNTYzdhOGwxREZkSjVCa05keDdOMkI0UDV6a0lyREkwMWhSY1FQNGkway1QQ3FPcFkyOFViZVJUVGtJM19pbw?oc=5",
+   "pub": "Tue, 08 Dec 2026 00:11:10 GMT",
+   "engine": "gnews",
+   "query": "인제 빙어축제",
+   "first_seen": "2026-12-10T12:07:52+09:00"
+  },
   {
    "title": "김세훈 화천군수 얼음아 꽁꽁 얼어라…첫 산천어축제 앞두고 겨울비 - 아주경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93QlVwd01Gby1TUjZodWxLcUFKMEc5ekhPWFVRNS1hd3pveEF3MFFFOHR4NngtUERzWXRIU2ZSRjU2VUp3ZFFZc2E2WTVlRkF6Y0xtcmZ3WGdRd9IBWEFVX3lxTE45NDA5dzJUU1hoU1ltN3lTWjE0LTYtWkluNjJxc3ZIenFWOWJEZk9GRVBGdDVpdGI2RWw3X1NsT3NTMmZVVWFIRmdfVVlkTlVrVHllRmVvQ0g?oc=5",
@@ -21068,15 +21076,10 @@
    "engine": "naver_cafe",
    "query": "빙어 얼음낚시 개장",
    "first_seen": "2026-12-08T22:07:50+09:00"
-  },
-  {
-   "title": "구입한지 일주일된 세종난로텐트 입니다 인터넷 검색하면 자세한 사양 나와요 빙어 낚시가서 사용해볼까하고 구입했는데 막상 펴보니 텐트에 가려서 낚시를 할수가 없을것 같아요 그렇다고 얼음 구멍위에 놓고 하기도 그렇네요 옆으로 놓고 사용해야 할듯요 4만원 주고 샀는데... 필요하시면 27000원 무료배송으로 보내드려요..",
-   "url": "https://cafe.naver.com/hssoon/428907?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imhzc29vbiIsImFydGljbGVJZCI6NDI4OTA3LCJpc3N1ZWRBdCI6MTc5NjczNzk4MzM0MH0.eWoc6jvQDWmDinen7obJbAN0y97bKHNh9m7XmmYLaMo&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-08T22:07:50+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '얼음낚시 취소 얼음 두께': HTTP Error 429: Too Many Requests"
+ ],
  "skipped_for_time": 0
 }

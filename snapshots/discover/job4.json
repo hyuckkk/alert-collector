@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T11:07:52+09:00",
+ "updated": "2026-12-10T12:07:52+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 59,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "2027 괴산빨간맛페스티벌, 내년 5월 21~23일 개최 - 경충일보",
@@ -21038,7 +21038,8 @@
   }
  ],
  "errors": [
-  "gnews '세종 불꽃 예산 사업계획 회의록': HTTP Error 429: Too Many Requests"
+  "gnews '세종 불꽃 행사 용역 과업지시서': HTTP Error 429: Too Many Requests",
+  "gnews '불꽃놀이 대신 드론쇼 대전': HTTP Error 429: Too Many Requests"
  ],
  "skipped_for_time": 0
 }
