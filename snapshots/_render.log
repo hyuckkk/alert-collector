@@ -1,41 +1,54 @@
-[djbea-biz-pbnc] rendered 2229 chars CHANGED
-[chungbuk-picturebookgarden-programs] rendered 2433 chars CHANGED
-[leis-xcworks-race-list] rendered 1081 chars CHANGED
-[blog-oh_sis-224503798348] rendered 4344 chars CHANGED
-[blog-leeseojae1-224497311286] rendered 5585 chars CHANGED
-[blog-lse900-hanbat-100th-concert] rendered 1840 chars CHANGED
-[sj1388-program-board] rendered 2131 chars CHANGED
-[nol-product-26017385] rendered 3239 chars CHANGED
-[ncrc-gap-care-guide] rendered 1165 chars CHANGED
-[ncrc-gap-care-center-list] rendered 2227 chars CHANGED
-[yonseinmall-notice] rendered 3180 chars CHANGED
-[sje-math-expr-371] rendered 1232 chars CHANGED
-[sje-math-expr-372] rendered 1228 chars CHANGED
-[ticketlink-notice] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/help/notice']' timed out after 75 seconds
-[yuseong-lib-lecture-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[djkids-program-notice] rendered 1215 chars CHANGED
+[kaist-orchestra-appassionato-booking] rendered 187 chars CHANGED
+[naver-blog-kaist-chorus-39th] rendered 10567 chars CHANGED
+[dmak-main] rendered 533 chars CHANGED
+[vol-djv1365-notice] rendered 1461 chars CHANGED
+[yes24-notice-18875] rendered 196 chars CHANGED
+[naver-booking-kids-circus-daejeon] rendered 2946 chars CHANGED
+[smart-science-exhibitions-list] RENDER ERROR rendered but too little text (55 chars)
+[sejong-citylib-main] RENDER ERROR Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://library.sejong.go.kr/
 Call log:
-  - navigating to "https://lib.yuseong.go.kr/web/program/lectureList.do", waiting until "domcontentloaded"
+  - navigating to "https://library.sejong.go.kr/", waiting until "domcontentloaded"
 
-[blog-gotaekmusicfesta-224426168539] rendered 2685 chars CHANGED
-[ysfesta-main] rendered 133 chars CHANGED
-[nol-nutcracker-daejeon] rendered 5358 chars CHANGED
-[clipservice-dad-and-me-daejeon] RENDER ERROR rendered but too little text (0 chars)
-[mara1080-goldrun-geumsan] rendered 4301 chars CHANGED
-[runningon-schedule-open] rendered 9733 chars CHANGED
-[leis-ski-snowon] rendered 653 chars CHANGED
-[leis-ski-snowon-notices] rendered 1022 chars CHANGED
-[leis-spectator-archery-current] rendered 8340 chars CHANGED
-[foresttrip-notice] rendered 141 chars same
-[foresttrip-main] rendered 7350 chars CHANGED
-[koreanair-promo-2610prg] rendered 56374 chars CHANGED
-[koreanair-promo-list] rendered 61515 chars CHANGED
-[djac-perf-5487] rendered 3947 chars CHANGED
-[nol-product-26015783] rendered 3093 chars CHANGED
-[nol-product-26016080] rendered 3110 chars CHANGED
-[leis-cycling-cbsports-list] rendered 1012 chars CHANGED
-[epost-fsale-coupon] rendered 1337 chars CHANGED
-[sejong-notice-gogohak-festa] rendered 1256 chars CHANGED
-[sejong-notice-gogohak-festa-alt] rendered 1256 chars CHANGED
-[kopis-perf-kids-circus-daejeon-2027] rendered 7787 chars same
-[sejong-notice-yeondong-storyfest] rendered 2167 chars CHANGED
-[djkids-main] rendered 2292 chars CHANGED
+[leis-cycling-speedagency] rendered 337 chars CHANGED
+[kywa-camp-reservation-list] rendered 3673 chars same
+[blog-mandoodad-224482518648] rendered 3913 chars CHANGED
+[ticketlink-product-64315] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.ticketlink.co.kr/product/64315", waiting until "domcontentloaded"
+
+[naver-booking-1771764] rendered 2278 chars CHANGED
+[perthmint-live-aid-2oz-pt] rendered 6370 chars CHANGED
+[ticketlink-facility-product-67083] rendered 222174 chars CHANGED
+[blog-cnos-224498272322] rendered 1302 chars CHANGED
+[oworld-performance] rendered 426 chars CHANGED
+[djkids-musical] rendered 1679 chars CHANGED
+[geumriver-dam] rendered 4513 chars CHANGED
+[woosongart-schedule] rendered 599 chars CHANGED
+[ticketlink-kids-cat-daejeon] rendered 302034 chars CHANGED
+[gongjeon-kids] rendered 613 chars CHANGED
+[mnd-main] rendered 16521 chars CHANGED
+[fsale-main] rendered 4516 chars CHANGED
+[fsale-onnuri] rendered 357 chars same
+[gcfct-schedule] rendered 372 chars CHANGED
+[royal-khs-events] rendered 1206 chars same
+[expo-park] rendered 761 chars CHANGED
+[nol-upcoming-notice] rendered 13486 chars CHANGED
+[nol-notice-kotgumeong-daejeon] rendered 13515 chars CHANGED
+[ticketlink-notice-mobile] rendered 381950 chars CHANGED
+[pyoungsong-performance] rendered 1268 chars same
+[dsecc-programs] rendered 2110 chars CHANGED
+[seogu-exprn-list] rendered 799 chars CHANGED
+[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
+
+[chuncheon-festival-news-464131] rendered 1061 chars CHANGED
+[pyeongtaek-news-board] rendered 3168 chars CHANGED
+[pyeongtaek-festival-alrimi] rendered 2398 chars CHANGED
+[pyeongtaek-gosi] rendered 1675 chars CHANGED
+[naver-cafe-everandon-main] rendered 495 chars CHANGED
+[naver-cafe-everandon-252] rendered 2764 chars CHANGED
+[naver-cafe-everandon-251] rendered 2741 chars CHANGED
+[jeonju-board-jeollagamyeong] rendered 1949 chars CHANGED
+[onsejong-localo-main] rendered 2512 chars CHANGED
