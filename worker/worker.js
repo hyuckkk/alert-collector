@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-10-format-v1";
+const BUILD = "2026-12-10-format-v2-fallback";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -159,6 +159,10 @@ export function renderHtml(text) {
     if (st) first = false;
     return out;
   }).join("\n");
+}
+// 서식 거절 때 쓰는 꾸밈 없는 글: **굵게** 표시를 떼고 [이름](주소)는 "이름 주소"로
+export function plainText(text) {
+  return String(text).replace(/\[([^\]\n]{1,60})\]\((https?:\/\/[^\s)]+)\)/g, "$1 $2").replace(/\*\*([^*\n]+)\*\*/g, "$1");
 }
 function buttonsMarkup(nid, items) {
   const rows = [];
@@ -452,7 +456,12 @@ async function run(env) {
     const rec = { notification_id: p.nid, outbox_id: p.oid, category: p.category, bot: BOT_LABEL[p.category], chat_id: Number(env.CHAT_ID),
       event_ids: p.items.map((i) => i.event_id), item_count: p.items.length, dropped_items: p.dropped, content_hash: p.textHash,
       origin_id: p.data.origin_id || null, created_at: nowIso(), sent_at: null, message_id: null, ok: false, error: null, retracted: false, via: "worker" };
-    const r = tok ? await tg(tok, "sendMessage", { chat_id: env.CHAT_ID, ...payload }) : { ok: false, description: "no token" };
+    let r = tok ? await tg(tok, "sendMessage", { chat_id: env.CHAT_ID, ...payload }) : { ok: false, description: "no token" };
+    // 서식(굵게·링크)이 텔레그램에서 거절되면(can't parse entities) 꾸밈 없이 원문 글자로 한 번 더 보낸다(2026-12-10)
+    if (!r.ok && /parse entities|can't parse/i.test(String(r.description || "")) && SUB + 8 < SUB_LIMIT) {
+      delete payload.parse_mode; payload.text = plainText(p.text); rec.format_fallback = true;
+      r = await tg(tok, "sendMessage", { chat_id: env.CHAT_ID, ...payload });
+    }
     if (r.ok) {
       rec.ok = true; rec.sent_at = nowIso(); rec.message_id = r.result.message_id;
       const extras = {};

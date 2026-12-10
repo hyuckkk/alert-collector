@@ -14,3 +14,6 @@ const b = renderHtml("🚨 취소\n\n📌 옛 행사\n📅 일시  12/1");
 if (!b.startsWith("<b>🚨 취소</b>") || !b.includes("<b>📌 옛 행사</b>") || b.includes("<b>📅")) fail("옛 서식", b);
 if (renderHtml("\n\n제목\n본문").split("\n")[2] !== "<b>제목</b>") fail("앞 빈 줄 건너뛰고 첫 글 줄");
 console.log("render ok");
+const { plainText } = await import(f);
+if (plainText("**접수 시작**\n[신청](https://a.example/x) | [지도](https://m.example/y)") !== "접수 시작\n신청 https://a.example/x | 지도 https://m.example/y") fail("꾸밈 없는 글", plainText("**접수 시작**\n[신청](https://a.example/x) | [지도](https://m.example/y)"));
+console.log("plain ok");
