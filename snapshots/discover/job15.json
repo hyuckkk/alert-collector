@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-10T09:07:51+09:00",
+ "updated": "2026-12-10T10:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 15,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "대강면 지역사회보장협의체, KBS ‘동행’ 출연 가정에 따뜻한 손길 - 메가충청뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fVzdDS1Y2V3NBckFlT1RkX2Rvb1JZbDJia1l0bXF0S256WVZ1NE1ycTdscktreUNHUXdRT2RiUWI5bElIeWJWY0NiUFN0MkNTSnlkSkdBUHVaaVFLbHZuRl93Q3dYUmV4ZGx4dg?oc=5",
+   "pub": "Wed, 09 Dec 2026 23:13:41 GMT",
+   "engine": "gnews",
+   "query": "대전 자원봉사센터 가족 봉사",
+   "first_seen": "2026-12-10T10:07:50+09:00"
+  },
   {
    "title": "한국조폐공사 '대전 자원봉사자의 날' 대전시장 기관표창 수상 - 뉴데일리 충청세종",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBONEhjQm05RzZrRmM0VFV3NkN4N0hTRXF1Zm1BWnVlM2dab3g2aURicFZrVzFVWjEwYUJmTHdNLWVkY0wtWS1SZVQwVzRHYTJNaWZVeGN4aEtmbFRWMFc2SnJEV01rZlVRVUVSS3FBdkl3V1RjaDB6OWM0bVI0cmvSAX9BVV95cUxQTjRIY0JtOUc2a0ZjNFRVdzZDeDdIU0VxdWZtQVp1ZTNnWm94NmlEYnBWa1cxVVoxMGFCZkx3TS1lZGNMLVktUmVUMFc0R2EyTWlmVXhjeGhLZmxUVjBXNkpyRFdNa2ZVUVVFUktxQXZJd1dUY2gwejljNG1SNHJr?oc=5",
@@ -21120,17 +21128,19 @@
    "engine": "naver_cafe",
    "query": "유등천 정화 활동 참여자 모집",
    "first_seen": "2026-12-08T20:07:50+09:00"
-  },
-  {
-   "title": "Satish Chandra의 [History of Medieval India(800-1700)]를 계속 살펴보자 제10장 북인도의 제국 패권을 둘러싼 투쟁 ― I(약 1400–1525년) 델리 술탄국(Delhi Sultanat)의 쇠약이 심화되고, 1398년 티무르(Timur)가 델리를 공격한 데 이어 투글루크 왕조(Tughlaq)의 국왕이 수도에서 도주하",
-   "url": "https://cafe.naver.com/booheong/239908?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJvb2hlb25nIiwiYXJ0aWNsZUlkIjoyMzk5MDgsImlzc3VlZEF0IjoxNzk2NzI5MjQ4MzQzfQ.5A4P1Zt7dxW0tzOGeL9A4pvbv2bbyMsqm-lKKiUN5zI&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-08T20:07:50+09:00"
   }
  ],
  "errors": [
-  "gnews '대전 가족 자원봉사 초등학생': HTTP Error 429: Too Many Requests"
+  "gnews '대전 유기동물보호소 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '유성구 가족 자원봉사 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 김장 나눔 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족봉사단 모집': HTTP Error 503: Service Unavailable",
+  "gnews '유등천 정화 활동 참여자 모집': HTTP Error 503: Service Unavailable",
+  "gnews '세종 가족봉사단 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족 자원봉사 초등학생': HTTP Error 503: Service Unavailable",
+  "gnews '1365 대전 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 플로깅 가족 참여': HTTP Error 503: Service Unavailable",
+  "gnews '대전 나눔 꾸러미 만들기 봉사': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
