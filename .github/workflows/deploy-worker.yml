@@ -20,6 +20,8 @@ jobs:
         run: node worker/test/card.mjs
       - name: 나들이 지도 시험
         run: node worker/test/outings.mjs
+      - name: 알림 서식 시험
+        run: node worker/test/render.mjs
       - name: Upload worker/worker.js to Cloudflare (keeps existing secrets/vars)
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}

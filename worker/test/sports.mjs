@@ -70,7 +70,7 @@ console.log("ok sports");
   if ((await W.sportsWeekly({ ...wenv, SENDER_PAUSED: "1" })).skipped !== "paused") fail("발송 멈춤이면 안 보냄");
   sent.length = 0;
   const one = await W.sportsWeekly(wenv, true);
-  if (one.sent !== 1 || String(sent[0].chat_id) !== "111" || !sent[0].text.startsWith("[시험 발송]") || !sent[0].text.includes("/outings?k=")) fail("시험 발송은 소유자에게만", { one, sent });
+  if (one.sent !== 1 || String(sent[0].chat_id) !== "111" || !sent[0].text.startsWith("[시험 발송]") || !sent[0].text.includes("/outings?k=") || sent[0].parse_mode !== "HTML") fail("시험 발송은 소유자에게만", { one, sent });
   if ((await W.sportsRoute(new Request("https://w.example/sports/weekly-test", { method: "POST" }), wenv, new URL("https://w.example/sports/weekly-test"))).status !== 403) fail("시험 발송은 관리 키 필요");
   console.log("ok sports weekly");
 }
