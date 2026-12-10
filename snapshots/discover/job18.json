@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-10T14:07:51+09:00",
+ "updated": "2026-12-10T15:07:49+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 28,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "체험단에 선정되어서 클립을 올렸기 때문에 블로그 포스팅 의무가 있는 건 아니지만 강릉에서만 맛볼 수 있는 이색적인 김밥 메뉴를 만나볼 수 있고 피크닉용으로 좋아보여서 도움이... 꼬막김밥은 오동통하고 신선한 벌교꼬막살, 매콤달콤한 양념장이 들어가서 마찬가지로 느끼하지 않게 먹을 수 있어요. 꼬막김밥의 경우 다른 곳에서 맛보기 힘든 메뉴라 강릉역맛집... 새",
+   "url": "https://blog.naver.com/gksrudwjd/224509859374",
+   "engine": "naver_blog",
+   "query": "꼬막 체험 벌교",
+   "first_seen": "2026-12-10T15:07:49+09:00"
+  },
   {
    "title": "갯벌이 넓게 드러나 조개 캐기 체험도 돼요. 숙소에서 갯벌체험 장비도 빌려줘요. 해변에 바닷길 시간표 안내판이 있어요. 도착하면 시간부터 보고 일정을 짜세요. 방은 넓은 편이에요 거실과 큰 방이... [비체팰리스 무창포 최저가 보러가기] & #비체팰리스 #무창포해수욕장 #보령숙소 #무창포숙소 #비체팰리스조식 #보령여행 #서해바다숙소 #아이랑바다여행 #겨울바",
    "url": "https://cafe.naver.com/sinjoung/2084?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNpbmpvdW5nIiwiYXJ0aWNsZUlkIjoyMDg0LCJpc3N1ZWRBdCI6MTc5Njg3OTQ0OTcyNX0.8RRNST6QUFkdiwrfBexGtyxrQwLP4PGAOauF-ERlFLA&q=%ec%a1%b0%ea%b0%9c%ec%9e%a1%ec%9d%b4%20%ea%b0%af%eb%b2%8c%20%ec%b2%b4%ed%97%98%20%ea%b0%80%ec%a1%b1&tc=naver_search",
@@ -7990,6 +7997,10 @@
    "first_seen": "2026-12-07T15:16:51+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 2
+ "errors": [
+  "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable",
+  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
+  "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable"
+ ],
+ "skipped_for_time": 6
 }
