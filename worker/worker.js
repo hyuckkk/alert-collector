@@ -1042,76 +1042,114 @@ async function outingsPlaces(env) {
   return new Response(JSON.stringify({ ok: true, today, updated: feed.updated || null, home: DAEJEON, kinds: OUT_KINDS, places }), { headers: H });
 }
 const OUTINGS_PAGE = String.raw`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><title>나들이 지도</title><style>
-:root{font-family:system-ui,-apple-system,Segoe UI,Apple SD Gothic Neo,sans-serif;color:#172234;background:#f4f6fa}*{box-sizing:border-box}body{margin:0}.wrap{max-width:1100px;margin:0 auto;padding:22px 16px 50px}
-h1{font-size:26px;letter-spacing:-.8px;margin:4px 0}p{margin:5px 0;line-height:1.6}.eyebrow{font-size:12px;letter-spacing:1.5px;font-weight:800;color:#1f7a5a}.subtitle{color:#66738a;font-size:13px}.share{display:inline-block;background:#fff;border:1px solid #d9e2ef;padding:8px 12px;border-radius:10px;font-size:12px;margin-top:8px}
-.filters{background:#fff;border:1px solid #dce4ef;border-radius:16px;padding:14px;margin:14px 0;display:grid;grid-template-columns:1.4fr 1.2fr 1fr;gap:14px}fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-size:12px;font-weight:750;color:#526078;margin-bottom:8px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid #dce4ee;background:#f8fafc;color:#3b4a62;padding:8px 11px;border-radius:9px;cursor:pointer;font-size:13px}.chip.selected{background:#e3f5ec;border-color:#2f9a6b;color:#17603f;font-weight:800}
-#map{height:480px;border-radius:14px;z-index:0;border:1px solid #dce4ef}.legend{font-size:12px;color:#5a6a80;margin:8px 2px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 10px;vertical-align:-1px}
-.pin{display:flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-size:15px;border:2px solid #fff;box-shadow:0 1px 5px #0007;width:32px;height:32px}.pin.dim{opacity:.55}.home{background:#e0245e;width:16px;height:16px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 4px #0007}
-.list{margin-top:14px}.list h3{font-size:16px;margin:4px 2px 10px}.item{background:#fff;border:1px solid #e0e7f0;border-radius:13px;padding:13px 14px;margin:9px 0;cursor:pointer}.item:hover{border-color:#8fcbb0}.item strong{font-size:15px}.item p{font-size:12.5px;color:#55647a;margin-top:4px}
-.tag{font-size:11px;border-radius:6px;padding:3px 7px;display:inline-block;margin:0 5px 4px 0;background:#eef2f7;color:#3d4c63}.st-open{background:#dff5e9;color:#17703f}.st-planned{background:#e4eefc;color:#22579b}.st-unconfirmed{background:#eef0fb;color:#4b4f9e}.st-waiting,.st-postponed{background:#fdf0d9;color:#8a5a0c}.st-cancelled,.st-ended{background:#eceff3;color:#6b7686}.st-permanent{background:#efe8fb;color:#5b3e99}.smelt-y{background:#dcf2fb;color:#0c6b8e}.smelt-n{background:#f6e6e6;color:#8e2f2f}
+:root{font-family:system-ui,-apple-system,Segoe UI,Apple SD Gothic Neo,sans-serif;color:#172234;background:#f4f6fa}*{box-sizing:border-box}body{margin:0}.wrap{max-width:760px;margin:0 auto;padding:16px 14px 40px}
+h1{font-size:22px;letter-spacing:-.6px;margin:0}.head{display:flex;justify-content:space-between;align-items:center;gap:10px}.sub{color:#6b7890;font-size:12px;margin-top:3px}
+.fbtn{border:1px solid #cfd9e6;background:#fff;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:700;color:#1f5c45;cursor:pointer;white-space:nowrap}.fbtn.on{background:#1f5c45;color:#fff;border-color:#1f5c45}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);background:#e7ecf3;border-radius:11px;padding:3px;margin:12px 0 10px}.tabs button{border:0;background:transparent;padding:8px 0;border-radius:9px;font-size:14px;font-weight:700;color:#5b6a80;cursor:pointer}.tabs button.on{background:#fff;color:#172234;box-shadow:0 1px 3px #0002}
+.active{font-size:12px;color:#6b7890;margin:-2px 2px 8px}
+.sec{background:#fff;border:1px solid #dfe6ef;border-radius:14px;padding:4px 12px 6px;margin-bottom:12px}.sec h2{font-size:15px;margin:10px 0 4px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}.sec h2 small{font-weight:500;color:#7a879a;font-size:12px;white-space:nowrap}.sec.hi{border-color:#9fd6bc;background:#f6fcf9}
+.row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid #f0f3f7;cursor:pointer}.row:last-child{border-bottom:0}
+.ttl{font-size:14px;font-weight:650;line-height:1.35;min-width:0}.meta{font-size:12px;color:#6b7890;margin-top:2px;line-height:1.45}.note{font-size:12px;color:#8a6a2a;margin-top:2px;line-height:1.45}
+.right{text-align:right;font-size:12px;color:#3c5a80;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}.right small{display:block;font-weight:500;color:#8a95a6}
+.empty{color:#6b7890;font-size:13px;padding:8px 2px 12px;line-height:1.5}
+details.off{margin:0 2px 12px;font-size:13px;color:#5d6b82}details.off summary{cursor:pointer;font-weight:700;padding:6px 0}
+#map{height:62vh;min-height:360px;border-radius:12px;z-index:0;border:1px solid #dce4ef}.legend{font-size:12px;color:#5a6a80;margin:8px 2px;line-height:1.8}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 8px;vertical-align:-1px}
+.pin{display:flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-size:15px;border:2px solid #fff;box-shadow:0 1px 5px #0007;width:30px;height:30px}.home{background:#e0245e;width:16px;height:16px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 4px #0007}
+.gantt{background:#fff;border:1px solid #dfe6ef;border-radius:14px;padding:12px;overflow-x:auto}.gm{display:grid;grid-template-columns:118px 1fr;font-size:11px;color:#7a879a;margin-bottom:6px}.gm .mh{display:flex}.gm .mh span{flex:1;border-left:1px solid #e3e8ef;padding-left:3px}
+.gr{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:0;margin:5px 0;cursor:pointer}.gr .gn{font-size:12px;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:6px}.gt{position:relative;height:18px;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(33.333% - 1px),#eef2f7 calc(33.333% - 1px),#eef2f7 33.333%)}.gb{position:absolute;top:3px;height:12px;border-radius:6px}.gtoday{position:absolute;top:-4px;bottom:-4px;width:2px;background:#e0245e}
 .pop b{display:block;font-size:14px;margin-bottom:4px}.pop p{margin:3px 0;font-size:12.5px}.acts a{display:inline-block;padding:7px 10px;border-radius:8px;font-weight:700;font-size:12.5px;text-decoration:none;margin:6px 6px 0 0;color:#fff;background:#03c75a}.acts a.off{background:#2b6cb0}
-.notice{color:#697991;font-size:12px;line-height:1.65;margin-top:14px}.empty{color:#78879c;background:#fff;padding:22px;text-align:center;border-radius:12px;font-size:13px;border:1px solid #e0e7f0}
-@media(max-width:760px){.filters{grid-template-columns:1fr}#map{height:360px}h1{font-size:22px}.wrap{padding:16px 12px 40px}}
-</style></head><body><main class="wrap"><div class="eyebrow">KOREA · FAMILY OUTINGS</div><h1>나들이 지도</h1><p class="subtitle">전국 빙어·얼음낚시와 아이 체험 행사 | 대전에서 걸리는 시간 함께 표시</p><span class="share">🔒 개인 링크 · 다른 사람에게 보내지 마세요</span>
-<section class="filters"><fieldset><legend>종류</legend><div class="chips" id="kinds"></div></fieldset><fieldset><legend>상태</legend><div class="chips" id="phases"></div></fieldset><fieldset><legend>시기 · 거리</legend><div class="chips" id="when"></div><div class="chips" id="dist" style="margin-top:6px"></div></fieldset></section>
-<div id="map"></div><div class="legend" id="legend"></div>
-<section class="list" id="list"><h3>불러오는 중…</h3></section>
-<p class="notice" id="notice"></p></main><script>
+.tag{font-size:11px;border-radius:6px;padding:2px 6px;display:inline-block;margin:0 4px 2px 0;background:#eef2f7;color:#3d4c63}.st-open{background:#dff5e9;color:#17703f}.st-planned{background:#e4eefc;color:#22579b}.st-unconfirmed{background:#eef0fb;color:#4b4f9e}.st-waiting,.st-postponed{background:#fdf0d9;color:#8a5a0c}.st-cancelled,.st-ended{background:#eceff3;color:#6b7686}.st-permanent{background:#efe8fb;color:#5b3e99}
+details.more{margin-top:14px;font-size:12px;color:#5d6b82;line-height:1.7}details.more summary{cursor:pointer;font-weight:700;color:#4a5a72;padding:6px 0}.lock{color:#8a95a6;font-size:11px;margin-top:10px}
+dialog{border:0;border-radius:18px;width:min(520px,94vw);padding:20px;box-shadow:0 24px 80px #142a4b55}dialog::backdrop{background:#15284690}.close{display:flex;justify-content:flex-end;margin-top:12px}.close button{background:#eaf0f7;color:#254666;border:0;padding:10px 14px;border-radius:9px;font-weight:700;font-size:13px;cursor:pointer}
+#sheet{position:fixed;inset:auto 0 0 0;margin:0 auto;width:100%;max-width:760px;border-radius:18px 18px 0 0;max-height:82vh;overflow:auto;padding:16px 16px 22px}#sheet h3{margin:0 0 12px;font-size:17px;display:flex;justify-content:space-between}fieldset{border:0;margin:0 0 14px;padding:0}legend{font-size:12px;font-weight:750;color:#526078;margin-bottom:8px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid #dce4ee;background:#f8fafc;color:#3b4a62;padding:7px 10px;border-radius:9px;cursor:pointer;font-size:13px}.chip.selected{background:#e3f5ec;border-color:#2f9a6b;color:#17603f;font-weight:800}
+.sheetbtns{display:flex;gap:8px;margin-top:6px}.sheetbtns button{flex:1;border:0;border-radius:10px;padding:11px;font-size:14px;font-weight:700;cursor:pointer}#fclear{background:#eef2f7;color:#3b4a62}#fdone{background:#1f5c45;color:#fff}
+</style></head><body><main class="wrap">
+<div class="head"><div><h1>나들이 지도</h1><div class="sub" id="sub">불러오는 중…</div></div><button class="fbtn" id="fbtn" type="button">필터</button></div>
+<nav class="tabs" role="tablist"><button type="button" data-tab="list" class="on">목록</button><button type="button" data-tab="gantt">일정</button><button type="button" data-tab="map">지도</button></nav>
+<div class="active" id="active"></div>
+<section id="v-list"></section>
+<section id="v-gantt" hidden></section>
+<section id="v-map" hidden><div id="map"></div><div class="legend" id="legend"></div></section>
+<details class="more"><summary>자료 출처 · 안내</summary><p id="notice"></p></details>
+<p class="lock">개인 링크입니다. 다른 사람에게 보내지 마세요.</p>
+</main>
+<dialog id="sheet"><h3>필터 <button type="button" class="chip" id="fx">닫기</button></h3>
+<fieldset><legend>거리</legend><div class="chips" id="dist"></div></fieldset>
+<fieldset><legend>종류</legend><div class="chips" id="kinds"></div></fieldset>
+<div class="sheetbtns"><button type="button" id="fclear">모두 해제</button><button type="button" id="fdone">적용</button></div></dialog>
+<dialog id="modal"><div id="modal-body"></div><div class="close"><button type="button" id="close">닫기</button></div></dialog><script>
 (function(){
 "use strict";
 var KEYK=__OUT_K__;
-var PH={open:["운영 중","#1e9e5e"],unconfirmed:["기간 중 · 개장 확인 전","#5b62c9"],planned:["개장 예정","#2c6fd1"],waiting:["결빙 대기","#e08a12"],postponed:["연기","#e08a12"],cancelled:["취소","#8a94a3"],ended:["끝남","#8a94a3"],permanent:["상시","#7b52c7"]};
-var st={data:[],kinds:{},kind:[],phase:"live",when:"all",dist:"all",today:""};
+var PH={open:["낚시·운영 중","#1e9e5e"],unconfirmed:["기간 중 · 낚시 확인 전","#5b62c9"],planned:["개장 예정","#2c6fd1"],waiting:["결빙 대기","#e08a12"],postponed:["연기","#e08a12"],cancelled:["취소","#8a94a3"],ended:["끝남","#8a94a3"],permanent:["상시","#7b52c7"]};
+var st={data:[],kinds:{},kind:[],dist:"all",today:"",home:null,tab:"list"};
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=String(x);return e}
 function $(i){return document.getElementById(i)}
 function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function md(d){return d?+d.slice(5,7)+"/"+ +d.slice(8,10):""}
-function period(v){return v.start&&v.end?md(v.start)+" ~ "+md(v.end):(v.start?md(v.start)+" ~":"기간 미확인")}
+function period(v){return v.start&&v.end?md(v.start)+"~"+md(v.end):(v.start?md(v.start)+"~":"기간 미확인")}
 function addDays(d,n){var x=new Date(d+"T00:00:00Z");x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)}
 function weekend(){var t=st.today,dow=new Date(t+"T00:00:00Z").getUTCDay(),sat=dow===0?addDays(t,-1):addDays(t,6-dow);return [sat,addDays(sat,1)]}
 function naver(v){return "https://map.naver.com/p/search/"+encodeURIComponent((v.region||"")+" "+(v.place||v.title))}
 function mins(v){return v.drive_min!=null?v.drive_min:(v.km!=null?Math.round(v.km*1.35/70*60):null)}
-function driveTxt(v){return (v.drive&&v.drive!=="미확인"?"대전에서 차로 "+v.drive:"차로 시간 미확인")+(v.km!=null?" · 직선 "+v.km+"km":"")}
-function smeltTag(v){return v.kind!=="icefish"?null:v.smelt===true?["smelt-y","빙어 있음"]:v.smelt===false?["smelt-n","빙어 없음"+(v.fish?" · "+v.fish:"")]:["","빙어 미확인"]}
-function chips(id,opts,key,multi){var r=$(id);r.replaceChildren();opts.forEach(function(o){var on=multi?(o[0]==="all"?!st[key].length:st[key].indexOf(o[0])>=0):st[key]===o[0];var b=el("button","chip"+(on?" selected":""),o[1]);b.type="button";b.setAttribute("aria-pressed",on);
- b.onclick=function(){if(multi){if(o[0]==="all")st[key]=[];else{var i=st[key].indexOf(o[0]);if(i>=0)st[key].splice(i,1);else st[key].push(o[0])}}else st[key]=o[0];chips(id,opts,key,multi);render()};r.appendChild(b)})}
-function ok(v){if(st.kind.length&&st.kind.indexOf(v.kind)<0)return false;
- var live=v.phase!=="cancelled"&&v.phase!=="ended";if(st.phase==="live"&&!live)return false;if(st.phase==="open"&&v.phase!=="open"&&v.phase!=="permanent")return false;if(st.phase==="off"&&live)return false;
- if(st.when==="weekend"){var w=weekend();if(!(v.phase==="permanent"||((!v.start||v.start<=w[1])&&(!v.end||v.end>=w[0]))))return false}
- if(st.when==="month"){var e=addDays(st.today,30);if(!(v.phase==="permanent"||((!v.start||v.start<=e)&&(!v.end||v.end>=st.today))))return false}
- var m=mins(v);if(st.dist==="near"&&!(m!=null&&m<=120))return false;if(st.dist==="far"&&!(m==null||m>120))return false;return true}
+function hm(m){if(m==null)return "시간?";var h=Math.floor(m/60),r=m%60;return (h?h+"시간":"")+(r?(h?" ":"")+r+"분":"")}
+function smelt(v){return v.kind!=="icefish"?"":v.smelt===true?"빙어 있음":v.smelt===false?"빙어 없음"+(v.fish?"("+v.fish+")":""):""}
+function short(t,n){t=String(t||"");return t.length>n?t.slice(0,n)+"…":t}
+function ok(v){if(st.kind.length&&st.kind.indexOf(v.kind)<0)return false;var m=mins(v);if(st.dist==="near"&&!(m!=null&&m<=120))return false;if(st.dist==="far"&&!(m==null||m>120))return false;return true}
+function live(v){return v.phase!=="cancelled"&&v.phase!=="ended"}
+function onWeekend(v){var w=weekend();return v.phase==="permanent"||((!v.start||v.start<=w[1])&&(!v.end||v.end>=w[0]))}
+function row(v,right){var r=el("div","row");r.tabIndex=0;var a=el("div");a.appendChild(el("div","ttl",v.title));
+ a.appendChild(el("div","meta",[v.region,smelt(v),PH[v.phase]?PH[v.phase][0]:""].filter(Boolean).join(" · ")));if(v.status_note)a.appendChild(el("div","note",short(v.status_note,60)));r.appendChild(a);
+ var b=el("div","right");b.appendChild(document.createTextNode(right[0]));b.appendChild(el("small","",right[1]));r.appendChild(b);r.onclick=function(){show(v)};r.onkeydown=function(e){if(e.key==="Enter")show(v)};return r}
+function sec(root,title,small,xs,mk,empty,hi){var s=el("div","sec"+(hi?" hi":"")),h=el("h2");h.appendChild(document.createTextNode(title));h.appendChild(el("small","",small));s.appendChild(h);
+ if(xs.length)xs.forEach(function(v){s.appendChild(mk(v))});else s.appendChild(el("div","empty",empty));root.appendChild(s)}
+function byMin(a,b){var x=mins(a),y=mins(b);return (x==null?9999:x)-(y==null?9999:y)}
+function paintList(xs){var root=$("v-list");root.replaceChildren();var w=weekend();
+ var go=xs.filter(function(v){return (v.phase==="open"||v.phase==="permanent")&&onWeekend(v)}).sort(byMin);
+ sec(root,"이번 주말 갈 수 있는 곳",md(w[0])+"~"+md(w[1])+" · "+go.length+"곳",go,function(v){return row(v,[hm(mins(v)),period(v)])},"아직 낚시·운영이 확인된 곳이 없습니다. 아래 결빙 대기·개장 예정을 보세요.",true);
+ var wait=xs.filter(function(v){return v.phase==="waiting"||v.phase==="postponed"||v.phase==="unconfirmed"}).sort(byMin);
+ sec(root,"결빙 대기 · 확인 전",wait.length+"곳",wait,function(v){return row(v,[hm(mins(v)),period(v)])},"없음");
+ var plan=xs.filter(function(v){return v.phase==="planned"}).sort(function(a,b){return String(a.start).localeCompare(String(b.start))||byMin(a,b)});
+ sec(root,"개장 예정 (빠른 순)",plan.length+"곳",plan,function(v){return row(v,[md(v.start)+" 시작",hm(mins(v))])},"없음");
+ var off=xs.filter(function(v){return !live(v)});if(off.length){var d=el("details","off");d.appendChild(el("summary","","취소·끝남 "+off.length+"곳"));var s=el("div","sec");off.forEach(function(v){s.appendChild(row(v,[PH[v.phase][0],period(v)]))});d.appendChild(s);root.appendChild(d)}}
+function paintGantt(xs){var root=$("v-gantt");root.replaceChildren();var t=st.today,from=t.slice(0,7)+"-01",y=+from.slice(0,4),m=+from.slice(5,7);
+ var months=[0,1,2].map(function(i){var d=new Date(Date.UTC(y,m-1+i,1));return d.toISOString().slice(0,10)}),to=new Date(Date.UTC(y,m+2,1)).toISOString().slice(0,10);
+ function pos(d){var a=Date.parse(from),b=Date.parse(to);return Math.max(0,Math.min(100,(Date.parse(d)-a)/(b-a)*100))}
+ var box=el("div","gantt"),head=el("div","gm");head.appendChild(el("span","","가까운 순"));var mh=el("div","mh");months.forEach(function(d){mh.appendChild(el("span","",+d.slice(5,7)+"월"))});head.appendChild(mh);box.appendChild(head);
+ xs.filter(live).sort(byMin).forEach(function(v){var r=el("div","gr");r.appendChild(el("div","gn",short(v.title.replace(/^\d{4}(~\d{4})?\s*/,"").replace(/^제?\d+회\s*/,""),14)));var tr=el("div","gt");
+  if(v.start||v.end){var s=pos(v.start||from),e=pos(v.end||to),b=el("div","gb");b.style.left=s+"%";b.style.width=Math.max(1.5,e-s)+"%";b.style.background=(PH[v.phase]||["","#888"])[1];tr.appendChild(b)}
+  var td=el("div","gtoday");td.style.left=pos(t)+"%";tr.appendChild(td);r.appendChild(tr);r.onclick=function(){show(v)};box.appendChild(r)});
+ root.appendChild(box);var lg=el("div","legend");lg.innerHTML=["open","unconfirmed","waiting","planned"].map(function(k){return '<span class="dot" style="background:'+PH[k][1]+'"></span>'+PH[k][0]}).join("")+'<span class="dot" style="background:#e0245e;border-radius:1px;width:3px"></span>오늘';root.appendChild(lg)}
+function popHtml(v){var p=PH[v.phase]||["",""];return '<div class="pop"><b>'+esc(v.title)+'</b><p><span class="tag st-'+v.phase+'">'+esc(p[0])+'</span>'+(smelt(v)?'<span class="tag">'+esc(smelt(v))+'</span>':'')+'</p>'+
+ '<p>기간: '+esc(period(v))+'</p><p>장소: '+esc((v.region?v.region+" · ":"")+(v.place||""))+'</p><p>대전에서: '+esc(v.drive&&v.drive!=="미확인"?"차로 "+v.drive:"차로 시간 미확인")+(v.km!=null?" · 직선 "+v.km+"km":"")+'</p>'+(v.status_note?'<p>현재: '+esc(v.status_note)+'</p>':'')+'<p>요금: '+esc(v.cost)+'</p><p>아이: '+esc(v.kids)+'</p>'+
+ '<p style="color:#7a8699">확인 '+esc(v.checked||"-")+' · '+esc(v.source||"")+'</p><div class="acts"><a target="_blank" rel="noopener noreferrer" href="'+esc(naver(v))+'">네이버 지도</a>'+(v.url?'<a class="off" target="_blank" rel="noopener noreferrer" href="'+esc(v.url)+'">공식·출처 ↗</a>':'')+'</div></div>'}
+function show(v){$("modal-body").innerHTML=popHtml(v);$("modal").showModal()}
 var map=null,layer=null;
-function pop(v){var p=PH[v.phase]||["",""],s=smeltTag(v);var h='<div class="pop"><b>'+esc(v.title)+'</b><p><span class="tag st-'+v.phase+'">'+esc(p[0])+'</span>'+(s?'<span class="tag '+s[0]+'">'+esc(s[1])+'</span>':'')+'</p>'+
- '<p>📅 '+esc(period(v))+'</p><p>📍 '+esc((v.region?v.region+" · ":"")+(v.place||""))+'</p><p>🚗 '+esc(driveTxt(v))+'</p>'+(v.status_note?'<p>🧊 '+esc(v.status_note)+'</p>':'')+'<p>🎟 '+esc(v.cost)+'</p><p>👨‍👩‍👧‍👦 '+esc(v.kids)+'</p>'+
- '<p style="color:#7a8699">확인 '+esc(v.checked||"-")+' · '+esc(v.source||"")+'</p><div class="acts"><a target="_blank" rel="noopener noreferrer" href="'+esc(naver(v))+'">🟢 네이버 지도</a>'+(v.url?'<a class="off" target="_blank" rel="noopener noreferrer" href="'+esc(v.url)+'">공식·출처 ↗</a>':'')+'</div></div>';return h}
-var marks={};
 function paintMap(xs){if(!window.L){$("legend").textContent="지도를 불러오지 못했습니다.";return}
  if(!map){map=L.map("map",{scrollWheelZoom:false}).setView([36.4,127.8],7);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map);layer=L.layerGroup().addTo(map);
-  L.marker([st.home.lat,st.home.lng],{icon:L.divIcon({className:"",iconSize:[16,16],html:'<div class="home"></div>'}),title:"대전(출발 기준)"}).bindPopup("대전 (거리·시간 기준점)").addTo(map)}
- layer.clearLayers();marks={};var pts=[[st.home.lat,st.home.lng]];
- xs.forEach(function(v){if(v.lat==null)return;var p=PH[v.phase]||["","#888"],ic=(st.kinds[v.kind]||"📍").split(" ")[0];
-  var m=L.marker([v.lat,v.lng],{title:v.title,icon:L.divIcon({className:"",iconSize:[32,32],html:'<div class="pin'+(v.phase==="cancelled"||v.phase==="ended"?" dim":"")+'" style="background:'+p[1]+'">'+ic+'</div>'})}).bindPopup(pop(v),{maxWidth:280,maxHeight:230,autoPanPadding:[12,12]});m.addTo(layer);marks[v.id]=m;pts.push([v.lat,v.lng])});
+  L.marker([st.home.lat,st.home.lng],{icon:L.divIcon({className:"",iconSize:[16,16],html:'<div class="home"></div>'}),title:"대전"}).bindPopup("대전 (거리·시간 기준점)").addTo(map)}
+ map.invalidateSize();layer.clearLayers();var pts=[[st.home.lat,st.home.lng]];
+ xs.filter(live).forEach(function(v){if(v.lat==null)return;var p=PH[v.phase]||["","#888"],ic=(st.kinds[v.kind]||"📍").split(" ")[0];
+  L.marker([v.lat,v.lng],{title:v.title,icon:L.divIcon({className:"",iconSize:[30,30],html:'<div class="pin" style="background:'+p[1]+'">'+ic+'</div>'})}).bindPopup(popHtml(v),{maxWidth:280,maxHeight:260,autoPanPadding:[12,12]}).addTo(layer);pts.push([v.lat,v.lng])});
  if(pts.length>1)map.fitBounds(pts,{padding:[30,30],maxZoom:10});
- $("legend").innerHTML=["open","unconfirmed","planned","waiting","cancelled"].map(function(k){return '<span class="dot" style="background:'+PH[k][1]+'"></span>'+PH[k][0]}).join("")+'<span class="dot" style="background:#e0245e"></span>대전'}
-function paintList(xs){var r=$("list");r.replaceChildren();var off=xs.filter(function(v){return v.lat==null}).length;
- r.appendChild(el("h3","",xs.length+"곳 · 대전에서 가까운 순"+(off?" (좌표 없는 "+off+"곳은 목록에만)":"")));
- if(!xs.length){r.appendChild(el("div","empty","지금 조건에 맞는 곳이 없습니다. 위 필터를 바꿔 보세요."));return}
- xs.forEach(function(v){var c=el("div","item");c.tabIndex=0;var p=PH[v.phase]||["",""],s=smeltTag(v);
-  c.appendChild(el("span","tag",st.kinds[v.kind]||v.kind));c.appendChild(el("span","tag st-"+v.phase,p[0]));if(s)c.appendChild(el("span","tag "+s[0],s[1]));
-  c.appendChild(el("div","",""));c.lastChild.appendChild(el("strong","",v.title));
-  c.appendChild(el("p","","📅 "+period(v)+" · 📍 "+(v.region||"")+" · 🚗 "+driveTxt(v)));if(v.status_note)c.appendChild(el("p","","🧊 "+v.status_note));
-  c.onclick=function(){var m=marks[v.id];if(m){map.setView(m.getLatLng(),9,{animate:false});setTimeout(function(){m.openPopup()},50);window.scrollTo({top:$("map").offsetTop-10,behavior:"smooth"})}else window.open(naver(v),"_blank","noopener")};
-  c.onkeydown=function(e){if(e.key==="Enter")c.onclick()};r.appendChild(c)})}
-function render(){var xs=st.data.filter(ok).sort(function(a,b){var x=mins(a),y=mins(b);return (x==null?9999:x)-(y==null?9999:y)});paintMap(xs);paintList(xs)}
+ $("legend").innerHTML=["open","unconfirmed","planned","waiting"].map(function(k){return '<span class="dot" style="background:'+PH[k][1]+'"></span>'+PH[k][0]}).join("")+'<span class="dot" style="background:#e0245e"></span>대전'}
+function chips(id,opts,key,multi){var r=$(id);r.replaceChildren();opts.forEach(function(o){var on=multi?(o[0]==="all"?!st[key].length:st[key].indexOf(o[0])>=0):st[key]===o[0];var b=el("button","chip"+(on?" selected":""),o[1]);b.type="button";
+ b.onclick=function(){if(multi){if(o[0]==="all")st[key]=[];else{var i=st[key].indexOf(o[0]);if(i>=0)st[key].splice(i,1);else st[key].push(o[0])}}else st[key]=o[0];chips(id,opts,key,multi);render()};r.appendChild(b)})}
+var DIST=[["all","거리 전체"],["near","2시간 이내"],["far","2시간 넘음(1박 고려)"]],KOPTS=[];
+function render(){var xs=st.data.filter(ok),k=st.kind.length+(st.dist!=="all"?1:0),fb=$("fbtn");fb.textContent=k?"필터 "+k:"필터";fb.className="fbtn"+(k?" on":"");
+ $("active").textContent=k?"필터 적용 중: "+[st.dist!=="all"?DIST.filter(function(d){return d[0]===st.dist})[0][1]:"",st.kind.map(function(x){return st.kinds[x]||x}).join("·")].filter(Boolean).join(" / "):"";
+ if(st.tab==="list")paintList(xs);if(st.tab==="gantt")paintGantt(xs);if(st.tab==="map")paintMap(xs)}
+function setTab(t){st.tab=t;document.querySelectorAll(".tabs button").forEach(function(b){b.className=b.dataset.tab===t?"on":""});$("v-list").hidden=t!=="list";$("v-gantt").hidden=t!=="gantt";$("v-map").hidden=t!=="map";render()}
+document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){setTab(b.dataset.tab)}});
+$("fbtn").onclick=function(){$("sheet").showModal()};$("fx").onclick=$("fdone").onclick=function(){$("sheet").close()};
+$("fclear").onclick=function(){st.kind=[];st.dist="all";chips("dist",DIST,"dist",false);chips("kinds",KOPTS,"kind",true);render()};$("close").onclick=function(){$("modal").close()};
 async function load(){try{var r=await fetch("/outings/places?k="+encodeURIComponent(KEYK),{cache:"no-store"});var p=await r.json();if(!r.ok||!p.ok)throw Error(p.error||("HTTP "+r.status));
  st.data=p.places||[];st.kinds=p.kinds||{};st.today=p.today;st.home=p.home;
- var ks=Object.keys(st.kinds).filter(function(k){return st.data.some(function(v){return v.kind===k})});
- chips("kinds",[["all","전체"]].concat(ks.map(function(k){return [k,st.kinds[k]]})),"kind",true);
- chips("phases",[["live","진행·예정 전체"],["open","지금 운영 중"],["off","취소·끝남"]],"phase",false);
- chips("when",[["all","언제든"],["weekend","이번 주말"],["month","30일 안"]],"when",false);
- chips("dist",[["all","거리 전체"],["near","2시간 이내"],["far","2시간 넘음(1박 고려)"]],"dist",false);
- $("notice").textContent="* 판정 루틴이 하루 두 번 공식 공지·보도를 확인해 고칩니다(자료 갱신 "+String(p.updated||"-").slice(0,16).replace("T"," ")+"). 얼음낚시는 결빙에 따라 당일 바뀔 수 있으니 출발 전 공식 링크를 꼭 확인해 주세요. 차로 시간은 알림을 만들 때 확인한 값이고, 없으면 직선거리로 '2시간 이내'를 어림합니다. 빙어·얼음낚시 소식은 텔레그램으로 따로 보내지 않고 이 지도에만 올립니다.";
- render()}catch(e){$("list").replaceChildren(el("div","empty","자료를 불러오지 못했습니다: "+e.message))}}
+ var ks=Object.keys(st.kinds).filter(function(k){return st.data.some(function(v){return v.kind===k})});KOPTS=[["all","전체"]].concat(ks.map(function(k){return [k,st.kinds[k]]}));
+ chips("kinds",KOPTS,"kind",true);chips("dist",DIST,"dist",false);
+ var lv=st.data.filter(live).length;$("sub").textContent="빙어·얼음낚시·아이 체험 · "+lv+"곳 · 갱신 "+String(p.updated||"-").slice(5,16).replace("T"," ");
+ $("notice").textContent="판정 루틴이 하루 두 번 공식 공지·보도를 확인해 고칩니다. '낚시·운영 중'은 축제 개막이 아니라 얼음낚시·체험이 실제로 열린 것이 확인된 곳입니다. 얼음은 당일 바뀔 수 있으니 출발 전 공식 링크를 확인해 주세요. 차로 시간이 없으면 직선거리로 어림합니다.";
+ render()}catch(e){$("v-list").replaceChildren(el("div","empty","자료를 불러오지 못했습니다: "+e.message))}}
 load();
 })();
 </script></body></html>`;
