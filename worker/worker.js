@@ -436,6 +436,9 @@ async function run(env) {
   for (const p of plan) {
     const tok = token(env, p.category);
     const payload = { text: renderHtml(p.text), parse_mode: "HTML", reply_markup: buttonsMarkup(p.nid, p.items.length), disable_web_page_preview: true };
+    // 새벽 판정(03시 회차, 2026-12-10) 결과가 자는 동안 울리지 않게: 01~06시(KST)에는 소리 없이 보낸다(아침에 그대로 보임)
+    const kstH = new Date(Date.now() + 9 * 3600 * 1000).getUTCHours();
+    if (kstH >= 1 && kstH < 6) payload.disable_notification = true;
     const rec = { notification_id: p.nid, outbox_id: p.oid, category: p.category, bot: BOT_LABEL[p.category], chat_id: Number(env.CHAT_ID),
       event_ids: p.items.map((i) => i.event_id), item_count: p.items.length, dropped_items: p.dropped, content_hash: p.textHash,
       origin_id: p.data.origin_id || null, created_at: nowIso(), sent_at: null, message_id: null, ok: false, error: null, retracted: false, via: "worker" };
