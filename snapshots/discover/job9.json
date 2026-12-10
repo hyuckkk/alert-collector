@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T17:07:52+09:00",
+ "updated": "2026-12-10T18:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 5,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "아래와 같이 금주 예정되어 있던 부남호 방류가 취소되었다고 문자를 받았습니다. 소리벗고 팬티질러~☆ ㅡ0ㅡ// [Web발신] 《부남호 방류일정 취소 안내》 공지되었던 9/8(화)부터... 방류 일정은 모두 취소(중단) 되었음을 알려드리오니 업무 참조하시기 바라며 향후 기상상황에 따라 방류계획이 변경될 수 있습니다. ▣민원콜센터:070-7707-8822 현대",
@@ -2870,10 +2870,6 @@
    "first_seen": "2026-12-03T19:08:00+09:00"
   }
  ],
- "errors": [
-  "gnews 'site:geumriver.go.kr 대청댐 방류 승인': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 홍수조절': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 홍수방류 재난문자': HTTP Error 503: Service Unavailable"
- ],
- "skipped_for_time": 2
+ "errors": [],
+ "skipped_for_time": 0
 }
