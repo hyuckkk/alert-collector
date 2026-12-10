@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-10-outings-v2";
+const BUILD = "2026-12-10-outings-v3-weekly";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -929,9 +929,9 @@ async function sportsCommand(env, tok, chat, from, text) {
   if (!(await isSportsMember(env, from))) return false;
   const origin = lastOrigin || env.ORIGIN || "";
   if (kinds.includes("sports")) await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true,
-    text: "📅 대전 스포츠 경기 달력(개인 링크)\n" + (await sportsLink(env, origin, from)) + "\n\n초·중·고·대학·프로 경기와 체육 대회를 이번 달·다음 달로 보여 줍니다. '먼 곳 빼기' 버튼으로 먼 경기장을 숨길 수 있습니다. 링크는 다른 사람에게 보내지 마세요." });
+    text: "📅 대전 스포츠 경기 달력\n" + (await sportsLink(env, origin, from)) + "\n\n초·중·고·대학·프로 경기와 체육 대회를 이번 달·다음 달로 보여 줍니다. '먼 곳 빼기' 버튼으로 먼 경기장을 숨길 수 있습니다." });
   if (kinds.includes("outings")) await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true,
-    text: "🗺️ 나들이 지도(개인 링크)\n" + (await outingsLink(env, origin, from)) + "\n\n전국 빙어·얼음낚시와 아이 체험 행사를 지도에 모았습니다. 운영 중·결빙 대기·취소 상태와 대전에서 걸리는 시간을 함께 보여 줍니다. 링크는 다른 사람에게 보내지 마세요." });
+    text: "🗺️ 나들이 지도\n" + (await outingsLink(env, origin, from)) + "\n\n전국 빙어·얼음낚시와 아이 체험 행사를 지도에 모았습니다. 운영 상태와 대전에서 걸리는 시간을 함께 보여 줍니다." });
   return true;
 }
 
@@ -1114,10 +1114,10 @@ export async function sportsWeekly(env, ownerOnly = false) {
   ids = [...new Set(ids.filter((x) => x && x !== "undefined"))];
   let sent = 0, failed = 0;
   for (const id of ids) {
-    const text = (ownerOnly ? "🧪 시험 발송\n" : "") + "📅 대전 스포츠 경기 달력 (주간 안내)\n\n" + (n ? `이번 달·다음 달 남은 경기·대회 ${n}건이 올라와 있습니다.\n` : "") +
-      "초·중·고·대학·프로 경기와 체육 대회를 종목·구분별로 고르고, '먼 곳 빼기'로 먼 경기장을 숨길 수 있습니다.\n\n" +
-      "내 경기 달력(개인 링크): " + (await sportsLink(env, origin, id)) + "\n\n🗺️ 나들이 지도(빙어·얼음낚시·아이 체험): " + (await outingsLink(env, origin, id)) +
-      "\n\n링크는 다른 사람에게 보내지 마세요. 개별 경기는 따로 알리지 않습니다. 봇에 '달력' 또는 '지도'라고 보내면 언제든 링크가 다시 옵니다.";
+    const text = (ownerOnly ? "[시험 발송]\n" : "") + "📅 이번 주 경기 달력 · 나들이 지도\n\n" +
+      "대전 경기·대회" + (n ? `: 이번 달·다음 달 남은 ${n}건` : "") + "\n경기 달력: " + (await sportsLink(env, origin, id)) + "\n\n" +
+      "전국 빙어·얼음낚시·아이 체험\n나들이 지도: " + (await outingsLink(env, origin, id)) + "\n\n" +
+      "💬 링크가 필요할 때는 봇에 \"달력\" 또는 \"지도\"라고만 보내 주세요.";
     const r = await tg(tok, "sendMessage", { chat_id: id, text, disable_web_page_preview: true });
     if (r.ok) sent++; else failed++;
   }
