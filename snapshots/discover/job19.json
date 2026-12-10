@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T02:07:57+09:00",
+ "updated": "2026-12-11T03:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 88,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "09) ❄️③안성 동막골 빙어축제 (26.12.25 ~ 27.02.14) ❄️④평창송어축제 (27.01.01 ~ 27.01.31) ❄️⑤홍천강 꽁꽁축제 (27.01.08 ~ 27.01.24) ❄️⑥얼음나라화천 산천어축제 (27.01.09 ~ 27.01.31) 축제별 운영 기간과 체험 프로그램은 방문 전 공식 홈페이지에서 확인하기! #빙어축제 #겨울축제 #겨",
@@ -21060,24 +21060,19 @@
   }
  ],
  "errors": [
-  "gnews '홍천강 꽁꽁축제': HTTP Error 503: Service Unavailable",
-  "gnews '인제 빙어축제': HTTP Error 503: Service Unavailable",
-  "gnews '얼음낚시 축제 개막': HTTP Error 503: Service Unavailable",
-  "gnews '얼음낚시 취소 얼음 두께': HTTP Error 503: Service Unavailable",
-  "gnews '얼음낚시터 개장 저수지': HTTP Error 503: Service Unavailable",
-  "gnews '강화 양오 빙어축제': HTTP Error 503: Service Unavailable",
-  "gnews '빙어낚시 축제': HTTP Error 503: Service Unavailable",
-  "gnews '빙어 얼음낚시 개장': HTTP Error 503: Service Unavailable",
-  "gnews '평창 송어축제': HTTP Error 503: Service Unavailable",
-  "gnews '안성 동막골 빙어축제': HTTP Error 503: Service Unavailable",
-  "gnews '영양 꽁꽁 겨울축제': HTTP Error 503: Service Unavailable",
-  "gnews '안동 암산얼음축제': HTTP Error 503: Service Unavailable",
   "gnews '빙어축제 결빙 연기': HTTP Error 503: Service Unavailable",
-  "gnews '포천 동장군축제': HTTP Error 503: Service Unavailable",
-  "gnews '청양 알프스마을 얼음분수축제': HTTP Error 503: Service Unavailable",
-  "gnews '빙어낚시 어린이 가족': HTTP Error 503: Service Unavailable",
+  "gnews '인제 빙어축제': HTTP Error 503: Service Unavailable",
+  "gnews '강화 양오 빙어축제': HTTP Error 503: Service Unavailable",
   "gnews '빙어 얼음낚시 체험 마을': HTTP Error 503: Service Unavailable",
-  "gnews '화천 산천어축제 얼음낚시': HTTP Error 503: Service Unavailable"
+  "gnews '안성 동막골 빙어축제': HTTP Error 503: Service Unavailable",
+  "gnews '홍천강 꽁꽁축제': HTTP Error 503: Service Unavailable",
+  "gnews '빙어낚시 어린이 가족': HTTP Error 503: Service Unavailable",
+  "gnews '얼음낚시 취소 얼음 두께': HTTP Error 503: Service Unavailable",
+  "gnews '포천 동장군축제': HTTP Error 503: Service Unavailable",
+  "gnews '얼음낚시 축제 개막': HTTP Error 503: Service Unavailable",
+  "gnews '평창 송어축제': HTTP Error 503: Service Unavailable",
+  "gnews '화천 산천어축제 얼음낚시': HTTP Error 503: Service Unavailable",
+  "gnews '빙어낚시 축제': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 9
+ "skipped_for_time": 0
 }

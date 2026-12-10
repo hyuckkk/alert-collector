@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T02:07:57+09:00",
+ "updated": "2026-12-11T03:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 25,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "남해 문항어촌체험마을 가족 생태 체험에 대한 핵심 요약 정보입니다. 방문 전 참고해 보세요! 체험 장소: 남해 문항어촌체험마을 (경남 남해군 설천면 문항길 224) 갯벌 조개잡이 체험: 썰물 시간대 바지락, 우럭조개 채취 맨손 물고기잡이 체험: 가두리/체험장 내 우럭, 숭어 등 전통 어로 손맛 체험 남해 바다 힐링 코스: 해안 산책로, 야간 불꽃놀이, 인근",
@@ -9077,12 +9077,10 @@
   }
  ],
  "errors": [
-  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable",
   "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable",
-  "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable",
-  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable",
+  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable",
   "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
-  "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable"
+  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 3
+ "skipped_for_time": 0
 }
