@@ -2496,8 +2496,8 @@
  },
  {
   "id": "ys-happy-culture-notice",
-  "url": "http://www.ys-happy.or.kr/culture/board/list?md_id=culture_notice",
-  "note": "유성구행복누리재단 문화예술 공지 목록 — 가족 문화예술교육 참여자 모집(JOB10). view URL(md_id=culture_notice)에서 목록 경로 유추, 수집 실패 시 교체 | 2026-11-25 JOB10 추가"
+  "url": "http://www.ys-happy.or.kr/culture/board/index?md_id=culture_notice",
+  "note": "유성구행복누리재단 문화예술 공지 목록 — 가족 문화예술교육 참여자 모집(JOB10). view URL(md_id=culture_notice)에서 목록 경로 유추, 수집 실패 시 교체 | 2026-11-25 JOB10 추가 | 2026-12-12 list?→index? 주소 교체(기존 404)"
  },
  {
   "id": "yongsanpark-gallery-blog-rss",
@@ -2621,7 +2621,7 @@
  {
   "id": "vol-djfamilycenter-blog-rss",
   "url": "https://rss.blog.naver.com/dj-9989.xml",
-  "note": "대전광역시가족센터 공식 블로그 RSS — 「가치해유」 가족봉사단 기수별 모집 글이 먼저 게시됨(JOB15) | 2026-11-27 JOB15 추가"
+  "note": "대전광역시가족센터 공식 블로그 RSS — 「가치해유」 가족봉사단 기수별 모집 글이 먼저 게시됨(JOB15) | 2026-11-27 JOB15 추가 | 2026-12-12: 가족·어린이 일회성 행사·체험도 JOB10이 판정"
  },
  {
   "id": "nmcik-reserve-main",
@@ -3240,5 +3240,58 @@
   "note": "유성구청소년수련관 카카오톡 채널 소식 — 유성구청소년수련관 계열(수련관·장대·구즉 문화의집) — 지역주민·가족 누구나 참여 행사·이벤트·공연 포함 JOB10(공연은 JOB1도)",
   "disabled": true,
   "disabled_reason": "2026-12-12: 카카오 채널 소식은 JS 전용·서버 수집 0건 → Aside pages로 읽음"
+ },
+ {
+  "id": "yuseonggu-blog-rss",
+  "url": "https://rss.blog.naver.com/yuseonggu.xml",
+  "note": "유성구청 공식 블로그 RSS(하루 3~5건) — 유성온천 크리스마스축제 예고(12/3)가 여기 먼저 올라왔는데 감시 안 해 누락. 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 동네 시설 점검 추가"
+ },
+ {
+  "id": "yuseong-gov-notice",
+  "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000099/list.do",
+  "note": "유성구청 공지사항 목록(축제 푸드트럭 모집 등 행사 예고, 글 링크는 JS라 view.do?nttId=로) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 동네 시설 점검 추가"
+ },
+ {
+  "id": "yuseong-gov-press",
+  "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_000000000103/list.do",
+  "note": "유성구청 보도자료 목록(축제·점등식·빛의 거리, 링크는 view.do?nttId=) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 동네 시설 점검 추가"
+ },
+ {
+  "id": "yuseong-gov-weekly",
+  "url": "https://www.yuseong.go.kr/bbs/BBSMSTR_400000000339/list.do",
+  "note": "유성구청 주간행사계획 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 동네 시설 점검 추가"
+ },
+ {
+  "id": "djeascc1-toylib-blog-rss",
+  "url": "https://rss.blog.naver.com/djeascc1.xml",
+  "note": "대전어린이장난감도서관(대전광역시육아종합지원센터, 노은동) 블로그 RSS — 크리스마스 행사 등 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 동네 시설 점검 추가"
+ },
+ {
+  "id": "daejeon-childcare-news",
+  "url": "https://daejeon.childcare.go.kr/ccef/community/data/DataImgSlPL.jsp?BBSGB=450",
+  "note": "대전광역시육아종합지원센터 센터소식 — 놀이체험실·장난감도서관 행사 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 동네 시설 점검 추가"
+ },
+ {
+  "id": "yuseong-lib-notice",
+  "url": "https://lib.yuseong.go.kr/web/bbs/20001/bbsPostList.do",
+  "note": "유성구립도서관 공지(작은도서관 달빛도서관 등 강좌목록에 안 올라오는 행사) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 동네 시설 점검 추가"
+ },
+ {
+  "id": "yuseong-welfare-notice",
+  "url": "https://yuseongswc.or.kr/notice",
+  "note": "유성구종합사회복지관 공지(방학 특강·가족 행사) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 동네 시설 점검 추가"
+ },
+ {
+  "id": "daejeoni-dolbom-notice",
+  "url": "https://www.daejeoni.or.kr/dolbom/sosig/notice/list.do",
+  "note": "대전광역시다함께돌봄원스톱통합지원센터 소식 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 동네 시설 점검 추가"
+ },
+ {
+  "id": "daejeon-familycenter-promo",
+  "url": "https://daejeon.familynet.or.kr/center/lay1/program/S295T322C449/receipt/list.do",
+  "render": true,
+  "note": "대전광역시가족센터 프로그램홍보 목록(유성구 가족센터 역할) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 동네 시설 점검 추가",
+  "disabled": true,
+  "disabled_reason": "2026-12-12: 서버·맥 curl 모두 HTTP 400 → Aside pages로 읽음"
  }
 ]
