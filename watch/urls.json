@@ -308,7 +308,9 @@
   "id": "expo-park",
   "url": "https://www.expopark.kr/",
   "note": "엑스포과학공원 (JOB10·JOB4) — 2026-09-29 첫 스냅샷 대기(JOB10 우선) ※ 현재 URL은 제천한방엑스포공원으로 수집됨(대전 엑스포과학공원 아님) — URL 교체 필요",
-  "render": true
+  "render": true,
+  "disabled": true,
+  "disabled_reason": "2026-12-12: 실제로 제천한방엑스포 사이트가 수집됨 → djto-expo-notice·daejeontour-festival-list로 대체"
  },
  {
   "id": "nol-upcoming-notice",
@@ -391,15 +393,15 @@
  },
  {
   "id": "seogu-event-list",
-  "url": "https://www.seogu.go.kr/prog/exprnLnbns/yeyak/sub02_01/list.do",
+  "url": "https://www.seogu.go.kr/prog/evntPblprfr/yeyak/sub02_01/list.do",
   "render": true,
-  "note": "서구 통합예약 행사/공연 목록 (JOB10)"
+  "note": "서구 통합예약 행사/공연 목록 (JOB10) | 2026-12-12 주소 교체: 프로그램 키가 exprnLnbns(체험/견학)로 잘못돼 체험 목록만 복사해 읽고 있었음"
  },
  {
   "id": "seogu-edu-list",
-  "url": "https://www.seogu.go.kr/prog/exprnLnbns/yeyak/sub01_02/list.do",
+  "url": "https://www.seogu.go.kr/prog/eduDscsn/yeyak/sub01_02/list.do",
   "render": true,
-  "note": "서구 통합예약 교육 프로그램 목록 (JOB10)"
+  "note": "서구 통합예약 교육 프로그램 목록 (JOB10) | 2026-12-12 주소 교체: 프로그램 키 오류(체험/견학 목록 복사)"
  },
  {
   "id": "daejeon-its-board",
@@ -894,7 +896,9 @@
   "id": "daejeon-okr-edu-8100",
   "url": "https://www.daejeon.go.kr/okr2019/OkrEduList.do?menuSeq=8100",
   "render": true,
-  "note": "대전시 OK예약 교육(8100) 목록 — 공공기관 어린이 교육 접수 상태(JOB10·JOB11 2026-10-08)"
+  "note": "대전시 OK예약 교육(8100) 목록 — 공공기관 어린이 교육 접수 상태(JOB10·JOB11 2026-10-08)",
+  "disabled": true,
+  "disabled_reason": "2026-12-12: 0자 오류 반복, 8101과 같은 목록(해시 동일)"
  },
  {
   "id": "visitkorea-tour50-notice",
@@ -2107,7 +2111,9 @@
  {
   "id": "sejong-notice-jeonui-dreamfest",
   "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000165160Qf7xA1h&mno=sub02_01&cmsNoStr=&pageIndex=1&kind=",
-  "note": "세종시 공지 「제3회 전의 꿈축제」 개최 안내(도농정책기획과, 2026-11-18) 상세 — 일시·장소·가족 프로그램 확인용 (JOB10)"
+  "note": "세종시 공지 「제3회 전의 꿈축제」 개최 안내(도농정책기획과, 2026-11-18) 상세 — 일시·장소·가족 프로그램 확인용 (JOB10)",
+  "disabled": true,
+  "disabled_reason": "2026-12-12: 엉뚱한 글(고액체납자 명단)을 가리킴, 행사도 끝남"
  },
  {
   "id": "sejong-notice-gogohak-festa",
@@ -2223,9 +2229,9 @@
  },
  {
   "id": "sejong-citylib-main",
-  "url": "https://library.sejong.go.kr/",
+  "url": "https://lib.sejong.go.kr/main/edusat/list.do?sh_ct_idx2=54",
   "render": true,
-  "note": "세종시립도서관 누리집 — 어린이·가족 공연·행사 공지 확인용(JOB10). 실제 공지·행사 목록 URL은 links.json 확인 후 교체"
+  "note": "세종시립도서관 누리집 — 어린이·가족 공연·행사 공지 확인용(JOB10). 실제 공지·행사 목록 URL은 links.json 확인 후 교체 | 2026-12-12 주소 교체: library.sejong.go.kr 도메인 없음(336회 실패)"
  },
  {
   "id": "leis-cycling-speedagency",
@@ -2625,9 +2631,9 @@
  },
  {
   "id": "nmcik-reserve-main",
-  "url": "https://reserve.nmcik.or.kr/",
+  "url": "https://child.nmcik.or.kr/edu/current/all",
   "render": true,
-  "note": "국립박물관단지 통합예약시스템(세종 국립어린이박물관 교육·체험 예약) — 주말 가족 교육 프로그램(5세~초등 저학년 동반 가족, 소액) 회차 감시(JOB10). 세션 WebFetch DNS 차단 | 2026-11-28 JOB10 추가"
+  "note": "국립박물관단지 통합예약시스템(세종 국립어린이박물관 교육·체험 예약) — 주말 가족 교육 프로그램(5세~초등 저학년 동반 가족, 소액) 회차 감시(JOB10). 세션 WebFetch DNS 차단 | 2026-11-28 JOB10 추가 | 2026-12-12 주소 교체: 예전 주소는 메뉴만 있는 빈 화면"
  },
  {
   "id": "bac-perf-253034",
@@ -2933,9 +2939,9 @@
  },
  {
   "id": "sejong-upcycle-allprogram",
-  "url": "https://sjupc.or.kr/index.php?mid=allprogram",
+  "url": "https://sjupc.or.kr/index.php?mid=allprogram&act=dispAllprogramIndex&event_srl=2&page=1",
   "render": true,
-  "note": "세종새활용센터 전체 프로그램 목록(가족 업사이클 체험 일정·접수) - JOB10 | 2026-12-05 추가"
+  "note": "세종새활용센터 전체 프로그램 목록(가족 업사이클 체험 일정·접수) - JOB10 | 2026-12-05 추가 | 2026-12-12 주소 교체: 예전 주소는 '진행중인 프로그램 없음' 빈 화면"
  },
  {
   "id": "nol-product-26003896",
@@ -2975,9 +2981,9 @@
  },
  {
   "id": "sejong-familycenter-programs",
-  "url": "https://sejong.familynet.or.kr/web/lay1/program/S1T304C450/recruitReceipt/list.do",
+  "url": "https://sejong.familynet.or.kr/center/lay1/program/S295T322C451/recruitReceipt/list.do",
   "render": true,
-  "note": "세종시가족센터 프로그램 신청 목록 (JOB10) — 가족 공연·체험(한겨울밤의 콘서트 등) | 2026-12-06 JOB10 추가. 상세 view.do 주소에서 list.do로 바꾼 주소, 미검증",
+  "note": "세종시가족센터 프로그램 신청 목록 (JOB10) — 가족 공연·체험(한겨울밤의 콘서트 등) | 2026-12-06 JOB10 추가. 상세 view.do 주소에서 list.do로 바꾼 주소, 미검증 | 2026-12-12 주소 교체: 전국 목록 주소였음. 서버 400 → Aside pages",
   "disabled": true,
   "disabled_reason": "2026-12-06 추가 시 비활성: familynet 가족센터 목록이 수집기에서 HTTP 400 반복 — Aside 열람 대상"
  },
@@ -3146,7 +3152,9 @@
   "id": "dcaf-board-364",
   "url": "https://dcaf.or.kr/web/board.do?menuIdx=364",
   "note": "대전문화재단 메인 '재단소식' 목록 추정(메인 첫 게시판 링크) — 유교전통의례관 등 재단 시설 가족 행사 공지 상세 확인용 (JOB10 2026-12-11)",
-  "render": true
+  "render": true,
+  "disabled": true,
+  "disabled_reason": "2026-12-12: '발간자료' 게시판이라 행사와 무관 → dcaf-board-374로 대체"
  },
  {
   "id": "vol-donggu1365-blog-rss",
@@ -3293,5 +3301,258 @@
   "note": "대전광역시가족센터 프로그램홍보 목록(유성구 가족센터 역할) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 동네 시설 점검 추가",
   "disabled": true,
   "disabled_reason": "2026-12-12: 서버·맥 curl 모두 HTTP 400 → Aside pages로 읽음"
+ },
+ {
+  "id": "leis-spectator-gymnastics-domestic",
+  "url": "https://www.gymnastics.or.kr/m-schedule/domestic.html",
+  "render": true,
+  "note": "체조 국내대회 일정(2026-12-11 바뀐 주소). 실제경기장·일반관람은 개별공식상세 검증; 목록/오류는 확정알림 아님.",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "leis-spectator-archery-schedule",
+  "url": "https://www.archery.or.kr/archer/news/scheduleList.do",
+  "render": true,
+  "note": "양궁 대회 일정 목록. 기존 leis-spectator-archery(단일 공지)·archery-current가 0자 수집 실패라 보완. 경기장·관람은 개별공식상세 검증.",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "sejong-council-mnts-6947",
+  "url": "https://council.sejong.go.kr/cms/mntsViewer.do?mntsId=6947",
+  "render": true,
+  "note": "세종시의회 제110회 정례회 예결위 10차·본회의(12/15 예산 의결) 임시회의록 후보 mntsId(번호 추정) — JOB4 2027 세종낙화축제 예산·장소 확정 여부 확인용 | 2026-12-12 추가"
+ },
+ {
+  "id": "sejong-council-mnts-6948",
+  "url": "https://council.sejong.go.kr/cms/mntsViewer.do?mntsId=6948",
+  "render": true,
+  "note": "세종시의회 제110회 정례회 예결위 10차·본회의(12/15 예산 의결) 임시회의록 후보 mntsId(번호 추정) — JOB4 2027 세종낙화축제 예산·장소 확정 여부 확인용 | 2026-12-12 추가"
+ },
+ {
+  "id": "wegive-event-list-local",
+  "url": "https://www.wegive.co.kr/event/eventList?tab=local&sort=recent",
+  "render": true,
+  "note": "위기브 이벤트 목록 '지자체' 탭 최신순 — 지자체별 고향사랑기부 네이버페이·선착순 이벤트(충남·충북·전북 우선) 판정용(JOB7). 기본 목록(wegive-event-list)은 플랫폼 이벤트 2건만 수집됨 | 2026-12-12 JOB7 추가(공주·무주·진안 이벤트가 검색 hit로만 잡힘)"
+ },
+ {
+  "id": "daejeon-news-moa",
+  "url": "https://www.daejeon.go.kr/drh/MediaList.do?notiType=NOTI_01&menuSeq=2559",
+  "note": "대전시 대전소식모아보기 공지(구청·관광공사 공지 모음, 메리 한빛 크리스마스 12/10) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "daejeon-press-list",
+  "url": "https://www.daejeon.go.kr/drh/board/boardNormalList.do?boardId=normal_0189&menuSeq=1632",
+  "note": "대전시 보도자료 목록 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "storydaejeon-blog-rss",
+  "url": "https://rss.blog.naver.com/storydaejeon.xml",
+  "note": "대전시 공식 블로그 RSS(후기 많음, 예고 섞임) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "daejeontour-festival-list",
+  "url": "https://daejeontour.co.kr/festival_djt",
+  "note": "대전관광 축제 목록 — 유성온천 크리스마스축제가 10/31부터 있었는데 감시 안 해 누락. 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "djto-notice",
+  "url": "https://www.djto.kr/kor/board.do?menuIdx=606",
+  "render": true,
+  "note": "대전관광공사 공지(메리 한빛 크리스마스 등, 중간 인증서 문제 → render) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "djto-press",
+  "url": "https://www.djto.kr/kor/board.do?menuIdx=609",
+  "render": true,
+  "note": "대전관광공사 보도자료(render) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "djto-expo-notice",
+  "url": "https://www.djto.kr/kor/board.do?menuIdx=710",
+  "render": true,
+  "note": "엑스포과학공원 공지(한빛탑·스케이트장·눈썰매장, render) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "daejeondime-blog-rss",
+  "url": "https://rss.blog.naver.com/daejeondime.xml",
+  "note": "대전관광공사 블로그 RSS — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "dcaf-board-374",
+  "url": "https://dcaf.or.kr/web/board.do?menuIdx=374&extends8=Y",
+  "render": true,
+  "note": "대전문화재단 재단소식(유교전통의례관 별별동지축제 등, render) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "dma-kids-family-edu",
+  "url": "https://www.daejeon.go.kr/dma/DmaEduList.do?category=2&menuSeq=6089",
+  "note": "대전시립미술관 어린이·가족 교육 목록 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "leeungno-edu",
+  "url": "https://www.leeungnomuseum.or.kr/bbs/bbsList.do?bbsId=education",
+  "note": "이응노미술관 교육 목록 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "leeungno-event",
+  "url": "https://www.leeungnomuseum.or.kr/bbs/bbsList.do?bbsId=event",
+  "note": "이응노미술관 행사 목록 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "desre-exprn",
+  "url": "https://desre.djsch.kr/des/exprn/selectExprnList.do?m=040203&s=des",
+  "note": "대전교육과학연구원 체험 신청(가족 천문우주교육·가족캠프) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "desre-weekend-booth",
+  "url": "https://desre.djsch.kr/des/exprn/selectExprnList.do?m=0504&s=des",
+  "note": "대전교육과학연구원 주말과학체험부스 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "djstar-notice-list",
+  "url": "https://www.djstar.kr/bbs/board.php?bo_table=web_notice",
+  "note": "대전시민천문대 공지 목록(크리스마스이브 슈퍼문·새해 일출관측, 글 단위 감시만 있어 누락) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "first-seogu-blog-rss",
+  "url": "https://rss.blog.naver.com/first_seogu.xml",
+  "note": "대전 서구청 공식 블로그 RSS(건강탐험대 등 예고) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "seogu-gov-notice",
+  "url": "https://www.seogu.go.kr/bbs/BBSMSTR_000000000275/list.do",
+  "note": "대전 서구청 공지 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "seogu-gov-press",
+  "url": "https://www.seogu.go.kr/bbs/BBSMSTR_000000000277/list.do",
+  "note": "대전 서구청 보도자료 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "seogu-health-notice",
+  "url": "https://www.seogu.go.kr/bbs/BBSMSTR_000000000234/list.do",
+  "note": "대전 서구보건소 공지(어린이 건강 체험) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "seogu-library-portal",
+  "url": "https://www.seogu.go.kr/learning/contents/study/main.jsp",
+  "note": "대전 서구 도서관 5곳(갈마·가수원·둔산·월평·어린이) 공지·강좌 최신 글 모음 — 크리스마스 리스·키캡 등 일회성 행사. 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "gwanjeo-art-main",
+  "url": "http://www.gwanjeoart.co.kr/",
+  "note": "관저문예회관 메인(공연·공지 최신, 하위 목록은 쿠키 필요) — 드림오케스트라 무료 연주회 등. 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "doan-youth-notice",
+  "url": "http://www.doanyouth.com/bbs/sub5_1",
+  "note": "도안청소년문화의집 공지·모집 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "tanbang-youth-program",
+  "url": "http://www.tbyc.or.kr/index/bbs/board.php?bo_table=comm_04_new",
+  "note": "탄방청소년문화의집 프로그램 접수 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "dosol-youth-program",
+  "url": "http://www.dosolyouth.com/bbs/board.php?bo_table=program_req",
+  "note": "도솔청소년문화의집 프로그램 접수 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "dohwa-youth-notice",
+  "url": "https://dohwayouth.org/bbs/board.php?bo_table=m51",
+  "note": "도화청소년문화의집 공지 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "galma-youth-program",
+  "url": "https://www.galma1318.com/bbs/board.php?bo_table=sub0301",
+  "note": "갈마청소년문화의집 프로그램 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "sejong-press",
+  "url": "https://www.sejong.go.kr/bbs/R0079/list.do",
+  "note": "세종시 보도자료 목록 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "sejong-story-blog-rss",
+  "url": "https://rss.blog.naver.com/sejong_story.xml",
+  "note": "세종시 공식 블로그 RSS(베어트리파크 크리스마스 판타지 등) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "sjcf-culture-events",
+  "url": "https://www.sjcf.or.kr/clturEvent/list.do?key=2111060073",
+  "note": "세종시문화관광재단 문화행사 목록 — 어린이·가족 공연 — JOB1 (일회성 행사는 JOB10도) | 2026-12-12 세종 점검 추가"
+ },
+ {
+  "id": "sjac-performances",
+  "url": "https://www.sjac.or.kr/base/nrr/performance/list?performanceManagementNo=2&mode=A1&type=A1&menuLevel=2&menuNo=76",
+  "note": "세종예술의전당 현재 공연 목록(청소년교향악단 무료 공연 등) — 어린이·가족 공연 — JOB1 (일회성 행사는 JOB10도) | 2026-12-12 세종 점검 추가"
+ },
+ {
+  "id": "sjac-ticket-open",
+  "url": "https://www.sjac.or.kr/base/board/list?boardManagementNo=38&menuLevel=2&menuNo=223",
+  "note": "세종예술의전당 티켓오픈 공지 — 어린이·가족 공연 — JOB1 (일회성 행사는 JOB10도) | 2026-12-12 세종 점검 추가"
+ },
+ {
+  "id": "sjcf01-blog-rss",
+  "url": "https://rss.blog.naver.com/sjcf01.xml",
+  "note": "세종시문화관광재단 블로그 RSS — 어린이·가족 공연 — JOB1 (일회성 행사는 JOB10도) | 2026-12-12 세종 점검 추가"
+ },
+ {
+  "id": "sejong-lib-edusat",
+  "url": "https://lib.sejong.go.kr/main/edusat/list.do?sh_ct_idx2=54",
+  "note": "세종시립도서관 독서문화 프로그램(행사·강좌 섞임) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "sejong-lib-notice-all",
+  "url": "https://lib.sejong.go.kr/portal/contents.do?a_num=62888450",
+  "note": "세종시립도서관 분관 통합 공지 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "sje-edu-culture-programs",
+  "url": "https://life.sje.go.kr/edu-culture/community/events/program-list",
+  "render": true,
+  "note": "세종교육청 교육문화원 행사 목록(JS) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "sje-blog-rss",
+  "url": "https://rss.blog.naver.com/sje_go_kr.xml",
+  "note": "세종교육청 블로그 RSS(주간알림판) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "sejong-math-list",
+  "url": "https://edu.sje.go.kr/math/home/experienceList.do?menu_cd=000018",
+  "render": true,
+  "note": "세종수학체험센터 체험 목록(JS, render 효과 미검증) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "sejongtoy-events",
+  "url": "https://sejongtoy.or.kr/front/index.php?g_page=event&m_page=event01",
+  "note": "세종 육아종합지원센터 노리마루 교육 및 행사(부모-자녀 체험) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "sejongtoy-notice",
+  "url": "https://sejongtoy.or.kr/front/?g_page=info&m_page=info",
+  "note": "세종 육아종합지원센터 노리마루 공지 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "koagi-sjna-events",
+  "url": "https://www.koagi.or.kr/sjna/user/bbs/BD_selectBbsList.do?q_bbsSn=1047&q_clsfNo=3",
+  "note": "국립세종수목원 행사 프로그램 목록 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "koagi-sjna-edu-reserve",
+  "url": "https://reserve.koagi.or.kr/reserve/edc/prgrm/aply/BD_selectReserveEdcPrgrmList.do?q_siteSeq=3",
+  "note": "국립세종수목원 교육예약 목록 — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "nmcik-blog-rss",
+  "url": "https://rss.blog.naver.com/cm_nmcik.xml",
+  "note": "국립어린이박물관 블로그 RSS(주말 가족 교육) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "sjupc-blog-rss",
+  "url": "https://rss.blog.naver.com/sjupc.xml",
+  "note": "세종새활용센터 블로그 RSS — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
  }
 ]

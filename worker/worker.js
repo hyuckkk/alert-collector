@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-10-format-v2-fallback";
+const BUILD = "2026-12-12-classes-v1";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -965,7 +965,8 @@ export async function sportsRoute(request, env, url) {
   }
   return null;
 }
-// 봇에 짧은 말로 링크 받기(2026-12-10 사용자 지시): 운동·달력·경기 → 경기 달력, 지도·빙어·낚시·체험·나들이 → 나들이 지도.
+// 봇에 짧은 말로 링크 받기(2026-12-10 사용자 지시): 운동·달력·경기 → 경기 달력, 지도·빙어·낚시·체험·나들이 → 나들이 지도,
+// 강좌·수업·교실 → 어린이 정기 강좌(2026-12-12 사용자 지시).
 // 알림 답장(확인·ㄴㄴ 등)과 섞이지 않게 띄어쓰기 뺀 15자 이하 말만 본다. 둘 다 들어 있으면 둘 다 보낸다.
 export function linkKinds(text) {
   const t = String(text || "").replace(/\s+/g, "").replace(/@\w+$/, "");
@@ -973,6 +974,7 @@ export function linkKinds(text) {
   const out = [];
   if (/^\/sports$/i.test(t) || /운동|달력|경기|스포츠/.test(t)) out.push("sports");
   if (/^\/(outings|map)$/i.test(t) || /지도|빙어|낚시|체험|나들이/.test(t)) out.push("outings");
+  if (/^\/classes$/i.test(t) || /강좌|수업|교실/.test(t)) out.push("classes");
   return out;
 }
 async function sportsCommand(env, tok, chat, from, text) {
@@ -984,6 +986,8 @@ async function sportsCommand(env, tok, chat, from, text) {
     parse_mode: "HTML", text: "<b>대전 스포츠 경기 달력</b>\n" + (await sportsLink(env, origin, from)) + "\n\n초·중·고·대학·프로 경기와 체육 대회를 이번 달·다음 달로 보여 줍니다. '먼 곳 빼기' 버튼으로 먼 경기장을 숨길 수 있습니다." });
   if (kinds.includes("outings")) await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true,
     parse_mode: "HTML", text: "<b>나들이 지도</b>\n" + (await outingsLink(env, origin, from)) + "\n\n전국 빙어·얼음낚시와 아이 체험 행사를 지도에 모았습니다. 운영 상태와 대전에서 걸리는 시간을 함께 보여 줍니다." });
+  if (kinds.includes("classes")) await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true,
+    parse_mode: "HTML", text: "<b>어린이 정기 강좌</b>\n" + (await classesLink(env, origin, from)) + "\n\n집 근처 도서관·청소년수련관·과학관 등 공공 기관의 여러 회차 어린이 강좌를 신청 일정 순으로 모았습니다. 아이마다 들을 수 있는지 ○·✗·?로 표시합니다." });
   return true;
 }
 
@@ -1186,6 +1190,401 @@ export async function outingsRoute(request, env, url) {
   return null;
 }
 
+// ---------------------------------------------------------------- 어린이 정기 강좌(/classes) — 2026-12-12
+// 집 근처 공공 기관(도서관·청소년수련관·문화의집·과학관·구청·가족센터·육아지원센터·문화원·평생학습관)의
+// 몇 주~몇 달 반복되는 어린이 강좌. 하루짜리 행사는 텔레그램 알림(JOB10 등)이 맡는다.
+// 자료: 공개 저장소 classes-feed/classes.json — 맥북 ~/work/scripts/kr_classes.py 가 매일 공개 공고만 모아 올린다.
+// 아이 생년월·성별·집 동네는 비공개 상태 저장소(env.GH_REPO) state/kids.json 에만 두고, 판정은 여기서 해서 화면엔 ○·✗·? 만 보낸다.
+// 링크 번호는 경기 달력과 같은 개인 번호(sportsToken).
+const CLASSES_FEED = "https://raw.githubusercontent.com/hyuckkk/alert-collector/main/classes-feed/";
+const CL_DT = /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$/;
+const CL_HM = /^(\d{1,2}):(\d{2})$/;
+const CL_TYPES = { library: "도서관", youth: "청소년 시설", science: "과학·문화·예술", office: "구청·주민센터", family: "가족·육아", lifelong: "평생학습·문화원", etc: "기타 공공" };
+const CL_CATS = ["과학", "수학", "코딩·로봇", "미술·공예", "음악", "체육·놀이", "독서·글쓰기", "영어·외국어", "역사·문화", "요리", "생태·자연", "진로·체험", "기타"];
+const CL_TOKEN = /^(유아([3-7])세|예비초1|초([1-6])|중([1-3])|고([1-3]))$/;
+const clNow = () => new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 16);
+function clDt(v) { const s = String(v ?? "").trim().replace(" ", "T").slice(0, 16); return CL_DT.test(s) ? s : ""; }
+function clDate(v) { const s = String(v ?? "").slice(0, 10); return SP_DATE.test(s) ? s : ""; }
+function clHm(v) { const m = CL_HM.exec(String(v ?? "").trim()); return m && +m[1] < 24 ? m[1].padStart(2, "0") + ":" + m[2] : ""; }
+// 그 날짜가 속한 학년도(3월 시작)
+export function clSY(d) { const y = +d.slice(0, 4), m = +d.slice(5, 7); return m >= 3 ? y : y - 1; }
+// 학년 축: 유아 N세반 = N-7(7세반 0), 초k = k, 중k = 6+k, 고k = 9+k. 그 학년도의 아이 위치 = 학년도 - 출생연도 - 6
+export function clTokenLevel(t) {
+  const m = CL_TOKEN.exec(String(t ?? "").replace(/\s/g, ""));
+  if (!m) return null;
+  if (m[2]) return +m[2] - 7;
+  if (m[1] === "예비초1") return 0;
+  if (m[3]) return +m[3];
+  if (m[4]) return 6 + +m[4];
+  return 9 + +m[5];
+}
+export function clKidLevel(birth, sy) { return sy - +String(birth).slice(0, 4) - 6; }
+export function clLevelLabel(lv) { return lv >= 10 ? "고" + (lv - 9) : lv >= 7 ? "중" + (lv - 6) : lv >= 1 ? "초" + lv : (lv + 7) + "세"; }
+// 만 나이(생일 날짜는 모르니 생일 달이면 두 값)
+export function clManAges(birth, d) {
+  const by = +birth.slice(0, 4), bm = +birth.slice(5, 7) || 0, y = +d.slice(0, 4), m = +d.slice(5, 7);
+  if (!bm || m === bm) return [y - by - 1, y - by];
+  return m > bm ? [y - by] : [y - by - 1];
+}
+// 여러 해석 값이 범위에 모두 들면 o, 모두 벗어나면 x, 엇갈리면 q
+function clRange(vals, lo, hi) {
+  const ins = vals.map((v) => (lo == null || v >= lo) && (hi == null || v <= hi));
+  return ins.every(Boolean) ? "o" : ins.some(Boolean) ? "q" : "x";
+}
+// 한 아이 판정. cond 는 맥북 추출기가 공고 원문에서 뽑은 조건, ref 는 강좌 시작일(없으면 신청 시작일), home 은 비공개 설정.
+export function clEval(kid, cond, ref, home) {
+  const c = cond || {}, out = [];
+  const add = (v, why) => out.push({ v, why });
+  const birth = String(kid.birth || "");
+  if (!/^\d{4}-\d{2}$/.test(birth)) return { v: "q", why: "아이 생년월 없음" };
+  const R = clDate(ref) || clNow().slice(0, 10);
+  // 출생 연도(가장 정확) → 학년 → 나이 순으로 하나만 쓴다
+  if (c.birth && (c.birth.from || c.birth.to)) {
+    const f = String(c.birth.from || "0000"), t = String(c.birth.to || "9999");
+    const lo = f.length === 4 ? f + "-01" : f.slice(0, 7), hi = t.length === 4 ? t + "-12" : t.slice(0, 7);
+    add(birth >= lo && birth <= hi ? "o" : "x", `${f.slice(0, 4)}~${t.slice(0, 4)}년생 대상`);
+  } else if (c.grades && (c.grades.from || c.grades.to)) {
+    const lo = clTokenLevel(c.grades.from), hi = clTokenLevel(c.grades.to);
+    if ((c.grades.from && lo == null) || (c.grades.to && hi == null)) add("q", "학년 조건을 못 읽음");
+    else {
+      const pre = /예비/.test(String(c.grades.from) + String(c.grades.to));
+      const y = Number(c.grades.year), sy0 = clSY(R);
+      const sys = !pre && y >= 2020 && y <= 2035 ? [y] : (!pre && +R.slice(5, 7) <= 2 ? [sy0, sy0 + 1] : [sy0]);
+      const v = clRange(sys.map((s) => clKidLevel(birth, s)), lo, hi);
+      const lab = sys.map((s) => clLevelLabel(clKidLevel(birth, s))).join("→");
+      add(v, `${lab} · 대상 ${c.grades.from || ""}~${c.grades.to || ""}` + (v === "q" && sys.length > 1 ? " (1~2월 강좌라 올해·새 학년 중 어느 기준인지 공고 확인)" : ""));
+    }
+  } else if (c.ages && (c.ages.min != null || c.ages.max != null)) {
+    const D = clDate(c.ages.as_of) || R, by = +birth.slice(0, 4);
+    const lo = c.ages.min == null ? null : +c.ages.min, hi = c.ages.max == null ? null : +c.ages.max;
+    let vals = clManAges(birth, D);
+    if (c.ages.kind === "연") vals = [+D.slice(0, 4) - by];
+    else if (c.ages.kind === "세는") vals = [+D.slice(0, 4) - by + 1];
+    else if (c.ages.kind !== "만") vals = [...vals, clSY(D) - by + 1, +D.slice(0, 4) - by + 1]; // '만' 없는 "N세"는 만 나이·연령반·세는 나이가 모두 맞아야 확정
+    const v = clRange(vals, lo, hi);
+    add(v, `${c.ages.kind === "만" ? "만 " : ""}${lo ?? ""}~${hi ?? ""}세 대상` + (v === "q" ? " (나이 기준 확인 필요)" : ""));
+  } else if (!c.none) add("q", "대상 나이·학년 조건을 못 읽음");
+  if (c.gender === "male" || c.gender === "female") add((c.gender === "male") === (kid.sex === "M") ? "o" : "x", c.gender === "male" ? "남자만" : "여자만");
+  const res = Array.isArray(c.residence) ? c.residence.map((r) => String(r)).filter(Boolean) : [];
+  if (res.length) {
+    const h = home || {};
+    const okRes = res.some((r) => /전국|제한\s*없/.test(r) || (h.gu && r.includes(h.gu)) || (h.dong && r.includes(h.dong)) || (/대전/.test(r) && !/동구|중구|서구|대덕구|유성구/.test(r)));
+    add(okRes ? "o" : (h.gu ? "x" : "q"), "거주·재학: " + res.join(", "));
+  }
+  if (c.unclear) add("q", String(c.unclear).slice(0, 80));
+  const x = out.find((a) => a.v === "x"), q = out.find((a) => a.v === "q");
+  if (x) return { v: "x", why: x.why };
+  if (q) return { v: "q", why: q.why };
+  return { v: "o", why: out.map((a) => a.why).filter(Boolean).join(" · ") || "누구나" };
+}
+// 신청 상태: soon(신청 전) · open(신청 중) · closed(신청 끝·운영 중) · tbd(신청 일정 미확인) · ended(끝남, 숨김)
+export function clPhase(c, now) {
+  const today = now.slice(0, 10);
+  if (c.end && c.end < today) return "ended";
+  if (!c.end && c.start && c.start < addDaysIso(today, -90)) return "ended";
+  const as = c.apply_start ? (c.apply_start.length === 10 ? c.apply_start + "T00:00" : c.apply_start) : "";
+  const ae = c.apply_end ? (c.apply_end.length === 10 ? c.apply_end + "T23:59" : c.apply_end) : "";
+  if (c.rolling && (!ae || ae >= now)) return "open";
+  if (as && as > now) return "soon";
+  if (as) return ae ? (ae >= now ? "open" : "closed") : (c.start && c.start > today ? "open" : "closed");
+  if (ae) return ae >= now ? "open" : "closed";
+  return c.start && c.start <= today ? "closed" : "tbd";
+}
+function addDaysIso(d, n) { const x = new Date(d + "T00:00:00Z"); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
+function clKm(a, b) {
+  if (!a || !b || !Number.isFinite(+a.lat) || !Number.isFinite(+b.lat)) return null;
+  const R = 6371, t = Math.PI / 180, dLa = (b.lat - a.lat) * t, dLo = (b.lng - a.lng) * t;
+  const h = Math.sin(dLa / 2) ** 2 + Math.cos(a.lat * t) * Math.cos(b.lat * t) * Math.sin(dLo / 2) ** 2;
+  return Math.round(20 * R * Math.asin(Math.sqrt(h))) / 10;
+}
+export function classesRow(c, kids, home, now) {
+  const lat = Number(c.lat), lng = Number(c.lng);
+  const geo = Number.isFinite(lat) && Number.isFinite(lng) && lat > 35.9 && lat < 36.8 && lng > 127 && lng < 127.7;
+  const sched = (Array.isArray(c.schedule) ? c.schedule : []).slice(0, 12).map((s) => ({
+    days: [...new Set((Array.isArray(s && s.days) ? s.days : []).map(Number).filter((d) => d >= 0 && d <= 6))],
+    start: clHm(s && s.start), end: clHm(s && s.end), label: spStr(s && s.label, 30),
+  })).filter((s) => s.days.length);
+  const row = {
+    id: spStr(c.id, 120), title: spStr(c.title, 140) || "강좌명 미확인",
+    org: spStr(c.org, 60) || "기관 미확인", otype: CL_TYPES[c.org_type] ? c.org_type : "etc", gu: spStr(c.gu, 10),
+    place: spStr(c.place, 100), address: spStr(c.address, 160), ...(geo ? { lat, lng } : {}),
+    cat: CL_CATS.includes(c.category) ? c.category : "기타",
+    schedule: sched, schedule_text: spStr(c.schedule_text, 160),
+    dates: (Array.isArray(c.dates) ? c.dates : []).map(clDate).filter(Boolean).slice(0, 60),
+    start: clDate(c.start), end: clDate(c.end), sessions: Number.isFinite(+c.sessions) && +c.sessions > 0 ? Math.round(+c.sessions) : null,
+    apply_start: clDt(c.apply_start), apply_end: clDt(c.apply_end), apply_text: spStr(c.apply_text, 200), rolling: c.rolling === true,
+    method: spStr(c.apply_method, 40), capacity: spStr(c.capacity, 40),
+    fee: spStr(c.fee, 80) || "수강료 미확인", fee_extra: spStr(c.fee_extra, 80),
+    price: /무료/.test(String(c.fee || "")) && !/\d[\d,]*\s*원/.test(String(c.fee || "")) ? "free" : /\d|유료/.test(String(c.fee || "")) ? "paid" : "unknown",
+    target_text: spStr(c.target_text, 300), note: spStr(c.note, 200),
+    url: /^https?:\/\//.test(String(c.url || "")) ? spStr(c.url, 500) : "", source: spStr(c.source_name || c.source, 60),
+    first_seen: clDate(c.first_seen),
+  };
+  row.phase = clPhase(row, now);
+  row.km = geo && home ? clKm(home, { lat, lng }) : null;
+  const ref = row.start || (row.apply_start || "").slice(0, 10) || now.slice(0, 10);
+  row.kids = (kids || []).map((k) => clEval(k, c.cond, ref, home));
+  return row;
+}
+let clKidsCache = { at: 0, data: null };
+async function classesKids(env) {
+  if (clKidsCache.data && Date.now() - clKidsCache.at < 300000) return clKidsCache.data;
+  try {
+    const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/contents/state/kids.json`, {
+      headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github.raw+json", "user-agent": "telegram-relay-worker" } });
+    if (r.ok) clKidsCache = { at: Date.now(), data: await r.json() };
+  } catch {}
+  return clKidsCache.data || { kids: [], home: null };
+}
+async function classesData(env) {
+  const H = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "private, max-age=120", ...SP_NOINDEX };
+  let feed;
+  try {
+    const r = await fetch(CLASSES_FEED + "classes.json?t=" + Math.floor(Date.now() / 600000), { cf: { cacheTtl: 600, cacheEverything: true } });
+    if (!r.ok) throw new Error("classes.json HTTP " + r.status);
+    feed = await r.json();
+  } catch (e) { return new Response(JSON.stringify({ ok: false, error: "자료 파일을 못 읽음: " + String(e.message).slice(0, 80) }), { status: 502, headers: H }); }
+  const cfg = await classesKids(env), now = clNow(), today = now.slice(0, 10);
+  const kids = (Array.isArray(cfg.kids) ? cfg.kids : []).slice(0, 6).filter((k) => k && /^\d{4}-\d{2}$/.test(String(k.birth || "")));
+  const home = cfg.home && Number.isFinite(+cfg.home.lat) ? { lat: +cfg.home.lat, lng: +cfg.home.lng, gu: spStr(cfg.home.gu, 10), dong: spStr(cfg.home.dong, 10) } : (cfg.home || null);
+  const seen = new Set(), classes = [];
+  for (const c of (Array.isArray(feed.classes) ? feed.classes : []).slice(0, 3000)) {
+    if (!c || !c.id || seen.has(c.id)) continue;
+    const row = classesRow(c, kids, home, now);
+    if (row.phase === "ended") continue;
+    seen.add(c.id); classes.push(row);
+  }
+  const sy = clSY(today);
+  const kidInfo = kids.map((k) => ({ label: spStr(k.label, 10) || "아이", grade: clLevelLabel(clKidLevel(k.birth, sy)) }));
+  return new Response(JSON.stringify({ ok: true, now, today, updated: feed.updated || null, kids: kidInfo, home: home && home.lat ? { lat: home.lat, lng: home.lng } : null,
+    types: CL_TYPES, classes, report: Array.isArray(feed.report) ? feed.report.slice(0, 80) : [] }), { headers: H });
+}
+async function classesLink(env, origin, id) { return `${origin}/classes?k=${await sportsToken(env, id)}`; }
+export async function classesRoute(request, env, url) {
+  const p = url.pathname;
+  if (p === "/classes" || p === "/classes/") {
+    if (!(await sportsAccess(env, url))) return sportsDenied();
+    return new Response(CLASSES_PAGE.replace("__CL_K__", JSON.stringify(url.searchParams.get("k"))), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "strict-origin-when-cross-origin", ...SP_NOINDEX } });
+  }
+  if (p === "/classes/data") {
+    if (!(await sportsAccess(env, url))) return new Response(JSON.stringify({ ok: false, error: "개인 링크가 필요합니다" }), { status: 403, headers: { "Content-Type": "application/json; charset=utf-8", ...SP_NOINDEX } });
+    return classesData(env);
+  }
+  if (p === "/classes/link" && request.method === "GET") {
+    const auth = request.headers.get("authorization") || "";
+    if (!env.SPORTS_ADMIN_KEY || auth !== "Bearer " + env.SPORTS_ADMIN_KEY) return new Response("forbidden", { status: 403 });
+    return new Response(JSON.stringify({ ok: true, link: await classesLink(env, url.origin, env.CHAT_ID) }), { headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...SP_NOINDEX } });
+  }
+  return null;
+}
+// 화면: Codex 자문 1안(신청 일정 중심) + 달력 탭에 2안 주간 시간표 + 목록 '기관별' 보기(3안), 2026-12-12
+const CLASSES_PAGE = String.raw`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><title>어린이 정기 강좌</title><style>
+:root{font-family:system-ui,-apple-system,Segoe UI,Apple SD Gothic Neo,sans-serif;color:#172234;background:#f4f6fa}*{box-sizing:border-box}body{margin:0}.wrap{max-width:760px;margin:0 auto;padding:16px 12px 40px}
+h1{font-size:22px;letter-spacing:-.6px;margin:0}.head{display:flex;justify-content:space-between;align-items:center;gap:10px}.sub{color:#6b7890;font-size:12px;margin-top:3px}.sub b{color:#c0392b}
+.fbtn{border:1px solid #cfd9e6;background:#fff;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:700;color:#24456b;cursor:pointer;white-space:nowrap}.fbtn.on{background:#24456b;color:#fff;border-color:#24456b}
+.kidbar{display:flex;gap:6px;margin:12px 0 0;flex-wrap:wrap}.kid{border:1px solid #d5deea;background:#fff;color:#33445c;border-radius:20px;padding:7px 12px;font-size:13px;font-weight:700;cursor:pointer}.kid small{font-weight:500;color:#7a879a;margin-left:3px}.kid.on{background:#24456b;border-color:#24456b;color:#fff}.kid.on small{color:#cbd8ea}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);background:#e7ecf3;border-radius:11px;padding:3px;margin:10px 0 10px}.tabs button{border:0;background:transparent;padding:8px 0;border-radius:9px;font-size:14px;font-weight:700;color:#5b6a80;cursor:pointer}.tabs button.on{background:#fff;color:#172234;box-shadow:0 1px 3px #0002}
+.active{font-size:12px;color:#6b7890;margin:-2px 2px 8px}.seg{display:inline-flex;background:#e7ecf3;border-radius:9px;padding:2px;margin:0 0 8px}.seg button{border:0;background:transparent;padding:5px 11px;border-radius:7px;font-size:12px;font-weight:700;color:#5b6a80;cursor:pointer}.seg button.on{background:#fff;color:#172234;box-shadow:0 1px 2px #0002}
+.sec{background:#fff;border:1px solid #dfe6ef;border-radius:14px;padding:2px 12px 6px;margin-bottom:12px}.sec h2{font-size:16px;margin:12px 0 4px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}.sec h2 small{font-weight:500;color:#7a879a;font-size:12px}.sec.hi{border-color:#9fc3e6;background:#f5f9fe}
+.dh{display:grid;grid-template-columns:minmax(0,1fr) 54px 50px 14px;gap:6px;align-items:end;font-size:12px;font-weight:800;color:#3c5a80;margin:10px 0 0;padding-top:8px;border-top:1px solid #eef2f7}.sec h2+.dh{border-top:0;padding-top:0}.dh .kh{font-weight:600;color:#97a3b4;font-size:11px;display:flex;justify-content:space-between;padding:0 2px}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) 54px 50px 14px;gap:6px;align-items:center;min-height:44px;padding:6px 0;border-bottom:1px solid #f0f3f7;cursor:pointer}.row.open{border-bottom:0}
+.tm{font-size:14px;font-weight:800;color:#24456b;font-variant-numeric:tabular-nums}.tm.q{color:#a3adbb;font-weight:600;font-size:12px}.tm.hot{color:#c0392b}
+.ttl{font-size:14px;font-weight:650;line-height:1.35;min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.ttl a{color:#172234;text-decoration:none}.ttl a:hover{text-decoration:underline}.ttl .o2{font-size:12px;font-weight:500;color:#7a879a;margin-left:5px}
+.mk{display:flex;justify-content:space-between;font-size:14px;font-weight:800;padding:0 2px}.mk .o{color:#1f8a4c}.mk .x{color:#c3cad4}.mk .q{color:#c98a12}.mk .sel{outline:2px solid #24456b33;border-radius:4px}
+.tl{font-size:12px;color:#6b7890;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.chev{color:#a3adbb;font-size:15px;text-align:center}
+.det{background:#f7f9fc;border:1px solid #e3e9f1;border-radius:11px;padding:10px 12px;margin:0 0 8px;font-size:13px;line-height:1.55;color:#33445c}.det p{margin:0 0 3px}.det b{color:#172234}.det a{color:#1f6fb0;font-weight:650;text-decoration:none}
+.why{margin-top:5px;display:grid;grid-template-columns:auto 1fr;gap:1px 8px;font-size:12.5px}.why .o{color:#1f8a4c;font-weight:800}.why .x{color:#9aa4b2;font-weight:800}.why .q{color:#c98a12;font-weight:800}
+.btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.btns a{background:#246eac;color:#fff!important;padding:7px 10px;border-radius:8px;font-size:12.5px}.btns a.nv{background:#03c75a}
+.det details{margin-top:6px;font-size:12px;color:#5d6b82}.det summary{cursor:pointer;font-weight:700}
+.empty{color:#7a879a;font-size:13px;padding:12px 2px}.more1{border:0;background:none;color:#1f6fb0;font-size:13px;font-weight:700;padding:8px 2px;cursor:pointer}
+.og{font-size:13px;font-weight:800;color:#24456b;background:#eef3f9;border-radius:8px;padding:6px 9px;margin:12px 0 2px;display:flex;justify-content:space-between}.og a{color:#1f7a4a;font-weight:650;font-size:12px;text-decoration:none}
+.cal{background:#fff;border:1px solid #dfe6ef;border-radius:14px;padding:12px}.calnav{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.calnav b{font-size:15px}.calnav button{border:1px solid #d7e0ed;background:#fff;border-radius:9px;padding:6px 11px;cursor:pointer;font-size:14px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.dhd{text-align:center;font-size:11px;color:#7a8799;padding-bottom:4px}.dhd:first-child{color:#df6565}.dhd:nth-child(7){color:#466fc3}
+.day{border:1px solid transparent;background:#f6f8fb;border-radius:9px;min-height:58px;padding:4px 0;text-align:center;cursor:pointer;color:#364458;display:flex;flex-direction:column;align-items:center;gap:1px;font:inherit}.day.out{visibility:hidden}.day.past{opacity:.45}.day.today{border-color:#f0a35e}.day.chosen{border-color:#2c80c5;background:#ecf5ff}.day .n{font-size:12px;font-weight:700}.day .s{font-size:10.5px;font-weight:800;color:#c0392b}.day .e{font-size:10.5px;font-weight:800;color:#a8661a}.day .l{font-size:10.5px;color:#8a95a6}
+.calopt{display:flex;justify-content:space-between;align-items:center;margin:8px 2px 0;font-size:12px;color:#6b7890}.calopt label{display:flex;gap:5px;align-items:center;cursor:pointer}.lg i{font-style:normal;font-weight:800}.lg .s{color:#c0392b}.lg .e{color:#a8661a}
+.wk{background:#fff;border:1px solid #dfe6ef;border-radius:14px;padding:10px 10px 12px;overflow-x:auto}.wkin{position:relative;min-width:680px}.wkax{display:grid;margin-left:28px;font-size:10.5px;color:#8a95a6;height:16px;position:relative}.wkax span{position:absolute;transform:translateX(-50%)}
+.wkr{display:flex;border-top:1px solid #eef2f7}.wkd{width:28px;flex:none;font-size:12px;font-weight:800;color:#4a5a72;padding-top:6px}.wkd.sat{color:#466fc3}.wkd.sun{color:#df6565}.wkl{position:relative;flex:1;min-height:30px}
+.bar{position:absolute;height:24px;border-radius:6px;background:#dce8f6;border:1px solid #a9c4e4;color:#1d3d63;font-size:11px;font-weight:700;padding:3px 5px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;cursor:pointer}.bar.act{background:#24456b;border-color:#24456b;color:#fff}
+#gmap{height:62vh;min-height:360px;border-radius:12px;z-index:0}.mapnote{color:#6b7890;font-size:12px;margin:8px 2px}.pin{display:flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-weight:800;font-size:12px;border:2px solid #fff;box-shadow:0 1px 4px #0006}.pop li{margin:2px 0}.pop ul{padding-left:16px;margin:4px 0}.nvb{display:inline-block;padding:6px 9px;border-radius:8px;font-weight:700;font-size:12px;text-decoration:none;background:#03c75a;color:#fff!important;margin:6px 0}
+details.more{margin-top:14px;font-size:12px;color:#5d6b82}details.more summary{cursor:pointer;font-weight:700;color:#4a5a72;padding:6px 0}.src{line-height:1.7}.src b{color:#2c3a52}.lock{color:#8a95a6;font-size:11px;margin-top:10px}
+#sheet{border:0;position:fixed;inset:auto 0 0 0;margin:0 auto;width:100%;max-width:760px;border-radius:18px 18px 0 0;max-height:84vh;overflow:auto;padding:16px 16px 22px;box-shadow:0 24px 80px #142a4b55}#sheet::backdrop{background:#15284690}#sheet h3{margin:0 0 12px;font-size:17px;display:flex;justify-content:space-between}fieldset{border:0;margin:0 0 14px;padding:0}legend{font-size:12px;font-weight:750;color:#526078;margin-bottom:8px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid #dce4ee;background:#f8fafc;color:#3b4a62;padding:7px 10px;border-radius:9px;cursor:pointer;font-size:13px}.chip small{color:#8a95a6;margin-left:3px}.chip.selected{background:#e6f1fc;border-color:#3c82ce;color:#13538d;font-weight:800}
+.sheetbtns{display:flex;gap:8px;margin-top:6px;position:sticky;bottom:-22px;background:#fff;padding:8px 0 0}.sheetbtns button{flex:1;border:0;border-radius:10px;padding:11px;font-size:14px;font-weight:700;cursor:pointer}#fclear{background:#eef2f7;color:#3b4a62}#fdone{background:#24456b;color:#fff}.clr{border:1px solid #cfd9e6;background:#fff;border-radius:7px;padding:2px 8px;font-size:12px;font-weight:700;color:#24456b;cursor:pointer;margin-left:6px}
+@media(min-width:1000px){.wrap{max-width:1760px;padding:20px 28px 40px}.tabs{display:none}.desk{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(360px,1fr);gap:20px;align-items:start}
+.desk>section[hidden],.side>section[hidden]{display:block!important}.side{position:sticky;top:12px;display:flex;flex-direction:column;gap:12px;max-height:calc(100vh - 24px);overflow:auto}
+.row,.dh{grid-template-columns:48px minmax(200px,1fr) 128px 132px 84px 56px 50px 12px}.row .xc,.dh .xc{display:block}.dh>span:first-child{grid-column:span 2}.ttl .o2{display:none}
+.xc{font-size:12.5px;color:#4a5a72;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#daylist{display:none}
+#sheet{inset:0 0 0 auto;margin:0;height:100vh;max-height:none;width:420px;border-radius:18px 0 0 18px}#gmap{height:calc(100vh - 560px);min-height:280px}}
+.xc{display:none}</style></head><body><main class="wrap">
+<div class="head"><div><h1>어린이 정기 강좌</h1><div class="sub" id="sub">불러오는 중…</div></div><button class="fbtn" id="fbtn" type="button">필터</button></div>
+<div class="kidbar" id="kidbar"></div>
+<nav class="tabs" role="tablist"><button type="button" data-tab="list" class="on">목록</button><button type="button" data-tab="cal">달력</button><button type="button" data-tab="map">지도</button></nav>
+<div class="active" id="active"></div>
+<div class="desk"><section id="v-list"></section><div class="side">
+<section id="v-cal" hidden><div class="seg" id="calseg"><button type="button" data-m="month" class="on">신청 달력</button><button type="button" data-m="week">주간 시간표</button></div>
+<div id="c-month"><div class="cal"><div class="calnav"><button id="prev" aria-label="이전 달">‹</button><b id="mlabel"></b><button id="next" aria-label="다음 달">›</button></div><div class="days" id="days"></div>
+<div class="calopt"><span class="lg"><i class="s">시작</i> 신청 시작 · <i class="e">마감</i> 신청 마감</span><label><input type="checkbox" id="lessons">수업 함께 보기</label></div></div><div id="daylist" style="margin-top:12px"></div></div>
+<div id="c-week" hidden><div class="wk"><div class="wkin" id="wkin"></div></div><p class="mapnote" id="wknote"></p></div></section>
+<section id="v-map" hidden><div id="gmap"></div><p class="mapnote" id="map-note"></p></section></div></div>
+<details class="more"><summary>자료 출처 · 안내</summary><div class="src" id="sources"></div><p>집 근처 공공 기관(도서관·청소년수련관·청소년문화의집·과학관·구청·주민센터·가족센터·육아지원센터·문화원·평생학습관)의 여러 회차 어린이 강좌만 모았습니다. 하루짜리 행사는 텔레그램 알림으로 갑니다. 아이 판정은 공고의 학년·나이·성별·거주 조건으로 자동 계산하며, 기준이 애매하면 ?(확인 필요)로 둡니다. 신청 일시·정원은 바뀔 수 있으니 신청 전에 원문을 확인해 주세요.</p></details>
+<p class="lock">가족 전용 개인 링크입니다.</p>
+</main>
+<dialog id="sheet"><h3>필터 <button type="button" class="chip" id="fx">닫기</button></h3>
+<fieldset><legend>아이를 고른 뒤 확인 필요(?) 강좌도</legend><div class="chips"><button type="button" class="chip" id="qbtn"></button></div></fieldset>
+<fieldset><legend>신청 상태</legend><div class="chips" id="f-phase"></div></fieldset>
+<fieldset><legend>기관(센터)</legend><div class="chips" id="f-org"></div></fieldset>
+<fieldset><legend>기관 종류</legend><div class="chips" id="f-otype"></div></fieldset>
+<fieldset><legend>분야</legend><div class="chips" id="f-cat"></div></fieldset>
+<fieldset><legend>요일</legend><div class="chips" id="f-day"></div></fieldset>
+<fieldset><legend>수강료</legend><div class="chips" id="f-price"></div></fieldset>
+<fieldset id="fs-dist"><legend>집에서 거리(직선)</legend><div class="chips" id="f-dist"></div></fieldset>
+<div class="sheetbtns"><button type="button" id="fclear">모두 해제</button><button type="button" id="fdone">적용</button></div></dialog><script>
+(function(){
+"use strict";
+var KEYK=__CL_K__;
+var S={data:[],kids:[],types:{},kid:-1,showQ:false,phase:[],org:[],otype:[],cat:[],day:[],price:[],dist:[],view:"date",tab:"list",calMode:"month",lessons:false,calMonth:"",selected:"",open:"",home:null,loading:true,firstOpen:true};
+var WD=["일","월","화","수","목","금","토"],DESK=window.matchMedia("(min-width:1000px)");try{DESK.addEventListener("change",function(){render()})}catch(e){}
+var PH=[["all","전체"],["soon","곧·이후 신청 시작"],["open","지금 신청 중"],["closed","운영 중(신청 끝)"],["tbd","신청 일정 미정"]];
+var DAYS=[["all","전체"],["wk","평일"],["sat","토요일"],["sun","일요일"]],PRICES=[["all","전체"],["free","무료"],["paid","유료"],["unknown","미확인"]],DIST=[["all","전체"],["3","3km 안"],["6","6km 안"],["10","10km 안"]];
+try{var SV=JSON.parse(localStorage.getItem("kr-classes-filter")||"null");if(SV){["phase","org","otype","cat","day","price","dist"].forEach(function(k){if(Array.isArray(SV[k]))S[k]=SV[k]});S.kid=typeof SV.kid==="number"?SV.kid:-1;S.showQ=!!SV.showQ;S.view=SV.view==="org"?"org":"date";S.lessons=!!SV.lessons}}catch(e){}
+function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=String(x);return n}
+function $(i){return document.getElementById(i)}
+function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function nowS(){return new Date(Date.now()+9*3600000).toISOString().slice(0,16)}
+function today(){return nowS().slice(0,10)}
+function addDays(d,n){var x=new Date(d+"T00:00:00Z");x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)}
+function monthAdd(v,n){var a=v.split("-").map(Number);return new Date(Date.UTC(a[0],a[1]-1+n,1)).toISOString().slice(0,7)}
+function wd(d){return new Date(d.slice(0,10)+"T00:00:00Z").getUTCDay()}
+function md(d){return d?(+d.slice(5,7))+"/"+(+d.slice(8,10)):""}
+function mdw(d){return md(d)+" ("+WD[wd(d)]+")"}
+function hm(d){return d&&d.length>10?d.slice(11,16):""}
+function dStr(y,m,d){return y+"-"+String(m).padStart(2,"0")+"-"+String(d).padStart(2,"0")}
+function naver(v){return "https://map.naver.com/p/search/"+encodeURIComponent((/대전|세종/.test(v.org)?"":"대전 ")+v.org)}
+function kidOk(v){if(S.kid<0||!v.kids[S.kid])return true;var r=v.kids[S.kid].v;return r==="o"||(S.showQ&&r==="q")}
+function days(v){var s={};v.schedule.forEach(function(x){x.days.forEach(function(d){s[d]=1})});v.dates.forEach(function(d){s[wd(d)]=1});return s}
+function dayOk(v){if(!S.day.length)return true;var s=days(v);return S.day.some(function(k){return k==="wk"?[1,2,3,4,5].some(function(d){return s[d]}):k==="sat"?s[6]:s[0]})}
+function phaseKey(v){return v.phase==="soon"?"soon":v.phase}
+function pass(v,skip){return (skip==="kid"||kidOk(v))&&(skip==="phase"||!S.phase.length||S.phase.indexOf(phaseKey(v))>=0)&&(skip==="org"||!S.org.length||S.org.indexOf(v.org)>=0)&&(skip==="otype"||!S.otype.length||S.otype.indexOf(v.otype)>=0)&&(skip==="cat"||!S.cat.length||S.cat.indexOf(v.cat)>=0)&&(skip==="day"||dayOk(v))&&(skip==="price"||!S.price.length||S.price.indexOf(v.price)>=0)&&(skip==="dist"||!S.dist.length||(v.km!=null&&v.km<=Math.max.apply(null,S.dist.map(Number))))}
+function filtered(){return S.data.filter(function(v){return pass(v)})}
+function nf(){return S.phase.length+S.org.length+S.otype.length+S.cat.length+S.day.length+S.price.length+S.dist.length}
+function sched(v){if(v.schedule.length)return v.schedule.map(function(x){var d=x.days.slice().sort(function(a,b){return(a||7)-(b||7)}).map(function(i){return WD[i]}).join("·");return (x.label?x.label+" ":"")+d+(x.start?" "+x.start+(x.end?"~"+x.end:""):"")}).join(" / ");return v.schedule_text||(v.dates.length?v.dates.slice(0,6).map(md).join(", ")+(v.dates.length>6?" 외":""):"요일·시간 미확인")}
+function period(v){return v.start||v.end?(md(v.start)||"?")+"~"+(md(v.end)||"?")+(v.sessions?" ("+v.sessions+"회)":""):(v.sessions?v.sessions+"회":"기간 미확인")}
+function applyTxt(v){if(v.rolling)return "상시 접수"+(v.apply_end?" ~"+md(v.apply_end):"");if(!v.apply_start&&!v.apply_end)return v.apply_text||"신청 일정 미확인";return (v.apply_start?mdw(v.apply_start)+(hm(v.apply_start)?" "+hm(v.apply_start):""):"?")+" ~ "+(v.apply_end?mdw(v.apply_end)+(hm(v.apply_end)?" "+hm(v.apply_end):""):"?")}
+function marks(v){var m=el("div","mk");S.kids.forEach(function(k,i){var r=v.kids[i]||{v:"q"};var s=el("span",r.v+(S.kid===i?" sel":""),r.v==="o"?"○":r.v==="x"?"✗":"?");s.title=k.label+": "+(r.why||"");m.appendChild(s)});return m}
+function head(t){var h=el("div","dh");h.appendChild(el("span","",t));["기관","요일·시간","수강료"].forEach(function(x){h.appendChild(el("span","xc",x))});var kh=el("span","kh");S.kids.forEach(function(k){kh.appendChild(el("span","",k.label.slice(0,1)))});h.appendChild(kh);h.appendChild(el("span",""));h.appendChild(el("span",""));return h}
+function row(v,lead,hot,tail){var w=el("div");var r=el("div","row"+(S.open===v.id?" open":""));r.tabIndex=0;r.dataset.id=v.id;
+ r.appendChild(el("span","tm"+(lead?"":" q")+(hot?" hot":""),lead||"–"));var t=el("div","ttl");if(v.url){var a=el("a","",v.title);a.href=v.url;a.target="_blank";a.rel="noopener noreferrer";a.onclick=function(e){e.stopPropagation()};t.appendChild(a)}else t.appendChild(document.createTextNode(v.title));t.appendChild(el("span","o2",v.org.replace(/^(유성구|서구)\s+/,"")));t.title=v.title+" · "+v.org;r.appendChild(t);
+ r.appendChild(el("span","xc",v.org));r.appendChild(el("span","xc",sched(v)));r.appendChild(el("span","xc",v.price==="free"?"무료":v.fee.replace(/수강료\s*/,"")));
+ r.appendChild(marks(v));r.appendChild(el("span","tl",tail||""));r.appendChild(el("span","chev",S.open===v.id?"⌄":"›"));
+ r.onclick=function(){S.open=S.open===v.id?"":v.id;S.firstOpen=false;render()};r.onkeydown=function(e){if(e.key==="Enter")r.onclick()};w.appendChild(r);if(S.open===v.id)w.appendChild(detail(v));return w}
+function detail(v){var d=el("div","det");var p1=el("p");var b=el("b","",v.org);p1.appendChild(b);if(v.place)p1.appendChild(document.createTextNode(" · "+v.place));if(v.km!=null)p1.appendChild(document.createTextNode(" · 집에서 "+v.km+"km"));d.appendChild(p1);
+ d.appendChild(el("p","",sched(v)+" · "+period(v)));d.appendChild(el("p","",v.fee+(v.fee_extra?" · "+v.fee_extra:"")));
+ var p4=el("p");p4.appendChild(el("b","","신청 "));p4.appendChild(document.createTextNode(applyTxt(v)+(v.method?" · "+v.method:"")+(v.capacity?" · "+v.capacity:"")));d.appendChild(p4);
+ if(S.kids.length){var w=el("div","why");S.kids.forEach(function(k,i){var r=v.kids[i]||{v:"q",why:""};w.appendChild(el("span",r.v,k.label+" "+(r.v==="o"?"○":r.v==="x"?"✗":"?")));w.appendChild(el("span","",r.why||""))});d.appendChild(w)}
+ if(v.note)d.appendChild(el("p","",v.note));
+ var bt=el("div","btns");if(v.url){var a=el("a","","원문 보기 ↗");a.href=v.url;a.target="_blank";a.rel="noopener noreferrer";bt.appendChild(a)}var n=el("a","nv","네이버 지도");n.href=naver(v);n.target="_blank";n.rel="noopener noreferrer";bt.appendChild(n);d.appendChild(bt);
+ if(v.target_text||v.apply_text){var dt=el("details");dt.appendChild(el("summary","","대상·신청 원문"));if(v.target_text)dt.appendChild(el("p","","대상: "+v.target_text));if(v.apply_text)dt.appendChild(el("p","","신청: "+v.apply_text));dt.appendChild(el("p","","출처: "+(v.source||"-")+(v.first_seen?" · "+md(v.first_seen)+" 처음 수집":"")));d.appendChild(dt)}
+ return d}
+function groupBy(items,keyf){var g={},order=[];items.forEach(function(v){var k=keyf(v);if(!(k in g)){g[k]=[];order.push(k)}g[k].push(v)});return order.map(function(k){return[k,g[k]]})}
+function section(root,title,small,items,keyf,headf,leadf,tailf,hotf){if(!items.length)return 0;var s=el("div","sec"),h=el("h2");h.appendChild(document.createTextNode(title));h.appendChild(el("small","",small||items.length+"건"));s.appendChild(h);
+ groupBy(items,keyf).forEach(function(a){s.appendChild(head(headf(a[0],a[1])));a[1].forEach(function(v){if(S.firstOpen&&!S.open){S.open=v.id}s.appendChild(row(v,leadf(v),hotf&&hotf(v),tailf(v)))})});root.appendChild(s);return items.length}
+function paintList(items){var root=$("v-list");root.replaceChildren();var sg=el("div","seg");[["date","신청일순"],["org","기관별"]].forEach(function(a){var b=el("button",S.view===a[0]?"on":"",a[1]);b.type="button";b.onclick=function(){S.view=a[0];render()};sg.appendChild(b)});root.appendChild(sg);
+ var t=today(),now=nowS(),wk=addDays(t,7);
+ if(S.selected){var sx=dayItems(items,S.selected),ss=el("div","sec hi"),sh=el("h2");sh.appendChild(document.createTextNode("선택한 날짜 "+mdw(S.selected)));var cx=el("button","clr","해제");cx.type="button";cx.onclick=function(){S.selected="";render()};sh.appendChild(cx);ss.appendChild(sh);
+  [["신청 시작",sx.start],["신청 마감",sx.end],["수업",sx.lesson]].forEach(function(a){if(!a[1].length)return;ss.appendChild(head(a[0]+" "+a[1].length+"건"));a[1].forEach(function(v){ss.appendChild(row(v,a[0]==="신청 시작"?hm(v.apply_start):a[0]==="신청 마감"?hm(v.apply_end):lessonTime(v,S.selected),a[0]==="신청 시작",""))})});
+  if(!sx.start.length&&!sx.end.length&&!sx.lesson.length)ss.appendChild(el("div","empty","이 날짜엔 신청·수업 일정이 없습니다."));root.appendChild(ss)}
+ if(!items.length){root.appendChild(el("div","sec")).appendChild(el("div","empty",S.data.length?"조건에 맞는 강좌가 없습니다. 아이 칩이나 필터를 풀어 보세요.":"아직 모은 강좌가 없습니다."));return}
+ if(S.view==="org"){var orgs=groupBy(items.slice().sort(function(a,b){return a.org.localeCompare(b.org,"ko")||rank(a)-rank(b)||key(a).localeCompare(key(b))}),function(v){return v.org});
+  var s=el("div","sec"),h=el("h2");h.appendChild(document.createTextNode("기관별"));h.appendChild(el("small","",orgs.length+"곳 · "+items.length+"건"));s.appendChild(h);
+  orgs.forEach(function(o){var og=el("div","og");og.appendChild(el("span","",o[0]+" · "+o[1].length+"건"));var a=el("a","","지도");a.href=naver(o[1][0]);a.target="_blank";a.rel="noopener noreferrer";og.appendChild(a);s.appendChild(og);s.appendChild(head(""));
+   o[1].forEach(function(v){s.appendChild(row(v,v.phase==="soon"?md(v.apply_start):v.phase==="open"?"신청중":v.phase==="closed"?"운영":"미정",v.phase==="open",v.phase==="soon"?hm(v.apply_start):v.phase==="open"&&v.apply_end?"~"+md(v.apply_end):v.end?"~"+md(v.end):""))})});root.appendChild(s);return}
+ var soon=items.filter(function(v){return v.phase==="soon"&&v.apply_start.slice(0,10)<=wk}).sort(function(a,b){return a.apply_start.localeCompare(b.apply_start)});
+ var open=items.filter(function(v){return v.phase==="open"}).sort(function(a,b){return (a.apply_end||"9999").localeCompare(b.apply_end||"9999")});
+ var later=items.filter(function(v){return v.phase==="soon"&&v.apply_start.slice(0,10)>wk}).sort(function(a,b){return a.apply_start.localeCompare(b.apply_start)});
+ var rest=items.filter(function(v){return v.phase==="closed"||v.phase==="tbd"}).sort(function(a,b){return (a.phase==="tbd"?0:1)-(b.phase==="tbd"?0:1)||(a.start||"9999").localeCompare(b.start||"9999")});
+ var n=0;n+=section(root,"곧 신청 시작","7일 안 · "+soon.length+"건",soon,function(v){return v.apply_start.slice(0,10)},function(k){return mdw(k)},function(v){return hm(v.apply_start)},function(v){return v.apply_end?"~"+md(v.apply_end):""},function(v){return /선착/.test(v.method)});
+ n+=section(root,"지금 신청 중","마감 가까운 순 · "+open.length+"건",open,function(v){return v.apply_end?v.apply_end.slice(0,10):"~"},function(k){return k==="~"?"마감일 미확인·상시":mdw(k)+" 마감"},function(v){return hm(v.apply_end)||(v.apply_end?"종일":"")},function(v){return v.start?md(v.start)+"~":""},function(v){return v.apply_end&&v.apply_end.slice(0,10)<=addDays(t,2)});
+ n+=section(root,"이후 신청 예정",later.length+"건",later,function(v){return v.apply_start.slice(0,10)},function(k){return mdw(k)},function(v){return hm(v.apply_start)},function(v){return v.apply_end?"~"+md(v.apply_end):""});
+ var tbd=rest.filter(function(v){return v.phase==="tbd"}),run=rest.filter(function(v){return v.phase==="closed"});
+ n+=section(root,"신청 일정 미정",tbd.length+"건",tbd,function(){return ""},function(){return "공고만 있고 신청 날짜가 없음"},function(){return ""},function(v){return v.start?md(v.start)+"~":""});
+ n+=section(root,"운영 중 · 신청 끝",run.length+"건",run,function(){return ""},function(){return "다음 기수 모집 때 위로 올라옵니다"},function(){return ""},function(v){return v.end?"~"+md(v.end):""});
+ if(S.kid>=0&&!S.showQ){var qn=S.data.filter(function(v){return pass(v,"kid")&&v.kids[S.kid]&&v.kids[S.kid].v==="q"}).length;if(qn){var mb=el("button","more1","확인 필요(?) "+qn+"건도 보기");mb.type="button";mb.onclick=function(){S.showQ=true;render()};root.appendChild(mb)}}}
+function rank(v){return {soon:0,open:1,tbd:2,closed:3}[v.phase]||4}
+function key(v){return v.apply_start||v.apply_end||v.start||"9999"}
+function runsOn(v,d){if(v.start&&d<v.start)return false;if(v.end&&d>v.end)return false;if(!v.start&&!v.end&&!v.dates.length)return false;if(v.dates.length)return v.dates.indexOf(d)>=0;var w=wd(d);return v.schedule.some(function(x){return x.days.indexOf(w)>=0})}
+function lessonTime(v,d){var w=wd(d);var x=v.schedule.filter(function(s){return s.days.indexOf(w)>=0})[0];return x&&x.start?x.start:""}
+function dayItems(items,d){return{start:items.filter(function(v){return v.apply_start&&v.apply_start.slice(0,10)===d}),end:items.filter(function(v){return v.apply_end&&v.apply_end.slice(0,10)===d&&!v.rolling}),lesson:S.lessons||DESK.matches?items.filter(function(v){return runsOn(v,d)}):[]}}
+function paintCal(items){$("c-month").hidden=S.calMode!=="month";$("c-week").hidden=S.calMode!=="week";document.querySelectorAll("#calseg button").forEach(function(b){b.className=b.dataset.m===S.calMode?"on":""});$("lessons").checked=S.lessons;
+ if(S.calMode==="week"){paintWeek(items);return}
+ var m=S.calMonth,a=m.split("-").map(Number),y=a[0],mo=a[1],first=new Date(Date.UTC(y,mo-1,1)).getUTCDay(),n=new Date(Date.UTC(y,mo,0)).getUTCDate(),t=today();
+ $("mlabel").textContent=y+"년 "+mo+"월";var g=$("days");g.replaceChildren();WD.forEach(function(w){g.appendChild(el("div","dhd",w))});
+ for(var i=0;i<Math.ceil((first+n)/7)*7;i++){var day=i-first+1,ok=day>=1&&day<=n,date=ok?dStr(y,mo,day):"";var b=el("button","day"+(ok?"":" out")+(date&&date<t?" past":"")+(date===t?" today":"")+(date===S.selected?" chosen":""));b.type="button";b.disabled=!ok;b.appendChild(el("span","n",ok?day:""));
+  if(ok){var di=dayItems(items,date);if(di.start.length)b.appendChild(el("span","s","시작 "+di.start.length));if(di.end.length)b.appendChild(el("span","e","마감 "+di.end.length));if(S.lessons&&di.lesson.length)b.appendChild(el("span","l","수업 "+di.lesson.length));(function(d){b.onclick=function(){S.selected=S.selected===d?"":d;render()}})(date)}g.appendChild(b)}
+ var dl=$("daylist");dl.replaceChildren();if(S.selected&&!DESK.matches){var sx=dayItems(items,S.selected),s=el("div","sec"),h=el("h2");h.appendChild(document.createTextNode(mdw(S.selected)));s.appendChild(h);
+  [["신청 시작",sx.start],["신청 마감",sx.end],["수업",sx.lesson]].forEach(function(a){if(!a[1].length)return;s.appendChild(head(a[0]+" "+a[1].length+"건"));a[1].forEach(function(v){s.appendChild(row(v,a[0]==="신청 시작"?hm(v.apply_start):a[0]==="신청 마감"?hm(v.apply_end):lessonTime(v,S.selected),a[0]==="신청 시작",""))})});
+  if(!sx.start.length&&!sx.end.length&&!sx.lesson.length)s.appendChild(el("div","empty","이 날짜엔 신청"+(S.lessons?"·수업":"")+" 일정이 없습니다."));dl.appendChild(s)}else if(!DESK.matches)dl.appendChild(el("p","mapnote","날짜를 누르면 그날 신청 시작·마감"+(S.lessons?"·수업":"")+"이 아래에 나옵니다."))}
+function toMin(h){var a=h.split(":");return +a[0]*60+ +a[1]}
+function paintWeek(items){var root=$("wkin");root.replaceChildren();var t=today();var xs=items.filter(function(v){return v.phase!=="ended"&&v.schedule.some(function(x){return x.start})});
+ var lo=24*60,hi=0;xs.forEach(function(v){v.schedule.forEach(function(x){if(!x.start)return;var s=toMin(x.start),e=x.end?toMin(x.end):s+60;lo=Math.min(lo,s);hi=Math.max(hi,e)})});
+ if(!xs.length){root.appendChild(el("div","empty","요일·시간이 있는 강좌가 없습니다."));$("wknote").textContent="";return}
+ lo=Math.floor(lo/60)*60;hi=Math.ceil(hi/60)*60;if(hi-lo<240)hi=lo+240;var span=hi-lo;
+ var ax=el("div","wkax");for(var h=lo;h<=hi;h+=60){var sp=el("span","",(h/60)+"시");sp.style.left=((h-lo)/span*100)+"%";ax.appendChild(sp)}root.appendChild(ax);
+ [1,2,3,4,5,6,0].forEach(function(d){var r=el("div","wkr");r.appendChild(el("div","wkd"+(d===6?" sat":d===0?" sun":""),WD[d]));var lane=el("div","wkl");var ends=[];
+  var bars=[];xs.forEach(function(v){v.schedule.forEach(function(x){if(x.start&&x.days.indexOf(d)>=0)bars.push([toMin(x.start),x.end?toMin(x.end):toMin(x.start)+60,v])})});bars.sort(function(a,b){return a[0]-b[0]});
+  bars.forEach(function(b){var li=0;while(ends[li]!=null&&ends[li]>b[0])li++;ends[li]=b[1];var v=b[2];var e=el("div","bar"+(v.phase==="soon"||v.phase==="open"?" act":""),v.title);e.style.left=((b[0]-lo)/span*100)+"%";e.style.width="calc("+((b[1]-b[0])/span*100)+"% - 2px)";e.style.top=(3+li*27)+"px";e.title=v.title+" · "+v.org+" · "+sched(v);e.onclick=function(){S.open=v.id;S.firstOpen=false;if(!DESK.matches)setTab("list");else render();setTimeout(function(){var n=document.querySelector('.row[data-id="'+(window.CSS&&CSS.escape?CSS.escape(v.id):v.id)+'"]');if(n)n.scrollIntoView({block:"center"})},50)};lane.appendChild(e)});
+  lane.style.height=(Math.max(1,ends.length)*27+6)+"px";r.appendChild(lane);root.appendChild(r)});
+ $("wknote").textContent="지금 보이는 "+xs.length+"개 강좌의 요일·시간입니다. 진한 막대는 곧 신청·신청 중인 강좌. 막대를 누르면 목록에서 자세히 보여 줍니다."+(S.kid<0?" 아이 칩을 고르면 그 아이 것만 남습니다.":"")}
+var gmap=null,glayer=null;
+function paintMap(items){if(!window.L){$("map-note").textContent="지도를 불러오지 못했습니다.";return}
+ if(!gmap){gmap=L.map("gmap",{scrollWheelZoom:false}).setView([36.36,127.35],12);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(gmap);glayer=L.layerGroup().addTo(gmap)}
+ gmap.invalidateSize();glayer.clearLayers();var groups={},off=0;items.forEach(function(v){if(typeof v.lat!=="number"){off++;return}(groups[v.org]=groups[v.org]||[]).push(v)});
+ var pts=[],A='target="_blank" rel="noopener noreferrer"',PL={soon:"신청 예정",open:"신청 중",closed:"운영 중",tbd:"일정 미정"};
+ Object.keys(groups).forEach(function(k){var g=groups[k],v=g[0],n=g.length,act=g.filter(function(x){return x.phase==="soon"||x.phase==="open"}).length,size=Math.min(24+n*2,42);pts.push([v.lat,v.lng]);
+  var html='<div class="pop"><b>'+esc(k)+'</b>'+(v.km!=null?' · 집에서 '+v.km+'km':'')+'<br><a class="nvb" '+A+' href="'+esc(naver(v))+'">네이버 지도</a><ul>'+g.slice(0,8).map(function(x){return "<li>"+esc((PL[x.phase]||"")+" · "+x.title)+"</li>"}).join("")+"</ul>"+(n>8?"외 "+(n-8)+"건":"")+"</div>";
+  var icon=L.divIcon({className:"",iconSize:[size,size],html:'<div class="pin" style="width:'+size+'px;height:'+size+'px;background:'+(act?"#c0392b":"#7f8c8d")+'">'+n+"</div>"});
+  L.marker([v.lat,v.lng],{icon:icon,title:k}).bindPopup(html,{maxWidth:280,autoPan:true}).addTo(glayer)});
+ if(S.home)L.circleMarker([S.home.lat,S.home.lng],{radius:6,color:"#24456b",weight:2,fillColor:"#fff",fillOpacity:1}).bindTooltip("집 근처").addTo(glayer);
+ if(pts.length)gmap.fitBounds(pts.concat(S.home?[[S.home.lat,S.home.lng]]:[]),{padding:[30,30],maxZoom:14});
+ $("map-note").textContent="기관 "+pts.length+"곳 · 숫자는 강좌 수, 빨간 핀은 곧 신청·신청 중 강좌가 있는 곳."+(off?" 좌표 없는 "+off+"건은 빠짐.":"")}
+function chips(id,opts,k,counts){var root=$(id);root.replaceChildren();opts.forEach(function(a){var sel=S[k],on=a[0]==="all"?!sel.length:sel.indexOf(a[0])>=0;var b=el("button","chip"+(on?" selected":""),a[1]);if(counts&&a[0]!=="all")b.appendChild(el("small","",counts[a[0]]||0));b.type="button";b.onclick=function(){if(a[0]==="all")S[k]=[];else{var i=sel.indexOf(a[0]);if(i>=0)sel.splice(i,1);else sel.push(a[0]);if(sel.length===opts.length-1)S[k]=[]}render()};root.appendChild(b)})}
+function cnt(skip,f){var c={};S.data.forEach(function(v){if(!pass(v,skip))return;[].concat(f(v)).forEach(function(x){c[x]=(c[x]||0)+1})});return c}
+function paintSheet(){var oc=cnt("org",function(v){return v.org}),orgs=Object.keys(S.data.reduce(function(a,v){a[v.org]=1;return a},{})).sort(function(a,b){return (oc[b]||0)-(oc[a]||0)||a.localeCompare(b,"ko")});
+ chips("f-phase",PH,"phase",cnt("phase",phaseKey));chips("f-org",[["all","전체"]].concat(orgs.map(function(o){return[o,o]})),"org",oc);
+ var ts=Object.keys(S.types).filter(function(k){return S.data.some(function(v){return v.otype===k})});chips("f-otype",[["all","전체"]].concat(ts.map(function(k){return[k,S.types[k]]})),"otype",cnt("otype",function(v){return v.otype}));
+ var cats=Array.from(new Set(S.data.map(function(v){return v.cat})));chips("f-cat",[["all","전체"]].concat(cats.map(function(c){return[c,c]})),"cat",cnt("cat",function(v){return v.cat}));
+ chips("f-day",DAYS,"day");chips("f-price",PRICES,"price",cnt("price",function(v){return v.price}));$("fs-dist").hidden=!S.home;if(S.home)chips("f-dist",DIST,"dist");
+ var q=$("qbtn");q.className="chip"+(S.showQ?" selected":"");q.textContent=S.showQ?"확인 필요도 보는 중":"확인 필요(?)도 보기"}
+$("qbtn").onclick=function(){S.showQ=!S.showQ;render()};
+function paintKids(){var root=$("kidbar");root.replaceChildren();if(!S.kids.length)return;var all=el("button","kid"+(S.kid<0?" on":""),"전체");all.type="button";all.onclick=function(){S.kid=-1;render()};root.appendChild(all);
+ S.kids.forEach(function(k,i){var b=el("button","kid"+(S.kid===i?" on":""),k.label);b.appendChild(el("small","",k.grade));b.type="button";b.onclick=function(){S.kid=S.kid===i?-1:i;S.open="";S.firstOpen=true;render()};root.appendChild(b)})}
+function short(t){t=String(t).replace(/https?:\/\/\S+/g,"").replace(/\s+/g," ").trim();return t.length>70?t.slice(0,70)+"…":t}
+function paintSources(rep){var root=$("sources");root.replaceChildren();if(!rep.length){root.textContent="출처 기록 없음";return}
+ var ok=rep.filter(function(r){return r.ok}),bad=rep.filter(function(r){return !r.ok});var a=el("p");a.appendChild(el("b","","넣은 곳: "));a.appendChild(document.createTextNode(ok.map(function(r){return (r.name||r.source)+" "+(r.count||0)+"건"}).join(" · ")||"없음"));root.appendChild(a);
+ if(bad.length){var b=el("p");b.appendChild(el("b","","못 넣은 곳: "));b.appendChild(document.createTextNode(bad.map(function(r){return (r.name||r.source)+"("+short(r.note||"이유 미상")+")"}).join(" · ")));root.appendChild(b)}}
+function render(){try{localStorage.setItem("kr-classes-filter",JSON.stringify({phase:S.phase,org:S.org,otype:S.otype,cat:S.cat,day:S.day,price:S.price,dist:S.dist,kid:S.kid,showQ:S.showQ,view:S.view,lessons:S.lessons}))}catch(e){}
+ paintKids();if(S.loading){$("v-list").replaceChildren(el("div","empty","강좌 불러오는 중…"));return}
+ var items=filtered(),k=nf(),fb=$("fbtn");fb.textContent=k?"필터 "+k:"필터";fb.className="fbtn"+(k?" on":"");
+ var ac=$("active");ac.replaceChildren();if(k){ac.appendChild(document.createTextNode("필터 적용 중: "+[S.phase.map(function(p){return({soon:"신청 예정",open:"신청 중",closed:"운영 중",tbd:"일정 미정"})[p]}).join("·"),S.org.join("·"),S.otype.map(function(t){return S.types[t]}).join("·"),S.cat.join("·"),S.day.map(function(d){return({wk:"평일",sat:"토",sun:"일"})[d]}).join("·"),S.price.map(function(p){return({free:"무료",paid:"유료",unknown:"요금 미확인"})[p]}).join("·"),S.dist.length?Math.max.apply(null,S.dist.map(Number))+"km 안":""].filter(Boolean).join(" / ")+" · "+items.length+"건"));var cb=el("button","clr","해제");cb.type="button";cb.onclick=function(){$("fclear").onclick()};ac.appendChild(cb)}
+ if(S.open&&!items.some(function(v){return v.id===S.open}))S.open="";
+ paintSheet();
+ if(DESK.matches){paintList(items);paintCal(items);paintMap(items);if(gmap)setTimeout(function(){gmap.invalidateSize()},60);return}
+ if(S.tab==="list")paintList(items);if(S.tab==="cal")paintCal(items);if(S.tab==="map")paintMap(items)}
+function setTab(t){S.tab=t;document.querySelectorAll(".tabs button").forEach(function(b){b.className=b.dataset.tab===t?"on":""});$("v-list").hidden=t!=="list";$("v-cal").hidden=t!=="cal";$("v-map").hidden=t!=="map";render()}
+document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){setTab(b.dataset.tab)}});
+document.querySelectorAll("#calseg button").forEach(function(b){b.onclick=function(){S.calMode=b.dataset.m;render()}});
+$("lessons").onchange=function(){S.lessons=this.checked;render()};
+$("prev").onclick=function(){var m=monthAdd(S.calMonth,-1);if(m<monthAdd(today().slice(0,7),-1))return;S.calMonth=m;S.selected="";render()};
+$("next").onclick=function(){var m=monthAdd(S.calMonth,1);if(m>monthAdd(today().slice(0,7),6))return;S.calMonth=m;S.selected="";render()};
+$("fbtn").onclick=function(){$("sheet").showModal()};$("fx").onclick=$("fdone").onclick=function(){$("sheet").close()};
+$("fclear").onclick=function(){S.phase=[];S.org=[];S.otype=[];S.cat=[];S.day=[];S.price=[];S.dist=[];render()};
+async function load(){try{var r=await fetch("/classes/data?k="+encodeURIComponent(KEYK),{cache:"no-store"});var p=await r.json();if(!r.ok||!p.ok)throw Error(p.error||("HTTP "+r.status));
+ S.data=p.classes||[];S.kids=p.kids||[];S.types=p.types||{};S.home=p.home||null;if(S.kid>=S.kids.length)S.kid=-1;var orgset={};S.data.forEach(function(v){orgset[v.org]=1});S.org=S.org.filter(function(o){return orgset[o]});
+ var t=today(),soon30=S.data.filter(function(v){return v.phase==="soon"&&v.apply_start.slice(0,10)<=addDays(t,30)}).length,opn=S.data.filter(function(v){return v.phase==="open"}).length;
+ var sub=$("sub");sub.replaceChildren();sub.appendChild(el("b","","30일 안 신청 시작 "+soon30));sub.appendChild(document.createTextNode(" · 신청 중 "+opn+" · 전체 "+S.data.length+"건 · 갱신 "+String(p.updated||"-").slice(5,16).replace("T"," ")));
+ paintSources(p.report||[])}catch(e){S.data=[];$("sub").textContent="자료 불러오기 실패: "+e.message}finally{S.loading=false;render()}}
+S.calMonth=today().slice(0,7);render();load();
+})();
+</script></body></html>`;
+
 // 매주 토요일 09:02(KST) 베네핏봇(sale)으로 소유자·수신자 각자에게 경기 달력 개인 링크(2026-12-07 사용자 지시, 미국 토요일 안내와 같은 방식)
 // 무료 요금제 예약 5개 한도라 따로 예약을 만들지 않고 매시 2분 예약 안에서 토요일 00시(UTC)=09시(KST)일 때만 보낸다.
 export const isSportsWeeklyTime = (d = new Date()) => d.getUTCDay() === 6 && d.getUTCHours() === 0;
@@ -1254,6 +1653,10 @@ export default {
     }
     if (url.pathname.startsWith("/outings")) {
       const res = await outingsRoute(request, env, url);
+      if (res) return res;
+    }
+    if (url.pathname.startsWith("/classes")) {
+      const res = await classesRoute(request, env, url);
       if (res) return res;
     }
     const m = url.pathname.match(/^\/hook\/(show|sale|military|fireworks|dam|invest|leisure)$/);
