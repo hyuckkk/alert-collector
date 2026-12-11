@@ -1567,7 +1567,7 @@ function grow(xs,key,lead,hot,tail,name){var w=el("div"),v0=xs[0],open=S.openG[k
  r.onclick=function(){S.openG[key]=!open;render()};w.appendChild(r);if(open){var g=el("div","gwrap");xs.forEach(function(v){g.appendChild(row(v,"",false,""))});w.appendChild(g)}return w}
 function section(root,title,small,items,keyf,headf,leadf,tailf,hotf){if(!items.length)return 0;var s=el("div","sec"),h=el("h2");h.appendChild(document.createTextNode(title));h.appendChild(el("small","",small||items.length+"건"));s.appendChild(h);
  groupBy(items,keyf).forEach(function(a){s.appendChild(head(headf(a[0],a[1])));var done={},cnt={};a[1].forEach(function(v){var k=v.org+"|"+(v.apply_start||"");cnt[k]=(cnt[k]||0)+1});
- var gk=function(v){if(v.grp)return v.grp;var k=v.org+"|"+(v.apply_start||"");return cnt[k]>=4?v.org+" 강좌 접수":""};
+ var gk=function(v){if(v.grp)return v.grp;var k=v.org+"|"+(v.apply_start||"");return cnt[k]>=4?v.org+(v.apply_start?" 강좌 접수":" 강좌"):""};
  a[1].forEach(function(v){var g=gk(v);if(g){if(done[g])return;done[g]=1;var xs=a[1].filter(function(x){return gk(x)===g});if(!v.grp)xs.forEach(function(x){x._g=g});if(xs.length>1){s.appendChild(grow(xs,a[0]+"|"+g,leadf(v),hotf&&hotf(v),tailf(v),g));return}}if(S.firstOpen&&!S.open){S.open=v.id}s.appendChild(row(v,leadf(v),hotf&&hotf(v),tailf(v)))})});root.appendChild(s);return items.length}
 function paintList(items){var root=$("v-list");root.replaceChildren();var sg=el("div","seg");[["date","신청일순"],["org","기관별"]].forEach(function(a){var b=el("button",S.view===a[0]?"on":"",a[1]);b.type="button";b.onclick=function(){S.view=a[0];render()};sg.appendChild(b)});root.appendChild(sg);
  var t=today(),now=nowS(),wk=addDays(t,7);
