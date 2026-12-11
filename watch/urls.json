@@ -2503,7 +2503,9 @@
  {
   "id": "ys-happy-culture-notice",
   "url": "http://www.ys-happy.or.kr/culture/board/index?md_id=culture_notice",
-  "note": "유성구행복누리재단 문화예술 공지 목록 — 가족 문화예술교육 참여자 모집(JOB10). view URL(md_id=culture_notice)에서 목록 경로 유추, 수집 실패 시 교체 | 2026-11-25 JOB10 추가 | 2026-12-12 list?→index? 주소 교체(기존 404)"
+  "note": "유성구행복누리재단 문화예술 공지 목록 — 가족 문화예술교육 참여자 모집(JOB10). view URL(md_id=culture_notice)에서 목록 경로 유추, 수집 실패 시 교체 | 2026-11-25 JOB10 추가 | 2026-12-12 list?→index? 주소 교체(기존 404)",
+  "disabled": true,
+  "disabled_reason": "2026-12-12: 서버(해외)에서 목록 주소만 시간 초과 245회(맥 curl은 200) → Aside pages로 읽음"
  },
  {
   "id": "yongsanpark-gallery-blog-rss",
