@@ -26,12 +26,15 @@ jobs:
         run: node worker/test/contests.mjs
       - name: 알림 서식 시험
         run: node worker/test/render.mjs
+      - name: 친구 봇 고르기 시험
+        run: node worker/test/friend.mjs
       - name: Upload worker/worker.js to Cloudflare (keeps existing secrets/vars)
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           SCRIPT: telegram-relay
           SPORTS_ADMIN_KEY: ${{ secrets.SPORTS_ADMIN_KEY }}
+          TOKEN_FRIEND: ${{ secrets.TOKEN_FRIEND }}
         run: |
           if [ -z "$CF_API_TOKEN" ]; then echo "CF_API_TOKEN secret not set"; exit 1; fi
           if [ -z "$CF_ACCOUNT_ID" ]; then
@@ -55,6 +58,13 @@ jobs:
             code3=$(curl -sS -o resp3.json -w "%{http_code}" -X PUT "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/workers/scripts/$SCRIPT/secrets" \
               -H "Authorization: Bearer $CF_API_TOKEN" -H "Content-Type: application/json" --data @sec.json)
             rm -f sec.json; echo "sports key HTTP $code3"
+          fi
+          # 친구 봇(2026-12-12, @Daejeonm_bot) 토큰. 맥북 키체인 telegram-friend-bot 과 같은 값. 없으면 건너뜀.
+          if [ -n "$TOKEN_FRIEND" ]; then
+            python3 -c "import json,os;print(json.dumps({'name':'TOKEN_FRIEND','text':os.environ['TOKEN_FRIEND'],'type':'secret_text'}))" > sec.json
+            code4=$(curl -sS -o resp4.json -w "%{http_code}" -X PUT "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/workers/scripts/$SCRIPT/secrets" \
+              -H "Authorization: Bearer $CF_API_TOKEN" -H "Content-Type: application/json" --data @sec.json)
+            rm -f sec.json; echo "friend token HTTP $code4"
           fi
           code2=$(curl -sS -o resp2.json -w "%{http_code}" -X PUT \
             "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/workers/scripts/$SCRIPT/schedules" \

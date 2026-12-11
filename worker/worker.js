@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-12-contests-v1";
+const BUILD = "2026-12-12-friend-v1";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -237,15 +237,17 @@ function gptToOutbox(q) {
 // 글은 새로 쓰지 않고 원문에서 '우리 가족:' 줄만 지운다. 카드·버튼·반응 기능은 붙이지 않는다.
 // 고르기: outbox의 "friend": true/false 가 있으면 그대로(항공은 언제나 제외), 없으면(ChatGPT 발 등) 첫 줄로 판단.
 const FRIEND_CATS = new Set(["sale", "leisure"]);
-const FRIEND_DEAL_RE = /할인|반값|환급|페이백|캐시백|쿠폰|특가|세일|숙박비|여행비|온누리|고향사랑|네이버페이|N페이|\d+\s*%/;
+const FRIEND_DEAL_RE = /할인|반값|환급|페이백|캐시백|쿠폰|특가|세일|숙박비|여행비|여행\s*지원금|인센티브|수산대전|온누리|고향사랑|네이버페이|N페이|\d+\s*%/;
 const FRIEND_KID_RE = /어린이|초등|유아|키즈|아동|청소년|자녀|아이|다자녀|신혼|임산부|가족\s*캠프|캠프|도서관|교실|방학/;
 const FRIEND_FLIGHT_RE = /항공|에어|airline|flight/i;
-const FRIEND_FAMILY_LINE_RE = /^\s*(\*\*)?\s*(우리\s*가족|우리\s*아이|가족\s*5인|5인\s*가족)\s*(\*\*)?\s*[:：]/;
-const FRIEND_LEAK_RE = /우리\s*가족|우리\s*아이|다섯\s*명|5명|5인|아이\s*셋|세\s*아이|첫째|둘째|셋째|막내|부부가\s*각자|7·8·10|8·9·11/;
+const FRIEND_FAMILY_LINE_RE = /^[^\p{L}\p{N}\[]*(우리\s*가족|우리\s*아이|가족\s*5인|5인\s*가족)/u; // "우리 가족:", "**우리 가족:**", "👨‍👩‍👧‍👦 우리 가족  …"(ChatGPT·옛 서식)
+const FRIEND_LEAK_RE = /우리\s*가족|우리\s*아이|다섯\s*명|가족\s*5명|5명\s*가족|아이\s*셋|세\s*아이|첫째|둘째|셋째|막내|7·8·10|8·9·11/;
 export function friendPick(data, category) {
   if (!data || data.owner_only || !FRIEND_CATS.has(category)) return false;
   const items = data.items || [];
-  const head = String(data.text || "").trim().split("\n")[0] || "";
+  // 첫 줄 + 앞 세 줄 안의 📌 줄: ChatGPT·옛 서식은 첫 줄이 "🚨 선착순/예산소진 · …"이고 제목(📌 …)이 둘째 줄이다
+  const ls = String(data.text || "").trim().split("\n").filter((l) => l.trim()).slice(0, 3);
+  const head = [ls[0] || ""].concat(ls.slice(1).filter((l) => /^\s*📌/u.test(l))).join(" ");
   if (items.some((it) => /^sale:(flight|aircanada):/.test(it.event_id || "")) || FRIEND_FLIGHT_RE.test(head)) return false;
   if (data.friend === true) return true;
   if (data.friend === false) return false;
@@ -506,7 +508,7 @@ async function run(env) {
     const picks = env.TOKEN_FRIEND ? results.filter((x) => x.rec.ok && friendPick(x.p.data, x.p.category)) : [];
     const fr = picks.length && SUB + 12 < SUB_LIMIT ? await repo.read("state/friend_recipients.json", head, null) : null;
     const chats = (fr && Array.isArray(fr.chats)) ? fr.chats.filter((c) => c && c.chat_id) : [];
-    for (const { p, rec } of picks) {
+    for (const { p, rec } of (chats.length ? picks : [])) {
       const out = {};
       let body = friendText(p.text);
       const leak = friendLeak(body);
