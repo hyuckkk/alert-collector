@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-11T12:58:56+09:00",
+ "updated": "2026-12-11T13:49:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 1,
+ "new_this_run": 2,
  "hits": [
+  {
+   "title": "낚싯대 끝에 걸린 겨울 바다의 낭만, 경남 거제 계도 어촌체험휴양마을 거제도와 다리로 연결된 가조도에 자리한 계도 어촌체험휴양마을은 아름다운 해안 풍경과 한적한 어촌의 정취를... 주변에는 궁평 낙조길과 매향리 평화생태공원, 철새들의 쉼터인 화성호, 하루 두 번 바닷길이 열리는 제부도 등 함께 둘러볼 만한 관광 명소도 풍성하다. 여행의 마지막은 서해 갯벌에",
+   "url": "https://blog.naver.com/jun939a/224512315018",
+   "engine": "naver_blog",
+   "query": "제부도 갯벌체험",
+   "first_seen": "2026-12-11T13:49:51+09:00"
+  },
+  {
+   "title": "낚싯대 끝에 걸린 겨울 바다의 낭만, 경남 거제 계도 어촌체험휴양마을 거제도와 다리로 연결된 가조도에 자리한 계도 어촌체험휴양마을은 아름다운 해안 풍경과 한적한 어촌의 정취를... 주변에는 궁평 낙조길과 매향리 평화생태공원, 철새들의 쉼터인 화성호, 하루 두 번 바닷길이 열리는 제부도 등 함께 둘러볼 만한 관광 명소도 풍성하다. 여행의 마지막은 서해 갯벌에",
+   "url": "https://blog.naver.com/ctnewsone/224512304025",
+   "engine": "naver_blog",
+   "query": "제부도 갯벌체험",
+   "first_seen": "2026-12-11T13:49:51+09:00"
+  },
   {
    "title": "먹거리와 체험 행사예요 벌교꼬막 미식존에서는 삶은 꼬막을 비롯해 꼬막전, 꼬막꼬치, 꼬막탕수육, 꼬막주먹밥 등을 맛볼 수 있어요~ 황금꼬막 대소동은 행사장 곳곳에 숨겨진 황금꼬막을 찾아보는 이벤트예요~ 꼬막 까기와 무게 맞추기, 바퀴 달린 널배타기 등 참여형 행사도 준비되어 있답니다~ 어린이 체험존에서는 짱뚱어 장난감 만들기, 꼬막 모양 쫀득쿠키... 새 ",
    "url": "https://cafe.naver.com/ungsangjang/886837?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4ODY4MzcsImlzc3VlZEF0IjoxNzk2OTYyMTc5NjY3fQ.M6vrsEIrVEyob_Ffw-VnuQMbYa40nK9FlpVrrfOJQmQ",
@@ -9944,6 +9958,8 @@
    "first_seen": "2026-12-07T15:16:51+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 4
+ "errors": [
+  "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable"
+ ],
+ "skipped_for_time": 0
 }
