@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T18:07:50+09:00",
+ "updated": "2026-12-11T19:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 130,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "부안 설숭어축제 11~12일 개최…맨손잡기·경매 체험 마련 - m.thepowernews.co.kr",
@@ -21049,6 +21049,9 @@
    "first_seen": "2026-12-10T21:07:50+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '송어 맨손잡기 체험 가족': HTTP Error 429: Too Many Requests",
+  "naver_web '유성우 공개 관측회': HTTP Error 403: Forbidden"
+ ],
  "skipped_for_time": 0
 }

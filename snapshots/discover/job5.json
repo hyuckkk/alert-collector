@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-11T18:07:50+09:00",
+ "updated": "2026-12-11T19:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 150,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "탑재 함정의 일시 기항이나 영해 통과를 엄정하게 결정한다”는 내용을 담을 예정이다. ‘만들지도, 갖지도, 반입하지도 않는다’는 3...2015년엔 미-일 동맹을 강화하면서 ‘집단적 자위권’의 행사를 한정적으로 용인했고, 2022년엔 국내총생산의 1% 수준에 묶여...",
+   "url": "http://v.daum.net/v/20261211181655710",
+   "engine": "daum_news",
+   "query": "함정 공개 행사",
+   "first_seen": "2026-12-11T19:07:51+09:00"
+  },
   {
    "title": "신안군, ‘섬 동백꽃 축제’ 개최...두 섬에 피어난 붉은 동백의 향연 - 대한뉴스통신",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iUXZRYXhsZVBUYmlJZWdXNTBhOHl4ODh3M2hHQjFUZ01hbEsxVl9oWTUzVkFubllkRUh4bUZxZ3ZVNW8xd1lFaEUteU5yVnViSFBBWG4xYw?oc=5",
@@ -21149,18 +21156,13 @@
    "engine": "naver_blog",
    "query": "병영체험 가족",
    "first_seen": "2026-12-11T08:07:51+09:00"
-  },
-  {
-   "title": "오늘날 압량 일대의 병영유적은 이러한 역사를 돌아보게 하는 장소다. ③ 고려와 조선, 세 고을이 함께 성장하다 오늘날 경산시의 영역은 과거 하나의 행정구역이 아니었다. 경산현과 하양현, 자인현이라는 서로 다른 역사와 생활권을 가진 세 고을이 존재했다. 옛 고을 오늘날의 중심 지역 역사적 특징 경산현(慶山縣) 경산 시가지·압량·남천 압독국의 역사와 삼성현..",
-   "url": "https://blog.naver.com/border202/224510496905",
-   "engine": "naver_blog",
-   "query": "병영체험 가족",
-   "first_seen": "2026-12-11T08:07:51+09:00"
   }
  ],
  "errors": [
-  "gnews '해병대 헬기 탑승 체험': HTTP Error 429: Too Many Requests",
-  "gnews '2군단 수리온 비행 탑승 신청': HTTP Error 429: Too Many Requests"
+  "gnews '캠프 케이시 개방 행사': HTTP Error 429: Too Many Requests",
+  "gnews '민통선 철새 탐조 투어 운영': HTTP Error 429: Too Many Requests",
+  "gnews '공군 기지 개방 추첨 신청': HTTP Error 429: Too Many Requests",
+  "gnews '열기구 자유비행 계류 체험 모집': HTTP Error 429: Too Many Requests"
  ],
  "skipped_for_time": 0
 }

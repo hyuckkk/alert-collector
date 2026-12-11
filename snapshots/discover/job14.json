@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T18:07:50+09:00",
+ "updated": "2026-12-11T19:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 174,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "글제목 규칙 : 말머리 선택 후 '대한항공 / 1.18~1.30 / 120만원 항공예약후기' ⭐출국일-귀국일 → 2025/12/24 ~ 2026/01/15 ⭐출발지-도착지 → 인천 - 덴버 ⭐경유지,대기시간(예:홍콩,2시간 or 직항) → 캐나다 벤쿠버, 3시간 ⭐총 금액 → 205만원 숙식은 미국 현지인 친구집에서 해결 (유료)가방갯수 (미국내선이나 LC",
@@ -21039,7 +21039,8 @@
   }
  ],
  "errors": [
-  "gnews '에어캐나다 특가': HTTP Error 429: Too Many Requests"
+  "gnews '에어캐나다 프로모션 코드': HTTP Error 429: Too Many Requests",
+  "gnews '에어캐나다 한국 블랙프라이데이 탑승기간 제외일': HTTP Error 429: Too Many Requests"
  ],
  "skipped_for_time": 0
 }
