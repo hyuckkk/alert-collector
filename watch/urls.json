@@ -3293,5 +3293,19 @@
   "note": "대전광역시가족센터 프로그램홍보 목록(유성구 가족센터 역할) — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 동네 시설 점검 추가",
   "disabled": true,
   "disabled_reason": "2026-12-12: 서버·맥 curl 모두 HTTP 400 → Aside pages로 읽음"
+ },
+ {
+  "id": "leis-spectator-gymnastics-domestic",
+  "url": "https://www.gymnastics.or.kr/m-schedule/domestic.html",
+  "render": true,
+  "note": "체조 국내대회 일정(2026-12-11 바뀐 주소). 실제경기장·일반관람은 개별공식상세 검증; 목록/오류는 확정알림 아님.",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "leis-spectator-archery-schedule",
+  "url": "https://www.archery.or.kr/archer/news/scheduleList.do",
+  "render": true,
+  "note": "양궁 대회 일정 목록. 기존 leis-spectator-archery(단일 공지)·archery-current가 0자 수집 실패라 보완. 경기장·관람은 개별공식상세 검증.",
+  "added": "2026-12-12"
  }
 ]
