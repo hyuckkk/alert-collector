@@ -59,6 +59,11 @@ const row = W.classesRow({ id: "x", title: "t", org: "o", org_type: "zzz", categ
 if (row.url !== "" || row.lat !== undefined || row.otype !== "etc" || row.cat !== "기타" || row.price !== "free" || row.apply_start !== "2026-12-20T10:00") fail("행 정리", row);
 if (JSON.stringify(row.schedule) !== JSON.stringify([{ days: [1, 3], start: "04:00", end: "", label: "" }])) fail("일정 정리", row.schedule);
 if (row.kids.map((k) => k.v).join("") !== "xo") fail("행 아이 판정(2027 학년도 초5·초3)", row.kids);
+// 어른 강좌: 아이는 ✗, 어른은 거주 조건만
+const ad = W.classesRow({ id: "ad", title: "요가", org: "o", audience: "adult", cond: { none: false, residence: ["유성구"] }, start: "2027-01-05" }, [A], home, now);
+if (ad.aud !== "adult" || ad.kids[0].v !== "x" || ad.adult.v !== "o") fail("어른 강좌", ad);
+if (W.clEvalAdult("adult", { residence: ["서구"] }, home).v !== "x" || W.clEvalAdult("kids", {}, home).v !== "x" || W.clEvalAdult("all", { none: true }, home).v !== "o") fail("어른 판정");
+if (W.classesRow({ id: "z", title: "t", org: "o", cond: g13 }, [B], home, now).aud !== "kids") fail("예전 자료는 어린이 강좌");
 // 봇 짧은 말
 const K = (t) => W.linkKinds(t).join(",");
 if (K("강좌") !== "classes" || K("수업") !== "classes" || K("/classes") !== "classes" || K("어린이 강좌") !== "classes") fail("강좌 → 강좌 달력");
@@ -81,7 +86,7 @@ const go = (path) => W.default.fetch(new Request("https://w.example" + path), en
 if ((await go("/classes")).status !== 403 || (await go("/classes/data?k=" + "A".repeat(24))).status !== 403) fail("번호 없으면 막힘");
 const page = await go("/classes?k=" + tok);
 const html = await page.text();
-if (page.status !== 200 || !html.includes("어린이 정기 강좌") || !html.includes("noindex") || html.includes("__CL_K__")) fail("화면");
+if (page.status !== 200 || !html.includes("우리 동네 정기 강좌") || !html.includes("noindex") || html.includes("__CL_K__")) fail("화면");
 const d = await (await go("/classes/data?k=" + tok)).json();
 if (!d.ok || d.classes.length !== 1 || d.classes[0].id !== "a" || d.kids.length !== 2 || JSON.stringify(d).includes("2016-05") || JSON.stringify(d).includes("가상동")) fail("자료(끝난 강좌 숨김·생년월/동네 안 나감)", d);
 if ((await W.default.fetch(new Request("https://w.example/classes/link", { headers: { authorization: "Bearer adm" } }), env, {})).status !== 200) fail("관리 키 링크");
