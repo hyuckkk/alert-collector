@@ -232,6 +232,30 @@ function gptToOutbox(q) {
   return { category: q.category, text: q.text, owner_only: q.recipient === "owner", origin_id: "gpt:" + (q.id || ""),
     items: [{ event_id: q.event_id, change_type: q.change || "NEW", title: q.title, source_url: src, raw_data: { via: "chatgpt-relay-v2" } }] };
 }
+// ---------------------------------------------------------------- 친구 봇 (2026-12-12 사용자 지시)
+// 대전 사는 성인 친구 몇 명에게 '할인' 알림만 따로 보낸다(봇 TOKEN_FRIEND, 받는 사람 state/friend_recipients.json).
+// 글은 새로 쓰지 않고 원문에서 '우리 가족:' 줄만 지운다. 카드·버튼·반응 기능은 붙이지 않는다.
+// 고르기: outbox의 "friend": true/false 가 있으면 그대로(항공은 언제나 제외), 없으면(ChatGPT 발 등) 첫 줄로 판단.
+const FRIEND_CATS = new Set(["sale", "leisure"]);
+const FRIEND_DEAL_RE = /할인|반값|환급|페이백|캐시백|쿠폰|특가|세일|숙박비|여행비|온누리|고향사랑|네이버페이|N페이|\d+\s*%/;
+const FRIEND_KID_RE = /어린이|초등|유아|키즈|아동|청소년|자녀|아이|다자녀|신혼|임산부|가족\s*캠프|캠프|도서관|교실|방학/;
+const FRIEND_FLIGHT_RE = /항공|에어|airline|flight/i;
+const FRIEND_FAMILY_LINE_RE = /^\s*(\*\*)?\s*(우리\s*가족|우리\s*아이|가족\s*5인|5인\s*가족)\s*(\*\*)?\s*[:：]/;
+const FRIEND_LEAK_RE = /우리\s*가족|우리\s*아이|다섯\s*명|5명|5인|아이\s*셋|세\s*아이|첫째|둘째|셋째|막내|부부가\s*각자|7·8·10|8·9·11/;
+export function friendPick(data, category) {
+  if (!data || data.owner_only || !FRIEND_CATS.has(category)) return false;
+  const items = data.items || [];
+  const head = String(data.text || "").trim().split("\n")[0] || "";
+  if (items.some((it) => /^sale:(flight|aircanada):/.test(it.event_id || "")) || FRIEND_FLIGHT_RE.test(head)) return false;
+  if (data.friend === true) return true;
+  if (data.friend === false) return false;
+  return FRIEND_DEAL_RE.test(head) && !FRIEND_KID_RE.test(head);
+}
+export function friendText(text) {
+  return String(text || "").split("\n").filter((l) => !FRIEND_FAMILY_LINE_RE.test(l)).join("\n").replace(/\n{3,}/g, "\n\n").trim();
+}
+export function friendLeak(text) { const m = String(text || "").match(FRIEND_LEAK_RE); return m ? m[0] : null; }
+
 function recipientWants(ev, item, chatId) {
   if (!ev) return true;
   const st = (ev.recipient_states || {})[String(chatId)] || "NONE";
@@ -477,6 +501,31 @@ async function run(env) {
     }
     results.push({ p, rec });
   }
+  // 친구 봇: 기존 발송이 다 끝난 뒤에만, 성공한 것 중 고른 것만. 여기서 무슨 일이 나도 기존 기록·발송엔 영향 없음.
+  try {
+    const picks = env.TOKEN_FRIEND ? results.filter((x) => x.rec.ok && friendPick(x.p.data, x.p.category)) : [];
+    const fr = picks.length && SUB + 12 < SUB_LIMIT ? await repo.read("state/friend_recipients.json", head, null) : null;
+    const chats = (fr && Array.isArray(fr.chats)) ? fr.chats.filter((c) => c && c.chat_id) : [];
+    for (const { p, rec } of picks) {
+      const out = {};
+      let body = friendText(p.text);
+      const leak = friendLeak(body);
+      if (leak && !fr.test) { rec.friend = { skipped: "leak: " + leak }; continue; }
+      if (fr.test) body = `(친구판 시험${leak ? ` — 친구에겐 안 감: '${leak}' 남음` : ""})\n\n` + body;
+      for (const c of chats) {
+        if (SUB + 10 >= SUB_LIMIT) { out[String(c.chat_id)] = { ok: false, skipped: "budget" }; continue; }
+        const pl = { chat_id: c.chat_id, text: renderHtml(body), parse_mode: "HTML", disable_web_page_preview: true };
+        const kstH = new Date(Date.now() + 9 * 3600 * 1000).getUTCHours();
+        if (kstH >= 1 && kstH < 6) pl.disable_notification = true;
+        let rr = await tg(env.TOKEN_FRIEND, "sendMessage", pl);
+        if (!rr.ok && /parse entities|can't parse/i.test(String(rr.description || "")) && SUB + 10 < SUB_LIMIT) {
+          delete pl.parse_mode; pl.text = plainText(body); rr = await tg(env.TOKEN_FRIEND, "sendMessage", pl);
+        }
+        out[String(c.chat_id)] = rr.ok ? { ok: true, message_id: rr.result.message_id, sent_at: nowIso() } : { ok: false, error: String(rr.description).slice(0, 200) };
+      }
+      rec.friend = { test: !!fr.test, leak: leak || null, deliveries: out };
+    }
+  } catch (e) { status.friend_error = String(e).slice(0, 120); }
   if (!results.length) return { ...status, reactions: reactions.length, replies: replies.length };
 
   // ---- phase 3: record results (re-read fresh state; retry if main moves) ----

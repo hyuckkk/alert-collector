@@ -87,7 +87,18 @@ if ((await go("/classes")).status !== 403 || (await go("/classes/data?k=" + "A".
 const page = await go("/classes?k=" + tok);
 const html = await page.text();
 if (page.status !== 200 || !html.includes("우리 동네 정기 강좌") || !html.includes("noindex") || html.includes("__CL_K__")) fail("화면");
+// 12-12 CPU 한도 때문에 판정은 브라우저에서: /classes/data 는 아이 설정만(개인 링크), /classes/feed 는 공개 자료 통과
 const d = await (await go("/classes/data?k=" + tok)).json();
-if (!d.ok || d.classes.length !== 1 || d.classes[0].id !== "a" || d.kids.length !== 2 || JSON.stringify(d).includes("2016-05") || JSON.stringify(d).includes("가상동")) fail("자료(끝난 강좌 숨김·생년월/동네 안 나감)", d);
+if (!d.ok || d.kids.length !== 2 || d.kids[0].birth !== "2016-05" || d.kids[0].grade !== "초4" || d.classes) fail("아이 설정", d);
+const fd = await (await go("/classes/feed?k=" + tok)).json();
+if (!Array.isArray(fd.classes) || fd.classes.length !== 2) fail("자료 통과", fd);
+if ((await go("/classes/feed")).status !== 403) fail("자료도 개인 링크만");
+// 화면에 넣는 함수 묶음이 서버 함수와 같은 결과를 내는지
+const L = new Function(W.classesLogic() + "\nreturn { classesRow, clPhase };")();
+const nowS = "2026-12-12T13:00";
+const rows = fd.classes.map((c) => L.classesRow(c, d.kids, d.home, nowS)).filter((r) => r.phase !== "ended");
+const srv = fd.classes.map((c) => W.classesRow(c, d.kids, d.home, nowS)).filter((r) => r.phase !== "ended");
+if (rows.length !== 1 || rows[0].id !== "a" || JSON.stringify(rows) !== JSON.stringify(srv)) fail("화면 계산 = 서버 계산", { rows, srv });
+if (!html.includes("function classesRow") || html.includes("__CL_LOGIC__")) fail("화면에 판정 함수가 들어감");
 if ((await W.default.fetch(new Request("https://w.example/classes/link", { headers: { authorization: "Bearer adm" } }), env, {})).status !== 200) fail("관리 키 링크");
 console.log("classes ok");
