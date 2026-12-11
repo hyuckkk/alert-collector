@@ -3313,9 +3313,9 @@
  },
  {
   "id": "leis-spectator-archery-schedule",
-  "url": "https://www.archery.or.kr/archer/news/scheduleList.do",
+  "url": "https://www.archery.or.kr/competition/domestic",
   "render": true,
-  "note": "양궁 대회 일정 목록. 기존 leis-spectator-archery(단일 공지)·archery-current가 0자 수집 실패라 보완. 경기장·관람은 개별공식상세 검증.",
+  "note": "양궁 대회 일정 목록. 기존 leis-spectator-archery(단일 공지)·archery-current가 0자 수집 실패라 보완. 경기장·관람은 개별공식상세 검증. | 12-12 주소 고침: 옛 /archer/news/scheduleList.do는 \"페이지를 찾을 수 없습니다\"(검증 확인)",
   "added": "2026-12-12"
  },
  {
@@ -3556,5 +3556,32 @@
   "id": "sjupc-blog-rss",
   "url": "https://rss.blog.naver.com/sjupc.xml",
   "note": "세종새활용센터 블로그 RSS — 일회성 행사·체험(기간 무관) — JOB10 (정기 수강 강좌는 알림 X) | 2026-12-12 대전·서구·세종 점검 추가"
+ },
+ {
+  "id": "leis-spectator-rowing-schedule",
+  "url": "https://rowing.sports.or.kr/event/schedule/",
+  "render": true,
+  "note": "조정 대회일정(12-12 확인한 바뀐 주소, 옛 /대회요강/ 404). 경기장·관람은 개별 상세 검증.",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "leis-spectator-wrestling-schedule",
+  "url": "https://result.sports.or.kr/WR/INF001.do",
+  "render": true,
+  "note": "레슬링 대회일정(대한체육회 경기정보, 12-12 확인 — 협회 국내대회 목록엔 아직 없는 대회도 여기 먼저 올라옴).",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "leis-spectator-jujitsu-domestic",
+  "url": "https://jjak.or.kr/boards/domestic-info",
+  "render": true,
+  "note": "주짓수 국내대회 안내 게시판(12-12 확인, 옛 bbs 주소는 여기로 넘어감).",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "leis-spectator-swim-list",
+  "url": "https://www.korswim.co.kr/11",
+  "note": "수영 대회일정 및 안내(12-12 확인, /schedule/list는 잘못된 주소로 넘어감).",
+  "added": "2026-12-12"
  }
 ]
