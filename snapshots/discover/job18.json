@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-11T22:07:51+09:00",
+ "updated": "2026-12-11T23:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 5,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "만돌갯벌, 하전갯벌 주변 어촌마을과 해안가 단독건물. 어업인 거주공간, 계절근로자숙소, 개인별장의 노후 생활집기 반출 및 운송 문의. ■ 아산면 부안면 전원주택 집비우기 선운산, 선운사, 고창고인돌유적, 인촌생가 주변 농촌생활 공간.... 선운산도립공원, 고창읍성, 학원농장 청보리밭, 상하농원, 구시포·동호해변 주변 관광숙박시설, 캠핑장, 체험농장. 객실.",
+   "url": "https://blog.naver.com/simdori1996/224512777326",
+   "engine": "naver_blog",
+   "query": "고창 하전 갯벌체험",
+   "first_seen": "2026-12-11T23:07:50+09:00"
+  },
   {
    "title": "숙소 이름: 양지펜션 주소: 경기 화성시 만세구 서신면 제부리 290-41 숙소 종류: 펜션 객실 구성: 침대방, 2인실, 가족실, 단체 이용 객실 제공 서비스부대시설: 와이파이, 갯벌 관련 항목 체크인체크아웃: 제공된 정보에 기재되어 있지 않습니다. 오시는 길: 제부도해수욕장 도보 약 1분, 서해랑케이블카 도보 약 10분 거리입니다. 넉넉한 무료 주차 공",
    "url": "https://blog.naver.com/on848855/224512926443",
@@ -10568,6 +10575,13 @@
    "first_seen": "2026-12-07T15:16:51+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable",
+  "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable",
+  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable",
+  "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable",
+  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable",
+  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable"
+ ],
  "skipped_for_time": 0
 }
