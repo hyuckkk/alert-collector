@@ -1353,39 +1353,43 @@ async function classesKids(env) {
   } catch {}
   return clKidsCache.data || { kids: [], home: null };
 }
+// 무료 요금제 CPU 10ms 안에 들게(1,500건이면 서버 계산 15~36ms, 12-12 실측): 워커는 무거운 자료를 풀지 않는다.
+// /classes/data = 아이·집 설정(작음, 개인 링크만), /classes/feed = 공개 강좌 자료를 그대로 통과, 판정·상태 계산은 화면(브라우저)이 같은 함수로.
 async function classesData(env) {
-  const H = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "private, max-age=120", ...SP_NOINDEX };
-  let feed;
-  try {
-    const r = await fetch(CLASSES_FEED + "classes.json?t=" + Math.floor(Date.now() / 600000), { cf: { cacheTtl: 600, cacheEverything: true } });
-    if (!r.ok) throw new Error("classes.json HTTP " + r.status);
-    feed = await r.json();
-  } catch (e) { return new Response(JSON.stringify({ ok: false, error: "자료 파일을 못 읽음: " + String(e.message).slice(0, 80) }), { status: 502, headers: H }); }
-  const cfg = await classesKids(env), now = clNow(), today = now.slice(0, 10);
-  const kids = (Array.isArray(cfg.kids) ? cfg.kids : []).slice(0, 6).filter((k) => k && /^\d{4}-\d{2}$/.test(String(k.birth || "")));
-  const home = cfg.home && Number.isFinite(+cfg.home.lat) ? { lat: +cfg.home.lat, lng: +cfg.home.lng, gu: spStr(cfg.home.gu, 10), dong: spStr(cfg.home.dong, 10) } : (cfg.home || null);
-  const seen = new Set(), classes = [];
-  for (const c of (Array.isArray(feed.classes) ? feed.classes : []).slice(0, 3000)) {
-    if (!c || !c.id || seen.has(c.id)) continue;
-    const row = classesRow(c, kids, home, now);
-    if (row.phase === "ended") continue;
-    seen.add(c.id); classes.push(row);
-  }
-  const sy = clSY(today);
-  const kidInfo = kids.map((k) => ({ label: spStr(k.label, 10) || "아이", grade: clLevelLabel(clKidLevel(k.birth, sy)) }));
-  return new Response(JSON.stringify({ ok: true, now, today, updated: feed.updated || null, kids: kidInfo, home: home && home.lat ? { lat: home.lat, lng: home.lng } : null,
-    types: CL_TYPES, classes, report: Array.isArray(feed.report) ? feed.report.slice(0, 80) : [] }), { headers: H });
+  const H = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "private, no-store", ...SP_NOINDEX };
+  const cfg = await classesKids(env), now = clNow(), sy = clSY(now.slice(0, 10));
+  const kids = (Array.isArray(cfg.kids) ? cfg.kids : []).slice(0, 6).filter((k) => k && /^\d{4}-\d{2}$/.test(String(k.birth || "")))
+    .map((k) => ({ label: spStr(k.label, 10) || "아이", birth: k.birth, sex: k.sex === "F" ? "F" : "M", grade: clLevelLabel(clKidLevel(k.birth, sy)) }));
+  const h = cfg.home || {};
+  const home = { gu: spStr(h.gu, 10), dong: spStr(h.dong, 10), ...(Number.isFinite(+h.lat) && h.lat ? { lat: +h.lat, lng: +h.lng } : {}) };
+  return new Response(JSON.stringify({ ok: true, now, kids, home, types: CL_TYPES }), { headers: H });
+}
+async function classesFeed() {
+  const r = await fetch(CLASSES_FEED + "classes.json?t=" + Math.floor(Date.now() / 600000), { cf: { cacheTtl: 600, cacheEverything: true } });
+  if (!r.ok) return new Response(JSON.stringify({ ok: false, error: "classes.json HTTP " + r.status }), { status: 502, headers: { "Content-Type": "application/json; charset=utf-8", ...SP_NOINDEX } });
+  return new Response(r.body, { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "private, max-age=300", ...SP_NOINDEX } });
+}
+// 화면에 넣는 판정 함수 묶음(서버에서 시험한 함수 그대로)
+export function classesLogic() {
+  return ["const SP_DATE=" + SP_DATE + ";", "const CL_DT=" + CL_DT + ";", "const CL_HM=" + CL_HM + ";", "const CL_TOKEN=" + CL_TOKEN + ";",
+    "const CL_TYPES=" + JSON.stringify(CL_TYPES) + ";", "const CL_CATS=" + JSON.stringify(CL_CATS) + ";", "const spStr=" + spStr + ";", "const clNow=" + clNow + ";",
+    clDt, clDate, clHm, clSY, clTokenLevel, clKidLevel, clLevelLabel, clManAges, clRange, clEval, clEvalAdult, clPhase, addDaysIso, clKm, classesRow]
+    .map(String).join("\n");
 }
 async function classesLink(env, origin, id) { return `${origin}/classes?k=${await sportsToken(env, id)}`; }
 export async function classesRoute(request, env, url) {
   const p = url.pathname;
   if (p === "/classes" || p === "/classes/") {
     if (!(await sportsAccess(env, url))) return sportsDenied();
-    return new Response(CLASSES_PAGE.replace("__CL_K__", JSON.stringify(url.searchParams.get("k"))), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "strict-origin-when-cross-origin", ...SP_NOINDEX } });
+    return new Response(CLASSES_PAGE.replace("__CL_K__", JSON.stringify(url.searchParams.get("k"))).replace("/*__CL_LOGIC__*/", () => classesLogic()), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "strict-origin-when-cross-origin", ...SP_NOINDEX } });
   }
   if (p === "/classes/data") {
     if (!(await sportsAccess(env, url))) return new Response(JSON.stringify({ ok: false, error: "개인 링크가 필요합니다" }), { status: 403, headers: { "Content-Type": "application/json; charset=utf-8", ...SP_NOINDEX } });
     return classesData(env);
+  }
+  if (p === "/classes/feed") {
+    if (!(await sportsAccess(env, url))) return new Response(JSON.stringify({ ok: false, error: "개인 링크가 필요합니다" }), { status: 403, headers: { "Content-Type": "application/json; charset=utf-8", ...SP_NOINDEX } });
+    return classesFeed();
   }
   if (p === "/classes/link" && request.method === "GET") {
     const auth = request.headers.get("authorization") || "";
@@ -1461,6 +1465,7 @@ details.more{margin-top:14px;font-size:12px;color:#5d6b82}details.more summary{c
 <div class="sheetbtns"><button type="button" id="fclear">모두 해제</button><button type="button" id="fdone">적용</button></div></dialog><script>
 (function(){
 "use strict";
+/*__CL_LOGIC__*/
 var KEYK=__CL_K__;
 var S={scope:"kids",data:[],kids:[],types:{},kid:-1,showQ:false,phase:[],org:[],otype:[],cat:[],day:[],price:[],dist:[],view:"date",tab:"list",calMode:"month",lessons:false,calMonth:"",selected:"",open:"",openG:{},home:null,loading:true,firstOpen:true};
 var WD=["일","월","화","수","목","금","토"],DESK=window.matchMedia("(min-width:1000px)");try{DESK.addEventListener("change",function(){render()})}catch(e){}
@@ -1608,8 +1613,10 @@ $("prev").onclick=function(){var m=monthAdd(S.calMonth,-1);if(m<monthAdd(today()
 $("next").onclick=function(){var m=monthAdd(S.calMonth,1);if(m>monthAdd(today().slice(0,7),6))return;S.calMonth=m;S.selected="";render()};
 $("fbtn").onclick=function(){$("sheet").showModal()};$("fx").onclick=$("fdone").onclick=function(){$("sheet").close()};
 $("fclear").onclick=function(){S.phase=[];S.org=[];S.otype=[];S.cat=[];S.day=[];S.price=[];S.dist=[];render()};
-async function load(){try{var r=await fetch("/classes/data?k="+encodeURIComponent(KEYK),{cache:"no-store"});var p=await r.json();if(!r.ok||!p.ok)throw Error(p.error||("HTTP "+r.status));
- S.data=p.classes||[];S.kids=p.kids||[];S.types=p.types||{};S.home=p.home||null;if(S.kid>=S.kids.length)S.kid=-1;var orgset={};S.data.forEach(function(v){orgset[v.org]=1});S.org=S.org.filter(function(o){return orgset[o]});
+async function load(){try{var rs=await Promise.all([fetch("/classes/data?k="+encodeURIComponent(KEYK),{cache:"no-store"}),fetch("/classes/feed?k="+encodeURIComponent(KEYK))]);var p=await rs[0].json(),f=await rs[1].json();if(!rs[0].ok||!p.ok)throw Error(p.error||("HTTP "+rs[0].status));if(!rs[1].ok||!Array.isArray(f.classes))throw Error(f.error||("자료 HTTP "+rs[1].status));
+ var now=clNow(),seen={},rows=[];f.classes.slice(0,4000).forEach(function(c){if(!c||!c.id||seen[c.id])return;var r=classesRow(c,p.kids,p.home,now);if(r.phase==="ended")return;seen[c.id]=1;rows.push(r)});
+ p.classes=rows;p.updated=f.updated;p.report=f.report||[];
+ S.data=p.classes||[];S.kids=p.kids||[];S.types=p.types||{};S.home=p.home&&p.home.lat?{lat:p.home.lat,lng:p.home.lng}:null;if(S.kid>=S.kids.length)S.kid=-1;var orgset={};S.data.forEach(function(v){orgset[v.org]=1});S.org=S.org.filter(function(o){return orgset[o]});
  S.updated=p.updated||"-";
  paintSources(p.report||[])}catch(e){S.data=[];$("sub").textContent="자료 불러오기 실패: "+e.message}finally{S.loading=false;render()}}
 S.calMonth=today().slice(0,7);render();load();

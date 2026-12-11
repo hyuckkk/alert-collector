@@ -22,6 +22,8 @@ jobs:
         run: node worker/test/outings.mjs
       - name: 어린이 정기 강좌 시험
         run: node worker/test/classes.mjs
+      - name: 예술 대회 달력 시험
+        run: node worker/test/contests.mjs
       - name: 알림 서식 시험
         run: node worker/test/render.mjs
       - name: Upload worker/worker.js to Cloudflare (keeps existing secrets/vars)
