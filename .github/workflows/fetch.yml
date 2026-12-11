@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Fetch watched pages
-        run: timeout -k 15 840 python scripts/fetch_pages.py; python scripts/parse_listings.py || echo "parse_listings failed"
+        run: FETCH_WORKERS=10 timeout -k 15 840 python scripts/fetch_pages.py; python scripts/parse_listings.py || echo "parse_listings failed"
       - name: Commit fetched snapshots first
         run: bash scripts/commit_snapshots.sh
       - name: Install Playwright (runner's preinstalled Chrome)

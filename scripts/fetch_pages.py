@@ -148,8 +148,18 @@ def main() -> int:
     # 정상 페이지(최근 성공)를 먼저, 계속 실패 중인 페이지를 뒤에 두고 병렬로 받는다.
     # 전체 시간 예산을 넘기면 남은 것은 건너뛰어 커밋 단계가 timeout으로 사라지지 않게 한다.
     # healthy pages first, and among them the ones read longest ago (pages skipped for budget last run come first)
-    items = sorted(items, key=lambda it: (int(index.get(it["id"], {}).get("fail_streak") or 0) >= 2,
-                                          index.get(it["id"], {}).get("last_ok") or ""))
+    # 2026-12-12: 연속 실패 페이지를 늘 맨 뒤에 두면 예산이 매번 바닥나 다시는 시도되지 않는다
+    # (유성구청 예약 목록이 일시 장애 뒤 03:47부터 갇힘). 마지막 시도가 2시간 넘게 지난 실패 페이지는
+    # 앞 그룹에 넣어 적어도 2시간마다 한 번은 다시 시도한다.
+    retry_cut = (datetime.now(KST) - timedelta(hours=2)).isoformat(timespec="seconds")
+    def _prio(it):
+        e = index.get(it["id"], {})
+        failing = int(e.get("fail_streak") or 0) >= 2
+        last_try = max(e.get("last_ok") or "", e.get("last_error_at") or "")
+        if failing and last_try < retry_cut:
+            return (False, last_try)
+        return (failing, e.get("last_ok") or "")
+    items = sorted(items, key=_prio)
     budget_s = float(os.environ.get("FETCH_BUDGET_S", "600"))
     workers = int(os.environ.get("FETCH_WORKERS", "5"))
     t0 = time.monotonic()
