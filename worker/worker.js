@@ -1257,6 +1257,7 @@ const CL_HM = /^(\d{1,2}):(\d{2})$/;
 const CL_TYPES = { library: "도서관", youth: "청소년 시설", science: "과학·문화·예술", office: "구청·주민센터", family: "가족·육아", lifelong: "평생학습·문화원", sports: "공공 체육센터", etc: "기타 공공" };
 const CL_CATS = ["과학", "수학", "코딩·로봇", "미술·공예", "음악", "체육·놀이", "독서·글쓰기", "영어·외국어", "역사·문화", "요리", "생태·자연", "진로·체험", "기타"];
 const CL_TOKEN = /^(유아([3-7])세|예비초1|초([1-6])|중([1-3])|고([1-3]))$/;
+const CL_KIDW = /가족|어린이|아동|유아|초등|부모와|자녀|키즈|아이|엄마|아빠|청소년|학생|\d+\s*세|학년/;
 const clNow = () => new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 16);
 function clDt(v) { const s = String(v ?? "").trim().replace(" ", "T").slice(0, 16); return CL_DT.test(s) ? s : ""; }
 function clDate(v) { const s = String(v ?? "").slice(0, 10); return SP_DATE.test(s) ? s : ""; }
@@ -1386,6 +1387,8 @@ export function classesRow(c, kids, home, now) {
     first_seen: clDate(c.first_seen),
   };
   row.aud = ["kids", "teen", "adult", "all"].includes(c.audience) ? c.audience : "kids";
+  // '누구나'라도 아이·가족 말이 전혀 없으면 어른 강좌로 본다(여성가족원 '대전시민' 요가 등이 아이 보기에 섞이던 것, 12-12)
+  if (row.aud === "all" && !CL_KIDW.test(row.title + " " + row.target_text)) row.aud = "adult";
   row.grp = spStr(c.group, 80);
   row.phase = clPhase(row, now);
   row.km = geo && home ? clKm(home, { lat, lng }) : null;
@@ -1422,7 +1425,7 @@ async function classesFeed() {
 }
 // 화면에 넣는 판정 함수 묶음(서버에서 시험한 함수 그대로)
 export function classesLogic() {
-  return ["const SP_DATE=" + SP_DATE + ";", "const CL_DT=" + CL_DT + ";", "const CL_HM=" + CL_HM + ";", "const CL_TOKEN=" + CL_TOKEN + ";",
+  return ["const SP_DATE=" + SP_DATE + ";", "const CL_DT=" + CL_DT + ";", "const CL_HM=" + CL_HM + ";", "const CL_TOKEN=" + CL_TOKEN + ";", "const CL_KIDW=" + CL_KIDW + ";",
     "const CL_TYPES=" + JSON.stringify(CL_TYPES) + ";", "const CL_CATS=" + JSON.stringify(CL_CATS) + ";", "const spStr=" + spStr + ";", "const clNow=" + clNow + ";",
     clDt, clDate, clHm, clSY, clTokenLevel, clKidLevel, clLevelLabel, clManAges, clRange, clEval, clEvalAdult, clPhase, addDaysIso, clKm, classesRow]
     .map(String).join("\n");

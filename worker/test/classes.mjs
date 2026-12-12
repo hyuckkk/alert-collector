@@ -64,6 +64,9 @@ const ad = W.classesRow({ id: "ad", title: "요가", org: "o", audience: "adult"
 if (ad.aud !== "adult" || ad.kids[0].v !== "x" || ad.adult.v !== "o") fail("어른 강좌", ad);
 if (W.clEvalAdult("adult", { residence: ["서구"] }, home).v !== "x" || W.clEvalAdult("kids", {}, home).v !== "x" || W.clEvalAdult("all", { none: true }, home).v !== "o") fail("어른 판정");
 if (W.classesRow({ id: "z", title: "t", org: "o", cond: g13 }, [B], home, now).aud !== "kids") fail("예전 자료는 어린이 강좌");
+// 누구나 강좌라도 아이 말이 없으면 어른 강좌로
+if (W.classesRow({ id: "y", title: "요가", org: "o", audience: "all", target_text: "대전시민", cond: { none: true } }, [A], home, now).aud !== "adult") fail("누구나+아이 말 없음 → 어른");
+if (W.classesRow({ id: "f", title: "가족 보드게임", org: "o", audience: "all", cond: { none: true } }, [A], home, now).aud !== "all") fail("가족 강좌는 누구나");
 // 봇 짧은 말
 const K = (t) => W.linkKinds(t).join(",");
 if (K("강좌") !== "classes" || K("수업") !== "classes" || K("/classes") !== "classes" || K("어린이 강좌") !== "classes") fail("강좌 → 강좌 달력");
