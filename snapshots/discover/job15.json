@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T10:07:58+09:00",
+ "updated": "2026-12-12T11:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 98,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "이 시기에 일어난 혁명들은 프랑스에서 부터 시작되 유럽 각국으로 퍼지는 특성을 지녔으며, 먹고살기 힘든 시민들과 민주화를 요구하는 시민들이 혁명을 일으키는데 동참하였다. 1789년 프랑스 혁명 1789년 프랑스 혁명을 주도한 세력은 제3세력으로 알려진 시민 계급이었다. 이들은 전에 없던 국민의회를 선포했으며 국왕의 권력을 제한시켰다. 이에 위협을... 새 ",
@@ -21101,16 +21101,18 @@
   }
  ],
  "errors": [
-  "gnews '세종 가족봉사단 모집': HTTP Error 503: Service Unavailable",
-  "gnews '갑천 정화활동 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 자원봉사센터 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 복지관 가족 봉사 프로그램': HTTP Error 503: Service Unavailable",
   "gnews '유등천 정화 활동 참여자 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 나무심기 시민 참여': HTTP Error 503: Service Unavailable",
   "gnews '대전 가족센터 가족봉사단 모집': HTTP Error 503: Service Unavailable",
-  "gnews '유성구 가족 자원봉사 모집': HTTP Error 503: Service Unavailable",
   "gnews '대전 가족봉사단 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 자원봉사센터 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '1365 대전 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 유기동물보호소 가족 봉사': HTTP Error 503: Service Unavailable",
   "gnews '대전 가족 자원봉사 초등학생': HTTP Error 503: Service Unavailable",
-  "gnews '대전 김장 나눔 가족 봉사': HTTP Error 503: Service Unavailable"
+  "gnews '대전 복지관 가족 봉사 프로그램': HTTP Error 503: Service Unavailable",
+  "gnews '대전 나눔 꾸러미 만들기 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 김장 나눔 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 플로깅 가족 참여': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 8
+ "skipped_for_time": 0
 }

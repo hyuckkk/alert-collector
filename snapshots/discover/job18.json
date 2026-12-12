@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T10:07:58+09:00",
+ "updated": "2026-12-12T11:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 21,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "블로그 후기 같은걸로는 직원분들이 안내해주신다던데 저희는 그런거 없었어요 그냥 셀프로 신발주머니 가지고 ㅊㅊㅊ 움직임 장소를 옮길 때 마다 정성스럽게 관리 된 공간들이 보이는데 왜인지 마음이 찜찜함 팀코리아여서 그런가 옮긴 장소가 훨씬 더 자유롭고 탁 트여 있었습니다 공원에서 뱃놀이 체험도 하는데 저 분들이 카페에 있는 우리에게 인사도 해줌 ;; 세이...",
@@ -11647,12 +11647,11 @@
   }
  ],
  "errors": [
-  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
   "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable",
+  "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable",
   "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable",
-  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable",
-  "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable",
-  "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable"
+  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
+  "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 3
+ "skipped_for_time": 0
 }
