@@ -32,7 +32,7 @@ if (R({ id: "y", title: "t", kids_ok: false, cond: { none: true }, rounds: [{ st
 // 봇 짧은 말
 const K = (t) => W.linkKinds(t).join(",");
 if (K("대회") !== "contests" || K("콩쿨") !== "contests" || K("/contests") !== "contests" || K("그림 대회") !== "contests") fail("대회 → 예술 대회 달력");
-if (K("강좌") !== "classes" || K("경기") !== "sports" || K("달력") !== "menu" || K("확인")) fail("다른 말과 섞임");
+if (K("강좌") !== "classes" || K("경기") !== "sports" || K("달력") !== "calendars" || K("확인")) fail("다른 말과 섞임");
 // 접근: 개인 번호 없으면 403, 있으면 자료(아이 정보는 판정 결과만)
 const env = { HOOK_SECRET: "s3cret", CHAT_ID: "111", GH_REPO: "x/y", GH_TOKEN: "t", SPORTS_ADMIN_KEY: "adm" };
 const feed = { updated: "2026-12-12T05:00:00+09:00", contests: [

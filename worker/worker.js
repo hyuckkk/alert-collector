@@ -1019,7 +1019,7 @@ export async function sportsRoute(request, env, url) {
 // 봇에 짧은 말로 링크 받기(2026-12-10 사용자 지시): 운동·경기 → 경기 달력, 지도·빙어·낚시·체험·나들이 → 나들이 지도,
 // 강좌·수업·교실 → 어린이 정기 강좌(2026-12-12 사용자 지시).
 // 대회·콩쿨·예술·미술·그림 → 대전·세종 예술 대회 달력(2026-12-12 사용자 지시).
-// '달력'만 보내면 어느 달력인지 모르므로 낱말 안내만 보낸다(2026-12-12 사용자 지시: 달력이 여럿이 되어 '달력'으로 경기 달력이 오면 안 됨).
+// '달력'만 보내면 경기·강좌·예술 대회 달력 주소를 한 메시지에 모두 보낸다(2026-12-12 사용자 지시: 달력이 여럿이 되어 '달력'=경기 달력이 아님).
 // 알림 답장(확인·ㄴㄴ 등)과 섞이지 않게 띄어쓰기 뺀 15자 이하 말만 본다. 둘 다 들어 있으면 둘 다 보낸다.
 export function linkKinds(text) {
   const t = String(text || "").replace(/\s+/g, "").replace(/@\w+$/, "");
@@ -1029,16 +1029,20 @@ export function linkKinds(text) {
   if (/^\/(outings|map)$/i.test(t) || /지도|빙어|낚시|체험|나들이/.test(t)) out.push("outings");
   if (/^\/classes$/i.test(t) || /강좌|수업|교실/.test(t)) out.push("classes");
   if (/^\/contests$/i.test(t) || /대회|콩쿨|콩쿠르|예술|미술|그림/.test(t)) out.push("contests");
-  if (!out.length && /달력/.test(t)) out.push("menu");
+  if (!out.length && /달력/.test(t)) out.push("calendars");
   return out;
 }
-const LINK_MENU = "달력이 여러 개라 아래 말 중 하나를 보내 주세요.\n\n운동 · 경기 → 대전 경기 달력\n강좌 → 우리 동네 정기 강좌\n대회 · 그림 → 대전·세종 예술 대회\n지도 → 나들이 지도";
 async function sportsCommand(env, tok, chat, from, text) {
   const kinds = linkKinds(text);
   if (!kinds.length) return false;
   if (!(await isSportsMember(env, from))) return false;
   const origin = lastOrigin || env.ORIGIN || "";
-  if (kinds.includes("menu")) await tg(tok, "sendMessage", { chat_id: chat, text: LINK_MENU });
+  if (kinds.includes("calendars")) await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true, parse_mode: "HTML", text:
+    "<b>달력 모음</b>\n\n" +
+    "경기 달력: 대전 경기·체육 대회\n" + (await sportsLink(env, origin, from)) + "\n\n" +
+    "정기 강좌: 동네 공공 기관 강좌의 신청 일정\n" + (await classesLink(env, origin, from)) + "\n\n" +
+    "예술 대회: 대전·세종 콩쿨·그리기·글짓기 대회\n" + (await contestsLink(env, origin, from)) + "\n\n" +
+    "하나만 받으려면 \"운동\", \"강좌\", \"대회\"라고 보내 주세요." });
   if (kinds.includes("sports")) await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true,
     parse_mode: "HTML", text: "<b>대전 스포츠 경기 달력</b>\n" + (await sportsLink(env, origin, from)) + "\n\n초·중·고·대학·프로 경기와 체육 대회를 이번 달·다음 달로 보여 줍니다. '먼 곳 빼기' 버튼으로 먼 경기장을 숨길 수 있습니다." });
   if (kinds.includes("outings")) await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true,
