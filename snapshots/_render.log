@@ -1,51 +1,65 @@
-[leis-run-asanhope-2027] rendered 1154 chars CHANGED
-[sejong-council-mnts-6939] rendered 140268 chars CHANGED
-[sejong-council-mnts-6941] rendered 4444 chars CHANGED
-[sejong-council-mnts-6942] rendered 151877 chars CHANGED
-[miryang-park-program-board] rendered 2168 chars CHANGED
-[yuseong-youthcenter-notice] rendered 1500 chars CHANGED
-[yuseong-youthcenter-event] rendered 772 chars CHANGED
-[yuseong-youthcenter-lecture] rendered 570 chars CHANGED
-[jangdae-youthhouse-program] rendered 829 chars CHANGED
-[jangdae-youthhouse-notice] rendered 965 chars CHANGED
-[jangdae-youthhouse-schedule] rendered 548 chars CHANGED
-[woosongart-schedule] rendered 599 chars CHANGED
-[ticketlink-kids-cat-daejeon] rendered 302034 chars CHANGED
-[gongjeon-kids] rendered 613 chars CHANGED
-[fsale-main] rendered 450 chars CHANGED
-[fsale-onnuri] rendered 357 chars same
-[gcfct-schedule] rendered 372 chars CHANGED
-[royal-khs-events] rendered 1222 chars same
-[nol-upcoming-notice] rendered 15006 chars CHANGED
-[nol-notice-kotgumeong-daejeon] rendered 15019 chars CHANGED
-[ticketlink-notice-mobile] rendered 262076 chars CHANGED
-[taean-halftour-apply] rendered 3911 chars CHANGED
-[seocheon-halftour-apply] rendered 1414 chars CHANGED
-[komsco-shop-cate2284] rendered 243 chars CHANGED
-[mcst-culture-71983] rendered 1098 chars CHANGED
-[aircanada-korea] rendered 23043 chars CHANGED
-[aircanada-kr-so-hub] rendered 2739 chars CHANGED
-[aircanada-kr-kbcard] rendered 27447 chars CHANGED
-[aircanada-kr-moretotravel] rendered 3401 chars CHANGED
-[cwg-dmz-crane-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[djsiseol-gujeuk-class-list] rendered 2385 chars same
+[tnc-korea-notices] rendered 8384 chars CHANGED
+[ticketlink-facility-product-67360] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://facility.ticketlink.co.kr/product/67360']' timed out after 75 seconds
+[mybanhada-event-list] rendered 3179 chars CHANGED
+[blog-042mom-seogu-lib-winter-reading-224512208828] rendered 7142 chars CHANGED
+[seogu-galmalib-main] rendered 1427 chars CHANGED
+[pyoungsong-performance] rendered 1268 chars same
+[dsecc-programs] rendered 2110 chars CHANGED
+[seogu-exprn-list] rendered 799 chars CHANGED
+[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.cwg.go.kr/dmzmpt/selectBbsNttList.do?bbsNo=123&key=1242", waiting until "domcontentloaded"
+  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
 
-[donggu-yeyak-exprn-list] rendered 1342 chars CHANGED
-[djac-perf-5603] rendered 3278 chars CHANGED
-[djac-perf-5606] rendered 3497 chars CHANGED
-[djac-perf-5441] rendered 3466 chars CHANGED
-[sejong-notice-yeondong-storyfest] rendered 2167 chars CHANGED
-[djkids-main] rendered 1599 chars CHANGED
-[djkids-program-notice] rendered 1215 chars CHANGED
-[leis-runningon-musimcheon-noeul-2027] rendered 3740 chars CHANGED
-[djsiseol-sajeong-inline-class-list] rendered 1837 chars CHANGED
-[wegive-event-835-wanju] rendered 5534 chars CHANGED
-[wegive-event-841] rendered 5534 chars CHANGED
-[shshopping-main] rendered 119 chars CHANGED
-[dmcc-notice-1653] rendered 978 chars CHANGED
-[dmcc-notice-1307982] rendered 434 chars CHANGED
-[dmcc-reserve-41393] rendered 423 chars CHANGED
-[egnmall-main] RENDER ERROR rendered but too little text (63 chars)
-[sejong-notice-climbing-free] rendered 1393 chars CHANGED
-[oworld-event-list] rendered 1055 chars CHANGED
+[chuncheon-festival-news-464131] rendered 1061 chars CHANGED
+[nol-product-magickids-daejeon] rendered 2478 chars CHANGED
+[nol-product-bubblemagic-daejeon] rendered 2004 chars CHANGED
+[ticketlink-product-65585] RENDER ERROR Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[yes24-perf-60278] rendered 199 chars CHANGED
+[chuncheon-notice-announcement] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/notice-announcement/
+Call log:
+  - navigating to "https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/notice-announcement/", waiting until "domcontentloaded"
+
+[chuncheon-notice-announcement-76219] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/notice-announcement/view/?notAncmtMgtNo=76219
+Call log:
+  - navigating to "https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/notice-announcement/view/?notAncmtMgtNo
+[chuncheon-municipal-news] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/municipal-news
+Call log:
+  - navigating to "https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/municipal-news", waiting until "domcontentloaded"
+
+[mokwon-general-notice] rendered 732 chars same
+[templestay-main] rendered 2635 chars CHANGED
+[hwadong-main] rendered 8927 chars CHANGED
+[mokpo-harborfestival-main] rendered 8982 chars CHANGED
+[nol-product-26012487] rendered 1752 chars CHANGED
+[kopis-place-pyoungsong-small] rendered 9921 chars same
+[bok-press-list] rendered 720 chars CHANGED
+[blog-seogu-artfest-fringe-cvovz] rendered 5364 chars CHANGED
+[blog-seogu-artfest-blu2sky7] rendered 8350 chars CHANGED
+[kwater-realtime-sumun] rendered 2304 chars CHANGED
+[cnu-jsh-schedule-178-2026-11] rendered 2384 chars CHANGED
+[cnu-jsh-schedule-178-2026-12] rendered 2726 chars CHANGED
+[nol-product-ghibli-love-daejeon-2027] rendered 3276 chars CHANGED
+[nol-product-ghibli-disney-daejeon-2027] rendered 3494 chars CHANGED
+[kaist-orchestra-appassionato-booking] rendered 187 chars CHANGED
+[naver-blog-kaist-chorus-39th] rendered 10510 chars CHANGED
+[dmak-main] rendered 533 chars CHANGED
+[vol-djv1365-notice] rendered 1461 chars CHANGED
+[blog-nanviolet-info-224501555398] rendered 5038 chars CHANGED
+[blog-candleyh-224501729472] rendered 6373 chars CHANGED
+[blog-five95-ak-sejong-fireworks] rendered 5274 chars CHANGED
+[blog-ymillall-wyd-concert-the-way] rendered 5331 chars CHANGED
+[leis-xcworks-race-view-20] rendered 7207 chars CHANGED
+[leis-xcworks-race-list] rendered 1081 chars CHANGED
+[blog-oh_sis-224503798348] rendered 4306 chars CHANGED
+[blog-leeseojae1-224497311286] rendered 5605 chars CHANGED
+[sejong-council-minutes-latest] rendered 1337 chars CHANGED
+[blog-lse900-hanbat-100th-concert] rendered 1840 chars CHANGED
+[sj1388-program-board] rendered 2131 chars same
+[nol-product-26017385] rendered 3216 chars CHANGED
+[ncrc-gap-care-guide] rendered 1165 chars CHANGED
+[blog-sleebi-sejong-math-224506392664] rendered 1958 chars CHANGED
+[donggu-lib-contents-651] rendered 909 chars CHANGED
+[pyeongtaek-news-board] rendered 3167 chars CHANGED
+[pyeongtaek-festival-alrimi] rendered 2359 chars CHANGED
+[pyeongtaek-gosi] rendered 1728 chars CHANGED
