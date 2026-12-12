@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-13T04:07:51+09:00",
+ "updated": "2026-12-13T05:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 181,
+ "new_this_run": 2,
  "hits": [
+  {
+   "title": "대전 지역 청소년들이 음악적 재능과 열정을 마음껏 펼치며 화합하는 문화예술 축제, ‘제11회 대전청소년음악제’가 대전 최고 수준의 무대인 대전예술의전당에서 막을 올린다. 이번 음악제는 대전 지역 각 학교의 청소년 예술단체들이 한자리에 모여 서로의 연주를 공유하고 소통하는 자리로 지역의 음악 유망주들에게 국내 최고 수준의 무대 경험을 제공함으로써 청소년 음.",
+   "url": "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5551",
+   "engine": "naver_web",
+   "query": "대전음악협회 11월 공연 무료",
+   "first_seen": "2026-12-13T05:07:50+09:00"
+  },
+  {
+   "title": "외부인 입장 충남대 축제에는 외부인이 입장 가능합니다! 외부인은 재학생존이 아닌 일반존으로 입장하셔서 무대를 관람하시면 됩니다. 초청 가수, 연예인 라인업 및 일정 9월 29일 화요일 아홉 (AHOF) 자이언티 하이라이트 다비치 9월 30일 수요일 트리플에스 (triple S) 효린 매드클라운 너드커넥션 충남대학교 축제 대동제 일정, 장소 및 연예인, 초청",
+   "url": "https://blog.naver.com/hellohello456/224424265563",
+   "engine": "naver_all",
+   "query": "충남대 축제 외부인",
+   "first_seen": "2026-12-13T05:07:50+09:00"
+  },
   {
    "title": "교육청이 오늘(11일)과 내일 '인공지능·디지털 수업 혁신 나눔 축제'를 개최합니다. 첫날인 오늘은 '수업 나눔 교실'이 6개 체험관...혁신 우수 사례를 공유했습니다. 둘째 날인 내일은 한국과학기술원 정재승 교수를 초청해 '인공지능 시대, 뇌과학으로 학습을...",
    "url": "http://v.daum.net/v/20261211195124321",
@@ -21101,49 +21115,33 @@
    "engine": "naver_all",
    "query": "대전 대학축제 라인업",
    "first_seen": "2026-12-11T22:07:51+09:00"
-  },
-  {
-   "title": "노을이 물드는 순간부터 밤이 깊어질 때까지, 감성 보컬부터 파워풀한 힙합 뮤지션, 대세 아티스트들이 출동하는 2026 대전대 대동제의 일자별 초청가수 라인업과 축제 정보를 정리했다. 2026 대전대학교 대동제 'SUNSET' 개요 축제명: DAEDONGJE 2026 : SUNSET 일시: 2026년 9월 28일 (월) ~ 9월 30일 (수) [3일간 / 1",
-   "url": "https://blog.naver.com/crimsonglory-/224421054223",
-   "engine": "naver_all",
-   "query": "대전 대학축제 라인업",
-   "first_seen": "2026-12-11T22:07:51+09:00"
-  },
-  {
-   "title": "네이버뉴스새 창 열림",
-   "url": "https://m.entertain.naver.com/article/609/0001124123",
-   "engine": "naver_all",
-   "query": "대전 대학축제 라인업",
-   "first_seen": "2026-12-11T22:07:51+09:00"
   }
  ],
  "errors": [
-  "gnews '충남대 정심화홀 정기연주회': HTTP Error 503: Service Unavailable",
-  "gnews '목원대 대동제 10월 28일': HTTP Error 503: Service Unavailable",
-  "gnews '충남대 축제 외부인': HTTP Error 503: Service Unavailable",
-  "gnews '충남대 동아리 정기공연 외부인': HTTP Error 503: Service Unavailable",
   "gnews '카이스트 루나틱 힙합 공연': HTTP Error 503: Service Unavailable",
-  "gnews '목원대 대동제 2026 라인업': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 루나틱': HTTP Error 503: Service Unavailable",
   "gnews '대전 대학 합창단 디즈니 애니메이션 공연': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST CHORUS 정기연주회 합창단': HTTP Error 503: Service Unavailable",
-  "gnews '대전 합창 축제 무료 입장 누구나': HTTP Error 503: Service Unavailable",
-  "gnews '대전음악협회 11월 공연 무료': HTTP Error 503: Service Unavailable",
-  "gnews '백마대동제': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST LUNATIC 정기공연': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST 오케스트라 정기연주회': HTTP Error 503: Service Unavailable",
+  "gnews '대전합창페스티벌': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 공연': HTTP Error 503: Service Unavailable",
   "gnews 'KAIST 축제': HTTP Error 503: Service Unavailable",
   "gnews '대전 대학축제 라인업': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학 오케스트라 정기연주회 무료': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST 합창단 INTO THE UNKNOWN': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학 방송국 방송제 관람': HTTP Error 503: Service Unavailable",
-  "gnews '목원대 총학생회 이음 대동제': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 축제': HTTP Error 503: Service Unavailable",
+  "gnews '카펠솔리스텐 한밭대': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 축제 외부인': HTTP Error 503: Service Unavailable",
   "gnews '대학 원어연극 대전': HTTP Error 503: Service Unavailable",
-  "gnews '목원 PLAY 앵커': HTTP Error 503: Service Unavailable",
-  "gnews '한밭대 공연': HTTP Error 503: Service Unavailable",
-  "gnews '충남대학교 합창단 정기연주회': HTTP Error 503: Service Unavailable",
-  "gnews '카이스트 공연 동아리': HTTP Error 503: Service Unavailable",
-  "gnews '한밭대 HNUBS 방송제': HTTP Error 503: Service Unavailable",
-  "gnews '한밭대 응원단 댄스 밴드 공연': HTTP Error 503: Service Unavailable"
+  "gnews '한밭대 응원단 댄스 밴드 공연': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 정심화홀 정기연주회': HTTP Error 503: Service Unavailable",
+  "gnews '대전 합창 축제 무료 입장 누구나': HTTP Error 503: Service Unavailable",
+  "gnews '백마대동제': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 동아리 합창 아카펠라 공연': HTTP Error 503: Service Unavailable",
+  "gnews '카이스트 합창단 제39회 정기연주회': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 방송제 외부인 관람': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 합창단 INTO THE UNKNOWN': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 대강당 무료 공연 선착순 입장': HTTP Error 503: Service Unavailable",
+  "gnews '한밭대 100주년 송년음악회': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 정기공연': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 백마홀 공연 11월': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 대동제 시절인연': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
