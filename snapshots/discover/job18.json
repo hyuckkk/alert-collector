@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-12T08:29:21+09:00",
+ "updated": "2026-12-12T09:07:52+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 25,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "먹거리와 체험 행사예요 벌교꼬막 미식존에서는 삶은 꼬막을 비롯해 꼬막전, 꼬막꼬치, 꼬막탕수육, 꼬막주먹밥 등을 맛볼 수 있어요~ 황금꼬막 대소동은 행사장 곳곳에 숨겨진 황금꼬막을 찾아보는 이벤트예요~ 꼬막 까기와 무게 맞추기, 바퀴 달린 널배타기 등 참여형 행사도 준비되어 있답니다~ 어린이 체험존에서는 짱뚱어 장난감 만들기, 꼬막 모양 쫀득쿠키... 새 ",
+   "url": "https://cafe.naver.com/ungsangjang/886837?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4ODY4MzcsImlzc3VlZEF0IjoxNzk3MDM0MjM3MTg3fQ.TrHOJFS8E1V0ScKgjMxz6bCPmD2OAy5MEAq7V5qwe90",
+   "engine": "naver_web",
+   "query": "꼬막 체험 벌교",
+   "first_seen": "2026-12-12T09:07:52+09:00"
+  },
   {
    "title": "늦여름의 시원한 바닷바람과 푸른 파도가 마음을 설레게 하는 활기찬 요즈음, 막바지 여름방학을 아이들의 손을 잡고... 드넓은 갯벌로 힘차게 걸어 들어갔습니다! 갯벌 속을 살살 긁어내자마자 속이 꽉 차고 단단한 우럭조개와 바지락들이... 문항어촌체험마을 #남해갯벌체험 #맨손물고기잡이 #조개잡이체험 #아이와함께가볼만한곳 #가족여름휴가 #소셜벤처 #행복한일상새 ",
    "url": "https://cafe.naver.com/ebtscoop/399?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImVidHNjb29wIiwiYXJ0aWNsZUlkIjozOTksImlzc3VlZEF0IjoxNzk3MDMyMTAyODM3fQ.3NGhyxW4poZyBaU5RoeBYl0Y2dZpaXcDme_3ji0blgc",
@@ -11492,6 +11499,11 @@
    "first_seen": "2026-12-07T15:16:51+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 6
+ "errors": [
+  "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable",
+  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable",
+  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable",
+  "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable"
+ ],
+ "skipped_for_time": 0
 }
