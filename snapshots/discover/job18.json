@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T15:07:50+09:00",
+ "updated": "2026-12-12T16:07:55+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 15,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "먹거리와 체험 행사예요 벌교꼬막 미식존에서는 삶은 꼬막을 비롯해 꼬막전, 꼬막꼬치, 꼬막탕수육, 꼬막주먹밥 등을 맛볼 수 있어요~ 황금꼬막 대소동은 행사장 곳곳에 숨겨진 황금꼬막을 찾아보는 이벤트예요~ 꼬막 까기와 무게 맞추기, 바퀴 달린 널배타기 등 참여형 행사도 준비되어 있답니다~ 어린이 체험존에서는 짱뚱어 장난감 만들기, 꼬막 모양 쫀득쿠키... 새 ",
@@ -11962,10 +11962,13 @@
   }
  ],
  "errors": [
-  "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable",
-  "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable",
-  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable",
-  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable"
+  "daum_blog '갯벌 체험 어촌계 개장': <urlopen error timed out>",
+  "daum_blog '제부도 갯벌체험': <urlopen error timed out>",
+  "daum_cafe '바지락 캐기 체험 마을': <urlopen error timed out>",
+  "daum_blog '고창 하전 갯벌체험': <urlopen error timed out>",
+  "daum_cafe '조개잡이 갯벌 체험 가족': <urlopen error timed out>",
+  "daum_blog '꼬막 체험 벌교': <urlopen error timed out>",
+  "daum_news '바지락 캐기 체험 마을': <urlopen error timed out>"
  ],
- "skipped_for_time": 0
+ "skipped_for_time": 20
 }

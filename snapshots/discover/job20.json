@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-12T15:07:50+09:00",
+ "updated": "2026-12-12T16:07:55+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 272,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "목포시 래프팅 최신 여행 가이드 — 2026년 필수 정보 - 네이트뷰",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FaTRaUHhmY2tyQWQxbkt0YjA4UU94Z2hrbi1yelpEMjREYkkwa1ZvQkRoc3Zkd25sX1dLaTlUcTlwTkJEVXlEcXJCTGR6Z0EtRmhV0gFYQVVfeXFMUG1ObU9GQjBBN1hXRmkxYmRGVEg4ZnpaY3pmSkZfYnhLQ0xvVk11TW5fX1JleTJPZG1hNUVYUWxvZDVRT0ppbjFSNzJCLVJ5c011ZGViSDFEZg?oc=5",
+   "pub": "Sun, 06 Dec 2026 07:09:00 GMT",
+   "engine": "gnews",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-12T16:07:55+09:00"
+  },
   {
    "title": "파라다이스시티에서 내년 1월 3일까지 열리는 크리스마스 축제 '알파인 홀리데이' 홍보 이미지. 북유럽의 설원과 스키 마을을 테마로...오후 6시부터 9시까지 진행된다. 복합문화공간 '플라자'에는 열기구와 눈꽃 조명, 크리스마스트리로 꾸민 포토존이 마련됐다...",
    "url": "http://v.daum.net/v/20261211070003412",
@@ -21033,27 +21041,39 @@
    "engine": "naver_cafe",
    "query": "열기구 축제",
    "first_seen": "2026-12-11T12:58:56+09:00"
-  },
-  {
-   "title": "\"가게를 알리고 싶은데, 방법을 모르겠다.\" \"퇴근 후에 뭐라도 해 보고 싶은데, 뭘 해야 할지 모르겠다.\" 출발점은 달라도, 두 고민의 답은 같은 곳에 있습니다. 사람들이 검색하는 자리에, 내 글이 보이는 것. 안녕하세요. 마케팅 현장에서 11년, 1만여 명의 회원분들과 함께하고 있는 J&M RICH 대표입니다. 요즘 손님은 가게에 오기 전에 먼저 검색합",
-   "url": "https://cafe.naver.com/canublingbling/998258?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNhbnVibGluZ2JsaW5nIiwiYXJ0aWNsZUlkIjo5OTgyNTgsImlzc3VlZEF0IjoxNzk2OTY0MTQ5MDg1fQ.oKjkWSN0LY7rv34f4q3gDRELtMfsL0pHYl-Hj_pIqpM&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-11T12:58:56+09:00"
   }
  ],
  "errors": [
-  "gnews '맨손 물고기잡기 축제': HTTP Error 503: Service Unavailable",
-  "gnews '반딧불이 관찰 체험 예약': HTTP Error 503: Service Unavailable",
-  "gnews '사격장 가족 체험의 날': HTTP Error 503: Service Unavailable",
-  "gnews '월식 관측 행사': HTTP Error 503: Service Unavailable",
-  "gnews '메기 잡기 체험 축제': HTTP Error 503: Service Unavailable",
-  "gnews '반딧불이 축제': HTTP Error 503: Service Unavailable",
-  "gnews '물고기잡기 체험 사전예약': HTTP Error 503: Service Unavailable",
-  "gnews '가족 카누 체험 무료': HTTP Error 503: Service Unavailable",
-  "gnews '은어 맨손잡기 축제': HTTP Error 503: Service Unavailable",
-  "gnews '연날리기 대회 가족': HTTP Error 503: Service Unavailable",
-  "gnews '화석 발굴 체험': HTTP Error 503: Service Unavailable"
+  "daum_cafe '가족 카누 체험 무료': <urlopen error timed out>",
+  "daum_cafe '월식 관측 행사': <urlopen error timed out>",
+  "daum_cafe '어린이 사격 체험 행사': <urlopen error timed out>",
+  "daum_blog '송어 맨손잡기 체험 가족': <urlopen error timed out>",
+  "daum_web '가족 래프팅 체험 지자체': <urlopen error timed out>",
+  "daum_blog '반딧불이 축제': <urlopen error timed out>",
+  "daum_web '어린이 사격 체험 행사': <urlopen error timed out>",
+  "daum_cafe '열기구 축제': <urlopen error timed out>",
+  "daum_news '연날리기 대회 가족': <urlopen error timed out>",
+  "daum_web '맨손 물고기잡기 축제': <urlopen error timed out>",
+  "daum_news '물고기잡기 체험 사전예약': <urlopen error timed out>",
+  "daum_cafe '연날리기 대회 가족': <urlopen error timed out>",
+  "daum_web '반딧불이 축제': <urlopen error timed out>",
+  "daum_blog '물고기잡기 체험 사전예약': <urlopen error timed out>",
+  "daum_news '공룡발자국 체험 행사': <urlopen error timed out>",
+  "daum_web '은어 맨손잡기 축제': <urlopen error timed out>",
+  "daum_blog '열기구 탑승 체험': <urlopen error timed out>",
+  "daum_cafe '물고기잡기 체험 사전예약': <urlopen error timed out>",
+  "daum_cafe '반딧불이 관찰 체험 예약': <urlopen error timed out>",
+  "daum_web '송어 맨손잡기 체험 가족': <urlopen error timed out>",
+  "daum_news '천문대 관측회 가족': <urlopen error timed out>",
+  "daum_cafe '맨손 물고기잡기 축제': <urlopen error timed out>",
+  "daum_blog '연날리기 대회 가족': <urlopen error timed out>",
+  "daum_news '어린이 사격 체험 행사': <urlopen error timed out>",
+  "daum_blog '어린이 카약 체험 모집': <urlopen error timed out>",
+  "daum_news '월식 관측 행사': <urlopen error timed out>",
+  "daum_news '반딧불이 축제': <urlopen error timed out>",
+  "daum_web '유성우 공개 관측회': <urlopen error timed out>",
+  "daum_web '화석 발굴 체험': <urlopen error timed out>",
+  "daum_blog '가족 카누 체험 무료': <urlopen error timed out>"
  ],
- "skipped_for_time": 11
+ "skipped_for_time": 74
 }
