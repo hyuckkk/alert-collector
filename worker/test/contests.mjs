@@ -53,7 +53,13 @@ const page = await go("/contests?k=" + tok);
 const html = await page.text();
 if (page.status !== 200 || !html.includes("대전·세종 예술 대회") || !html.includes("noindex") || html.includes("__CT_K__")) fail("화면");
 const d = await (await go("/contests/data?k=" + tok)).json();
-if (!d.ok || d.contests.length !== 2 || d.contests[0].phase !== "open" || d.contests[1].phase !== "past" || d.contests[0].kids.map((k) => k.v).join("") !== "oo") fail("자료", d);
-if (JSON.stringify(d).includes("2016-05") || JSON.stringify(d).includes("가상동")) fail("생년월·동네가 나감");
+if (!d.ok || d.kids.length !== 2) fail("아이 정보(판정은 화면에서)", d);
+const fd = await (await go("/contests/feed?k=" + tok)).json();
+if (!Array.isArray(fd.contests) || fd.contests.length !== 2) fail("자료 파일 전달", fd);
+if ((await go("/contests/feed?k=" + "A".repeat(24))).status !== 403) fail("자료 파일도 번호 필요");
+if (!html.includes("function contestsRow") || !html.includes("function clEval")) fail("판정 함수가 화면에 안 들어감");
+// 화면과 같은 계산
+const rows = fd.contests.map((c) => W.contestsRow(c, d.kids, d.home, now));
+if (rows[0].phase !== "open" || rows[1].phase !== "past" || rows[0].kids.map((k) => k.v).join("") !== "oo") fail("화면 계산", rows);
 if ((await W.default.fetch(new Request("https://w.example/contests/link", { headers: { authorization: "Bearer adm" } }), env, {})).status !== 200) fail("관리 키 링크");
 console.log("contests ok");

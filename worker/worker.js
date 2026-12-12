@@ -1731,37 +1731,31 @@ export function contestsRow(c, kids, home, now) {
   row.kids = (kids || []).map((k) => row.kids_ok ? clEval(k, c.cond, ref, home) : { v: "x", why: "유치·초등부 없음(중고·일반부만)" });
   return row;
 }
-async function contestsData(env) {
-  const H = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "private, max-age=120", ...SP_NOINDEX };
-  let feed;
-  try {
-    const r = await fetch(CONTESTS_FEED + "contests.json?t=" + Math.floor(Date.now() / 600000), { cf: { cacheTtl: 600, cacheEverything: true } });
-    if (!r.ok) throw new Error("contests.json HTTP " + r.status);
-    feed = await r.json();
-  } catch (e) { return new Response(JSON.stringify({ ok: false, error: "자료 파일을 못 읽음: " + String(e.message).slice(0, 80) }), { status: 502, headers: H }); }
-  const cfg = await classesKids(env), now = clNow(), today = now.slice(0, 10);
-  const kids = (Array.isArray(cfg.kids) ? cfg.kids : []).slice(0, 6).filter((k) => k && /^\d{4}-\d{2}$/.test(String(k.birth || "")));
-  const home = cfg.home && Number.isFinite(+cfg.home.lat) ? { lat: +cfg.home.lat, lng: +cfg.home.lng, gu: spStr(cfg.home.gu, 10), dong: spStr(cfg.home.dong, 10) } : null;
-  const seen = new Set(), contests = [];
-  for (const c of (Array.isArray(feed.contests) ? feed.contests : []).slice(0, 3000)) {
-    if (!c || !c.id || seen.has(c.id)) continue;
-    seen.add(c.id); contests.push(contestsRow(c, kids, home, now));
-  }
-  const sy = clSY(today);
-  const kidInfo = kids.map((k) => ({ label: spStr(k.label, 10) || "아이", grade: clLevelLabel(clKidLevel(k.birth, sy)) }));
-  return new Response(JSON.stringify({ ok: true, now, today, updated: feed.updated || null, kids: kidInfo, home: home && home.lat ? { lat: home.lat, lng: home.lng } : null,
-    contests, report: Array.isArray(feed.report) ? feed.report.slice(0, 80) : [] }), { headers: H });
+// 판정은 브라우저에서(강좌 달력과 같은 이유: 무료 요금제 CPU 10ms 한도). 아이 정보는 개인 링크로만 나간다.
+async function contestsData(env) { return classesData(env); }
+async function contestsFeed() {
+  const r = await fetch(CONTESTS_FEED + "contests.json?t=" + Math.floor(Date.now() / 600000), { cf: { cacheTtl: 600, cacheEverything: true } });
+  if (!r.ok) return new Response(JSON.stringify({ ok: false, error: "contests.json HTTP " + r.status }), { status: 502, headers: { "Content-Type": "application/json; charset=utf-8", ...SP_NOINDEX } });
+  return new Response(r.body, { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "private, max-age=300", ...SP_NOINDEX } });
+}
+export function contestsLogic() {
+  return [classesLogic(), "const CT_FIELDS=" + JSON.stringify(CT_FIELDS) + ";", "const CT_GROUP=" + JSON.stringify(CT_GROUP) + ";", "const CT_FORMATS=" + JSON.stringify(CT_FORMATS) + ";",
+    String(ctPhase), String(contestsRow)].join("\n");
 }
 async function contestsLink(env, origin, id) { return `${origin}/contests?k=${await sportsToken(env, id)}`; }
 export async function contestsRoute(request, env, url) {
   const p = url.pathname;
   if (p === "/contests" || p === "/contests/") {
     if (!(await sportsAccess(env, url))) return sportsDenied();
-    return new Response(CONTESTS_PAGE.replace("__CT_K__", JSON.stringify(url.searchParams.get("k"))), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "strict-origin-when-cross-origin", ...SP_NOINDEX } });
+    return new Response(CONTESTS_PAGE.replace("__CT_K__", JSON.stringify(url.searchParams.get("k"))).replace("/*__CT_LOGIC__*/", () => contestsLogic()), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "strict-origin-when-cross-origin", ...SP_NOINDEX } });
   }
   if (p === "/contests/data") {
     if (!(await sportsAccess(env, url))) return new Response(JSON.stringify({ ok: false, error: "개인 링크가 필요합니다" }), { status: 403, headers: { "Content-Type": "application/json; charset=utf-8", ...SP_NOINDEX } });
     return contestsData(env);
+  }
+  if (p === "/contests/feed") {
+    if (!(await sportsAccess(env, url))) return new Response(JSON.stringify({ ok: false, error: "개인 링크가 필요합니다" }), { status: 403, headers: { "Content-Type": "application/json; charset=utf-8", ...SP_NOINDEX } });
+    return contestsFeed();
   }
   if (p === "/contests/link" && request.method === "GET") {
     const auth = request.headers.get("authorization") || "";
@@ -1831,6 +1825,7 @@ details.more,details.past{margin-top:14px;font-size:12px;color:#5d6b82}details.m
 <div class="sheetbtns"><button type="button" id="fclear">모두 해제</button><button type="button" id="fdone">적용</button></div></dialog><script>
 (function(){
 "use strict";
+/*__CT_LOGIC__*/
 var KEYK=__CT_K__;
 var S={data:[],kids:[],kid:-1,showQ:false,grp:[],fmt:[],reg:[],phase:[],price:[],aud:false,past:false,view:"dl",tab:"list",calMonth:"",selected:"",open:"",home:null,loading:true,firstOpen:true};
 var WD=["일","월","화","수","목","금","토"],DESK=window.matchMedia("(min-width:1000px)");try{DESK.addEventListener("change",function(){render()})}catch(e){}
@@ -1974,8 +1969,9 @@ $("prev").onclick=function(){var m=monthAdd(S.calMonth,-1);if(m<monthAdd(today()
 $("next").onclick=function(){var m=monthAdd(S.calMonth,1);if(m>monthAdd(today().slice(0,7),12))return;S.calMonth=m;S.selected="";render()};
 $("fbtn").onclick=function(){$("sheet").showModal()};$("fx").onclick=$("fdone").onclick=function(){$("sheet").close()};
 $("fclear").onclick=function(){S.grp=[];S.fmt=[];S.reg=[];S.phase=[];S.price=[];S.aud=false;render()};
-async function load(){try{var r=await fetch("/contests/data?k="+encodeURIComponent(KEYK),{cache:"no-store"});var p=await r.json();if(!r.ok||!p.ok)throw Error(p.error||("HTTP "+r.status));
- S.data=p.contests||[];S.kids=p.kids||[];S.home=p.home||null;if(S.kid>=S.kids.length)S.kid=-1;
+async function load(){try{var rs=await Promise.all([fetch("/contests/data?k="+encodeURIComponent(KEYK),{cache:"no-store"}),fetch("/contests/feed?k="+encodeURIComponent(KEYK))]);var p=await rs[0].json(),f=await rs[1].json();if(!rs[0].ok||!p.ok)throw Error(p.error||("HTTP "+rs[0].status));if(!rs[1].ok||!Array.isArray(f.contests))throw Error(f.error||("자료 HTTP "+rs[1].status));
+ var now=clNow(),seen={},rows=[];f.contests.slice(0,4000).forEach(function(c){if(!c||!c.id||seen[c.id])return;seen[c.id]=1;rows.push(contestsRow(c,p.kids,p.home,now))});p.updated=f.updated;p.report=f.report||[];
+ S.data=rows;S.kids=p.kids||[];S.home=p.home&&p.home.lat?{lat:p.home.lat,lng:p.home.lng}:null;if(S.kid>=S.kids.length)S.kid=-1;
  var t=today(),live=S.data.filter(function(v){return v.phase!=="past"}),d7=live.filter(function(v){return canEnter(v)&&v.phase==="open"&&aeD(v)&&aeD(v)<=addDays(t,7)}).length,wk=wkRange(),wn=live.filter(function(v){return roundsIn(v,wk[0],wk[1]).length}).length;
  var sub=$("sub");sub.replaceChildren();var a=el("a","","우리 아이 7일 안 마감 "+d7+"건");a.href="#s-dl";a.onclick=function(e){e.preventDefault();S.view="dl";if(!DESK.matches)setTab("list");else render();setTimeout(function(){var n=$("s-dl");if(n)n.scrollIntoView({behavior:"smooth",block:"start"})},40)};sub.appendChild(a);
  sub.appendChild(document.createTextNode(" · 이번 주말 "+wn+" · 앞으로 "+live.length+"건 · 갱신 "+String(p.updated||"-").slice(5,16).replace("T"," ")));
