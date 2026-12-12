@@ -2014,11 +2014,12 @@ export async function sportsWeekly(env, ownerOnly = false) {
   ids = [...new Set(ids.filter((x) => x && x !== "undefined"))];
   let sent = 0, failed = 0;
   for (const id of ids) {
-    const text = (ownerOnly ? "[시험 발송]\n" : "") + "<b>이번 주 경기 달력 · 나들이 지도 · 정기 강좌</b>\n\n" +
+    const text = (ownerOnly ? "[시험 발송]\n" : "") + "<b>이번 주 경기 달력 · 나들이 지도 · 정기 강좌 · 예술 대회</b>\n\n" +
       "경기 달력: 대전 경기·대회" + (n ? ` ${n}건 (이번 달·다음 달)` : "") + "\n" + (await sportsLink(env, origin, id)) + "\n\n" +
       "나들이 지도: 전국 빙어·얼음낚시·아이 체험\n" + (await outingsLink(env, origin, id)) + "\n\n" +
       "정기 강좌: 동네 공공 기관 강좌의 신청 일정\n" + (await classesLink(env, origin, id)) + "\n\n" +
-      "링크가 필요하면 봇에 \"운동\", \"지도\", \"강좌\"라고 보내 주세요.";
+      "예술 대회: 대전·세종 콩쿨·그리기·글짓기 대회의 접수 마감과 대회 날짜\n" + (await contestsLink(env, origin, id)) + "\n\n" +
+      "링크가 필요하면 봇에 \"운동\", \"지도\", \"강좌\", \"대회\"라고 보내 주세요.";
     const r = await tg(tok, "sendMessage", { chat_id: id, text, parse_mode: "HTML", disable_web_page_preview: true });
     if (r.ok) sent++; else failed++;
   }
