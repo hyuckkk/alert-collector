@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T12:07:51+09:00",
+ "updated": "2026-12-12T13:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 2,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "재난문자 안내에 따라 지정 대피소(학교·주민센터 등)로 신속히 대피하고, 침수된 도로나 교량·지하차도는 절대 진입하지 말아야 합니다. 5. 호우·태풍 시 하천 이용 및 재난 대비 주의사항 3가지 상류에 비가 내리면 하류는 맑아도 수위가 급상승할 수 있습니다: 낙동강처럼 유역 면적이 넓은 하천은 상류 지역(경북 내륙 등)에 내린 폭우가 수 시간 뒤 하류 지역",
@@ -2905,6 +2905,9 @@
    "first_seen": "2026-12-05T15:07:49+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 5
+ "errors": [
+  "gnews 'site:geumriver.go.kr 대청댐 방류 승인': HTTP Error 503: Service Unavailable",
+  "gnews '대청댐 수문': HTTP Error 503: Service Unavailable"
+ ],
+ "skipped_for_time": 0
 }
