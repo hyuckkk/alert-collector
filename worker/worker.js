@@ -172,6 +172,52 @@ function buttonsMarkup(nid, items) {
   }
   return { inline_keyboard: rows };
 }
+// 여러 건 묶음 알림 버튼(2026-12-12 사용자 선택, Codex 2안): 처음엔 [후속 알림 설정][○○ 달력] 한 줄만.
+// 설정을 누르면 항목마다 [n 끄기 · 이름] 한 줄씩 펼치고 맨 아래 [설정 닫기][○○ 달력]. 끄기=관심없음(후속 알림 차단), 다시 누르면 켜기.
+// 한 건짜리는 예전대로 [✅ 확인][🚫 관심없음]. 이름은 발송 때 state/kb/<nid>.json 에 적어 두고 펼칠 때 읽는다(큰 상태 파일을 안 읽게).
+// 묶음 버튼 데이터: open:<nid>:<항목수>-<꺼진 항목 비트>, close:<nid>:0, mute|unmute:<nid>:<n>
+const CAL_LABEL = { contests: "대회 달력", sports: "경기 달력" };
+export function calKind(items) {
+  const ids = (items || []).map((it) => String((it && it.event_id) || it || ""));
+  if (!ids.length) return null;
+  if (ids.every((e) => /:contest-/.test(e))) return "contests";
+  if (ids.every((e) => /:djsc-/.test(e))) return "sports";       // 충청권 전국대회(watch-cc)는 경기 달력에 없음 → 버튼 X
+  return null;
+}
+async function calButton(env, origin, kind, chatId) {
+  if (!kind || !origin || !CAL_LABEL[kind]) return null;
+  try { return { text: CAL_LABEL[kind], url: `${origin}/${kind}?k=${await sportsToken(env, chatId)}` }; } catch { return null; }
+}
+function bitCount(mask) { let n = 0; for (let m = mask; m > 0; m = Math.floor(m / 2)) n += m % 2; return n; }
+export function multiCollapsed(nid, count, mask, cal) {
+  const k = bitCount(mask);
+  const row = [{ text: "후속 알림 설정" + (k ? ` · 꺼짐 ${k}` : ""), callback_data: `open:${nid}:${count}-${mask}` }];
+  if (cal) row.push(cal);
+  return { inline_keyboard: [row] };
+}
+function shortTitle(t) { t = String(t || "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim(); return t.length > 16 ? t.slice(0, 15) + "…" : t; }
+export function multiItemBtn(nid, i, muted, title) {
+  return { text: `${i} ${muted ? "켜기" : "끄기"}${title ? " · " + title : ""}`, callback_data: `${muted ? "unmute" : "mute"}:${nid}:${i}` };
+}
+export function multiExpanded(nid, count, mask, titles, cal) {
+  const rows = [];
+  for (let i = 1; i <= count; i++) rows.push([multiItemBtn(nid, i, Math.floor(mask / 2 ** (i - 1)) % 2 === 1, shortTitle((titles || [])[i - 1]))]);
+  const last = [{ text: "설정 닫기", callback_data: `close:${nid}:0` }];
+  if (cal) last.push(cal);
+  rows.push(last);
+  return { inline_keyboard: rows };
+}
+function isMultiKb(kb) { return kb.flat().some((b) => /^(open|close):/.test(b.callback_data || "")); }
+function kbCal(kb) { return kb.flat().find((b) => b.url) || null; }
+function kbMask(kb) { let m = 0; for (const b of kb.flat()) { const x = (b.callback_data || "").match(/^unmute:[^:]+:(\d+)$/); if (x) m += 2 ** (+x[1] - 1); } return m; }
+function kbCount(kb) { return kb.flat().filter((b) => /^(mute|unmute):/.test(b.callback_data || "")).length; }
+async function kbTitles(env, nid) {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/contents/state/kb/${nid}.json`, {
+      headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github.raw+json", "user-agent": "telegram-relay-worker" } });
+    return r.ok ? ((await r.json()).titles || []) : [];
+  } catch { return []; }
+}
 function label(action, itemNo, multi) {
   const s = multi ? ` ${itemNo}` : "";
   return { ack: [`✅ 확인${s}`, "ack"], unack: [`✅ 확인됨${s}`, "unack"], mute: [`🚫 관심없음${s}`, "mute"],
@@ -447,6 +493,7 @@ async function run(env) {
     counter.seq = (parseInt(counter.seq || 0, 10)) + 1;
     const nid = `n${String(counter.seq).padStart(5, "0")}`;
     sending[oid] = { at: nowIso(), nid, done: false };
+    if (items.length > 1) files[`state/kb/${nid}.json`] = dumpJson({ titles: items.map((it) => it.title || ""), cal: calKind(items) });
     plan.push({ oid, nid, data, category, text, items, textHash, kept: kept.map((k) => k[0]), dropped: dropped.map((d) => d[0]) });
     for (const k of kept) plannedEvents.add(items[k[0] - 1].event_id);
   }
@@ -469,19 +516,29 @@ async function run(env) {
     if (SUB + 2 * plan.length + 8 >= SUB_LIMIT) break;
     if (!n.message_id || n.message_id === -1) continue;
     const st = statesFor(events, n); const rows = [];
+    if (n.kb === 2) {
+      let mask = 0; for (let i = 1; i <= (n.item_count || 1); i++) if (st[String(i)] === "MUTED") mask += 2 ** (i - 1);
+      const cal = await calButton(env, env.ORIGIN || lastOrigin || "https://telegram-relay.jinhyuck77-b13.workers.dev", calKind(n.event_ids), n.chat_id);
+      await tg(token(env, n.category), "editMessageReplyMarkup", { chat_id: n.chat_id, message_id: n.message_id, reply_markup: multiCollapsed(n.notification_id, n.item_count || 1, mask, cal) });
+      continue;
+    }
     for (let i = 1; i <= (n.item_count || 1); i++) rows.push(rebuildRow(n.notification_id, i, st[String(i)] || "NONE", (n.item_count || 1) > 1));
     await tg(token(env, n.category), "editMessageReplyMarkup", { chat_id: n.chat_id, message_id: n.message_id, reply_markup: { inline_keyboard: rows } });
   }
   const results = [];
+  const kbOrigin = env.ORIGIN || lastOrigin || "https://telegram-relay.jinhyuck77-b13.workers.dev";
   for (const p of plan) {
     const tok = token(env, p.category);
-    const payload = { text: renderHtml(p.text), parse_mode: "HTML", reply_markup: buttonsMarkup(p.nid, p.items.length), disable_web_page_preview: true };
+    const multi = p.items.length > 1, kind = multi ? calKind(p.items) : null;
+    const markupFor = async (cid) => multi ? multiCollapsed(p.nid, p.items.length, 0, await calButton(env, kbOrigin, kind, cid)) : buttonsMarkup(p.nid, 1);
+    const payload = { text: renderHtml(p.text), parse_mode: "HTML", reply_markup: await markupFor(env.CHAT_ID), disable_web_page_preview: true };
     // 새벽 판정(03시 회차, 2026-12-10) 결과가 자는 동안 울리지 않게: 01~06시(KST)에는 소리 없이 보낸다(아침에 그대로 보임)
     const kstH = new Date(Date.now() + 9 * 3600 * 1000).getUTCHours();
     if (kstH >= 1 && kstH < 6) payload.disable_notification = true;
     const rec = { notification_id: p.nid, outbox_id: p.oid, category: p.category, bot: BOT_LABEL[p.category], chat_id: Number(env.CHAT_ID),
       event_ids: p.items.map((i) => i.event_id), item_count: p.items.length, dropped_items: p.dropped, content_hash: p.textHash,
       origin_id: p.data.origin_id || null, created_at: nowIso(), sent_at: null, message_id: null, ok: false, error: null, retracted: false, via: "worker" };
+    if (multi) rec.kb = 2;
     let r = tok ? await tg(tok, "sendMessage", { chat_id: env.CHAT_ID, ...payload }) : { ok: false, description: "no token" };
     // 서식(굵게·링크)이 텔레그램에서 거절되면(can't parse entities) 꾸밈 없이 원문 글자로 한 번 더 보낸다(2026-12-10)
     if (!r.ok && /parse entities|can't parse/i.test(String(r.description || "")) && SUB + 8 < SUB_LIMIT) {
@@ -494,7 +551,7 @@ async function run(env) {
       for (const x of (p.data.owner_only ? [] : (recipients[p.category] || []))) {
         if (!x.chat_id || SUB + 8 >= SUB_LIMIT) continue;
         if (!p.items.some((it) => recipientWants(events[it.event_id], it, x.chat_id))) { extras[String(x.chat_id)] = { ok: false, skipped: "recipient state" }; continue; }
-        const rr = await tg(tok, "sendMessage", { chat_id: x.chat_id, ...payload });
+        const rr = await tg(tok, "sendMessage", { chat_id: x.chat_id, ...payload, reply_markup: await markupFor(x.chat_id) });
         extras[String(x.chat_id)] = rr.ok ? { ok: true, message_id: rr.result.message_id, sent_at: nowIso() } : { ok: false, error: String(rr.description).slice(0, 200) };
       }
       if (Object.keys(extras).length) rec.extra_deliveries = extras;
@@ -585,6 +642,17 @@ async function handleCallback(env, cat, cq) {
   const parts = (cq.data || "").split(":");
   if (parts.length !== 3) { await tg(tok, "answerCallbackQuery", { callback_query_id: cq.id }); return; }
   let [action, nid, itemStr] = parts; const itemNo = parseInt(itemStr, 10);
+  const msg0 = cq.message || {}; const kb0 = ((msg0.reply_markup || {}).inline_keyboard || []).map((r) => r.slice());
+  if (action === "open" || action === "close") {
+    let mk;
+    if (action === "open") {
+      const [cnt, mask] = itemStr.split("-").map((x) => parseInt(x, 10) || 0);
+      mk = multiExpanded(nid, cnt, mask, await kbTitles(env, nid), kbCal(kb0));
+    } else mk = multiCollapsed(nid, kbCount(kb0), kbMask(kb0), kbCal(kb0));
+    await tg(tok, "answerCallbackQuery", { callback_query_id: cq.id });
+    if (msg0.message_id) await tg(tok, "editMessageReplyMarkup", { chat_id: msg0.chat.id, message_id: msg0.message_id, reply_markup: mk });
+    return;
+  }
   if (action === "noop") {
     const btn = (((cq.message || {}).reply_markup || {}).inline_keyboard || []).flat().find((b) => b.callback_data === cq.data);
     action = ((btn && btn.text) || "").includes("관심없음") ? "unmute" : "unack";
@@ -598,7 +666,10 @@ async function handleCallback(env, cat, cq) {
   const multi = kb.length > 1;
   let rowIdx = kb.findIndex((row) => row.some((b) => (b.callback_data || "").endsWith(`:${nid}:${itemNo}`)));
   if (rowIdx < 0) rowIdx = Math.min(itemNo - 1, kb.length - 1);
-  if (rowIdx >= 0) kb[rowIdx] = rebuildRow(nid, itemNo, newState, multi);
+  if (rowIdx >= 0 && isMultiKb(kb)) {
+    const old = (kb[rowIdx][0] || {}).text || ""; const ti = old.indexOf(" · ");
+    kb[rowIdx] = [multiItemBtn(nid, itemNo, newState === "MUTED", ti >= 0 ? old.slice(ti + 3) : "")];
+  } else if (rowIdx >= 0) kb[rowIdx] = rebuildRow(nid, itemNo, newState, multi);
   if (msg.message_id) await tg(tok, "editMessageReplyMarkup", { chat_id: msg.chat.id, message_id: msg.message_id, reply_markup: { inline_keyboard: kb } });
   const ok = await saveReaction(env, { kind: "callback", category: cat, action, user_state: newState, notification_id: nid, item_no: itemNo,
     message_id: msg.message_id || null, update_id: cq._update_id, from_id: from, at: nowIso() });
