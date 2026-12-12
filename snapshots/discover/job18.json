@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-13T02:07:50+09:00",
+ "updated": "2026-12-13T03:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 41,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "메인 메뉴인 해물찜(소 45,000원)부터 아구찜, 알찜, 아구지리탕은 물론 점심에 혼밥하기도 좋은 벌교 꼬막 비빔밥, 통낙지덮밥, 아구 뚝배기까지 알차더라고요. 특히 '아이들이... 매일 11:00 ~ 22:00 (라스트오더 21:00) - 주차: 건물 앞·주변 골목 또는 함박산중앙공원 무료 공영주차장 이용 (본 포스팅은 체험단으로 선정되어 식사권을 제공",
+   "url": "https://blog.naver.com/catwriter1/224513917609",
+   "engine": "naver_blog",
+   "query": "꼬막 체험 벌교",
+   "first_seen": "2026-12-13T03:07:50+09:00"
+  },
   {
    "title": "남해 문항어촌체험마을 가족 생태 체험에 대한 핵심 요약 정보입니다. 방문 전 참고해 보세요! 체험 장소: 남해 문항어촌체험마을 (경남 남해군 설천면 문항길 224) 갯벌 조개잡이 체험: 썰물 시간대 바지락, 우럭조개 채취 맨손 물고기잡이 체험: 가두리/체험장 내 우럭, 숭어 등 전통 어로 손맛 체험 남해 바다 힐링 코스: 해안 산책로, 야간 불꽃놀이, 인근",
    "url": "https://cafe.naver.com/ebtscoop/399?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImVidHNjb29wIiwiYXJ0aWNsZUlkIjozOTksImlzc3VlZEF0IjoxNzk3MDk1Mjk2OTQ3fQ.8BEIQJ3c0SqJBpzFboGL3qz-zvD6l5NFiEZoKt_aAc0",
@@ -13047,9 +13054,11 @@
   }
  ],
  "errors": [
-  "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable",
+  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable",
+  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable",
   "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable",
-  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable"
+  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
+  "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 0
+ "skipped_for_time": 8
 }
