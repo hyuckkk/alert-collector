@@ -70,7 +70,7 @@ if (W.classesRow({ id: "f", title: "가족 보드게임", org: "o", audience: "a
 // 봇 짧은 말
 const K = (t) => W.linkKinds(t).join(",");
 if (K("강좌") !== "classes" || K("수업") !== "classes" || K("/classes") !== "classes" || K("어린이 강좌") !== "classes") fail("강좌 → 강좌 달력");
-if (K("달력 강좌") !== "sports,classes" || K("체험") !== "outings" || K("확인")) fail("다른 말과 섞임");
+if (K("운동 강좌") !== "sports,classes" || K("체험") !== "outings" || K("확인")) fail("다른 말과 섞임");
 // 접근: 개인 번호 없으면 403, 있으면 자료(아이 정보는 판정 결과만)
 const env = { HOOK_SECRET: "s3cret", CHAT_ID: "111", GH_REPO: "x/y", GH_TOKEN: "t", SPORTS_ADMIN_KEY: "adm" };
 const feed = { updated: "2026-12-12T05:00:00+09:00", classes: [

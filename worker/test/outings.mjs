@@ -6,9 +6,10 @@ writeFileSync(f, readFileSync(new URL("../worker.js", import.meta.url), "utf8"))
 const W = await import(f);
 const fail = (m, x) => { console.error("FAIL", m, x ?? ""); process.exit(1); };
 const K = (t) => W.linkKinds(t).join(",");
-if (K("운동") !== "sports" || K("달력") !== "sports" || K("경기") !== "sports" || K("/sports") !== "sports" || K("운동 달력") !== "sports") fail("운동·달력 → 경기 달력");
+if (K("운동") !== "sports" || K("경기") !== "sports" || K("/sports") !== "sports" || K("운동 달력") !== "sports" || K("경기 달력") !== "sports") fail("운동·경기 → 경기 달력");
+if (K("달력") !== "menu" || K("달력 보내줘") !== "menu" || K("강좌 달력") !== "classes" || K("대회 달력") !== "contests") fail("'달력'만이면 낱말 안내, 다른 말이 있으면 그 달력만");
 if (K("지도") !== "outings" || K("빙어") !== "outings" || K("낚시") !== "outings" || K("체험") !== "outings" || K("빙어낚시 어디") !== "outings" || K("/outings") !== "outings") fail("지도·빙어·낚시·체험 → 나들이 지도");
-if (K("달력 지도") !== "sports,outings") fail("둘 다면 둘 다");
+if (K("경기 지도") !== "sports,outings") fail("둘 다면 둘 다");
 if (K("확인") || K("ㄴㄴ 2") || K("/status") || K("이번 주 빙어낚시 축제 일정이 바뀌었는지 알려 주세요 부탁")) fail("다른 말·긴 문장은 안 잡음");
 const T = "2026-12-10";
 if (W.outPhase({ status: "planned", start: "2026-12-24", end: "2027-02-14" }, T) !== "planned") fail("예정");

@@ -611,7 +611,7 @@ async function handleMessage(env, cat, m) {
   if (!isOwner(env, from)) {
     if (await isExtraFor(env, cat, from)) {
       if (await sportsCommand(env, tok, chat, from, text)) return;
-      if (text.startsWith("/start") || text.startsWith("/help")) await tg(tok, "sendMessage", { chat_id: chat, text: "이 봇의 알림을 받고 있습니다. 알림의 [✅ 확인] [🚫 관심없음] 버튼을 누르면 본인 기준으로 반영됩니다(다시 누르면 취소). '달력'을 보내면 대전 경기 달력, '지도'를 보내면 나들이 지도(빙어·체험) 개인 링크가 옵니다." });
+      if (text.startsWith("/start") || text.startsWith("/help")) await tg(tok, "sendMessage", { chat_id: chat, text: "이 봇의 알림을 받고 있습니다. 알림의 [✅ 확인] [🚫 관심없음] 버튼을 누르면 본인 기준으로 반영됩니다(다시 누르면 취소). '운동'이나 '경기'를 보내면 대전 경기 달력, '지도'를 보내면 나들이 지도(빙어·체험) 개인 링크가 옵니다." });
       return;
     }
     await saveReaction(env, { kind: "join", category: cat, from_id: from, username: (m.from && m.from.username) || null,
@@ -622,7 +622,7 @@ async function handleMessage(env, cat, m) {
   if (String(chat) !== String(env.CHAT_ID)) return;
   if (await sportsCommand(env, tok, chat, from, text)) return;
   if (text.startsWith("/start") || text.startsWith("/help")) {
-    await tg(tok, "sendMessage", { chat_id: chat, text: "버튼 [✅ 확인] [🚫 관심없음]을 누르면 즉시 반영됩니다. 다시 누르면 취소됩니다.\n텍스트 명령: 확인 / ㄴㄴ / 확인 2 / ㄴㄴ 2 (알림에 답장하면 그 메시지 기준), /unmute [n], /status, /muted, /acknowledged, 달력(경기 달력 링크), 지도(나들이 지도 링크)\n텍스트 명령은 5분 안에 처리되고 답장이 옵니다." });
+    await tg(tok, "sendMessage", { chat_id: chat, text: "버튼 [✅ 확인] [🚫 관심없음]을 누르면 즉시 반영됩니다. 다시 누르면 취소됩니다.\n텍스트 명령: 확인 / ㄴㄴ / 확인 2 / ㄴㄴ 2 (알림에 답장하면 그 메시지 기준), /unmute [n], /status, /muted, /acknowledged, 운동·경기(경기 달력 링크), 지도(나들이 지도 링크), 강좌(정기 강좌 링크), 대회(예술 대회 링크)\n텍스트 명령은 5분 안에 처리되고 답장이 옵니다." });
     return;
   }
   const ok = await saveReaction(env, { kind: "message", category: cat, text, reply_to_message_id: m.reply_to_message ? m.reply_to_message.message_id : null,
@@ -1016,25 +1016,29 @@ export async function sportsRoute(request, env, url) {
   }
   return null;
 }
-// 봇에 짧은 말로 링크 받기(2026-12-10 사용자 지시): 운동·달력·경기 → 경기 달력, 지도·빙어·낚시·체험·나들이 → 나들이 지도,
+// 봇에 짧은 말로 링크 받기(2026-12-10 사용자 지시): 운동·경기 → 경기 달력, 지도·빙어·낚시·체험·나들이 → 나들이 지도,
 // 강좌·수업·교실 → 어린이 정기 강좌(2026-12-12 사용자 지시).
 // 대회·콩쿨·예술·미술·그림 → 대전·세종 예술 대회 달력(2026-12-12 사용자 지시).
+// '달력'만 보내면 어느 달력인지 모르므로 낱말 안내만 보낸다(2026-12-12 사용자 지시: 달력이 여럿이 되어 '달력'으로 경기 달력이 오면 안 됨).
 // 알림 답장(확인·ㄴㄴ 등)과 섞이지 않게 띄어쓰기 뺀 15자 이하 말만 본다. 둘 다 들어 있으면 둘 다 보낸다.
 export function linkKinds(text) {
   const t = String(text || "").replace(/\s+/g, "").replace(/@\w+$/, "");
   if (!t || t.length > 15) return [];
   const out = [];
-  if (/^\/sports$/i.test(t) || /운동|달력|경기|스포츠/.test(t)) out.push("sports");
+  if (/^\/sports$/i.test(t) || /운동|경기|스포츠/.test(t)) out.push("sports");
   if (/^\/(outings|map)$/i.test(t) || /지도|빙어|낚시|체험|나들이/.test(t)) out.push("outings");
   if (/^\/classes$/i.test(t) || /강좌|수업|교실/.test(t)) out.push("classes");
   if (/^\/contests$/i.test(t) || /대회|콩쿨|콩쿠르|예술|미술|그림/.test(t)) out.push("contests");
+  if (!out.length && /달력/.test(t)) out.push("menu");
   return out;
 }
+const LINK_MENU = "달력이 여러 개라 아래 말 중 하나를 보내 주세요.\n\n운동 · 경기 → 대전 경기 달력\n강좌 → 우리 동네 정기 강좌\n대회 · 그림 → 대전·세종 예술 대회\n지도 → 나들이 지도";
 async function sportsCommand(env, tok, chat, from, text) {
   const kinds = linkKinds(text);
   if (!kinds.length) return false;
   if (!(await isSportsMember(env, from))) return false;
   const origin = lastOrigin || env.ORIGIN || "";
+  if (kinds.includes("menu")) await tg(tok, "sendMessage", { chat_id: chat, text: LINK_MENU });
   if (kinds.includes("sports")) await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true,
     parse_mode: "HTML", text: "<b>대전 스포츠 경기 달력</b>\n" + (await sportsLink(env, origin, from)) + "\n\n초·중·고·대학·프로 경기와 체육 대회를 이번 달·다음 달로 보여 줍니다. '먼 곳 빼기' 버튼으로 먼 경기장을 숨길 수 있습니다." });
   if (kinds.includes("outings")) await tg(tok, "sendMessage", { chat_id: chat, disable_web_page_preview: true,
@@ -2010,7 +2014,7 @@ export async function sportsWeekly(env, ownerOnly = false) {
       "경기 달력: 대전 경기·대회" + (n ? ` ${n}건 (이번 달·다음 달)` : "") + "\n" + (await sportsLink(env, origin, id)) + "\n\n" +
       "나들이 지도: 전국 빙어·얼음낚시·아이 체험\n" + (await outingsLink(env, origin, id)) + "\n\n" +
       "정기 강좌: 동네 공공 기관 강좌의 신청 일정\n" + (await classesLink(env, origin, id)) + "\n\n" +
-      "링크가 필요하면 봇에 \"달력\", \"지도\", \"강좌\"라고 보내 주세요.";
+      "링크가 필요하면 봇에 \"운동\", \"지도\", \"강좌\"라고 보내 주세요.";
     const r = await tg(tok, "sendMessage", { chat_id: id, text, parse_mode: "HTML", disable_web_page_preview: true });
     if (r.ok) sent++; else failed++;
   }
