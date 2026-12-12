@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-13T06:07:50+09:00",
+ "updated": "2026-12-13T07:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
  "new_this_run": 1,
  "hits": [
+  {
+   "title": "오이도, 영종도 마시안, 대부도 방아머리, 제부도, 강화 동막·외포리입니다. 다섯 곳 모두 지도로 영업 중인 것을 확인했고, 값은 공개된 메뉴판을 기준으로 적었습니다. 본문... 갯벌 체험은 4월부터 11월까지만 합니다. 조개구이는 오이도로를 따라 늘어선 골목에서 먹습니다. 청춘조개 오이도본점(오이도로 199-1)은 명품청춘조개구이 치즈 유무 39,500원",
+   "url": "https://blog.naver.com/capitalnavigator/224514099075",
+   "engine": "naver_blog",
+   "query": "제부도 갯벌체험",
+   "first_seen": "2026-12-13T07:07:51+09:00"
+  },
   {
    "title": "먹거리와 체험 행사예요 벌교꼬막 미식존에서는 삶은 꼬막을 비롯해 꼬막전, 꼬막꼬치, 꼬막탕수육, 꼬막주먹밥 등을 맛볼 수 있어요~ 황금꼬막 대소동은 행사장 곳곳에 숨겨진 황금꼬막을 찾아보는 이벤트예요~ 꼬막 까기와 무게 맞추기, 바퀴 달린 널배타기 등 참여형 행사도 준비되어 있답니다~ 어린이 체험존에서는 짱뚱어 장난감 만들기, 꼬막 모양 쫀득쿠키... 새 ",
    "url": "https://cafe.naver.com/ungsangjang/886837?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4ODY4MzcsImlzc3VlZEF0IjoxNzk3MTExMjU4OTM4fQ.iIz7HspcHvAlz8iRfImcdLoS11lbkcDR87chdUfDg4Q",
@@ -13131,9 +13138,9 @@
   }
  ],
  "errors": [
-  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable",
-  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
-  "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable"
+  "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable",
+  "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable",
+  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 5
+ "skipped_for_time": 0
 }
