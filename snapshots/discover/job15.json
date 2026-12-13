@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-14T07:07:50+09:00",
+ "updated": "2026-12-14T08:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 77,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "창원시 여성회관마산관 자원봉사연합회, 김장 나눔으로 이웃사랑 실천 - 아이뉴스24",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NSUVPM2pEZnlKZjlQUWZwNEQ1ZkVtclFBWXB3MG8yeUx0aW1WUU56cklFb0tfeUhXX2FiN1ZZOTNtMmFySTVfLU13RQ?oc=5",
+   "pub": "Wed, 09 Dec 2026 04:23:54 GMT",
+   "engine": "gnews",
+   "query": "대전 김장 나눔 가족 봉사",
+   "first_seen": "2026-12-14T08:07:50+09:00"
+  },
   {
    "title": "이번 채용에서는 경농과 계열사 탑프레쉬의 관리, 영업, 마케팅, 연구, 생산 등 총 13개 직무의 신입사원을 모집합니다. 특히 신입사원 초봉 4,200만 원 이상, 영업직 중형차 제공... ② 경농 인사관리 채용과 평가, 보상, 급여, 노무관리 등 회사의 인적자원관리 전반을 담당합니다. 입·퇴사 및 근태관리, 채용제도 운영, 경력직 인재 발굴, 인사평가 및",
    "url": "https://blog.naver.com/wawalee2026/224514774197",
@@ -21072,28 +21080,16 @@
    "engine": "naver_cafe",
    "query": "유등천 정화 활동 참여자 모집",
    "first_seen": "2026-12-12T20:50:13+09:00"
-  },
-  {
-   "title": "《전촉예문지》 권38 수록 기문 (〈지진관기〉, 〈재수대자사보현보살기〉, 〈보원사전수비니신소기〉, 〈앵무사리탑기〉, 〈보력사기〉, 〈보제사치립기〉 등 1. 至真觀記 — 隋 辛悳源 [1. 전문 한글 번역] 대개 듣건대 성인이 하나를 안고 하나를 얻으심으로써 참됨을 삼으시고, 군자가 도를 도모하고 도를 밟아 행하심으로써 길함을 일컬으신다. 그러므로 진운씨께서 ",
-   "url": "https://cafe.naver.com/nakmin733212/13894?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTM4OTQsImlzc3VlZEF0IjoxNzk3MDc4ODc1ODc2fQ.ELJRNEjojXAl9UhlAsR0byNFX2DXM1Ql0sgmJF4fr7g&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-12T20:50:13+09:00"
   }
  ],
  "errors": [
-  "gnews '대전 자원봉사센터 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 나무심기 시민 참여': HTTP Error 503: Service Unavailable",
+  "gnews '대전 플로깅 가족 참여': HTTP Error 503: Service Unavailable",
   "gnews '대전 가족 자원봉사 초등학생': HTTP Error 503: Service Unavailable",
   "gnews '대전 가족센터 가족봉사단 모집': HTTP Error 503: Service Unavailable",
-  "gnews '갑천 정화활동 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 유기동물보호소 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 복지관 가족 봉사 프로그램': HTTP Error 503: Service Unavailable",
-  "gnews '대전 나눔 꾸러미 만들기 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 나무심기 시민 참여': HTTP Error 503: Service Unavailable",
+  "gnews '대전 자원봉사센터 가족 봉사': HTTP Error 503: Service Unavailable",
   "gnews '유등천 정화 활동 참여자 모집': HTTP Error 503: Service Unavailable",
-  "gnews '유성구 가족 자원봉사 모집': HTTP Error 503: Service Unavailable",
-  "gnews '1365 대전 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 김장 나눔 가족 봉사': HTTP Error 503: Service Unavailable"
+  "gnews '갑천 정화활동 가족 봉사': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
