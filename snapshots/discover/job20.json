@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T10:07:55+09:00",
+ "updated": "2026-12-13T11:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 222,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "드리우고 물고기가 올라오기를 기다린다. 직접 잡은 산천어를 노릇하게 구워 먹고, 눈 덮인 협곡을 따라 걸으며 겨울의 비경을 만끽한다. 매서운 추위가 오히려 반가운 계절, 전국 곳곳에서 겨울에만 즐길 수 있는 이색 축제가 잇따라 열린다. 국내 대표 겨울축제인...",
@@ -21035,16 +21035,25 @@
   }
  ],
  "errors": [
+  "gnews '자연사박물관 특별전 공룡': HTTP Error 503: Service Unavailable",
+  "gnews '송어 맨손잡기 체험 가족': HTTP Error 503: Service Unavailable",
+  "gnews '월식 관측 행사': HTTP Error 503: Service Unavailable",
+  "gnews '반딧불이 축제': HTTP Error 503: Service Unavailable",
+  "gnews '천문대 관측회 가족': HTTP Error 503: Service Unavailable",
+  "gnews '연날리기 대회 가족': HTTP Error 503: Service Unavailable",
   "gnews '맨손 물고기잡기 축제': HTTP Error 503: Service Unavailable",
   "gnews '가족 카누 체험 무료': HTTP Error 503: Service Unavailable",
   "gnews '은어 맨손잡기 축제': HTTP Error 503: Service Unavailable",
-  "gnews '물고기잡기 체험 사전예약': HTTP Error 503: Service Unavailable",
-  "gnews '송어 맨손잡기 체험 가족': HTTP Error 503: Service Unavailable",
-  "gnews '유성우 공개 관측회': HTTP Error 503: Service Unavailable",
-  "gnews '천문대 관측회 가족': HTTP Error 503: Service Unavailable",
-  "gnews '연날리기 대회 가족': HTTP Error 503: Service Unavailable",
+  "gnews '사격장 가족 체험의 날': HTTP Error 503: Service Unavailable",
+  "gnews '화석 발굴 체험': HTTP Error 503: Service Unavailable",
+  "gnews '공룡 엑스포': HTTP Error 503: Service Unavailable",
   "gnews '반딧불이 관찰 체험 예약': HTTP Error 503: Service Unavailable",
-  "gnews '가족 래프팅 체험 지자체': HTTP Error 503: Service Unavailable"
+  "gnews '가족 래프팅 체험 지자체': HTTP Error 503: Service Unavailable",
+  "gnews '어린이 카약 체험 모집': HTTP Error 503: Service Unavailable",
+  "gnews '유성우 공개 관측회': HTTP Error 503: Service Unavailable",
+  "gnews '메기 잡기 체험 축제': HTTP Error 503: Service Unavailable",
+  "gnews '공룡발자국 체험 행사': HTTP Error 503: Service Unavailable",
+  "gnews '물고기잡기 체험 사전예약': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 9
+ "skipped_for_time": 0
 }
