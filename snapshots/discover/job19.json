@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-14T01:07:52+09:00",
+ "updated": "2026-12-14T02:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 24,
+ "new_this_run": 2,
  "hits": [
+  {
+   "title": "안성 동막골 빙어축제를 개최할 예정이던 동막마을회는 빙어축제 취소를 결정했다. 사진=안성 동막골 빙어축제 홈페이지 캡쳐 이로...축제 관계자는 \"과거에는 늦어도 12월 중순부터는 얼음낚시가 가능했지만, 최근에는 잘해야 1월부터 2월 초까지가 한계\"라며 \"지금...",
+   "url": "http://v.daum.net/v/20261212110636554",
+   "engine": "daum_news",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-14T02:07:50+09:00"
+  },
+  {
+   "title": "펼쳐져 축제장 전역에 흥겨운 크리스마스 분위기를 더한다. 어린이프로방스 일원에는 겨울철 먹거리와 놀이, 휴식이 어우러진 ‘산타...먹을 수 있는 화로 체험과 방한 쉼터를 비롯해 빙어 자석 낚시, 달고나 만들기 등 가족 단위 방문객을 위한 즐길 거리를 준비...",
+   "url": "http://v.daum.net/v/20261210190431399",
+   "engine": "daum_news",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-14T02:07:50+09:00"
+  },
   {
    "title": "얼음분수 앞에서 사진을 찍다가 아이 눈에 썰매장이 들어오면 한 번 타 보고 싶다는 말부터 나오겠죠. 청양 알프스마을의 현장 입장권은 1만 2천 원이에요. 썰매까지 타고 싶다면... 들어간 뒤에도 이용권을 추가할 수 있으니 그날 날씨를 보고 결정해도 돼요. 자료 출처 알프스마을 제19회 칠갑산 얼음분수축제 이용금액 공지 및 공식 프로그램 안내새 창 열림",
    "url": "https://blog.naver.com/woolturi/224514888926",
@@ -21068,34 +21082,17 @@
    "engine": "naver_blog",
    "query": "강화 양오 빙어축제",
    "first_seen": "2026-12-12T12:07:51+09:00"
-  },
-  {
-   "title": "그러다 보니 겨울마다 손꼽아 기다리던 얼음낚시 축제들이 요즘 하천 결빙 때문에 고민이 많다고 해요.... 축제 : 12월 5일 ~ 3월 7일 (개최 중) 포천 동장군 : 12월 24일 ~ 2월 9일 평창송어축제 : 1월 1일 ~ 1월 31일 (개막 연기 검토 중)... 빙송어축제가 있어요. 12월 5일에 이미 문을 열었고 내년 3월 7일까지 이어져요. 빙어",
-   "url": "https://blog.naver.com/episodei05/224508937073",
-   "engine": "naver_web",
-   "query": "빙어축제 결빙 연기",
-   "first_seen": "2026-12-12T12:07:51+09:00"
-  },
-  {
-   "title": "겨울을 기다렸던 스키어들뿐 아니라 빙어축제와 얼음낚시 같은 겨울철 지역 축제를 준비하는 지역에도 걱정이 커지고 있습니다. 스키장 개장했는데 다시 문을 닫았다? 이번 겨울... 실제로 평창 송어축제는 개장과 폐장 일정 조정을 검토하는 등 따뜻한 겨울의 영향을 받고 있습니다. 축제 하나가 연기되는 것으로 끝나는 문제도 아닙니다. 겨울 축제는 숙박업소와 음식점.",
-   "url": "https://blog.naver.com/jujul-jujul/224513388485",
-   "engine": "naver_blog",
-   "query": "빙어축제 결빙 연기",
-   "first_seen": "2026-12-12T12:07:51+09:00"
   }
  ],
  "errors": [
-  "gnews '포천 동장군축제': HTTP Error 503: Service Unavailable",
-  "gnews '화천 산천어축제 얼음낚시': HTTP Error 503: Service Unavailable",
-  "gnews '인제 빙어축제': HTTP Error 503: Service Unavailable",
-  "gnews '안성 동막골 빙어축제': HTTP Error 503: Service Unavailable",
-  "gnews '영양 꽁꽁 겨울축제': HTTP Error 503: Service Unavailable",
-  "gnews '빙어 얼음낚시 개장': HTTP Error 503: Service Unavailable",
-  "gnews '청양 알프스마을 얼음분수축제': HTTP Error 503: Service Unavailable",
-  "gnews '안동 암산얼음축제': HTTP Error 503: Service Unavailable",
+  "gnews '얼음낚시터 개장 저수지': HTTP Error 429: Too Many Requests",
+  "gnews '빙어낚시 어린이 가족': HTTP Error 503: Service Unavailable",
+  "gnews '홍천강 꽁꽁축제': HTTP Error 503: Service Unavailable",
   "gnews '빙어 얼음낚시 체험 마을': HTTP Error 503: Service Unavailable",
-  "gnews '얼음낚시터 개장 저수지': HTTP Error 503: Service Unavailable",
-  "gnews '평창 송어축제': HTTP Error 503: Service Unavailable"
+  "gnews '청양 알프스마을 얼음분수축제': HTTP Error 503: Service Unavailable",
+  "gnews '안성 동막골 빙어축제': HTTP Error 503: Service Unavailable",
+  "gnews '포천 동장군축제': HTTP Error 503: Service Unavailable",
+  "gnews '빙어 얼음낚시 개장': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
