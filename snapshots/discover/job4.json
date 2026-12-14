@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-14T13:07:51+09:00",
+ "updated": "2026-12-14T14:07:52+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 90,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "팬들의 취향을 제대로 저격했다. 심장을 간질이는 로맨스 장면부터 코믹한 액션신까지 완벽하게 소화한 지창욱은 '공주님 안기', '불꽃놀이 키스' 등 매화 명장면들을 탄생시킨 일등공신이었다. 특히 이마다 미오와 만들어낸 국경을 뛰어넘는 고당도 케미가 '딸기밭...",
+   "url": "http://v.daum.net/v/20261214135433104",
+   "engine": "daum_news",
+   "query": "공주 불꽃놀이",
+   "first_seen": "2026-12-14T14:07:52+09:00"
+  },
   {
    "title": "서산소방서, 어린이 불조심 포스터 공모전 ‘우수상’ 수상 - 매일일보",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jZlV6NXpVSlYwdDEwVFZNMmlxcmhCSkEtQUt0bTBuMGF4TEdoZy1OVUdtTnZfVUNSaUg3dXFBV29hc3RvcW1vb2xUVUVRS1dZdmxWQXlQNEZ2VFQ4dDFlNDZKVjI?oc=5",
@@ -21018,31 +21025,36 @@
    "engine": "naver_cafe",
    "query": "세종시의회 경제문화위원회 예산 낙화축제",
    "first_seen": "2026-12-12T17:07:50+09:00"
-  },
-  {
-   "title": "“행정수도세종 완성, 충청권 경제·생활권 발전 동력” 6[전시] 필묵에 담아낸 22년의 열정, 소석회 한국화 74인전 7인구 줄수록 설 곳 좁아지는 대전 대덕구 8'충청 언론 거목' 변평섭 전 세종시 정무부시장 별세 9대전 도안동 강도살인 지성오, 채무 2000만 원에 범행 계획... 청주시의회 복지교육위원장 자혼 팩트펀치 + [최장끝판] 부패 고발했더니 ",
-   "url": "https://cafe.naver.com/green4xwdr/6116?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuNHh3ZHIiLCJhcnRpY2xlSWQiOjYxMTYsImlzc3VlZEF0IjoxNzk3MDY0NDA4MjExfQ.WefMqUgKn9lLbtWh46jyZbnAS3X8buHFeDEKhP5bU4s&q=%ec%84%b8%ec%a2%85%ec%8b%9c%ec%9d%98%ed%9a%8c%20%ea%b2%bd%ec%a0%9c%eb%ac%b8%ed%99%94%ec%9c%84%ec%9b%90%ed%9a%8c%20%ec%98%88%ec%82%b0%20%eb%82%99%ed%99%94%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "세종시의회 경제문화위원회 예산 낙화축제",
-   "first_seen": "2026-12-12T17:07:50+09:00"
   }
  ],
  "errors": [
   "gnews '대전 송년 불꽃놀이': HTTP Error 503: Service Unavailable",
-  "gnews '대전 불꽃놀이': HTTP Error 503: Service Unavailable",
-  "gnews '엑스포다리 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '대전 오월드 불꽃 취소 우천': HTTP Error 503: Service Unavailable",
-  "gnews '대전 야구 불꽃 피날레': HTTP Error 503: Service Unavailable",
+  "gnews 'site:council.sejong.go.kr 불꽃': HTTP Error 429: Too Many Requests",
+  "gnews '세종낙화축제 개최 장소 나성동 중앙공원': HTTP Error 503: Service Unavailable",
+  "gnews '유성국화축제 드론쇼': HTTP Error 503: Service Unavailable",
   "gnews '청주 불꽃축제': HTTP Error 503: Service Unavailable",
-  "gnews '오월드 불꽃쇼': HTTP Error 503: Service Unavailable",
-  "gnews '동구동락 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews 'site:council.sejong.go.kr 낙화': HTTP Error 503: Service Unavailable",
-  "gnews '세종 낙화축제 내년 개최': HTTP Error 503: Service Unavailable",
   "gnews '세종시의회 경제문화위원회 예산 낙화축제': HTTP Error 503: Service Unavailable",
-  "gnews '계룡 불꽃': HTTP Error 503: Service Unavailable",
   "gnews '대전 불꽃쇼': HTTP Error 503: Service Unavailable",
+  "gnews '세종 불꽃 예산 사업계획 회의록': HTTP Error 503: Service Unavailable",
+  "gnews '대전 빵축제 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '유성국화축제 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '대전 야구 불꽃 피날레': HTTP Error 503: Service Unavailable",
+  "gnews '유성국화축제 개막 드론쇼': HTTP Error 503: Service Unavailable",
+  "gnews '동구동락 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '세종시의회 낙화 행정사무감사': HTTP Error 503: Service Unavailable",
+  "gnews '금산 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '금산 옥천 불꽃 낙화': HTTP Error 503: Service Unavailable",
+  "gnews '세종 불꽃 행사 용역 과업지시서': HTTP Error 503: Service Unavailable",
+  "gnews '세종 낙화놀이 예산': HTTP Error 503: Service Unavailable",
+  "gnews 'site:council.sejong.go.kr 낙화': HTTP Error 503: Service Unavailable",
+  "gnews '대전 축제 개막식 불꽃놀이': HTTP Error 503: Service Unavailable",
+  "gnews '대전 구 축제 불꽃 시간표': HTTP Error 503: Service Unavailable",
+  "gnews '오월드 불꽃쇼': HTTP Error 503: Service Unavailable",
+  "gnews '대전 불꽃놀이': HTTP Error 503: Service Unavailable",
+  "gnews '세종 불꽃': HTTP Error 503: Service Unavailable",
   "gnews '옥천 불꽃': HTTP Error 503: Service Unavailable",
-  "naver_cafe '세종 낙화축제': HTTP Error 403: Forbidden"
+  "gnews '불꽃놀이 대신 드론쇼 대전': HTTP Error 503: Service Unavailable",
+  "gnews '계룡 불꽃': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }

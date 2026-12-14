@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T13:07:51+09:00",
+ "updated": "2026-12-14T14:07:52+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 29,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "해산물의 종류가 많고 맛이 다양해 '백 가지 맛이 나는 마을'이라는 뜻에서 백미리라 불린다. • 다채로운 갯벌 체험. 바지락 캐기, 게·고동 잡이, 망둥어 낚시, 굴 따기 등 계절과 물때에 맞춘 다양한 체험을 개인 및 가족 단위로 즐길 수 있다. • 트랙터 마차 및 편의시설. 갯벌 입구까지 트랙터 마차를 타고 이동할 수 있으며, 개수대, 샤워실, 낙조 전망",
@@ -16127,8 +16127,11 @@
   }
  ],
  "errors": [
+  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
+  "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable",
   "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable",
-  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable"
+  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable",
+  "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
