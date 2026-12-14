@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T09:08:00+09:00",
+ "updated": "2026-12-14T10:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 8,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "✔ 추천 먹거리: 감귤, 감귤주스, 감귤 디저트 ✔ 함께 가볼 만한 곳: 서귀포 감귤박물관, 감귤 체험 농장 12월 먹거리 여행지 한눈에 보기 여행 권역 여행지 대표 먹거리 동해안 포항 과메기 동해안 영덕 대게 동해안 양양 도루묵 경남 남해안 통영 굴 경남 남해안 거제 대구 전남 벌교 꼬막 전남 고흥 유자차·유자청 전남 신안 섬초 충남 서해안 서산 감태 제",
@@ -15595,12 +15595,9 @@
   }
  ],
  "errors": [
-  "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable",
   "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
   "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable",
-  "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable",
-  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable",
   "gnews '제부도 갯벌체험': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 2
+ "skipped_for_time": 0
 }
