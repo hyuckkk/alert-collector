@@ -13,12 +13,12 @@ if (W.calKind(["sale:2026:asan-hometown-1215", "sale:2026:gongju-12"]) !== null)
 // 처음 모양: 한 줄 (12-14 좋아요·싫어요로)
 const cal = { text: "대회 달력", url: "https://x/contests?k=a" };
 let k = W.multiCollapsed("n00001", 8, 0, cal).inline_keyboard;
-if (k.length !== 1 || k[0].length !== 2 || k[0][0].text !== "👍👎 고르기" || k[0][0].callback_data !== "open:n00001:8-0-0" || !k[0][1].url) fail("처음 한 줄", k);
-if (W.multiCollapsed("n00001", 8, 2 ** 7 + 2 ** 2, null, 1).inline_keyboard[0][0].text !== "👍👎 고르기 · 👍 1 · 👎 2") fail("누른 수 표시");
+if (k.length !== 1 || k[0].length !== 2 || k[0][0].text !== "행사 고르기" || k[0][0].callback_data !== "open:n00001:8-0-0" || !k[0][1].url) fail("처음 한 줄", k);
+if (W.multiCollapsed("n00001", 8, 2 ** 7 + 2 ** 2, null, 1).inline_keyboard[0][0].callback_data !== "open:n00001:8-132-1") fail("접어도 누른 상태는 데이터에");
 // 펼친 모양
 k = W.multiExpanded("n00001", 8, 2 ** 7, ["국제영재음악콩쿠르", "제5회 한독음협콩쿠르 대전충청지부"], cal).inline_keyboard;
-if (k.length !== 9 || k[0][0].text !== "1 👍 · 국제영재음악콩쿠르" || k[0][1].text !== "👎" || k[1][0].text !== "2 👍 · 제5회 한독음협콩쿠르 대전충…" || k[2][0].text !== "3 👍") fail("펼친 이름 버튼", k.slice(0, 3));
-if (k[7][0].text !== "8 👎함" || k[7][0].callback_data !== "unmute:n00001:8" || k[8][0].callback_data !== "close:n00001:0" || !k[8][1].url) fail("싫어요 항목·닫기 줄", k.slice(7));
+if (k.length !== 9 || k[0][0].text !== "1 좋아요 · 국제영재음악콩쿠르" || k[0][1].text !== "싫어요" || k[1][0].text !== "2 좋아요 · 제5회 한독음협콩쿠르 대전충…" || k[2][0].text !== "3 좋아요") fail("펼친 이름 버튼", k.slice(0, 3));
+if (k[7][0].text !== "8 ✓ 싫어요" || k[7][0].callback_data !== "unmute:n00001:8" || k[8][0].callback_data !== "close:n00001:0" || !k[8][1].url) fail("싫어요 항목·닫기 줄", k.slice(7));
 // 눌러 보기: 웹훅으로 펼치기 → 3번 싫어요 → 2번 좋아요(소유자: 📅) → 닫기
 const calls = []; let saved = 0;
 const kbFile = { titles: ["가", "나", "다 대회", "라", "마", "바", "사", "아"], cal: "contests",
@@ -40,17 +40,17 @@ const press = async (data) => {
   markup = e.b.reply_markup; return markup.inline_keyboard;
 };
 k = await press("open:n00001:8-0-0");
-if (k.length !== 9 || k[2][0].text !== "3 👍 · 다 대회" || k[8][1].url !== cal.url) fail("펼치기", k);
+if (k.length !== 9 || k[2][0].text !== "3 좋아요 · 다 대회" || k[8][0].text !== "접기" || k[8][1].url !== cal.url) fail("펼치기", k);
 k = await press("mute:n00001:3");
-if (k[2][0].text !== "3 👎함 · 다 대회" || k[2][0].callback_data !== "unmute:n00001:3" || k.length !== 9 || saved !== 1) fail("싫어요 → 👎함·저장", { k: k[2], saved });
+if (k[2][0].text !== "3 ✓ 싫어요 · 다 대회" || k[2][0].callback_data !== "unmute:n00001:3" || k.length !== 9 || saved !== 1) fail("싫어요 → 👎함·저장", { k: k[2], saved });
 k = await press("ack:n00001:2");
-if (k[1][0].text !== "2 👍함 · 나" || k[1][0].callback_data !== "unack:n00001:2" || !/calendar\.google\.com.*dates=20261221T100000/.test(k[1][1].url || "") || saved !== 2) fail("좋아요 → 👍함 + 📅", k[1]);
+if (k[1][0].text !== "2 ✓ 좋아요 · 나" || k[1][1].text !== "일정 추가" || k[1][0].callback_data !== "unack:n00001:2" || !/calendar\.google\.com.*dates=20261221T010000Z/.test(k[1][1].url || "") || saved !== 2) fail("좋아요 → 👍함 + 📅", k[1]);
 k = await press("close:n00001:0");
-if (k.length !== 1 || k[0][0].text !== "👍👎 고르기 · 👍 1 · 👎 1" || k[0][0].callback_data !== "open:n00001:8-4-2" || k[0][1].url !== cal.url) fail("닫기(구글 달력 링크를 대회 달력으로 착각하면 안 됨)", k);
+if (k.length !== 1 || k[0][0].text !== "행사 고르기" || k[0][0].callback_data !== "open:n00001:8-4-2" || k[0][1].url !== cal.url) fail("닫기(구글 달력 링크를 대회 달력으로 착각하면 안 됨)", k);
 k = await press("open:n00001:8-4-2");
-if (k[2][0].text !== "3 👎함 · 다 대회" || k[1][0].text !== "2 👍함 · 나" || !k[1][1]) fail("다시 펼치면 누른 상태 그대로", k.slice(1, 3));
+if (k[2][0].text !== "3 ✓ 싫어요 · 다 대회" || k[1][0].text !== "2 ✓ 좋아요 · 나" || !k[1][1]) fail("다시 펼치면 누른 상태 그대로", k.slice(1, 3));
 // 예전 모양(항목마다 ✅·🚫) 알림: 같은 줄을 새 글자로
 markup = { inline_keyboard: [[{ text: "✅ 확인 1", callback_data: "ack:n00002:1" }, { text: "🚫 관심없음 1", callback_data: "mute:n00002:1" }], [{ text: "✅ 확인 2", callback_data: "ack:n00002:2" }, { text: "🚫 관심없음 2", callback_data: "mute:n00002:2" }]] };
 k = await press("mute:n00002:2");
-if (k.length !== 2 || k[1][0].text !== "👎 싫어요함 2" || k[0].length !== 2) fail("예전 모양 알림 누름", k);
+if (k.length !== 2 || k[1][0].text !== "✓ 싫어요 2" || k[0].length !== 2) fail("예전 모양 알림 누름", k);
 console.log("OK 묶음 버튼");

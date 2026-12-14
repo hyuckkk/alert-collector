@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-14-thumbs-v1";
+const BUILD = "2026-12-14-thumbs-v2";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -171,7 +171,7 @@ function buttonsMarkup(nid, items) {
   const rows = [];
   for (let i = 1; i <= items; i++) {
     const l = items > 1 ? ` ${i}` : "";
-    rows.push([{ text: `👍 좋아요${l}`, callback_data: `ack:${nid}:${i}` }, { text: `👎 싫어요${l}`, callback_data: `mute:${nid}:${i}` }]);
+    rows.push([{ text: `좋아요${l}`, callback_data: `ack:${nid}:${i}` }, { text: `싫어요${l}`, callback_data: `mute:${nid}:${i}` }]);
   }
   return { inline_keyboard: rows };
 }
@@ -191,8 +191,9 @@ export function gcalDates(s) {
   if (t) {
     const sh = +t[1], sm = +t[2]; let eh = t[3] != null ? +t[3] : sh + 2, em = t[3] != null ? +t[4] : sm;
     if (eh > 23 || eh * 60 + em <= sh * 60 + sm) { eh = Math.min(sh + 2, 23); em = eh === 23 ? 59 : sm; }
-    const D = ymd(day(y, mo, d));
-    return `${D}T${pad2(sh)}${pad2(sm)}00/${D}T${pad2(eh)}${pad2(em)}00`;
+    // 한국 시각을 UTC(Z)로 바꿔 넣는다. 12-14 안드로이드 캘린더 앱이 ctz를 무시해 14:00이 18:30으로 보였음
+    const z = (h, mi) => { const t0 = new Date(Date.UTC(y, mo - 1, d, h - 9, mi)); return `${ymd(t0)}T${pad2(t0.getUTCHours())}${pad2(t0.getUTCMinutes())}00Z`; };
+    return `${z(sh, sm)}/${z(eh, em)}`;
   }
   return `${ymd(day(y, mo, d))}/${ymd(day(y, mo, d + 1))}`;
 }
@@ -205,7 +206,7 @@ export function gcalUrl(it) {
   if (det) q.set("details", det);
   return "https://calendar.google.com/calendar/render?" + q.toString();
 }
-function calAddBtn(url) { return { text: "📅 일정 추가", url }; }
+function calAddBtn(url) { return { text: "일정 추가", url }; }
 // 여러 건 묶음 알림 버튼(2026-12-12 Codex 2안 → 12-14 좋아요·싫어요로): 처음엔 [👍👎 고르기][○○ 달력] 한 줄만.
 // 누르면 항목마다 [n 👍 · 이름][👎] 한 줄씩 펼치고 맨 아래 [닫기][○○ 달력]. 👍 뒤엔 [n 👍함 · 이름][📅 일정 추가](소유자만), 👎 뒤엔 [n 👎함 · 이름].
 // 이름·날짜는 발송 때 state/kb/<nid>.json 에 적어 두고 펼칠 때 읽는다(큰 상태 파일을 안 읽게).
@@ -225,8 +226,7 @@ async function calButton(env, origin, kind, chatId) {
 function bitCount(mask) { let n = 0; for (let m = mask; m > 0; m = Math.floor(m / 2)) n += m % 2; return n; }
 const bitOn = (mask, i) => Math.floor(mask / 2 ** (i - 1)) % 2 === 1;
 export function multiCollapsed(nid, count, mask, cal, like = 0) {
-  const k = bitCount(mask), l = bitCount(like);
-  const row = [{ text: "👍👎 고르기" + (l ? ` · 👍 ${l}` : "") + (k ? ` · 👎 ${k}` : ""), callback_data: `open:${nid}:${count}-${mask}-${like}` }];
+  const row = [{ text: "행사 고르기", callback_data: `open:${nid}:${count}-${mask}-${like}` }];
   if (cal) row.push(cal);
   return { inline_keyboard: [row] };
 }
@@ -234,9 +234,9 @@ function shortTitle(t) { t = String(t || "").replace(/\*\*/g, "").replace(/\s+/g
 // state: "NONE" | "ACKNOWLEDGED" | "MUTED". calUrl은 소유자 메시지에서 좋아요일 때만 넘긴다.
 export function multiItemRow(nid, i, state, title, calUrl) {
   const t = title ? " · " + title : "";
-  if (state === "MUTED") return [{ text: `${i} 👎함${t}`, callback_data: `unmute:${nid}:${i}` }];
-  if (state === "ACKNOWLEDGED") { const r = [{ text: `${i} 👍함${t}`, callback_data: `unack:${nid}:${i}` }]; if (calUrl) r.push(calAddBtn(calUrl)); return r; }
-  return [{ text: `${i} 👍${t}`, callback_data: `ack:${nid}:${i}` }, { text: "👎", callback_data: `mute:${nid}:${i}` }];
+  if (state === "MUTED") return [{ text: `${i} ✓ 싫어요${t}`, callback_data: `unmute:${nid}:${i}` }];
+  if (state === "ACKNOWLEDGED") { const r = [{ text: `${i} ✓ 좋아요${t}`, callback_data: `unack:${nid}:${i}` }]; if (calUrl) r.push(calAddBtn(calUrl)); return r; }
+  return [{ text: `${i} 좋아요${t}`, callback_data: `ack:${nid}:${i}` }, { text: "싫어요", callback_data: `mute:${nid}:${i}` }];
 }
 // info: kb 파일 내용({titles, items:[{title,date,location,source_url}]}), owner: 소유자 메시지면 true(📅 붙임)
 export function multiExpanded(nid, count, mask, info, cal, like = 0, owner = false) {
@@ -246,7 +246,7 @@ export function multiExpanded(nid, count, mask, info, cal, like = 0, owner = fal
     const st = bitOn(mask, i) ? "MUTED" : bitOn(like, i) ? "ACKNOWLEDGED" : "NONE";
     rows.push(multiItemRow(nid, i, st, shortTitle(titles[i - 1]), owner && items[i - 1] ? gcalUrl(items[i - 1]) : null));
   }
-  const last = [{ text: "닫기", callback_data: `close:${nid}:0` }];
+  const last = [{ text: "접기", callback_data: `close:${nid}:0` }];
   if (cal) last.push(cal);
   rows.push(last);
   return { inline_keyboard: rows };
@@ -266,8 +266,8 @@ async function kbInfo(env, nid) {
 }
 function label(action, itemNo, multi) {
   const s = multi ? ` ${itemNo}` : "";
-  return { ack: [`👍 좋아요${s}`, "ack"], unack: [`👍 좋아요함${s}`, "unack"], mute: [`👎 싫어요${s}`, "mute"],
-    unmute: [`👎 싫어요함${s}`, "unmute"] }[action];
+  return { ack: [`좋아요${s}`, "ack"], unack: [`✓ 좋아요${s}`, "unack"], mute: [`싫어요${s}`, "mute"],
+    unmute: [`✓ 싫어요${s}`, "unmute"] }[action];
 }
 function rebuildRow(nid, itemNo, newState, multi, calUrl) {
   const mk = (a) => { const [text, d] = label(a, itemNo, multi); return { text, callback_data: `${d}:${nid}:${itemNo}` }; };
@@ -380,8 +380,8 @@ function applyState(events, notif, itemNo, newState, via) {
   (ev.history = ev.history || []).push({ at: nowIso(), notification_id: notif.notification_id, item_no: itemNo,
     user_state: newState, previous: prev, via });
   const title = ev.title || eid;
-  if (newState === "ACKNOWLEDGED") return `👍 좋아요: ${title}\n같은 내용은 다시 알리지 않고, 접수 시작·취소·일정 변경 같은 중요한 변화만 알립니다.`;
-  if (newState === "MUTED") return `👎 싫어요: ${title}\n이 행사의 후속 알림을 모두 막고, 비슷한 알림을 줄이는 데 씁니다. 되돌리려면 /unmute`;
+  if (newState === "ACKNOWLEDGED") return `좋아요: ${title}\n같은 내용은 다시 알리지 않고, 접수 시작·취소·일정 변경 같은 중요한 변화만 알립니다.`;
+  if (newState === "MUTED") return `싫어요: ${title}\n이 행사의 후속 알림을 모두 막고, 비슷한 알림을 줄이는 데 씁니다. 되돌리려면 /unmute`;
   return `↩️ 차단 해제: ${title}`;
 }
 function statesFor(events, notif) {
@@ -390,7 +390,7 @@ function statesFor(events, notif) {
 function summary(events, cat, state) {
   const rows = Object.keys(events).sort().filter((k) => events[k].category === cat && events[k].user_state === state)
     .map((k) => `• ${events[k].title || k} (${events[k].date || "날짜 미확인"})`);
-  return `${state === "MUTED" ? "👎 싫어요" : "👍 좋아요"} 누른 항목 ${rows.length}건\n` + (rows.length ? rows.join("\n") : "(없음)");
+  return `${state === "MUTED" ? "싫어요" : "좋아요"} 누른 항목 ${rows.length}건\n` + (rows.length ? rows.join("\n") : "(없음)");
 }
 
 // ---- 👍👎 모음 → 리포트 (2026-12-14 사용자) ----
@@ -413,8 +413,8 @@ export function fbMerge(fb, notes) {
   if (down < FB_DISLIKES && fb.pending.length < FB_TOTAL) return { fb, report: null };
   const line = (x) => `• [${FB_CAT[x.category] || x.category}] ${String(x.title).replace(/\*\*/g, "").slice(0, 60)}${x.date ? ` (${String(x.date).slice(0, 16)})` : ""}${x.who === "owner" ? "" : ` — ${x.who}`}`;
   const ups = fb.pending.filter((x) => x.vote === "up"), downs = fb.pending.filter((x) => x.vote === "down");
-  const report = `📊 좋아요·싫어요 모음 (${(fb.last_report_at || "처음").slice(0, 10)} 뒤 ${fb.pending.length}건)\n\n` +
-    `👎 싫어요 ${downs.length}\n${downs.map(line).join("\n") || "(없음)"}\n\n👍 좋아요 ${ups.length}\n${ups.map(line).join("\n") || "(없음)"}\n\n` +
+  const report = `좋아요·싫어요 모음 (${(fb.last_report_at || "처음").slice(0, 10)} 뒤 ${fb.pending.length}건)\n\n` +
+    `싫어요 ${downs.length}\n${downs.map(line).join("\n") || "(없음)"}\n\n좋아요 ${ups.length}\n${ups.map(line).join("\n") || "(없음)"}\n\n` +
     `싫어요는 나이가 안 맞거나 관심 밖인 것으로 보고, 알림을 고르는 작업이 비슷한 것을 빼도록 넘겼습니다.`;
   fb.reported = fb.reported.concat(fb.pending.map((x) => ({ ...x, reported_at: nowIso() }))).slice(-500);
   fb.pending = []; fb.last_report_at = nowIso();
@@ -465,7 +465,7 @@ function applyReaction(env, rec, ctx) {
   if (text.startsWith("/status")) {
     const c = Object.values(events).filter((e) => e.category === cat);
     const sent = notifs.filter((n) => n.category === cat && n.ok).length;
-    return reply(`${BOT_LABEL[cat]} 봇 상태\n이벤트 ${c.length}건 / 발송 ${sent}건\n👍 ${c.filter((e) => e.user_state === "ACKNOWLEDGED").length}건, 👎 ${c.filter((e) => e.user_state === "MUTED").length}건`);
+    return reply(`${BOT_LABEL[cat]} 봇 상태\n이벤트 ${c.length}건 / 발송 ${sent}건\n좋아요 ${c.filter((e) => e.user_state === "ACKNOWLEDGED").length}건, 싫어요 ${c.filter((e) => e.user_state === "MUTED").length}건`);
   }
   if (text.startsWith("/muted")) return reply(summary(events, cat, "MUTED"));
   if (text.startsWith("/acknowledged")) return reply(summary(events, cat, "ACKNOWLEDGED"));
@@ -751,9 +751,8 @@ async function handleCallback(env, cat, cq) {
   }
   const newState = { ack: "ACKNOWLEDGED", mute: "MUTED", unack: "NONE", unmute: "NONE" }[action];
   if (!newState) { await tg(tok, "answerCallbackQuery", { callback_query_id: cq.id }); return; }
-  const tip = { ack: owner ? "👍 좋아요. 달력에 넣으려면 [📅 일정 추가]를 누르세요." : "👍 좋아요. 같은 내용은 다시 알리지 않고 중요한 변화만 알립니다.",
-    mute: "👎 싫어요. 이 행사 후속 알림을 막고, 비슷한 알림을 줄이는 데 씁니다.", unack: "↩️ 좋아요 취소", unmute: "↩️ 싫어요 취소" }[action];
-  await tg(tok, "answerCallbackQuery", { callback_query_id: cq.id, text: tip });
+  // 12-14 사용자 "누르면 뭐가 나옵니다 식 설명 별로" → 누른 자리만 조용히 바뀌고 위에 뜨는 글은 없음
+  await tg(tok, "answerCallbackQuery", { callback_query_id: cq.id });
   const msg = cq.message || {};
   const kb = ((msg.reply_markup || {}).inline_keyboard || []).map((r) => r.slice());
   const multi = kb.length > 1;
@@ -786,7 +785,7 @@ async function handleMessage(env, cat, m) {
   if (!isOwner(env, from)) {
     if (await isExtraFor(env, cat, from)) {
       if (await sportsCommand(env, tok, chat, from, text)) return;
-      if (text.startsWith("/start") || text.startsWith("/help")) await tg(tok, "sendMessage", { chat_id: chat, text: "이 봇의 알림을 받고 있습니다. 알림의 [👍 좋아요] [👎 싫어요] 버튼을 누르면 본인 기준으로 반영됩니다(다시 누르면 취소). '운동'이나 '경기'를 보내면 대전 경기 달력, '지도'를 보내면 나들이 지도(빙어·체험) 개인 링크가 옵니다." });
+      if (text.startsWith("/start") || text.startsWith("/help")) await tg(tok, "sendMessage", { chat_id: chat, text: "이 봇의 알림을 받고 있습니다. 알림의 [좋아요] [싫어요] 버튼을 누르면 본인 기준으로 반영됩니다(다시 누르면 취소). 싫어요를 누른 행사는 후속 알림이 오지 않습니다. '운동'이나 '경기'를 보내면 대전 경기 달력, '지도'를 보내면 나들이 지도(빙어·체험) 개인 링크가 옵니다." });
       return;
     }
     await saveReaction(env, { kind: "join", category: cat, from_id: from, username: (m.from && m.from.username) || null,
@@ -797,7 +796,7 @@ async function handleMessage(env, cat, m) {
   if (String(chat) !== String(env.CHAT_ID)) return;
   if (await sportsCommand(env, tok, chat, from, text)) return;
   if (text.startsWith("/start") || text.startsWith("/help")) {
-    await tg(tok, "sendMessage", { chat_id: chat, text: "버튼 [👍 좋아요] [👎 싫어요]를 누르면 즉시 반영됩니다. 다시 누르면 취소됩니다. 👍을 누르면 [📅 일정 추가]가 생겨 구글 캘린더에 넣을 수 있습니다.\n텍스트 명령: 좋아요 / 싫어요 / 좋아요 2 / 싫어요 2 (알림에 답장하면 그 메시지 기준), /unmute [n], /status, /muted, /acknowledged, 운동·경기(경기 달력 링크), 지도(나들이 지도 링크), 강좌(정기 강좌 링크), 대회(예술 대회 링크)\n텍스트 명령은 5분 안에 처리되고 답장이 옵니다." });
+    await tg(tok, "sendMessage", { chat_id: chat, text: "버튼 [좋아요] [싫어요]를 누르면 즉시 반영됩니다. 다시 누르면 취소됩니다. 싫어요를 누른 행사는 후속 알림이 오지 않고, 좋아요를 누르면 [일정 추가]가 생깁니다.\n텍스트 명령: 좋아요 / 싫어요 / 좋아요 2 / 싫어요 2 (알림에 답장하면 그 메시지 기준), /unmute [n], /status, /muted, /acknowledged, 운동·경기(경기 달력 링크), 지도(나들이 지도 링크), 강좌(정기 강좌 링크), 대회(예술 대회 링크)\n텍스트 명령은 5분 안에 처리되고 답장이 옵니다." });
     return;
   }
   const ok = await saveReaction(env, { kind: "message", category: cat, text, reply_to_message_id: m.reply_to_message ? m.reply_to_message.message_id : null,

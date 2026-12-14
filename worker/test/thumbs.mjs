@@ -7,12 +7,13 @@ const W = await import(f);
 const fail = (m, x) => { console.error("FAIL", m, JSON.stringify(x ?? "")); process.exit(1); };
 const D = W.gcalDates;
 const cases = [
-  ["2026-12-19 14:00~18:00", "20261219T140000/20261219T180000"],
+  ["2026-12-19 14:00~18:00", "20261219T050000Z/20261219T090000Z"],
   ["2026-11-28 ~ 2026-11-29", "20261128/20261130"],
   ["2026-12-12 ~ 2026-12-13 11:00~17:00", "20261212/20261214"],
   ["2026-10-01~2026-11-30", "20261001/20261201"],
-  ["2026-10-10 15:00 / 10-11 11:00, 14:00", "20261010T150000/20261010T170000"],
+  ["2026-10-10 15:00 / 10-11 11:00, 14:00", "20261010T060000Z/20261010T080000Z"],
   ["2026-12-25", "20261225/20261226"],
+  ["2026-12-20 08:00", "20261219T230000Z/20261220T010000Z"],
   ["2026-12-31", "20261231/20270101"],
   ["2026-10-05 (저녁, 시각 미확인)", "20261005/20261006"],
   ["2026-10-13 ~ 2026-10-16 (10:00/11:10)", "20261013/20261017"],
@@ -20,7 +21,7 @@ const cases = [
 ];
 for (const [i, o] of cases) if (D(i) !== o) fail("날짜 " + i, D(i));
 const u = new URL(W.gcalUrl({ title: "**별별동지축제**", date: "2026-12-19 14:00~18:00", location: "유교전통의례관", source_url: "https://a.b/c" }));
-if (u.searchParams.get("text") !== "별별동지축제" || u.searchParams.get("dates") !== "20261219T140000/20261219T180000" || u.searchParams.get("ctz") !== "Asia/Seoul" || !u.searchParams.get("details").includes("https://a.b/c")) fail("달력 링크", u.href);
+if (u.searchParams.get("text") !== "별별동지축제" || u.searchParams.get("dates") !== "20261219T050000Z/20261219T090000Z" || u.searchParams.get("ctz") !== "Asia/Seoul" || !u.searchParams.get("details").includes("https://a.b/c")) fail("달력 링크", u.href);
 // 눌러 보기
 const calls = []; let kbHit = 0;
 globalThis.fetch = async (url, o = {}) => {
@@ -32,7 +33,7 @@ globalThis.fetch = async (url, o = {}) => {
   return new Response("{}", { status: 404 });
 };
 const env = { CHAT_ID: "1", HOOK_SECRET: "s", TOKEN_SALE: "t", GH_REPO: "x/y", GH_TOKEN: "g" };
-const one = () => ({ inline_keyboard: [[{ text: "👍 좋아요", callback_data: "ack:n00010:1" }, { text: "👎 싫어요", callback_data: "mute:n00010:1" }]] });
+const one = () => ({ inline_keyboard: [[{ text: "좋아요", callback_data: "ack:n00010:1" }, { text: "싫어요", callback_data: "mute:n00010:1" }]] });
 const press = async (data, from, markup, text = "") => {
   calls.length = 0;
   await W.default.fetch(new Request("https://w/hook/sale", { method: "POST", headers: { "x-telegram-bot-api-secret-token": "s" },
@@ -41,18 +42,19 @@ const press = async (data, from, markup, text = "") => {
   return e.b.reply_markup.inline_keyboard;
 };
 let k = await press("ack:n00010:1", 1, one());
-if (k.length !== 1 || k[0][0].text !== "👍 좋아요함" || k[0][1].text !== "📅 일정 추가" || !/dates=20261219T140000/.test(k[0][1].url)) fail("소유자 👍 → 📅", k);
+if (calls.some((c) => c.m === "answerCallbackQuery" && c.b.text)) fail("누를 때 위에 뜨는 설명 글 없어야", calls);
+if (k.length !== 1 || k[0][0].text !== "✓ 좋아요" || k[0][1].text !== "일정 추가" || !/dates=20261219T050000Z/.test(k[0][1].url)) fail("소유자 👍 → 📅", k);
 k = await press("unack:n00010:1", 1, { inline_keyboard: k });
-if (k[0][0].text !== "👍 좋아요" || k[0][1].text !== "👎 싫어요") fail("👍 취소하면 처음으로(📅 사라짐)", k);
+if (k[0][0].text !== "좋아요" || k[0][1].text !== "싫어요") fail("👍 취소하면 처음으로(📅 사라짐)", k);
 k = await press("ack:n00010:1", 2, one());
-if (k[0].length !== 1 || k[0][0].text !== "👍 좋아요함") fail("아내 쪽 👍엔 📅 없음", k);
+if (k[0].length !== 1 || k[0][0].text !== "✓ 좋아요") fail("아내 쪽 👍엔 📅 없음", k);
 k = await press("mute:n00010:1", 1, one());
-if (k[0].length !== 1 || k[0][0].text !== "👎 싫어요함") fail("👎", k);
+if (k[0].length !== 1 || k[0][0].text !== "✓ 싫어요") fail("👎", k);
 // 12-14 전 알림(kb 파일 없음): 메시지 글에서 제목·날짜
 k = await press("ack:n00099:1", 1, { inline_keyboard: [[{ text: "✅ 확인", callback_data: "ack:n00099:1" }, { text: "🚫 관심없음", callback_data: "mute:n00099:1" }]] },
   "🎭 대전 어린이 공연\n\n일시: 2026-12-20 11:00\n장소: 평송");
 const uu = new URL(k[0][1].url);
-if (uu.searchParams.get("text") !== "대전 어린이 공연" || uu.searchParams.get("dates") !== "20261220T110000/20261220T130000") fail("예전 알림 글에서 달력 링크", uu.href);
+if (uu.searchParams.get("text") !== "대전 어린이 공연" || uu.searchParams.get("dates") !== "20261220T020000Z/20261220T040000Z") fail("예전 알림 글에서 달력 링크", uu.href);
 // 모음 리포트
 let fb = {}, r;
 for (let i = 1; i <= 4; i++) { ({ fb, report: r } = W.fbMerge(fb, [{ at: "t", event_id: "e" + i, category: "show", title: "유아 뮤지컬 " + i, date: "2026-12-2" + i, vote: "down", who: "owner" }])); if (r) fail("4개에서 리포트 X"); }
@@ -60,5 +62,5 @@ for (let i = 1; i <= 4; i++) { ({ fb, report: r } = W.fbMerge(fb, [{ at: "t", ev
 if (fb.pending.length !== 3 || r) fail("취소하면 빠짐", fb);
 ({ fb, report: r } = W.fbMerge(fb, [{ event_id: "u1", category: "sale", title: "별별동지축제", date: "2026-12-19 14:00", vote: "up", who: "owner" },
   { event_id: "e5", category: "show", title: "유아 뮤지컬 5", vote: "down", who: "가족B" }, { event_id: "e6", category: "leisure", title: "진안 축제", vote: "down", who: "owner" }]));
-if (!r || !r.includes("👎 싫어요 5") || !r.includes("👍 좋아요 1") || !r.includes("[공연] 유아 뮤지컬 5 — 가족B") || !r.includes("[레저] 진안 축제") || fb.pending.length !== 0 || fb.reported.length !== 6) fail("5개면 리포트", { r, fb });
+if (!r || !r.includes("싫어요 5") || !r.includes("좋아요 1") || /[👍👎📊]/u.test(r) || !r.includes("[공연] 유아 뮤지컬 5 — 가족B") || !r.includes("[레저] 진안 축제") || fb.pending.length !== 0 || fb.reported.length !== 6) fail("5개면 리포트", { r, fb });
 console.log("ok thumbs");
