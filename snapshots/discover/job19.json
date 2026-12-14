@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-15T06:07:51+09:00",
+ "updated": "2026-12-15T07:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 89,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "[시론] 자연은 축제 날짜를 모른다 - 한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9heU1UNDd1LU5EbkRDX3Z6czZETmwtR0FhN0FnN2w2WlE2Q2psZXBlSEZPUkFFdjY5SEJYbUxDNy1nRFBoUVlGb3liS29zczFxbmlVYmRTUEZkdw?oc=5",
+   "pub": "Tue, 08 Dec 2026 08:46:12 GMT",
+   "engine": "gnews",
+   "query": "인제 빙어축제",
+   "first_seen": "2026-12-15T07:07:51+09:00"
+  },
   {
    "title": "포근한 겨울 예보에 강원 겨울축제 얼음 비상 - 재경일보",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPSzBWWm1sMldodVBIaW0zY1RJbVQ0T0cxSy1sTFhFUUdJSnpXWVNmYUh0eWNnRURnN1FaeGM1N0Eyb3hwcUo5QzBWNA?oc=5",
@@ -21080,23 +21088,19 @@
    "engine": "naver_cafe",
    "query": "화천 산천어축제 얼음낚시",
    "first_seen": "2026-12-13T19:07:58+09:00"
-  },
-  {
-   "title": "화천 산천어축제 얼음낚시 체험료가 올랐습니다 2만 5천 원이면 비싸진 걸까요? 돌려받는 돈까지 따져 보면 이야기가 달라집니다 2027 산천어축제 기본 정보 2027년 1월 9일(토)~1월 31일(일) 23일간... 7시~17시) 얼음 상황에 따라 바뀔 수 있어요 예약을 못 해도 하류 현장 낚시터는 선착순 현장 접수로 들어갈 수 있어요 예약 낚시터 운영 시간",
-   "url": "https://cafe.naver.com/bokjibriefs/72?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJva2ppYnJpZWZzIiwiYXJ0aWNsZUlkIjo3MiwiaXNzdWVkQXQiOjE3OTcxNTcxMjU0MTF9.TcNU44z2h1vtDHt0L8MIbroan-t8yUR_blVNu1NVD14&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-13T19:07:58+09:00"
   }
  ],
  "errors": [
   "gnews '강화 양오 빙어축제': HTTP Error 503: Service Unavailable",
   "gnews '빙어축제 결빙 연기': HTTP Error 503: Service Unavailable",
-  "gnews '인제 빙어축제': HTTP Error 503: Service Unavailable",
-  "gnews '화천 산천어축제 얼음낚시': HTTP Error 503: Service Unavailable",
-  "gnews '얼음낚시터 개장 저수지': HTTP Error 503: Service Unavailable",
+  "gnews '평창 송어축제': HTTP Error 503: Service Unavailable",
+  "gnews '홍천강 꽁꽁축제': HTTP Error 503: Service Unavailable",
+  "gnews '영양 꽁꽁 겨울축제': HTTP Error 503: Service Unavailable",
+  "gnews '빙어낚시 축제': HTTP Error 503: Service Unavailable",
+  "gnews '청양 알프스마을 얼음분수축제': HTTP Error 503: Service Unavailable",
   "gnews '얼음낚시 취소 얼음 두께': HTTP Error 503: Service Unavailable",
-  "gnews '안동 암산얼음축제': HTTP Error 503: Service Unavailable"
+  "gnews '빙어 얼음낚시 체험 마을': HTTP Error 503: Service Unavailable",
+  "gnews '안성 동막골 빙어축제': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 7
+ "skipped_for_time": 0
 }

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T06:07:51+09:00",
+ "updated": "2026-12-15T07:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 106,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "청계천에 포켓몬이 떴다, 서울 윈터 페스티벌 개막[제철축제] - 매일경제",
@@ -21027,19 +21027,28 @@
   }
  ],
  "errors": [
-  "gnews '2027 세종낙화축제 예산 계수조정': HTTP Error 503: Service Unavailable",
-  "gnews 'site:council.sejong.go.kr 낙화': HTTP Error 503: Service Unavailable",
-  "gnews '대전 빵축제 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '오월드 불꽃쇼': HTTP Error 503: Service Unavailable",
+  "gnews '대전 축제 개막식 불꽃놀이': HTTP Error 503: Service Unavailable",
   "gnews '유성국화축제 개막 드론쇼': HTTP Error 503: Service Unavailable",
-  "gnews '세종 낙화놀이 예산': HTTP Error 503: Service Unavailable",
-  "gnews '동구동락 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '세종 낙화축제': HTTP Error 503: Service Unavailable",
+  "gnews '대전 송년 불꽃놀이': HTTP Error 503: Service Unavailable",
+  "gnews '금산 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '오월드 불꽃쇼': HTTP Error 503: Service Unavailable",
+  "gnews '청주 불꽃축제': HTTP Error 503: Service Unavailable",
+  "gnews '옥천 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '유성국화축제 드론쇼': HTTP Error 429: Too Many Requests",
+  "gnews '불꽃놀이 대신 드론쇼 대전': HTTP Error 503: Service Unavailable",
+  "gnews '대전 불꽃놀이': HTTP Error 503: Service Unavailable",
   "gnews '세종시의회 경제문화위원회 예산 낙화축제': HTTP Error 503: Service Unavailable",
-  "gnews '공주 불꽃놀이': HTTP Error 503: Service Unavailable",
-  "gnews '유성국화축제 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '청주 불꽃축제': HTTP Error 429: Too Many Requests",
+  "gnews '세종 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '금산 옥천 불꽃 낙화': HTTP Error 503: Service Unavailable",
   "gnews '엑스포다리 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '대전 오월드 불꽃 취소 우천': HTTP Error 503: Service Unavailable"
+  "gnews '세종 낙화축제 내년 개최': HTTP Error 503: Service Unavailable",
+  "gnews '제야 불꽃 대전 근교 12월 31일': HTTP Error 503: Service Unavailable",
+  "gnews 'site:council.sejong.go.kr 낙화': HTTP Error 503: Service Unavailable",
+  "gnews '계룡 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews 'site:council.sejong.go.kr 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '동구동락 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '딜라잇 엑스포 브릿지': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 23
+ "skipped_for_time": 0
 }
