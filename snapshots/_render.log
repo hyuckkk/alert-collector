@@ -1,47 +1,56 @@
-[jangdae-youthhouse-notice-advent-calendar] rendered 926 chars CHANGED
-[djto-notice] rendered 2081 chars CHANGED
-[seogu-yeyak] rendered 2791 chars CHANGED
-[pyoungsong] rendered 857 chars same
-[djkids-notice] rendered 1028 chars CHANGED
-[dctf] rendered 1457 chars CHANGED
-[nol-family] rendered 4063 chars CHANGED
-[mcst-culture-71983] rendered 1098 chars CHANGED
-[aircanada-korea] rendered 22956 chars CHANGED
-[aircanada-kr-so-hub] rendered 2739 chars CHANGED
-[aircanada-kr-kbcard] rendered 27411 chars CHANGED
-[aircanada-kr-moretotravel] rendered 3274 chars CHANGED
-[nol-product-magickids-daejeon] rendered 2479 chars CHANGED
-[nol-product-bubblemagic-daejeon] rendered 2005 chars CHANGED
-[ticketlink-product-65585] rendered 263844 chars CHANGED
-[yes24-perf-60278] rendered 198 chars CHANGED
-[chuncheon-notice-announcement] rendered 3644 chars CHANGED
-[chuncheon-notice-announcement-76219] rendered 2136 chars CHANGED
-[chuncheon-municipal-news] rendered 1739 chars CHANGED
-[mokwon-general-notice] rendered 732 chars same
-[templestay-main] rendered 2635 chars CHANGED
-[hwadong-main] rendered 8862 chars CHANGED
-[mokpo-harborfestival-main] rendered 8982 chars CHANGED
-[nol-product-26012487] rendered 1753 chars CHANGED
-[kopis-place-pyoungsong-small] rendered 9921 chars same
-[bok-press-list] rendered 720 chars CHANGED
-[blog-seogu-artfest-fringe-cvovz] rendered 5364 chars CHANGED
-[ulibrary-event-list] rendered 1516 chars CHANGED
-[ticketlink-facility-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[kwater-realtime-multidam] rendered 10569 chars CHANGED
+[navy-visit-notice] RENDER ERROR rendered but too little text (34 chars)
+[katc-schedule] rendered 750 chars CHANGED
+[mokwon-events] rendered 732 chars same
+[science-reservation] rendered 800 chars CHANGED
+[khs-notice] rendered 309 chars same
+[hanbat-library-culture] rendered 1903 chars CHANGED
+[chuncheon-festival-news-465019] rendered 1225 chars CHANGED
+[pyoungsong-event-nunkkot] rendered 454 chars same
+[pyoungsong-event-piglets] rendered 484 chars same
+[pyoungsong-event-sandmagic] rendered 498 chars same
+[pyoungsong-event-stonesoup] rendered 335 chars same
+[donghae-dhdmo-program] rendered 1805 chars CHANGED
+[hanbat-library-media-friend] rendered 506 chars CHANGED
+[blog-seogu-artfest-blu2sky7] rendered 8212 chars CHANGED
+[kwater-realtime-sumun] rendered 2301 chars CHANGED
+[cnu-jsh-schedule-178-2026-11] rendered 2384 chars CHANGED
+[cnu-jsh-schedule-178-2026-12] rendered 2726 chars CHANGED
+[kmusic-calendar-2026-11] rendered 1571 chars CHANGED
+[kmusic-calendar-2026-12] rendered 1329 chars CHANGED
+[kmusic-calendar-year] rendered 6377 chars CHANGED
+[nol-product-26001112] rendered 3998 chars CHANGED
+[blog-daedeokgu-224432911721] rendered 2669 chars CHANGED
+[blog-namuac21-224424725714] rendered 4596 chars CHANGED
+[blog-youneed4613-224436099074] rendered 4579 chars CHANGED
+[nol-product-26008375] rendered 2078 chars CHANGED
+[englishegg-eggshow] RENDER ERROR rendered but too little text (13 chars)
+[pyoungsong-tribe-events-api-p2] rendered 140482 chars CHANGED
+[cwg-dmz-crane-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://facility.ticketlink.co.kr/help/notice", waiting until "domcontentloaded"
+  - navigating to "https://www.cwg.go.kr/dmzmpt/selectBbsNttList.do?bbsNo=123&key=1242", waiting until "domcontentloaded"
 
-[swissmintshop-gold-coins] rendered 668 chars same
-[swissmint-latest-news] rendered 1420 chars CHANGED
-[vol-commonz042-notice] rendered 1240 chars CHANGED
-[jangdae-youthhouse-notice-yearend-party] rendered 758 chars CHANGED
-[leis-spectator-gymnastics-domestic] rendered 1356 chars CHANGED
-[leis-spectator-archery-schedule] rendered 33047 chars CHANGED
-[djto-press] rendered 1562 chars CHANGED
-[djto-expo-notice] rendered 1757 chars CHANGED
-[dcaf-board-374] rendered 1075 chars CHANGED
-[sje-edu-culture-programs] rendered 9532 chars CHANGED
-[yes24-notice] rendered 196 chars CHANGED
-[oworld-notice] rendered 1701 chars CHANGED
-[baekje-schedule] rendered 1512 chars CHANGED
-[pyeongtaek-main] rendered 19992 chars CHANGED
-[kopis-daejeon-kids] rendered 29962 chars CHANGED
+[donggu-yeyak-exprn-list] rendered 1342 chars CHANGED
+[djac-perf-5603] rendered 3278 chars CHANGED
+[djac-perf-5606] rendered 3497 chars CHANGED
+[djac-perf-5441] rendered 3466 chars CHANGED
+[leis-cbsports-notice] RENDER ERROR rendered but too little text (65 chars)
+[djac-perf-5653] rendered 3526 chars CHANGED
+[leis-ski-kssa-notices] RENDER ERROR rendered but too little text (76 chars)
+[leis-ski-kssa-season-class-580] RENDER ERROR rendered but too little text (76 chars)
+[leis-runningon-justrun10-sejong-2027] rendered 3036 chars CHANGED
+[leis-run-runten-main] rendered 6268 chars CHANGED
+[leis-cbsports-notice-view-12315] rendered 1019 chars CHANGED
+[leis-run-runten-justrun10-sejong-2027] rendered 927 chars CHANGED
+[taean-halftour-notice] rendered 705 chars CHANGED
+[nmcik-reserve-main] rendered 1911 chars CHANGED
+[bac-perf-253034] rendered 1770 chars CHANGED
+[cheongju-ticket-exprn-key62] rendered 2816 chars CHANGED
+[cheongju-ticket-exprn-key10-svc02] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=10&searchSvcTyCd=EXPSVC02
+Call log:
+  - navigating to "https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=10&searchSvcTyCd=EXPSVC02", waiting until "domcontentloaded"
+
+[sejong-council-mnts-6947] RENDER ERROR rendered but too little text (60 chars)
+[sejong-council-mnts-6948] RENDER ERROR rendered but too little text (60 chars)
+[wegive-event-list-local] rendered 5289 chars CHANGED
+[sejong-math-list] rendered 5763 chars CHANGED
