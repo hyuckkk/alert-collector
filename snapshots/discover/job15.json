@@ -1,8 +1,912 @@
 {
- "updated": "2026-12-15T01:07:53+09:00",
+ "updated": "2026-12-15T02:08:01+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 107,
+ "new_this_run": 128,
  "hits": [
+  {
+   "title": "구례군, 사랑의 김장김치 나눔으로 이웃사랑 실천 - 전국매일신문",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RRUxuU2JJODFFUFdfTEdoakZoRDhCMGZwa09pWUVyTk0xMEZiRDhpOWkzNmpiaTFMOThhN045bmkzMjkxb1g2UTBpWHN0NGNLaTRTTGZUay1WYWZ3NlhkVjYyc3A3VkU0M0I5MF93?oc=5",
+   "pub": "Fri, 11 Dec 2026 05:44:40 GMT",
+   "engine": "gnews",
+   "query": "대전 김장 나눔 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "행복한 아침 1955회 - 채널A",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBISTZnbVRsZTNwWXJMQWNpTWFqWUl2cVpPRjgtWk9MZk9na2RDMzNzdVRiT013MU9seGg2N2FTZS1JYnlYR2ZuajhMLVQ5M2s1UlpRQ3o2OHJKcTczaWtN?oc=5",
+   "pub": "Wed, 09 Dec 2026 05:10:00 GMT",
+   "engine": "gnews",
+   "query": "대전 김장 나눔 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "광양장애인복지관, 2026년 송년한마당 ‘THE 감사, THE 행복’ 개최 - 뉴스미터",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HRGEzZWNuOG5FZ1B4b1BUM1VkWS1Da3ZvVVd3b2JzZ201V01DQmUwMEUwRTFyNVJoWFo4UmVNQ3JNRmhJRmRIdEF4c1dfTTFX?oc=5",
+   "pub": "Fri, 11 Dec 2026 11:03:33 GMT",
+   "engine": "gnews",
+   "query": "대전 복지관 가족 봉사 프로그램",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "강동구, '으뜸 자원봉사자 시상식' 개최 - 한국장애인신문",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4teVZmRU1NWlozNVhlODNVNURpTVBVZExSRlhBbUtuSmthV19iNmVRQ0FXcExNSGxOeVNnMm5yZmtzUkNQVUZaMXNXWFNtaHljSEJ1QnIyajg1VkZZNnNZa044dGNib1U4dnRCUGFURTN3bU5ZT1HSAXhBVV95cUxPRG82dzJPRGhmeVF1VVdKZS1Ha1p5V25fLWY4MmZmTWQtZGR5X2VwQUl5MVpOSXVobzM2WUMxLThDMDFVenRFa2JnM19rbl9YN0d3OC1mTTl2bGkxRW1OSDRHY3g5MFNQa3ZMcF9uMUdLX1hWMHlmWFQ?oc=5",
+   "pub": "Fri, 11 Dec 2026 03:25:00 GMT",
+   "engine": "gnews",
+   "query": "대전 자원봉사센터 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "경남 자원봉사자 600여 명 한자리에... 한 해 나눔의 가치 되새겨 - 한국미디어뉴스통신",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9adDNZRXBfY05QanpJWElxVmdoR1hsX1pGVnJTVHVlMnhHREZFcjJiRVV4d2Y1em5sMkxzYV9reTRnZnI1V1BnUXEwa01lQTdVWmFEdXdRRHVNMm1jSGRzSVlDS0l6ZlBwbUFVbg?oc=5",
+   "pub": "Tue, 08 Dec 2026 09:52:58 GMT",
+   "engine": "gnews",
+   "query": "대전 자원봉사센터 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "조폐공사, 기부문화 조성 유공 대전광역시장 기관표창 수상 - 데이터투자",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nUm1jck9pMkxzbFZTbzYyUXBwYXFSaUZTQTRQelo4c3BKVDhXLU9RSGFOMWVSM2xGcGM3X0JpdmhDZW9KcktHR2lmX1RkWm9nSXlWVHJPS3lsbEppYUNvLU85QW5mb19JU2lRcVRaZHc?oc=5",
+   "pub": "Wed, 09 Dec 2026 04:15:40 GMT",
+   "engine": "gnews",
+   "query": "대전 자원봉사센터 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "대강면 지역사회보장협의체, KBS ‘동행’ 출연 가정에 따뜻한 손길 - 경남포스트",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmeXRYV3YwdmprWkc1bHJrV3V0SFZKQTE1YW9nYXZyU2ZUaThkcEtPT0taRE5hWThva3RxZlJVVVEteU5YMmZJaWpWUFh5VXNz?oc=5",
+   "pub": "Thu, 10 Dec 2026 22:17:00 GMT",
+   "engine": "gnews",
+   "query": "대전 자원봉사센터 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "양산시, ‘2026년 양산시 자원봉사자 한마음대회’ 개최 - 뉴스미터",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YR0R3ZWZMR0YzMEpUdGRrcmhiU2ZLTGlZX20zdHo0QnQ0TXhlTHdGVHRtMWVUZUsxMUVOdS0xdjlFTzhJcTMtWW1YQ1JuN2Jl?oc=5",
+   "pub": "Mon, 14 Dec 2026 09:42:30 GMT",
+   "engine": "gnews",
+   "query": "대전 자원봉사센터 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "센터정보 : 대전 > 대전시 가족센터, 행사기간 : 2026-08-26 ~ 2026-12-05, 접수기간 : 2026-05-04 10:00 ~ 2026-11-01 00:00, 참여대상 : 대전 지역 사회복지시설 및 취약계층 대상 기관, 지역사회 공익활동 및 사회적 가치 실현을 목적으로 하는 비영리기관, 참가비용 : 무료, 회기정보 : 총 1회차 / 1회차,",
+   "url": "https://daejeon.familynet.or.kr/center/lay1/program/S295T322C323/receipt/view.do?seq=195383",
+   "engine": "naver_web",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "반려견 코코를 떠나보낸 어머니는 여주의 유기견 보호소에서 밤비를 새 가족으로 맞았고, '진심'이라는 새 이름을 지어 줬어요. 밤비의 입양은 전현무가 이주승의 연락을 받고, 펫로스로 힘들어하는 어머니와 이주승을 자신이 꾸준히 봉사하... 기안84 어머니, MBC '나 혼자 산다' 펫로스와 새로운 반려동물 입양 반려동물을 먼저 떠나보낸 뒤 겪는 슬픔을 펫로스라",
+   "url": "https://blog.naver.com/ssellena/224516422774",
+   "engine": "naver_blog",
+   "query": "대전 유기동물보호소 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "안녕하세요, 유기햄스터를 위한 봉사단체 내반지 입니다 가족을 찾고있는 유기햄스터 '흑임자' 유기햄스터에 대한... 같습니다 보호소에 유기햄스터 입소 - 봉사자/임보자/입양자 모집(임보자/입양자를 대상으로 환경조건 확인) - 보호소에서... 작은 동물일수록 스트레스에 취약합니다) 따라서 적절한 환경조건(용품)을 구비하였는지를 인증요청드리고 있습니다 2. 보다",
+   "url": "https://blog.naver.com/naebanzi/224516360933",
+   "engine": "naver_blog",
+   "query": "대전 유기동물보호소 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "반려동물을 가족으로 맞이했다면 끝까지 책임져야 한다는 점을 다시 한번 생각하게 하는 변화예요. 유기견 보호소인 줄 알았는데 펫숍? 최근에는 유기동물 보호시설처럼 운영하면서... 이 밖에도 군견이나 구조견처럼 사람을 위해 일해 온 봉사동물의 은퇴 이후 보호와 치료 등을 지원할 법적 근거가 마련됐어요. 이번 동물보호법 개정은 동물학대가 발생한 뒤의... 새 창",
+   "url": "https://blog.naver.com/k_eunju/224516156855",
+   "engine": "naver_blog",
+   "query": "대전 유기동물보호소 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "꾸준히 유기견 보호소 봉사활동을 이어오고 있는데요. 이번에는 이주승과 이주승의 어머니도 함께했어요. 지난 3월 이주승의 가족은 11살 반려견 코코를 무지개다리 너머로 떠나보냈는데요. 코코를 떠나보낸 뒤 힘들어하시는 어머니를 위해... 반려마루 여주는 경기도에서 운영하는 반려동물 복합문화공간으로 유기동물 보호와 입양, 교육 등의 프로그램을 운영하는... 새 ",
+   "url": "https://blog.naver.com/yoon2soop/224516082352",
+   "engine": "naver_blog",
+   "query": "대전 유기동물보호소 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "12월 14일 공개된 유기동물 초상화 13점 이야기입니다. MBC 나 혼자 산다 677회에서 반려견 순무와 산길을 달리던 전현무의 하루가 시청률 5.4%를 끌어올리며 훈훈함을... 선순환을 만든 봉사와 데일리 워치 선택 팁 이번 회차에서 이주승 어머니가 보호소의 밤비를 새 가족으로 맞아 진심이라는 이름을 지어준 장면은 따뜻한 여운을 남겼습니다. 전현무...",
+   "url": "https://blog.naver.com/tatatiti0112/224515945168",
+   "engine": "naver_blog",
+   "query": "대전 유기동물보호소 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "안녕하세요, 유기동물 임보·입양 플랫폼 핌키(Pimkey)입니다. 임보 아이가 집에 어느 정도 적응하고 나면, 임보자분들이... 받거나 가족이 귀가할 때, 열린 현관문 틈으로 순식간에 뛰쳐나가는 경우가 정말 많습니다. 중문이 없다면 현관 앞에 안전문(펜스)을 반드시 설치해 이중 차단막을 만들어 주세요. 차에서 내릴 땐 '리드줄 먼저' 잡기 병원에 가거나 이",
+   "url": "https://blog.naver.com/pimfyvirus/224515779793",
+   "engine": "naver_blog",
+   "query": "대전 유기동물보호소 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "이주승 어머니의 마음을 연 '밤비' 입양 이번 방문의 가장 뜻깊은 결실은 새로운 가족의 탄생이었습니다. 반려견 코코를 상실한 상처로 아파하던 이주승의 어머니가 유기견 밤비를... 관심과 봉사가 꼭 필요합니다. 전현무 유기견보호소 방문 소식은 많은 사람들에게 유기동물 보호에 대한 인식을 높이는 계기가 되었습니다. 아이들에게 따뜻한 손길을 내밀고 싶다면 이번.",
+   "url": "https://blog.naver.com/turningpoint2025/224515123170",
+   "engine": "naver_blog",
+   "query": "대전 유기동물보호소 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "함께 유기견 보호소 봉사에도 나섰어요. 반려견 코코를 떠나보내고 힘들어하던 어머니를 위해 견사를 치우고 배변 패드를 갈고 산책까지 했거든요. 전현무도 또또를 보낸 기억이 있어 그 마음을 알겠다고 했고요. 어머니가 새 가족으... 유기견들을 직접 그린 2027년 달력 '무력'을 무료로 나눠 줄 계획도 밝혔어요. 지난해 구조된 유실·유기동물은 9만... 새 창",
+   "url": "https://blog.naver.com/snfour6/224513991680",
+   "engine": "naver_blog",
+   "query": "대전 유기동물보호소 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "■ 보호소에서는 무엇을 했을까? 출처: Unsplash 입양 상담보다 봉사를 먼저 했어요. 세 사람은 전현무가 평소 다니는 경기 여주의 유기견 보호소를 찾았어요. 견사 바닥을 청소하고... ■ 유기동물 입양, 숫자로 보면? 출처: 직접 제작 보호소에 들어온 동물 중 새 가족을 찾는 건 4마리 중 1마리꼴이에요. 지난해 전국 지자체 보호센터에 들어온 유실·유",
+   "url": "https://blog.naver.com/1001ggaa/224513532978",
+   "engine": "naver_blog",
+   "query": "대전 유기동물보호소 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "• 사업지역: 의정부시 전 지역 • 사업대상: 12세 이하(초등학생 이하) 취약계층 아동 및 가족, 임산부 (기초생활수급자, 차상위계층, 한부모가족 등) • 지원내용: 가정방문을 통한 인적·욕구·양육환경 및 아동발달 사정, 지역자원 연계 맞춤형... 시립 봉사단과 지역 자원봉사자분들의 역할이 큽니다. 문화체험 나들이부터 학습·생활 지원까지, 아이들의 눈높이",
+   "url": "https://blog.naver.com/k14oxygen_/224516301672",
+   "engine": "naver_blog",
+   "query": "대전 가족 자원봉사 초등학생",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "행사에는 허태정 대전시장과 조성칠 시의회 의장, 김영태 시 자원봉사연합회장, 새싹키움장학회 공동대표인 정재원... 장학금 지원뿐 아니라 초등학교 신입생에게 안전우산을 전달하고, 지원이 필요한 가정에 생필품과 도서를 지원하는 등 다양한 나눔 활동을 이어오고 있다. 지역 어르신을 위한 국수 봉사도 꾸준히 실천하고 있다. 허태정 대전시장은 “학생들... 새 창 ",
+   "url": "https://blog.naver.com/kkolji-sisun/224516013291",
+   "engine": "naver_blog",
+   "query": "대전 가족 자원봉사 초등학생",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "24일까지 모집합니다 연말이 되면 동네 주민센터 게시판에 '2027년 노인일자리 참여자 모집' 안내문이 붙기 시작합니다.... 노인공익활동사업은 노노케어(어르신이 다른 어르신을 돌보는 활동), 스쿨존 안전지킴이, 환경정화처럼 지역사회에... 사업에 참여해, 근로계약에 따른 급여를 받는 방식입니다. 정확한 금액과 활동 시간은 지역 모집 공고마다 조금씩 다를 ",
+   "url": "https://blog.naver.com/buksil4936/224515878341",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "모집 전체 인원은 노인공익활동사업 1,262명, 노인역량활용사업 1,194명, 공동체사업단 291명을 합쳐 2,747명(59개 사업)이에요. 2) 노인공익활동사업, 13개 사업 1,262명... 모두 환경정화·방역 중심의 비교적 가벼운 활동이라, 체력 부담이 적은 쪽을 찾으시는 분께 맞아요. 활동시간이 더 많고 보수도 더 높은 유형이 궁금하시면, 다음 소제",
+   "url": "https://blog.naver.com/jrm2013/224515734560",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "이상 참여자(노인일자리 내 중복참여 불가) ▶ 노인일자리여기 등록 공고 (2027년, 경북 상주시 45건, 확인일 2026.12.14) ■ 상주시니어클럽 (문의 054-535-0142) · 지역사회환경개선봉사 (공익활동) - 모집 155명 / 접수 11.30~12.17 / 접수중 · 교육시설봉사 (공익활동) - 모집 165명 / 접수 11.30~12.17 ",
+   "url": "https://blog.naver.com/alluwants/224515375339",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "65세 이상 노인일자리 급여 및 사업 종류 노인일자리 사업은 어르신들의 경제적 부담을 줄이고 사회활동 참여를... 노인일자리 사업 유형 - 노인공익활동사업: 환경정화, 교통안전 지도, 노노케어 - 노인역량활용사업: 복지시설, 교육시설... 선착순 모집이 아니라 소득 수준, 활동 능력, 관련 경력 등을 종합적으로 평가하여 참여자를 선발합니다. 선정 결과는 2",
+   "url": "https://blog.naver.com/mjsung10b/224514621110",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "이상 참여자(노인일자리 내 중복참여 불가) ▶ 노인일자리여기 등록 공고 (2027년, 울산 동구 58건, 확인일 2026.12.14) ■ 울산동구시니어클럽 (문의 052-235-5501) · 녹색교실만들기 (공익활동) - 모집 12명 / 접수 12.7~12.15 / 접수중... 15 / 접수중 · 온동네초등돌봄지원 (역량활용) - 모집 38명 / 접수 12",
+   "url": "https://blog.naver.com/alluwants/224515285336",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "그래서 아래 내용은 선발 기준이 아니라 신청과 참여를 준비하기 위한 조언이에요. 신청 전에 1월 31일부터 2월 3일까지의 일정과 출발공항을 먼저 정해 두세요. 환경·아동·복지 중 관심 분야와 관련 경험을 짧게 정리해 두면 좋아요. 운영팀에 관심이 있다면 조별 활동에서 맡았던 역할을 떠올려 보고, 모집 방법과 맡게 될 업무를 문의해 보세요. 결제하기... ",
+   "url": "https://blog.naver.com/plus_alpaca/224515263908",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "③ 공고의 참여 조건을 읽고 신청하세요 공고 상세에서 성인·청소년 등 모집 대상과 활동 내용을 확인하세요. 같은 환경정화 활동이라도 활동 범위와 필요한 복장이 다를 수 있어요. 별도 교육이나 추가 서류 안내가 있으면 신청 전에 준비할 수 있는지 살펴보세요. ‘신청하기’를 누른 다음 날짜 선택 화면이 나오면 참여할 날을 골라 신청을 마치세요. 오전·오후가..",
+   "url": "https://blog.naver.com/rhrmzkz/224515242718",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "2027년 노인일자리 참여자 모집이 시작되었습니다. 공원 청소만 있는 것이 아닙니다. 카페, 도시락, 학교 급식 도우미, 어린이집 도우미, 교통안전 등 다양한 일자리가 있습니다.... 및 활동 보조 시민안심지원단 40명 환경정화, 버스정류장·운동기구 소독 약품수거지원단 30명 경로당·보육시설 폐의약품 수거, 홍보 ⑥ 부산진시니어클럽 ☎ 051-893-906",
+   "url": "https://blog.naver.com/nobleyoon2/224513725486",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "2027년부터는 처음 참여하는 분의 가점이 늘고 활동 역량 배점도 커졌어요. 소득에 따른 점수 차이도 더 분명해졌고요. 올해 처음 신청하신다면 해볼 만해요. 등굣길 아이들의 안전을 지키는 노인일자리 참여자들 · 사진=정책브리핑 정책기자단(공공누리) ⑤ 신청 전에 챙길 것 ✔ 신분증 ✔ 기초연금 받고 있는지 미리 확인 ✔ 지역마다 모집 일자리가... 새 창 ",
+   "url": "https://blog.naver.com/assistant_ly/224515114288",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "참여할 수 있습니다. 2. 노인일자리 종류와 활동 내용 일자리 종류 주요 활동 내용 노인공익활동사업 환경정화... 2027년 노인일자리 신청기간 노인일자리 사업은 일반적으로 전년도 11월 말부터 12월 사이에 다음 연도 참여자를 집중... ※ 2027년 모집기간, 참여조건, 활동비 등은 지역별 공식 모집공고를 반드시 확인하시기 바랍니다. https://bl",
+   "url": "https://blog.naver.com/wlsanswk/224511220758",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "노인일자리 사업은 어르신들의 경제적 부담을 줄이고 사회참여 기회를 확대하기 위해 정부와 지방자치단체가... 노인일자리 사업 유형 - 노인공익활동사업: 환경정화, 등하굣길 교통안전 지도, 노노케어 - 노인역량활용사업: 보육시설... 2027년에는 신규 참여자 가점과 활동 역량 평가 비중이 확대됩니다. 모집 기간을 놓쳤다면 추가 모집이나 대기자 등록 여부를..",
+   "url": "https://blog.naver.com/mjsung10b/224514587369",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "전주 효자 시니어클럽은 지역 어르신들의 경제활동과 사회참여를 지원하는 노인일자리 전문기관입니다. 홈페이지를 통해 노인일자리 사업과 참여자 모집공고 및 신청자격을... 세부 모집인원과 접수 마감일은 해당 공고에서 확인해야 합니다. 전주 효자 시니어클럽 일자리 프로그램 전주천 환경정화 봉사 초등학교 교통안전 봉사 공원 환경관리 봉사 엄마손찐빵... 새 창 열림",
+   "url": "https://blog.naver.com/jbjegvudbz74328/224515044031",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "참가자 모집 능력, 기업 후원 네트워크 및 스포츠대회 운영시설 등을 활용하여 전국 각지에서 플러깅마라톤대회를 적극적으로 개최할 수 있을 것이다. 일반적인 마라톤대회 개최기업들은 참가비와 기업 후원금, 광고수익 등을 통해 대회를 운영하고 있으나 플러깅마라톤대회를 개최할 경우 기후에너지환경부로부터 환경정화 활동에 필요한... 새 창 열림",
+   "url": "https://blog.naver.com/forest__girl/224514201970",
+   "engine": "naver_blog",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "《冊府元龜》 卷一百八 〈帝王部·朝會第二〉 朝會第二 唐敬宗以長慶四年正月即位二月辛巳縗服受羣臣謁見於紫宸門外之西廊丁亥詔宜令三月三日御丹鳳樓仍令所司准式辛丑御紫宸殿羣臣初展入閣之儀五月詔停諸親王端午叅賀十月癸巳禮儀使奏來月二十三日冬至准故事山陵未祔廟並不合行慶賀之儀其朝賀皇太后請停又十二月乙未勅來年正月一日朝賀宜權停 당 경종께서 장경 4년 정월에 즉위하시고, 2월 신사에...",
+   "url": "https://cafe.naver.com/nakmin733212/14228?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTQyMjgsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgyfQ.JRFlk8MyGtw1kXst8OfZn-GCc7ISLwQfhzzDh5dW7-g&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "《冊府元龜》 卷八十七 〈帝王部·赦宥第六〉 한글 번역 1. 당 숙종(지덕 원년 ~ 건원 원년) 唐肅宗至徳元年七月甲子에 即位於靈武하시고 御南門하사 下詔曰 朕聞聖人畏天命者는 奉天時하고 知皇靈眷命하야 不敢違而去之하고 知厯數有歸하야 不獲已而當之라 하나니 在昔帝王이 靡不繇斯而有天下者也라 乃者에 羯胡가 亂常하야 京闕이 失守하매 天이 未悔禍하야 羣兇이 尚扇하더니 聖皇이 ",
+   "url": "https://cafe.naver.com/nakmin733212/14207?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTQyMDcsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgyfQ.3UFpmjnPyQup-3lOpve5naz91VRU5Ck7A3T49nifXT4&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "책 소개 ‘Labor는 AI에게, Work는 인간에게’ AI가 인간의 노동을 대신할 때 국가와 인간은 무엇을 해야 하는가 AI가 네 시간 걸리던 일을 1시간 만에 끝낸다면, 남은 시간은 누구의 것인가? 누군가 나 대신 출근해 주기를 바라면서도, 막상 AI가 내 일을 대신한다고 하면 불안해진다. 일자리가 흔들릴 때 월급과 생활은 물론, 내가 사회에서 맡아온 ",
+   "url": "https://cafe.naver.com/real21/3083106?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJlYWwyMSIsImFydGljbGVJZCI6MzA4MzEwNiwiaXNzdWVkQXQiOjE3OTcyNjk4NDE1ODJ9.vJ6uSwYrGPtddJOlzgKb87rjrfiEwv0fWu9QE1ECYjs&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "어머니는 대전 유성구의 작은 세탁소에서 일하는 마흔두 살이었고, 아버지는 다른 지역에서 근무해 평일에는 두 사람이 아이의 일을 함께 살피기 어려웠습니다. 아들은 같은 반 친구의 별명을 단체... 처음 가져오신 것은 학교에서 작성한 학생 확인서 사본과 채팅방 일부를 찍은 휴대전화 화면이었습니다. 어머니는 아들이 먼저 밀친 것은 아니라고 했지만, 저는 보호자의",
+   "url": "https://cafe.naver.com/ipfc/102358?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImlwZmMiLCJhcnRpY2xlSWQiOjEwMjM1OCwiaXNzdWVkQXQiOjE3OTcyNjk4NDE1ODJ9.Qjp1o3IpDIf92exhVHpc8frQctuFmd81p-LsaupYT80&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "《책부원구》 권61 송(宋) 왕흠약(王欽若) 등 편찬 제왕부(帝王部) 입제도 제2(立制度第二) 당 문종 태화 원년 5월 계유일에 좌신책군이 상주하기를 \"당군에서 남산 채조인 일 면을 주조하기를 청하옵니다\" 하니 이를 허락하였다. 2년 6월에 사방관에서 상주하여 인장 일 면을 내리기를 청하되 여전히 중서성 사방관으로써 명칭을 삼으니 이를 허락하였다. 3년 1",
+   "url": "https://cafe.naver.com/nakmin733212/14181?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTQxODEsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgyfQ.nk_S7MkeXMRJekUKk84K6cMW-5lVpq99JxGVNvm9zrI&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "현장에서 장방식 신천지자원봉사단 대전충청연합회장은 “우리는 가족이라고 볼 수 있지 않을까요?”라며 한 가족처럼 서로 사랑하고 돕는 자리를 만들고 싶었다고 전했어요. 또 김병구 대한노인회 대전서구지회장 역시 각박해졌다는 말 속에서도 이웃을 내 부모처럼 아끼고 섬기는 사랑이 지역 사회에 살아 있음을 실감했다고 밝혔어요. 뉴스나 어떤 이야기들을 보면, 세상이 빠",
+   "url": "https://cafe.naver.com/miniatureheaven/20823?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1pbmlhdHVyZWhlYXZlbiIsImFydGljbGVJZCI6MjA4MjMsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgyfQ.6S2Tbv6Tf71RZxD1XHU_azz4ZhmDCYd1OWUp2vQcjs8&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "희망입니다 지난 주말 12/12-12/13, 1박 2일간 제5회 희망김장나눔 봉사가 있었습니다 많은 가족님들의 나눔 덕분에 서울, 인천, 경기, 대구, 현풍, 제주 등 총 22곳에 70포기의 김치를 전하였습니다 그리고 귀한... 출발합니다 대전에서 먼 길을 달려오신 류지영님도 함께합니다 김치 나눔을 마치고, 가족님들과 함께하는 점심식사 시간입니다 대경가족님",
+   "url": "https://cafe.naver.com/livemyear/88036?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxpdmVteWVhciIsImFydGljbGVJZCI6ODgwMzYsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgyfQ.tqvJq4u5YEpMc1T-jYl7199cwzE7Lo1LqVyQT6hk9Zo&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "15:11 답글9공감/비공감7328 댓글 더보기 함께 볼만한 기자 10대 여성 다리 밑으로 떨어뜨린 20대 구속심사 추상철 기자 [단독]공소청 ‘착취형 범죄 전담팀’ 서울지역 시범운영…스토킹·교제폭력 초기 차단 허진무 기자 동영상00:26 청도군수 재선 위해 케이크 돌린 70대 집행유예 박진영 기자 전북 현장체험학습 지원 대책 기자회견 연 천호성 교육감 김",
+   "url": "https://cafe.naver.com/taiwan6/6779?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRhaXdhbjYiLCJhcnRpY2xlSWQiOjY3NzksImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgyfQ.sdKkKvA0uF_o27UTB1d5hST4T_SD-gJQ04ixzTNqVLg&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "9.(수)10:00~12:00 * 참여자 : 김미자 단장 외 15명, 봉사센터 사무국장, 팀장, 대리 2명 * 활동장소 : 대덕구청 청렴관 * 활동내용 : \"2026 대덕구 사랑의 온기 꾸러미 연말을 맞아 KT&G에서 물품을 후원해주셔서 대덕구 방재단은 대덕구청 청렴관에 모여 사랑의 온기 밀키트(150세트) 작업을 하였습니다. 이 150세트는 대덕구에 있는",
+   "url": "https://cafe.naver.com/32889111/29436?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjMyODg5MTExIiwiYXJ0aWNsZUlkIjoyOTQzNiwiaXNzdWVkQXQiOjE3OTcyNjk4NDE1ODN9.QyrTrgLWirjHxlV33fbBc1zwfXqH1ThuXJt6rks9RQE&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "만주국 황궁 만주국의 중앙 통치 기관들은 여러 차례 재조직되었다. 행정부(1934년 이후에는 황제)는 국가 통치 권한을 행사했으며, 그 하위 국가 기관으로는 행정부(1934년 이후에는 황실 근친부), 국무부, 희생 사무국, 참사회의, 참사관실, 참사관실 등이 있었다; 입법원, 통제원, 국무원, 군사자문위원회; 대법원과 대법원. 만주국의 행정 기관은 총리(1",
+   "url": "https://cafe.naver.com/dhleepaul/30397?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRobGVlcGF1bCIsImFydGljbGVJZCI6MzAzOTcsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.HHUcpsub_DEW5BFUXWA9Xjr46U_5yoGIl9LxXl7YDvg&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "행사 전 이모저모 정갈하고 품격있게 준비된 다구들과 선물꾸러미들이 놓인 테이블을 보면서 준비해 주신 분들의 노고를 짐작할 수 있었습니다. 박홍관 교수님께서 뜻 깊은 자리를 기록해 주시기 위해서... 이 모든 음식이 베풂과 나눔으로 준비되었습니다. 차관과 차회가 함께 20년이 넘는 시간을 건강하게 이어져 오는 이유를 여기서 찾으면 무리가 있을까요? 제 아내가",
+   "url": "https://cafe.naver.com/asaga77/1154?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFzYWdhNzciLCJhcnRpY2xlSWQiOjExNTQsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.Pv-oGm6vc-WTKWNtsktmULUlYkaKKGdseoz-fkL_Q0A&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "《민중이학연원고(閩中理學淵源考)》 권30 〈문충진서산선생덕수학파(文忠真西山先生德秀學派)〉 문충진서산선생덕수학파(文忠真西山先生德秀學派) [총설] 1. 한글 번역 《용촌어록》에서 맹자가 도통을 서술한 것을 논하며 이르기를 “견지·문지·지 도가 어찌 행함을 귀하게 여기지 않겠는가마는 ‘지’라고 말한 것은 정파가 긴요하기 때문이다. 마치 길 안내하는 사람이 길을 ",
+   "url": "https://cafe.naver.com/nakmin733212/14052?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTQwNTIsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.oyn2qcZOIBMFU_7N5XOaZV1ejwk77h9TnEhscQlLFBY&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "이번 주는 첫 번째로, 김성진 기자가 시민언론 민들레에 기고한 「탄핵 시작되자 \"내란 강경 대응하려 했다\"는 조희대」 글을 검토 두 번째로, 이명재 에디터가 시민언론 민들레에 기고한 「한준호 논란, 진짜 '도둑맞은' 것은 무엇인가」 글을 검토 세 번째로, 한승동 에디터가 시민언론 민들레에 기고한 「‘제조업 초강대국’ 중국, 인건비 뛰어도 질주 안멈춰」 글을",
+   "url": "https://cafe.naver.com/williamzzang/88691?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndpbGxpYW16emFuZyIsImFydGljbGVJZCI6ODg2OTEsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.JXr6D2NhFq8jCijDfTDuzT2TgIdQTAEsHTR1xSD7SUw&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "《민중이학연원고(閩中理學淵源考)》 권18의 〈주자천주문인병교유(朱子泉州門人并交友)〉 주자천주문인병교유(朱子泉州門人并交友) [총설] 【현토】 泉自唐歐陽四門先生開閩學之先迨五季俗敝波靡宋興此邦人文漸著賢哲踵生惟時周程派系多屬上游至子朱子臨莅同安闡明聖學崇獎名教泉之學士斌斌嚮風矣厥後陳後之劉叔文楊至之許順之親承言論蔡白石陳北溪遞衍師說與呂樸鄉丘吉甫後先輩出時謂之清源別派志乘載...",
+   "url": "https://cafe.naver.com/nakmin733212/14033?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTQwMzMsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.WHC1HkFU7wNLGFnrwTdtM-xPlkr2eqHLpXYkavd0BFk&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "신라의 운명을 바꾼 불멸의 명장 - 김유신 (金庾信, 595~673 /78세) [위키백과 /'26.12.08] 좌] 김유신(金庾信) 장군 표준영정 우] 1926년에 발간된 <조선명현초상화사진첩>에 실린 김유신의 초상화 김유신(金庾信, 595~673 /78세)은 신라의 무신(武臣)이다. 진평왕 때에 처음 출사하여 선덕여왕에서 문무왕에 이르는 다섯 조정을 거치",
+   "url": "https://cafe.naver.com/songsanalpineclub/3313?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNvbmdzYW5hbHBpbmVjbHViIiwiYXJ0aWNsZUlkIjozMzEzLCJpc3N1ZWRBdCI6MTc5NzI2OTg0MTU4M30.2Iq5E5ESyMzHM5eiDKcSe_FMd-y_9QW4GCoSVV_LLeM&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "[제12부] 송대 도학의 집대성자: 주희(朱熹) [1] 주희 회암선생 휘국문공(朱熹 晦菴先生 徽國文公) 표제 및 약력 원문 현토: 宋名臣言行錄外集卷十二 宋 李幼武 纂集 朱熹 晦菴先生 徽國文公 字元晦니 間或自稱曰仲晦라 世爲徽人이나 居紫陽山下하더니 父韋齋官遊建之政和하사 遂居焉하시니라 先生年十四에 韋齋歿하사 託孤於少傅劉子羽하시고 因居崇安縣屏山下하사 從遊於劉子翬하",
+   "url": "https://cafe.naver.com/nakmin733212/14006?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTQwMDYsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.vprz_BRO8wKmCLmDB0o23o0viwSQreTwbJPvej72tiw&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "가이드라인 만들기로 연합뉴스 금융위, 정부혁신 국민제안창구 개설…채택되면 내년 과제 반영 뉴스1 이억원 금융위원장, 주택공급 통합지원센터 개소 축사 여성경제신문 중앙회 저축은행 67곳 공동... 온기 나눔…연탄·난방유 전달 YTN 금융감독원, '해킹' 정보유출 현대카드·예탁결제원 현장점검 노컷뉴스 꾸준히 발생하는 보이스피싱…경찰, 금감원과 금융기관 점검 나",
+   "url": "https://cafe.naver.com/coactuary/2427?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvYWN0dWFyeSIsImFydGljbGVJZCI6MjQyNywiaXNzdWVkQXQiOjE3OTcyNjk4NDE1ODN9.iiSkfoWWuknV0a9UPNg3__aPxiLZFqshwyglCihVuHA&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "[1] 이성 토벌, 숙위군·전군 확충, 우당 대전과 말년·시호 원문 현토: 李成이 叛할 時에 江東大帥 呂頤浩가 駐軍左蠡하사 以 守其境하되 而 江南招討使 張俊이 方會諸將하사 議所以破賊하실 새 皆欲分道而 進이라 王이 時에 爲右軍都統制官하사 曰 兵分則 力弱이요 又 諸將이 位均하야 不相下라 하시다 岳飛도 亦密爲之定計하시다 俊이 乃急趨南昌하사 與賊으로 夾江而 營하시",
+   "url": "https://cafe.naver.com/nakmin733212/13987?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTM5ODcsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.YghkC8YN58II1sPQr_iYBbJR2FNu4iqpzm_HTA6rAH4&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "마트나 생활용품 매장의 구매 고객 사은품, 복지기관의 겨울철 나눔 행사처럼 많은 분에게 전달하는 경우 추천해 드립니다. 종이케이스 포장 개당 280원(VAT 별도)을 추가하면 종이케이스 포장을... ⑦ 봉사단체 및 관공서 핫팩이나 무릎담요 등과 함께 겨울철 방한용품 꾸러미를 구성할 때도 추천해 드려요. ⑧ 미용실 및 뷰티숍 단골 고객에게 연말 감사 인사를 ",
+   "url": "https://cafe.naver.com/birch1004/173?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJpcmNoMTAwNCIsImFydGljbGVJZCI6MTczLCJpc3N1ZWRBdCI6MTc5NzI2OTg0MTU4M30.E6v-iJEyVqtXpBIxc77ErMtmCUb6AZYUv7kKvX735-c&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "onews | 2026.12.11 14:12 | 관련 2건 ▶ 원문보기: https://www.onews.tv/news/articleView.html?idxno=293733 ──────────────────────── ④ 대전시설관리공단 한밭수영장... siminilbo | 2026.12.11 15:46 ▶ 원문보기: https://www.siminilbo",
+   "url": "https://cafe.naver.com/pinkbrgd1/14732?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBpbmticmdkMSIsImFydGljbGVJZCI6MTQ3MzIsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.9PYVMxzbzPqhq3o73hHk12S8Y_TrzmBSve_ShvsuqW8&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "https://blog.naver.com/adevent/224513071337 1. [단독] “묵시적 합의 있었다”…던킨 가맹점주, 본사 상대 차액가맹금 소송 1심 패소 가맹점주 15명, 비알코리아 상대 ‘부당이득금 반환 청구 소송’ 진행 법원, 차액가맹금 묵시적 합의 인정 던킨 가맹점주들이 본사인 비알코리아를 상대로 제기한 차액가맹금 반환 소송에서 패소했",
+   "url": "https://cafe.naver.com/sbiznews/15190?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNiaXpuZXdzIiwiYXJ0aWNsZUlkIjoxNTE5MCwiaXNzdWVkQXQiOjE3OTcyNjk4NDE1ODN9.7jBpTTI0STccrl_S6PPnKGzsXKB9zeKzQ1e8SbjLExI&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "우리 도마1동의 자랑스러운 수상 오늘은 우리 도마1동이 대전시를 대표해서 청주에서 전국 주민자치 우수사례 발표회에 참석하는 날이다. 함께 식사도 하고 버스를 타고 청주까지 다녀왔다. 최우수상을 기대했지만 결과는 우수상! 상금 1억 2천만원을 행안부 장관이 시상해주었다. 최우수상이 되면 대통령상으로 상금이 3억인데 ㅎ 내가 참여하는 거주자우선주차 봉사, 작은",
+   "url": "https://cafe.naver.com/ghl153/10075?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdobDE1MyIsImFydGljbGVJZCI6MTAwNzUsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.Er8tHUhaC8PAERPavIp7ydrpzY8vLVn3sU4yi-gWi0o&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "️ 비가 와도 막을 수 없는 봉사 열정! ❤️ 서울, 부산, 대전, 창원 등 전국 각지에서 모여주신 24명의 봉사자님들! 궂은 날씨에도 아이들을 위해 견사를 구석구석 깨끗하게 청소해 주시고, 맛있는 간식까지 하나하나 나눠주셨어요. 덕분에 아이들은 겨울을 앞두고 깨끗해진 견사에서 맛있는 간식과 화식을 즐길 수 있게 되었답니다. 그리고 아이들의 겨울나기를 더욱",
+   "url": "https://cafe.naver.com/haman1004/3473?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhbWFuMTAwNCIsImFydGljbGVJZCI6MzQ3MywiaXNzdWVkQXQiOjE3OTcyNjk4NDE1ODN9.ZzJlYYmis9S7Pu52bNj8aF0VsRxsX1YKO_k7CPs-xzE&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "- 발표일: 2026년 12월 10일 (언론 보도 기준) - 봉사활동: 2026년 12월 5일, 대한적십자사 서울지사 서부봉사관 - 참여: 임직원 봉사동호회 '쉼'봉사 - 나눔: 빵과 쿠키 약 800개, 개별 꾸러미 포장 → 대한적십자사를 통해 취약계층 가정에 전달 예정 - 그 밖에: 기내 모금 기부금을 대한적십자사 인천광역시지사에 전달 - 평소 활동: 보",
+   "url": "https://cafe.naver.com/imcrew2/2130?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImltY3JldzIiLCJhcnRpY2xlSWQiOjIxMzAsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.PF4xFgn5SwgPDY5nYazTbUwNBEvyZfvTMFVDVrncyjI&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "안녕하세요, 엔플리입니다 「사회복지시설 완전 정복」 대망의 마지막 6편 — 정신건강 · 의료 · 교육복지 · 노숙인 분야 주요 취업처 5가지입니다! 이 분야는 사회복지시설과 유관기관이 섞여 있어서 법적 근거부터 정리하고 들어갈게요 시작 전에 — 법정 사회복지시설과 유관기관은 다릅니다 • 법정 사회복지시설: 「사회복지사업법」 제2조제4호의 사회복지시설로서, ",
+   "url": "https://cafe.naver.com/welfaremate/918?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndlbGZhcmVtYXRlIiwiYXJ0aWNsZUlkIjo5MTgsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.e0TnujU6RoV1MBs9fdGEgrwb1c5vK58Nr_mVnqzChzM&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "급여·보상부터 총무까지, 어떤 업무를 맡을까? 급여·보상, 총무·복리후생과 기타 인사·총무 공고를 모았습니다. 공고별 담당 범위와 근무 조건을 확인해 보세요. 2026년 12월 10일 기준 마감일이 있는 공고부터 빠른 순서로 살펴보고, 상시채용과 마감일 확인이 필요한 공고를 뒤에 정리했습니다. 공고별 담당 업무와 지원 조건을 확인해 보세요. 45건 · 마감",
+   "url": "https://cafe.naver.com/companyrecruit/122?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvbXBhbnlyZWNydWl0IiwiYXJ0aWNsZUlkIjoxMjIsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.rpqufvF_wNIOAsDvjmhu9l9hAPxvPoYu_SNyCtFMDrE&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "빌딩진영쌤아카데미가 2026 지역사회공헌 인정기업으로 선정되어, 12월 10일 열린 서울사회공헌대전에서 인정패를 받았습니다. 늘 저희의 활동을 지켜봐 주시는 회원 여러분께 감사한 마음으로 이 소식을 전합니다. 우리가 이어온 나눔을 인정받았습니다 지역사회공헌... 그 마음으로 시작한 활동이 ‘러브하우스’ 집수리 봉사입니다. 건물을 살피고, 공간을 고치고, 더",
+   "url": "https://cafe.naver.com/kkim9034/2781?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtraW05MDM0IiwiYXJ0aWNsZUlkIjoyNzgxLCJpc3N1ZWRBdCI6MTc5NzI2OTg0MTU4M30.4K2n9nTgm0tKSbTYPbHtZNH6sM_axn4Y05l_V3bXCbE&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "5조 전망…'55조 통합 생보사'로 비은행 날개 단다 보험매일 ABL생명, 후순위채 확충…기본자본은 과제 한국금융신문 [DCM] ABL생명, 적자 속 후순위채 최대 1400억…우리금융 후광 통할까 FETV [전속 설계사 육성] 내년 통합 앞둔 동양·ABL생명, 5000명 돌파 뉴시스 KB·한화손보, 금융취약계층 보호 앞장…KB라이프는 연말 나눔 데일리한국 ",
+   "url": "https://cafe.naver.com/coactuary/2425?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvYWN0dWFyeSIsImFydGljbGVJZCI6MjQyNSwiaXNzdWVkQXQiOjE3OTcyNjk4NDE1ODN9.atnxVh4SZVeoEQRvIquD4h0eredbSA7WOwsQeXgKpOY&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "한국 문화 사역 이번 한국문화 쇼설 클럽에는 일본에서 침술을 배우신 분, 한국의 의정부와 대전에서 1년 넘게 지내셨던 이란 부부, 그리고 한국에 여러번 다녀오신 60대 한국화를 배우던 학생과 교회 장로님이 오셔서 즐거운 시간을 가졌습니다. 이 한국문화 쇼설 클럽이 좋은 관계성으로 이어지고 이 지역 내의 다른 한국 사역자들과 잘 연결되어 가는 고리가 될 수 ",
+   "url": "https://cafe.naver.com/elroireh/36?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImVscm9pcmVoIiwiYXJ0aWNsZUlkIjozNiwiaXNzdWVkQXQiOjE3OTcyNjk4NDE1ODN9.WymF0Lox1fEzyBkIjPSh_ZQbqKg7YERh2Xxp4qoaFVc&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "송명신언행록 전집 권9 (宋名臣言行錄前集卷九) [표제 및 편찬자] 1. 한글 번역 송명신언행록 전집 권9 송나라 주자가 모으고 편집함. 2. 언토 宋名臣言行錄前集卷九 宋朱子(송주자)ㅣ 纂集(찬집)하다 3. 해설 《송명신언행록》 전집 제9권이다. 태종·진종·인종 치세에 직언 간쟁, 고문 운동, 경연과 전고(典故), 사법·재정·외교 현장에서 활약한 명신들인 전",
+   "url": "https://cafe.naver.com/nakmin733212/13942?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTM5NDIsImlzc3VlZEF0IjoxNzk3MjY5ODQxNTgzfQ.QbqT-bko_VVkIP8yWBRtg6QRHQM3W2wypRySj9dab-w&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 나눔 꾸러미 만들기 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "초등자녀와 봉사할 수 있는곳 있을까요? 가족이 함께 월 1회 정도 함께 봉사활동 하고싶은데 정보 주시면 감사하겠습니다.^^새 창 열림",
+   "url": "https://cafe.naver.com/jookjeonmom/1517263?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Impvb2tqZW9ubW9tIiwiYXJ0aWNsZUlkIjoxNTE3MjYzLCJpc3N1ZWRBdCI6MTc5NzI3MDA0NDc2Mn0.iQLyNhGOZvhl5dfmqPcz_XYiEHewU57aUJe2XH3Tr8w",
+   "engine": "naver_web",
+   "query": "대전 가족 자원봉사 초등학생",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "올해 4월부터 10월까지 대전에서 특별한 하천 정화 프로젝트가 진행되었다는 소식을 접했어요. HWPL 10지부와 IPYG, 그리고 지역 봉사단체들이 함께 마련한 이번 활동에는 누적 약 250명이 참여했다고 해요. 참가자들은 대청호 수변공원에 수질 개선을 위한 EM흙공을 직접 만들어 투입하고, 대전천과 유등천, 갑천을 차례로 돌며 하천변과 물속 쓰레기를 수거",
+   "url": "https://blog.naver.com/astory030/224491634448",
+   "engine": "naver_web",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "유등천 환경정화 봉사활동 2026-03-28토요일 오늘(3월 28일) 진행된 대전충청예술인마을 환경정화 활동에 참석하신 모든 분의 따뜻한 마음 덕분에 유등천이 더욱 깨끗해졌습니다. 활동 개요 일시: 3월 28일(토) 오전 10시 장소: 대전 중구 유등천변 (서남부 터미널 주차장 집결) 활동 내용: 유등천 자연보호 및 쓰레기 수거 봉사 제공 품목: 집게, 장",
+   "url": "https://blog.naver.com/asd029811/224232431995",
+   "engine": "naver_web",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "봉사자들은 대청호 수변공원에서 수질 개선을 위한 EM흙공을 투입하고, 대전천과 유등천, 갑천에서 하천 정화 활동을 펼쳤다고해요. 다리 밑 그늘, 허리 한 번 펼 새 없이 제가 산책하다 본 것도 딱 이런 모습이었어요. 햇빛도 잘 안 드는 다리 밑 풀숲에서 다들 고개를 푹 숙이고 있죠. 산책로에서 보면 깨끗해 보여도, 막상 수풀 사이에는 담배꽁초 하나씩 있잖아",
+   "url": "https://blog.naver.com/thesunofjune/224492234171",
+   "engine": "naver_web",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "* 1인당 최대지원금은 1팀당 최대지원금일수도 있으며, 상황에 따라 여러형태로 변하기때문에 본문 혹은 공고문에서 여행지원금 항목을 디테일하게 체크하시기 바랍니다.새 창 열림",
+   "url": "https://www.monthler.kr/programs/333196552598196224",
+   "engine": "naver_web",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "- 2021 주민참여예산 시민제안 사업 - 시민 모니터링단 1차 점검결과 - 2 - 2021 주민참여예산 시민공모 선정 사업 1차... 사업명 : 유등천동로 도로정비 7조(A) - 사업명 : 지하철에스컬레이터핸드레일자동살균기설치 7조(B) - 사업명... 홍보 활동을 통해 모집하고 있으나 신청 접수 저조 ○ 4개구 시행 시작 후 세부 사항 조율하여 신청 대",
+   "url": "https://www.daejeon.go.kr/cmm/Download.do?filePath=FileUpload%2FCommonBoard%2Fjumin11%2F20211012082901952.pdf",
+   "engine": "naver_web",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "교보교육재단새 창 열림",
+   "url": "https://www.kbedu.or.kr/",
+   "engine": "naver_web",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "가 수강생모집 및 선발. 대상 대 주부: 30~40□ 인원 명: 20□ 선발 명을 접수 받고 현장오리엔테이션을 실시하고 참가 설문을 받아 선발: 40□ 선발기준 현장오리엔테이션 소감문... 교육의 참여도와 향후 활동에 있어 가장 활발한 활동이 가능한 그룹 나 강의 진행. 차 기본 교육1□ 년 월 일 월 일 주 회 수 금요일 총 강 시간(2004 9 8 ~1",
+   "url": "https://www.kbedu.or.kr/bbs/data/kbedu_or_kr/ins_bbs2/2006050333548047.pdf",
+   "engine": "naver_web",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "단체를 모집합니다! 어떤 사업을 지원하나요? 마을 골목의 유휴공간을 활용해 안전 및 환경 문제를 해결하는 주민 주도형 사업으로 5인 이상 주민 모임(단체) 등이 참여할 수 있습니다. 이런 활동을 할 수 있어요! ✔️ 버려진 자투리땅을 꽃밭으로 만드는 게릴라 가드닝 ✔️ 상습 쓰레기 투기 지역 개선 ✔️ 주민들이 함께 만드는 참여형 꽃 벽화 그리기 등 우리.",
+   "url": "https://blog.naver.com/gwangjuseogu/224426066687",
+   "engine": "naver_web",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "2026 청소년어울림마당 「FESTA ON!」 2회차 「ECONOMY ON!」 참가자 모집 경제, 어렵고 복잡하게만 느껴졌나요? 이번에는... 사전신청 바로가기 https://naver.me/FLE1K1VL ※ 보호자도 참여를 희망하시는 경우 자녀의 신청서를 먼저 작성한 후... 체험하고, 배우고, 직접 질문하는 특별한 하루! 9월 5일, 평송에서 만나요!",
+   "url": "https://cafe.naver.com/happy1555/91778?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhcHB5MTU1NSIsImFydGljbGVJZCI6OTE3NzgsImlzc3VlZEF0IjoxNzk3MjcwMTcxOTU2fQ.TMUXkzI30aeh4OC9HxZNW2jSwlCOh8Elng8DLFWhqvY",
+   "engine": "naver_web",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "3·8민주의거기념사업회, 최우영 전 충남대 교수 제10대 회장 선출 ; 이양희 회장, 일신상 이유로 사임…1960년 3·8민주의거 참여자인 최우영 회장 취임 좌) 최우영 신임 회장 / 우) 이양희 전임 회장 (사진=성충모새 창 열림",
+   "url": "http://hfm.or.kr/77/?keyword_type=all&keyword=",
+   "engine": "naver_web",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "이번 진천탐정사무소 정회원 모집의 핵심 가치는 ‘억울한 피해자 편에 서는 합법적 민간조사 봉사’다. 법의 사각지대에서 홀로... 특히 진천탐정사무소는 기존 일부 흥신소나 심부름센터의 음성적이고 불법적인 행태와 단호히 선을 긋는다. ‘믿음·신뢰·정직’을 3대 핵심 조건으로 내세우는 한국탐정연맹본부의 체계적인 시스템 아래 운영되는 민간조사 봉사단체로서, 도청·",
+   "url": "https://cafe.naver.com/workmania/5619?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndvcmttYW5pYSIsImFydGljbGVJZCI6NTYxOSwiaXNzdWVkQXQiOjE3OTcyNzAyMDE2OTd9.AP_caRfHqIPiGOL4RKAFXgxWKnfFA07-Rv96pZu8MBk&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "5부 노동 이후, Work의 시대 1장은 저자가 AI의 도움으로 집필 시간을 줄이고 그 시간을 강의와 가족에게 돌린 경험에서 출발한다. 2장은 돌봄과 배움, 창작처럼 임금으로 환산하기 어려운 활동까지 ‘Work’의 범위를 넓힌다. 3장은 고용 여부나 성과와 관계없이 사람의 존엄이 존중받아야 한다고 말한다. 4장과 5장은 누구나 자신에게 의미 있는 일을 선택",
+   "url": "https://cafe.naver.com/real21/3083106?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJlYWwyMSIsImFydGljbGVJZCI6MzA4MzEwNiwiaXNzdWVkQXQiOjE3OTcyNzAyMDE2OTd9.-3jF3hQgLmRjNEzHKfAXKbmNN2wP2VhXYoAN6EDJBd4&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "공원 환경정비, 경로당 관리, 스쿨존 봉사, 독거노인 돌봄 등의 일자리가 마련되어 있습니다. 노인역량활용사업은 월 60시간씩 10개월 동안... 행정복지센터 : 478명 ▶ 유성구남부노인복지관 : 426명 ▶ 한국노인의전화 대전지회 : 220명 ▶ 유성문화원 : 100명 ▶ 호동복지재단 : 45명 수행기관마다 모집하는 일자리와 세부 접수조건이 다르므로 방문",
+   "url": "https://cafe.naver.com/hotclipissue/137?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhvdGNsaXBpc3N1ZSIsImFydGljbGVJZCI6MTM3LCJpc3N1ZWRBdCI6MTc5NzI3MDIwMTY5N30._v66qHQ0zK9moY6n7oTIOhcyh0_zKDtmU4yP7XxRKqA&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "<공기업 서포터즈 149기> 모집 중 (~12/15까지) 모집기간기업명공고명 ~12/24 대전연구원 계약직(대전도시안전연구센터 육아휴직 대체인력) 채용 ~12/31 경상국립대학교병원 계약직 신입/경력(보건.... 서울시여성가족재단 계약직(연구원, 센터장) 채용 ~12/18 통일부 계약직(연말정산 사무보조) 채용 ~12/21 (재)밀양문화관광재단 밀양아리랑우",
+   "url": "https://cafe.naver.com/uccplus/2444960?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVjY3BsdXMiLCJhcnRpY2xlSWQiOjI0NDQ5NjAsImlzc3VlZEF0IjoxNzk3MjcwMjAxNjk3fQ.qDOpS05mggkKMGsdlSvGchxZWf_QI7R5WLWm79doryc&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "<공기업 서포터즈 149기> 모집 중 (~12/15까지) 모집기간기업명공고명 ~12/21 국가보훈부 대구지방보훈청 제대군인지원센터 무기계약직(공무직(직업상담) 2명) 채용 ~12/30 인사혁신처... 주택관리공단 대전충남지사 정규직(공동주택 관리) 채용 ~12/22 국토교통부 대전지방국토관리청 무기계약직(도로보수원 8명) 채용 ~12/21 경찰청 인천광역시",
+   "url": "https://cafe.naver.com/uccplus/2444958?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVjY3BsdXMiLCJhcnRpY2xlSWQiOjI0NDQ5NTgsImlzc3VlZEF0IjoxNzk3MjcwMjAxNjk3fQ.CxxXyspw4hDVnwEsB5OVbq26ZbiMQYn3uWgA_RE1voM&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "해병대 제423기 부사관후보생 모집 총정리｜지원자격, 단기복무장려금 1,000만원, 면접평가 및 합격 전략 안녕하세요. 국내 1위... 지원자의 진로설계부터 모집전형 분석, 지원서 작성, 자기소개서 첨삭, 제출서류 검토, 필기시험, 면접평가, 체력평가에 이르기까지... 부사관후보생을 모집합니다. 이번 제423기 해병대 부사관후보생 모집은 2026년 12월 ",
+   "url": "https://cafe.naver.com/mileadersofficial/3278?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1pbGVhZGVyc29mZmljaWFsIiwiYXJ0aWNsZUlkIjozMjc4LCJpc3N1ZWRBdCI6MTc5NzI3MDIwMTY5N30.7gX_MLFlyYAJKffr7p_4rs8wH9VAiPvRDl076zYbvGc&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "** 대전광역시 시내버스 시민모니터단 모집 공고를 스크랩하여 공유드립니다. 활동시간은 봉사활동 시간으로 인정 되며, 주 이동수단이 버스인 입주민 분은 모니터단에 관심 갖어주시면... 장소: 대전청소년위캔센터 대강당(대전광역시 동구 대전천동로 508) ■신청방법(전화 및 이메일 신청불가) 직접접속: 주소창에 복사, 붙여넣기 →https://bit.ly/202",
+   "url": "https://cafe.naver.com/purplez3ny1/18175?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InB1cnBsZXozbnkxIiwiYXJ0aWNsZUlkIjoxODE3NSwiaXNzdWVkQXQiOjE3OTcyNzAyMDE2OTd9.t8Va3_LPuMNGKS7bt7HHxf-Tt-lgsot8BMTqYzz9WR8&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "박찬대 인천시장은 11일 오후 5시 서울 중구 한국프레스센터 국화실에서 신용한 충청북도지사, 박수현 충청남도지사 14:44인천시, 제44회 문화상 8개 부문 수상자 8명에 상패 인천시가 지역 문화예술과... 10일 질병관리청 수도권질병대응센터가 공개한 수도권 주요 음주지표 분석 결과에 따르면 지난해 17:58길병원 2위·인하대병원 3위…인천 의료기관, 상급",
+   "url": "https://cafe.naver.com/greenb0k6k/203467?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMzQ2NywiaXNzdWVkQXQiOjE3OTcyNzAyMDE2OTd9.pqzHUN6cd04TqY_HYpkqe1IvK6QF83RyCjIObeqBNZ0&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "만주국 황궁 만주국의 중앙 통치 기관들은 여러 차례 재조직되었다. 행정부(1934년 이후에는 황제)는 국가 통치 권한을 행사했으며, 그 하위 국가 기관으로는 행정부(1934년 이후에는 황실 근친부), 국무부, 희생 사무국, 참사회의, 참사관실, 참사관실 등이 있었다; 입법원, 통제원, 국무원, 군사자문위원회; 대법원과 대법원. 만주국의 행정 기관은 총리(1",
+   "url": "https://cafe.naver.com/dhleepaul/30397?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRobGVlcGF1bCIsImFydGljbGVJZCI6MzAzOTcsImlzc3VlZEF0IjoxNzk3MjcwMjAxNjk3fQ.8H80fuQX9F3hr35mbqWw5gjtDiwaHM5Iymodsxt5N5g&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "자원봉사자들에 의해 결성하기로 결정했다. 이는 붉은 경비대의 종말과 붉은 군대의 창설을 의미했다. [6] 붉은 군대는 주로 농민들로 구성되어 있었으며, 농민 가족들은 배급을 보장받았고 농장에서 일하는 데 도움을 받았다. [7] 이로 인해 아직 집에 남아 군대에 입대할지 망설이는 농민들이 모집 센터를 가득 메웠다. [8] 역사 러시아 내전 자세한 정보: 러시",
+   "url": "https://cafe.naver.com/dhleepaul/30395?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRobGVlcGF1bCIsImFydGljbGVJZCI6MzAzOTUsImlzc3VlZEF0IjoxNzk3MjcwMjAxNjk3fQ.oLusiK7U_PukBNoi3dVzGGQCPL51IstoSWqp6WSv6AI&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "콜센터 : 1877-8257 지역별 운행구역, 호출시간 및 승하차 정류장은 다를 수 있습니다. 제주도 공식 안내 https://jeju.go.kr/lifecycle/policy/list.htm?act=view&page=9&seq=105 차량 없이 제주 시골마을에서 한달살기를 계획하고 있다면 숙소 주변 옵서버스 운행 여부를 미리 확인해 보세요. ━━━━━━━",
+   "url": "https://cafe.naver.com/jejusch/160263?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplanVzY2giLCJhcnRpY2xlSWQiOjE2MDI2MywiaXNzdWVkQXQiOjE3OTcyNzAyMDE2OTd9.1EnWrSIkOPt6-DX2HjIT4oCrFUO1E61c6GrViWn6T3c&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "(새 창에서 열림) (새 창에서 열림) 지구환경 나라사랑 국민운동본부(새 창에서 열림) 새 글 5(새 창에서 열림) 글제목주민세나 관리비 조달로 적법한 복지저층의 범국가적 주거인에 대한 각종 갑질적인 고압적 자기 개인주의 봉사자존의 반향과 주민위반 비판일변도... marado2352분 전(새 창에서 열림) 글제목[기고 칼럼] 주객전도된 아파트 관리 행정, ",
+   "url": "https://cafe.naver.com/knnu117/955?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtubnUxMTciLCJhcnRpY2xlSWQiOjk1NSwiaXNzdWVkQXQiOjE3OTcyNzAyMDE2OTd9.jkji52HiFAza7s6liXPQPa1p5b3ggod6IJqpczeW67U&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "수고비있음) 자차있으신분 우선 ♡♡♡♡♡♡♡♡♡♡♡♡♡♡ 올해부터 저희연구소는 푸드연구소봉사단모집을 합니다. 나눔을 추구하는... 아빠랑아이랑푸드아트테라피 #가족푸드아트테라피 #자원봉사자모집 #부산아동요리지도자 #기업힐링푸드아트테라피 #푸드아트테라피박경란 #푸드테라피진로교육 #부산시교육청푸드아트데라피 #부산아동요리강사구인 #아동요리방과후강사구인 #문화센터강",
+   "url": "https://cafe.naver.com/mom119/180707?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vbTExOSIsImFydGljbGVJZCI6MTgwNzA3LCJpc3N1ZWRBdCI6MTc5NzI3MDIwMTY5N30.A_WWuShNMlwaEmM0J98nkDnwZ8DOUdxX5Eze1dZ0O8A&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "■ 행사 개요 일시 : 2026년 11월 28일(토) 장소 : 곡성 빛마루센터 3층 다목적공연장 주제 : 기본사회와 국민주권, 읍면에서 시작 주최 : 사회적농업 전남광역거점농장, 읍면자치공동행동 협력 : 곡성군농촌공간지원센터, 지역재단 각자의 실천에서 우리의 고민으로 올해 전남광역거점농장으로 활동하면서 전남 곳곳에서 사회적농업과 주민생활돌봄을 실천하는 분들",
+   "url": "https://cafe.naver.com/socialfarmjeonnam/149?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNvY2lhbGZhcm1qZW9ubmFtIiwiYXJ0aWNsZUlkIjoxNDksImlzc3VlZEF0IjoxNzk3MjcwMjAxNjk3fQ.P5AEQhBjTaxAOlCUq0TE7q-EfV-HHus9Og21Ba5-SnI&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "초아봉사단 4기 해단식 개최 권선 수원시 권선구 평동 서울식품공업(주), 지역 복지시… 인계 인계 예술공원 내 수원... 1분기(1~3월) 문화… (모집) 2027. 영통청소년청년센터 1분기(1~3… 이재준 수원특례시장, “시민 누구나 일상에서 인권을... 7% 4 가족관계증명서 MBC · 시청률 5.9% 5 나혼자산다 MBC · 시청률 5.4% 요즘 뜨는",
+   "url": "https://cafe.naver.com/plantguide/27?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBsYW50Z3VpZGUiLCJhcnRpY2xlSWQiOjI3LCJpc3N1ZWRBdCI6MTc5NzI3MDIwMTY5N30.Xt2xAJ8a2lkp6RAuz67WmlsmaLcWurXbP2ZHhdVxaOs&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "자원봉사 활동 경험자 우대 - 컴퓨터 관련 활용 가능자 우대 - 장애인고용촉진 및 직업 재활법에 정한 장애인 우대 ※장기요양 방문요양서비스 제공자의 겸직 금지 4) 원서접수: ~ 12월 16일까지 5) 접수처: 제주시 월구1길 17-15(오라삼동) 반디노인복지센터 6) 문의: 064-702-7477 2. 정신장애인 직업재활시설 그루터기 1) 모집분야: 재활",
+   "url": "https://cafe.naver.com/jejucarein/133?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplanVjYXJlaW4iLCJhcnRpY2xlSWQiOjEzMywiaXNzdWVkQXQiOjE3OTcyNzAyMDE2OTd9.TRfqo23CKGENt0roldgRtcBDkUrHxTlet72Ap3jM3p8&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "생명보험(산업, 개별 생명보험회사) 연합뉴스 ABL생명 후순위채 수요예측 700억 모집에 2천억 참여 대한금융신문 ABL생명, 전속 설계사 3000명 돌파 한국금융경제신문 [기획] iM라이프, 해지위험 급증... 통합지원센터 개소 축사 여성경제신문 중앙회 저축은행 67곳 공동 전산망 직접 감시···금융위도 보안 지원 뉴시스 출범 후 정비 나서는 자본시장위…",
+   "url": "https://cafe.naver.com/coactuary/2427?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvYWN0dWFyeSIsImFydGljbGVJZCI6MjQyNywiaXNzdWVkQXQiOjE3OTcyNzAyMDE2OTd9.-tlYSxqQFijFhaYaZ2HcgAwcb5p70Lbztia7OW64zmc&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "◎ 성당 김장 담그기 봉사자 모집 ▷ 세척 및 속 넣기 : 세척– 2/6(주일) 오전 8시, 속 넣기-12/6(주일) 교중미사 후 (문의: 010-****-**** / 안희진 마리아) ◎ 2027년도 달력 배부 ▷ 전실에 있는 2027년도 달력을 각 세대별로 1부씩 가져가시기 바랍니다. ◎ 대전성모병원 종합검진 ▷ 대전성모병원 종합건강증진센터에서는 우리 교",
+   "url": "https://cafe.naver.com/gijisi8014/1158?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdpamlzaTgwMTQiLCJhcnRpY2xlSWQiOjExNTgsImlzc3VlZEF0IjoxNzk3MjcwMjAxNjk3fQ.DyIKkZaPPGZY9jYj-L1s1fl2eONqtcudbtj7MiX73ZE&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "누리봄봉사단, 일동경로당 찾아 어르신 일상에… 안산 안산페스타 방문객 늘고 만족도 높아졌다 안산 이민근 안산시장... 접수·휴관 <안산반다비체육문화센터 어울림 프로그램 장애인 우선… 2027-1차 안산골프연습장 레슨프로 모집 최종 합… 리콜... 0% 3 가족관계증명서 MBC · 시청률 5.5% 4 한국인의밥상 KBS1 · 시청률 4.3% 5 이혼숙려캠프 ",
+   "url": "https://cafe.naver.com/diabetes11/36?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRpYWJldGVzMTEiLCJhcnRpY2xlSWQiOjM2LCJpc3N1ZWRBdCI6MTc5NzI3MDIwMTY5N30.wliwj7f-l41AUWeHjiBaZCDvv254TWi813JvQem5atI&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "Q3 보건복지부 지정 수련기관 1년(1,000시간) 수련은 언제 모집하고 어떻게 선발되나요? 이 글을 끝까지 읽어 보시면 정신건강사회복지사 2급 법정 자격 요건과 수련 시간표, 고졸·전문대졸·대졸 학력별... 학점은행제 17과목 설계 시 '정신건강론', '정신건강사회복지론', '의료사회복지론' 우선 반영 관련 기관 현장실습·봉사: 160시간 사회복지현장실습",
+   "url": "https://cafe.naver.com/notj2/49202?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5vdGoyIiwiYXJ0aWNsZUlkIjo0OTIwMiwiaXNzdWVkQXQiOjE3OTcyNzAyMDE2OTd9.3oXwD3sKJdFKOQXJAu2MRzYYtyHto1v0S5I2LXChuKg&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "약사·약무 · 37건 기관 공고·조건 성균관대학교 삼성창원병원 공지 신규 약사 모집 공고 정규직 · 경상남도 창원시 마산회원구 팔용로... 마감 2026년 12월 18일 · 공고 상세 보기 → 국립암센터 야간약사(약제부) 신입·경력 · 계약직·기간제 · 경기 입원 및 외래환자의 처방전... 마감 상시채용 · 공고 상세 보기 → 충남대학교병원 계약직(전문계약",
+   "url": "https://cafe.naver.com/photo123456/40847?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBob3RvMTIzNDU2IiwiYXJ0aWNsZUlkIjo0MDg0NywiaXNzdWVkQXQiOjE3OTcyNzAyMDE2OTd9.SyVK-TkXkQjJRVsRJ1KPJCwLHlzD7johJi-mXzBd2xM&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "마감 2026년 12월 13일 · 공고 상세 보기 → 한림대학교성심병원 한림 대학교성심병원 영상의학과 인터벤션센터 임시직 간호사 채용 공고 계약직·기간제 · 경기도 안양시 동안구 한림대학교성심병원... 마감 2026년 12월 13일 · 공고 상세 보기 → 건양대학교병원 간호부 산부인과 전담 간호사 모집 경력 · 정규직 · 대전광역시 서구 관저동로 158 건",
+   "url": "https://cafe.naver.com/photo123456/40846?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBob3RvMTIzNDU2IiwiYXJ0aWNsZUlkIjo0MDg0NiwiaXNzdWVkQXQiOjE3OTcyNzAyMDE2OTd9.7O-EBYGA4yXNpQx91crmRAugLFmBkMcULDCHCZLBnKY&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "같은 시·군·구 안에서도 시니어클럽, 노인복지관, 대한노인회 지회, 행정복지센터 등 수행기관마다 모집하는 직무와 현장 접수 날짜가 다르므로 집에서 출퇴근하기 편한 기관과 일자리를 1~2곳 미리 골라... 신분증과 활동비를 수령할 본인 명의 통장 사본을 챙기고, 직역연금 수급자 및 배우자는 연금지급사실확인서와 가족관계증명서, 국가유공자·장애인·요양보호사·간호",
+   "url": "https://cafe.naver.com/alloftaxi/311?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbG9mdGF4aSIsImFydGljbGVJZCI6MzExLCJpc3N1ZWRBdCI6MTc5NzI3MDIwMTY5N30.Sxv8UqNMNQB4roJ-mJ9hBDQVqu8ZLe18kzSNml_XO0Q&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "연금지급사실확인서와 가족관계증명서, 국가유공자·장애인·관련 자격증 보유자는 해당 증빙서류를 함께 준비해 선발 배점 가점을 챙깁니다. 3단계 · 수행기관 방문 접수 또는 노인일자리 여기·복지로 온라인 신청 지자체별 모집 기한 내 평일 오전 9시부터 오후 6시 사이에 선택한 수행기관이나 주소지 읍·면·동 행정복지센터를 방문해 현장에 비치된 참여신청서와 개인정보",
+   "url": "https://cafe.naver.com/hotissuenews/2396?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhvdGlzc3VlbmV3cyIsImFydGljbGVJZCI6MjM5NiwiaXNzdWVkQXQiOjE3OTcyNzAyMDE2OTd9.2jPG_9CTGNFWWp0vQOTwYfCzEP3EL9y8a-il4yWxyu0&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "신입생 모집 글 보기 12.12(토) 마감 · [예산군] 예산군가족센터 모두가족봉사단(크리스마스 선물나눔 봉사) 글 보기 12.13(일) 마감 · [홍성군] 홍주문화관광재단 기간제근로자 채용 글 보기 12.14(월) 마감 · [홍성군] 광천읍 주민자치센터 프로그램 강사 모집 글 보기 · [예산군] 예산군 안전보안관 모집 글 보기 · [홍성군] 2027년 장",
+   "url": "https://cafe.naver.com/naepoaljiyu/1015?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5hZXBvYWxqaXl1IiwiYXJ0aWNsZUlkIjoxMDE1LCJpc3N1ZWRBdCI6MTc5NzI3MDIwMTY5N30.f88S04eX18c78IcdJyZ1VKzrD_OCwnJ4t_CBTLIEoGI&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "대전육아종합지원센터, 우수 보육프로그램 공모전 개최 대전시 가족지원 정책, 전국 무대서 빛났다 동물원에서 산타... 엄마·아이 대전신세계 임직원 봉사단, 크리스마스 앞두고 지역… 초록우산 대전 산타원정대, 아동 200명 소원선물… 나의... I) - 일요일 문 여는 약국 9:00~15:00 송강태평양약국 봉산동 11:00~23:00 도안365약국 상대동 9",
+   "url": "https://cafe.naver.com/flowerstore1/28?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZsb3dlcnN0b3JlMSIsImFydGljbGVJZCI6MjgsImlzc3VlZEF0IjoxNzk3MjcwMjAxNjk3fQ.w_rMQwNf1a_jyvvOdn-3K0rAXMav_RzuuLDoRqWvYkg&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "kr ------ -- 이승기 “갑작스러워 놀라셨죠?”…‘20억 기부’ 병원 찾아 한 일 서울대어린이병원 공연 이승기 “갑작스러워 놀라셨죠?”…‘20억 기부’ 병원 찾아 한 일 이승기 “갑작스러워 놀라셨죠?”…‘20억 기부’ 병원 찾아 한 일 가수 겸 배우 이승기가 자신이 4년 전 20억원을 기부했던 서울대어린이병원을 찾아 환아와 가족들 앞에서 깜짝 공연을",
+   "url": "https://cafe.naver.com/dlxogns01/457327?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRseG9nbnMwMSIsImFydGljbGVJZCI6NDU3MzI3LCJpc3N1ZWRBdCI6MTc5NzI3MDIwMTY5N30.BHTqWupeSRBWUjAzXkOsqReXfFBZCIMmDX4S2rPGsmw&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "정신건강복지센터(「정신건강복지법」 제15조에 따른 '기관 또는 단체'), 병원 사회사업실(「의료법」상 의료기관), 학교·교육청의 교육복지·Wee 사업(「초·중등교육법」)이 여기에 해당합니다.... 같은 법 제8조에 따라 교육감은 시·도학생맞춤통합지원센터를, 교육감은 교육지원청에 지역학생맞춤통합지원센터를 설치해야 해요. 다만 \"설치할 수 없는 특별한 사유가 ",
+   "url": "https://cafe.naver.com/welfaremate/918?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndlbGZhcmVtYXRlIiwiYXJ0aWNsZUlkIjo5MTgsImlzc3VlZEF0IjoxNzk3MjcwMjAxNjk3fQ.aPb_UGnNBl-iBSDECIRFZqDH0jV_o0zczCF1I4OBl9M&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "생계급여를 받고 있거나 가족의 직장건강보험 피부양자로 등록되어 있으면 안 되나요? A. 국민기초생활보장법에 따른 생계급여... 별도로 모집하는 어르신 소일거리 사업이나 상반기 공공근로 일자리가 순차적으로 열리므로 거주지 행정복지센터나 시니어클럽에 대기... 만 65세 이상 기초연금 수급자라면 동네 환경정비나 학교 앞 교통안전 봉사를 하는 노인공익활동사업을 ",
+   "url": "https://cafe.naver.com/brandnew1/418?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJyYW5kbmV3MSIsImFydGljbGVJZCI6NDE4LCJpc3N1ZWRBdCI6MTc5NzI3MDIwMTY5N30.8OVDlyuKjz4Z0tQRFTY6jJUUKZC2fJC5K9apgwLRje0&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "다만 직장가입자의 가족으로 등록된 건강보험 피부양자와 의료급여·주거급여·교육급여 수급자는 참여할 수 있으므로 본인의 가입... 수시 모집이 이어집니다. 마감일을 넘겼다면 거주지 시니어클럽이나 동 행정복지센터에 대기 등록이 가능한지 전화로 문의해 두시면... 만 65세 이상 기초연금 수급자라면 동네 환경정비나 초등학교 교통봉사를 하는 노인공익활동사업을 선택합",
+   "url": "https://cafe.naver.com/brandnew1/417?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJyYW5kbmV3MSIsImFydGljbGVJZCI6NDE3LCJpc3N1ZWRBdCI6MTc5NzI3MDIwMTY5N30._RQ5j7ww4vPyxDcN2pAL60uTKtfuMwSEYCdnZGoWR44&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 가족센터 가족봉사단 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "나아가 이 장에서는 해군 활동과 해상 활동을 함께 논의할 것인데, 이 두 문제가 서로 밀접하게 연관되어 있기 때문이다. 근세 서유럽과 달리 인도의 전략 책임자들은 전문적인 해전용... 1700년까지 인도 아대륙의 연안 지역은 주로 해외 대외 무역에 종사했다.³ 이 장은 해군력을 해상 활동, 항구 및 항만(배후지의 산물과 같은 자연지리적 요소 포함), 그리고",
+   "url": "https://cafe.naver.com/booheong/240004?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJvb2hlb25nIiwiYXJ0aWNsZUlkIjoyNDAwMDQsImlzc3VlZEF0IjoxNzk3MjcwNzc0NzU5fQ.hS1vKilFp9zjVQUylqFlhEdzKdgqVQyPxe1xr4jOSpI&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "인제시니어클럽 노인일자리 신청서 양식 인제시니어클럽에서 발표한 2027년도 노인일자리 모집공고에 따르면 참여신청서와 개인정보... 규칙적으로 활동하고 싶은 어르신이라면 노인공익활동사업을 고려해 볼 수 있어요. 사업단 주요 활동 우리마을지킴이 거리 환경정화 및... 이상 참여자 제한 부정수급 등 참여 제한기간 해당자 제한 인지지원등급 판정을 받은 경우에는 전",
+   "url": "https://cafe.naver.com/govern1004/11847?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdvdmVybjEwMDQiLCJhcnRpY2xlSWQiOjExODQ3LCJpc3N1ZWRBdCI6MTc5NzI3MDc3NDc1OX0.ptqm4E3Yt6GGE7w6qp_yXjlxnyK7al220BOQWUH8V9E&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "세 갈래, 나이 기준이 서로 달라요 노인공익활동사업 4,171명 65세 이상 기초연금 수급자가 대상이에요. 마을 환경 정화, 경로당 급식... 2026년 모집 인원 5,461명과 견줘 계산하면 13명 늘었고, 늘어난 쪽은 역량활용(1,140명에서 1,153명)이에요. 지금은 시니어클럽 사무실로 거제시니어클럽 공지에 따르면 집중 접수 기간이 끝난 뒤에는 시니",
+   "url": "https://cafe.naver.com/moajobs/109?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vYWpvYnMiLCJhcnRpY2xlSWQiOjEwOSwiaXNzdWVkQXQiOjE3OTcyNzA3NzQ3NTl9.ODFdm5f_OApvIeLpf7AISGRQwPeO-kczMC7X1PSkkMU&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "한 줄의 옛 신문 기사에서 시작된 한국 첫 영화의 추적기 1946년, 무대로 돌아온 20여 명의 명변사들 뭔 욕심보가 붙었었는지 2025년에는 모니터에 파노라마를 펼치보겠다는 욕심에 넓은 모니터를 찾았다가 정작 돈이 부족해서 38.5인치 QHD 커브드 게이밍 모니터를 설치 했다. 때문에 글을 쓸 때면. 화면을 수도 없이 겹쳐서 열어 젖히고 좌로 우로 위로 ",
+   "url": "https://cafe.naver.com/ufofloat/197547?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVmb2Zsb2F0IiwiYXJ0aWNsZUlkIjoxOTc1NDcsImlzc3VlZEF0IjoxNzk3MjcwNzc0NzU5fQ.IwJtWy5oYJ-xhoKf8DOHYeJvjDGxEi0QiRLC0kEmXfE&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "아름채노인복지관은 의왕역 환경미화와 질서유지를 맡는 의왕철도999, 대한노인회 의왕시지회는 경로당 급식 지원과 왕송호수·하천 환경정화 사업이 있었어요. 2027년 인원과 사업단은 아직... 신청 기간과 선발 결과 확인하는 곳 ① 의왕시청 누리집 공지사항 '2027년 노인일자리 및 사회활동지원사업 참여자 모집' 글에 모집기간, 유형별 활동비, 기관 전화번호가",
+   "url": "https://cafe.naver.com/moajobs/94?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vYWpvYnMiLCJhcnRpY2xlSWQiOjk0LCJpc3N1ZWRBdCI6MTc5NzI3MDc3NDc1OX0.lfTnZxftjvVGlA9I3UVNNZZDbsAljJEt37IkFO7y38I&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "생명보험(산업, 개별 생명보험회사) 연합뉴스 ABL생명 후순위채 수요예측 700억 모집에 2천억 참여 대한금융신문 ABL생명, 전속 설계사 3000명 돌파 한국금융경제신문 [기획] iM라이프, 해지위험 급증…자본관리 비상 데일리한국 KB라이프, 6000번째 소원 주인공과 특별한 하루…초등생 MC 꿈 응원 뉴스웍스 iM證 \"기업은행, KDB생명 합병 시 자본",
+   "url": "https://cafe.naver.com/coactuary/2427?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvYWN0dWFyeSIsImFydGljbGVJZCI6MjQyNywiaXNzdWVkQXQiOjE3OTcyNzA3NzQ3NTl9.pP5U3lYSzIKK2f4puUAq7TSUNDPQV_pPj1KUEmy2YkE&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "등 - 활동시간 : 월 30시간 - 활동비 : 월 29만 원 - 11개월 참여 시 : 총 319만 원 - 주요 업무 : 학교 교통안전지도, 환경정화, 경로당 지원... 미수급자도 참여 가능한 일자리가 있으므로 연령만으로 신청을 포기할 필요는 없습니다. ━━━━━━━━━━━━━━ ■ 출처 - 보건복지부 2027년 노인일자리 참여자 모집 보도자료(2026.11",
+   "url": "https://cafe.naver.com/insurancelimsungkyu/3080?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imluc3VyYW5jZWxpbXN1bmdreXUiLCJhcnRpY2xlSWQiOjMwODAsImlzc3VlZEF0IjoxNzk3MjcwNzc0NzU5fQ.7KuPEWceMlO0LkaWW-xLdoftx1uS7_SBrs2GyMX3yFw&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "하남시가 2027년 노인일자리 참여자 2,347명을 모집하고 있어요. 신청은 6개 수행기관에 직접 가서 해요. 하남시 공고 제2026-2148호(11월... 공익활동은 기초연금 확인서, 역량활용형은 복지카드나 국가유공자 확인서와 관련 자격증 사본, 공동체사업단은 이력서 1부를 더 챙기세요. 3. 신청 기간 다시 확인하는 곳 ① 하남시청 누리집 고시공고 공고",
+   "url": "https://cafe.naver.com/moajobs/72?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vYWpvYnMiLCJhcnRpY2xlSWQiOjcyLCJpc3N1ZWRBdCI6MTc5NzI3MDc3NDc1OX0.i4uKtJqcrfAzxghmTSiKawmTsddAK6kmVA0U03AAV-Y&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "회원 모집 확인 ⑤ 참여신청서 제출 및 교육 ⑥ 봉사활동 시작 가까운 경로당이나 노인복지관에서도 관련 기관을 안내받을 수 있습니다. ■ 어떤 봉사활동을 할 수 있나요? ✔ 공원 및 마을 환경정화 ✔ 홀몸 어르신 말벗 봉사 ✔ 노래·민요·하모니카 공연 ✔ 스마트폰 사용법 교육 ✔ 어린이 교통안전 캠페인 ✔ 전문기술 및 재능기부 평소...",
+   "url": "https://cafe.naver.com/infodaiso/508?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImluZm9kYWlzbyIsImFydGljbGVJZCI6NTA4LCJpc3N1ZWRBdCI6MTc5NzI3MDc3NDc1OX0.KvAZVPRdAFPBNoqVWn3XRlTsJN0v0ah9suIaRIgw30g&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "환경정화 활동 (2) 지역축제 운영 지원 (3) 공공시설 이용 안내 (4) 지역사회 안전 관련 캠페인 4. 봉사활동과 노인일자리의 차이 자원봉사활동과 노인일자리 및 사회활동 지원사업은 목적과 운영체계가... 지역 자원봉사센터와 사회복지기관의 모집공고를 확인합니다. 3) 부담 없는 일정으로 시작합니다. 처음에는 월 1~2회 정도의 활동을 경험한 뒤 참여 횟수",
+   "url": "https://cafe.naver.com/seniorptlife/717?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlbmlvcnB0bGlmZSIsImFydGljbGVJZCI6NzE3LCJpc3N1ZWRBdCI6MTc5NzI3MDc3NDc1OX0.35hW2ZxxkBb-80SS3ktC1Gsa9G9V-I9ek4gs41gjloU&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "[서울] 2026년 판로지원 참여기업 상표권ㆍ유통계약 법률상담 지원사업 참여기업 모집 공고 「서울특별시 사회적경제지원센터 운영 위ㆍ수탁 협약서」 제3조(위ㆍ수탁사무) 제8항 사회적경제 공공 및... 시범사업 참여자의 회수를 위해 일정 사업기간(20년 이내) 동안 발전허가 지원 [신청기간] 2026-12-08 ~ 2026-12-30 [분야] 경영, [소관기관",
+   "url": "https://cafe.naver.com/uworldexam/620396?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InV3b3JsZGV4YW0iLCJhcnRpY2xlSWQiOjYyMDM5NiwiaXNzdWVkQXQiOjE3OTcyNzA3NzQ3NTl9.SEj9i_reQg_FG6Ofgz7R70FtU5PoccFWDnop-TTD2o0&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "노인공익활동형 - 만 65세 이상 기초연금 수급자 중심 - 월 30시간 활동 - 월 29만 원 기준 - 환경정화, 교통안전, 취약계층 지원 등... 등으로 참여가 제한된 사람 다만 취업지원형 등 사업 유형별 예외가 있으므로 무조건 신청이 불가능하다고 판단하지 마시고 담당 기관에 문의하시기 바랍니다. ■ 5. 참여자 선발 방법 노인일자리 사업은 단순 선착순 ",
+   "url": "https://cafe.naver.com/5060work/45?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjUwNjB3b3JrIiwiYXJ0aWNsZUlkIjo0NSwiaXNzdWVkQXQiOjE3OTcyNzA3NzQ3NTl9.E-NfU2zrdeNj0-nRNPyQ8XcoZpe9tiFixClWwpApyP0&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "버려진 폐공장과 빈집이 연 매출 10억 명소로: '로컬 크리에이터'가 바꾸는 구도심 부동산 버려진 폐공장, 수년간 방치된 빈집, 임차인을 찾지 못하는 구도심 상가가 새로운 경제적 가치를 창출하는 공간으로 변신하고 있습니다. 오래된 건축물의 역사와 지역 특색을 살린 대형 카페, 복합문화공간, 독립서점, 전시시설, 숙박시설 등이 대표적입니다. 이러한 변화를 주",
+   "url": "https://cafe.naver.com/itguro/16368?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Iml0Z3VybyIsImFydGljbGVJZCI6MTYzNjgsImlzc3VlZEF0IjoxNzk3MjcwNzc0NzU5fQ.j8cLQDYk6dPo2OxcUOg9zklVp9APNcD_iRKsT_DHSlE&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "네, 기초연금 수급자가 우선 선발되는 노인공익활동사업과 달리, 만 60세 이상부터 참여하는 노인역량활용사업과 공동체사업단, 그리고... 참여했는데 2027년 상반기에도 연속으로 지원할 수 있나요? A. 노인일자리는 연속 참여 신청 자체가 열려 있으나 신규 참여자에게 기회를... 상반기 모집공고를 열람합니다. 거주지와 가까운 기관에서 스쿨존 교통지원, 공공시",
+   "url": "https://cafe.naver.com/senior100s/349?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlbmlvcjEwMHMiLCJhcnRpY2xlSWQiOjM0OSwiaXNzdWVkQXQiOjE3OTcyNzA3NzQ3NTl9.pYnkrN9sRgTzvu1rMWXX9HG4XAxA9j14x91S22n_YgY&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "올 해는 심화과정과 함께 마음근력클럽 활동도 하며 심도있게 내면소통을 배워보고 싶고요. 미래에는 아이들을 위한 명상을 한 번 지도해보고 싶은 꿈이 있습니다. 여러분들께서도 저와 마찬가지로 각자의 상황에서 많은 고민들을 하시다가 이 자리에 오셨을텐데요, 10개월 뒤 수료식에서는 이 선택을 감사하고 자랑스러워 할 것이라고 생각합니다. 따뜻하게 들어주셔서 감사합",
+   "url": "https://cafe.naver.com/joohankimlab/14608?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Impvb2hhbmtpbWxhYiIsImFydGljbGVJZCI6MTQ2MDgsImlzc3VlZEF0IjoxNzk3MjcwNzc0NzU5fQ.UgsBR_2qmeTXOSrnPNAjjuoffsq7qM0w9HWwg4No_eo&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "이재명 정부 구독자 2,620명이슈 시작일 2025.06.05 SNS 보내기 AI 요약 AI가 생성한 요약으로 정확하지 않을 수 있어요. 청와대 한준호 논란 침묵 행안부 장관 후보자 허위 학력 의혹 인사청문회 소명 대기 靑, 한준호 '허위 학력·이력' 논란에 \"특별한 입장 없다\" 2026.12.07. 11:57 #이재명정부 kbc광주방송 다른 이슈 전체보기",
+   "url": "https://cafe.naver.com/greenb0k6k/203058?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMzA1OCwiaXNzdWVkQXQiOjE3OTcyNzA3NzQ3NTl9.erVjadLTH92TGiTlZ0pPpJLR60xGu6blvlhghMatRNs&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "지원사업 참여자 5,984명을 뽑아요. 예산은 274억 원이고, 일은 네 가지 유형으로 나뉘어요. 한눈에 보기 모집 인원 5,984명 (공익형 3,502 · 역량형 1,627) 대상 65세 이상, 공동체사업단·취업알선형은 60세 이상 활동비 공익형 월 30시간 29만 원 (시 안내 페이지) 문의 용인시 노인복지과 031-6193-2464 1. 용인 5,98",
+   "url": "https://cafe.naver.com/moajobs/30?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vYWpvYnMiLCJhcnRpY2xlSWQiOjMwLCJpc3N1ZWRBdCI6MTc5NzI3MDc3NDc1OX0.wep8n4FOmDW-t4mi2irGWvt5u1xuiif7W5qwMbVXrDQ&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "2027년 노인일자리 및 사회활동 지원사업 참여자 모집이 시작됐어요. 당초 118만 개였던 일자리 규모는 국회 예산 확정 과정에서 130만 개로 확대됐는데요. 만 65세가 되지 않아도 신청할 수 있는 일자리가... 공익활동사업에 참여할 수 있어요. 활동시간과 월급은 얼마일까? 학교 주변 안전관리부터 환경정화, 복지시설 업무 지원, 카페 운영까지 다양한 일자",
+   "url": "https://cafe.naver.com/govern1004/11703?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdvdmVybjEwMDQiLCJhcnRpY2xlSWQiOjExNzAzLCJpc3N1ZWRBdCI6MTc5NzI3MDc3NDc1OX0.LOi9STJkZSO-gT3H8O9Xh2JDe4KlH3da32_04EnMlus&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "《전촉예문지》 권38 수록 기문 (〈지진관기〉, 〈재수대자사보현보살기〉, 〈보원사전수비니신소기〉, 〈앵무사리탑기〉, 〈보력사기〉, 〈보제사치립기〉 등 1. 至真觀記 — 隋 辛悳源 [1. 전문 한글 번역] 대개 듣건대 성인이 하나를 안고 하나를 얻으심으로써 참됨을 삼으시고, 군자가 도를 도모하고 도를 밟아 행하심으로써 길함을 일컬으신다. 그러므로 진운씨께서 ",
+   "url": "https://cafe.naver.com/nakmin733212/13894?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTM4OTQsImlzc3VlZEF0IjoxNzk3MjcwNzc0NzU5fQ.TrzLJVwBV8kSZdsW8GXN0styY0zwArVZEtN4k4JwoKo&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "1. 교회가 없는 목사님들 미국 남부 캘리포니아 한인 무임 목회자 1,200명 정도 무임 선교사와 전도사, 신학생까지 합하면 2,000명에 달할 것으로 추정 2. 한국의 경우 '기독교사회책임'에 의하면 우리나라 무임목회자가 무려 5만명에 이른다고 하며 무임 목회자 관련 어느 통계는 10만명으로 추정 3. 한국교회 교세 분포 한국 교회의 70-80% 이상이 ",
+   "url": "https://cafe.naver.com/cgsgidowon/39865?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNnc2dpZG93b24iLCJhcnRpY2xlSWQiOjM5ODY1LCJpc3N1ZWRBdCI6MTc5NzI3MDc3NDc1OX0.rRjK360Gpu2Y_070lFmAk2V_8b85zPzO9u9ofz_s1VM&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "봉사 신청은 여기서 할 수 있어욤⬇️ 봉사 시작 전 한 컷 요렇게 앞치마를 매고, 사진엔 없지만 장화도 신고, 마스크, 목장갑까지 껴주면 봉사 복장 완료 봉사가 오전, 오후 따로 있는데 제가 둘 다 해본 결과 동물과 놀아주는 시간이 더 많은 건 오후입니다! 봉사 2시간 중 오전: 청소 1시간 반, 놀아주기 30분 오후: 놀아주기 1시간 반, 청소 30분 정",
+   "url": "https://blog.naver.com/raam__/224385747057",
+   "engine": "naver_all",
+   "query": "대전 유기동물보호소 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "그래서 대전유기견보호소 방문을 생각하고 계신다면, 내가 입양 상담을 원하는지, 봉사를 해보고 싶은지, 아니면 방문 전 정보 확인이 먼저 필요한지를 미리 정리해두시면 도움이 될 것 같습니다. 입양은 설렘보다 생활 점검이 먼저였습니다 반려동물을 맞이하는 일은 순간의 감정보다 이후의 생활을 더 많이 생각해야 하는 일이었습니다. 가족 모두가 동의하는지, 집을...",
+   "url": "https://cafe.naver.com/fci/244338?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZjaSIsImFydGljbGVJZCI6MjQ0MzM4LCJpc3N1ZWRBdCI6MTc5NzI3MDg4NDc5OX0.Th3K_ayFbDrLk9yZ5bBsOux2byFZ6zs0e3_aaHUdxyk",
+   "engine": "naver_all",
+   "query": "대전 유기동물보호소 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "대한민국에서만 한 해 버려지는 유기견의 수는 약 10만 마리입니다. 귀엽고 사랑스러움에 반해 가족이 된 나의 반려동물은 배변 문제, 예상치 못한 병원비 등 현실적 문제에 부딪히며... 아픈 동물들은 입양을 꺼리는 경우가 많아 보호소 생활이 길어지고 있습니다. 대전동물보호소는 유기견들로 인해 발생할 수 있는 여러 가지 문제들을 예방하기 위해 인스타그램... ",
+   "url": "https://blog.naver.com/storydaejeon/224246512227",
+   "engine": "naver_all",
+   "query": "대전 유기동물보호소 가족 봉사",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
+  {
+   "title": "2026 청소년어울림마당 「FESTA ON!」 2회차 「ECONOMY ON!」 참가자 모집 경제, 어렵고 복잡하게만 느껴졌나요? 이번에는... 사전신청 바로가기 https://naver.me/FLE1K1VL ※ 보호자도 참여를 희망하시는 경우 자녀의 신청서를 먼저 작성한 후... 체험하고, 배우고, 직접 질문하는 특별한 하루! 9월 5일, 평송에서 만나요!",
+   "url": "https://cafe.naver.com/happy1555/91778?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhcHB5MTU1NSIsImFydGljbGVJZCI6OTE3NzgsImlzc3VlZEF0IjoxNzk3MjcxMDY5NzkzfQ.xLRCr9OfMeqsN3BJ7N3JUZImlPu3uCGiJOqhKaTvi5I",
+   "engine": "naver_all",
+   "query": "유등천 정화 활동 참여자 모집",
+   "first_seen": "2026-12-15T02:08:01+09:00"
+  },
   {
    "title": "세원화성, 대전 대덕구에 이웃돕기 성금 2500만 원 기탁 - 뉴스미터",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jT1QySllRcXFkMVFzQmlQZlgyaTVzRnlQZ2xmaGkxZGdlbmtMblk0aENrMVo5cTFubGl6MWQ3VFdBTElISzJ4RENTcFJYNUpT?oc=5",
@@ -20180,916 +21084,15 @@
    "engine": "naver_cafe",
    "query": "유등천 정화 활동 참여자 모집",
    "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "[서울] 2026년 판로지원 참여기업 상표권ㆍ유통계약 법률상담 지원사업 참여기업 모집 공고 「서울특별시 사회적경제지원센터 운영 위ㆍ수탁 협약서」 제3조(위ㆍ수탁사무) 제8항 사회적경제 공공 및... 시범사업 참여자의 회수를 위해 일정 사업기간(20년 이내) 동안 발전허가 지원 [신청기간] 2026-12-08 ~ 2026-12-30 [분야] 경영, [소관기관",
-   "url": "https://cafe.naver.com/uworldexam/620396?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InV3b3JsZGV4YW0iLCJhcnRpY2xlSWQiOjYyMDM5NiwiaXNzdWVkQXQiOjE3OTcxMzg5Mjg1MDN9.6jJl7G8Aijz9SUQ5xiy-3y5NraJpDFzO31jzVS3HPnY&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "노인공익활동형 - 만 65세 이상 기초연금 수급자 중심 - 월 30시간 활동 - 월 29만 원 기준 - 환경정화, 교통안전, 취약계층 지원 등... 등으로 참여가 제한된 사람 다만 취업지원형 등 사업 유형별 예외가 있으므로 무조건 신청이 불가능하다고 판단하지 마시고 담당 기관에 문의하시기 바랍니다. ■ 5. 참여자 선발 방법 노인일자리 사업은 단순 선착순 ",
-   "url": "https://cafe.naver.com/5060work/45?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjUwNjB3b3JrIiwiYXJ0aWNsZUlkIjo0NSwiaXNzdWVkQXQiOjE3OTcxMzg5Mjg1MDN9.Y9VVy3y6O9dAE8QzKU1b2GfyB63nseX1ix3ECi3kK4w&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "버려진 폐공장과 빈집이 연 매출 10억 명소로: '로컬 크리에이터'가 바꾸는 구도심 부동산 버려진 폐공장, 수년간 방치된 빈집, 임차인을 찾지 못하는 구도심 상가가 새로운 경제적 가치를 창출하는 공간으로 변신하고 있습니다. 오래된 건축물의 역사와 지역 특색을 살린 대형 카페, 복합문화공간, 독립서점, 전시시설, 숙박시설 등이 대표적입니다. 이러한 변화를 주",
-   "url": "https://cafe.naver.com/itguro/16368?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Iml0Z3VybyIsImFydGljbGVJZCI6MTYzNjgsImlzc3VlZEF0IjoxNzk3MTM4OTI4NTAzfQ.lMoWkeoeaRafeUUSsKMN8g9VuwdgKptUm_M20SIQGtM&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "네, 기초연금 수급자가 우선 선발되는 노인공익활동사업과 달리, 만 60세 이상부터 참여하는 노인역량활용사업과 공동체사업단, 그리고... 참여했는데 2027년 상반기에도 연속으로 지원할 수 있나요? A. 노인일자리는 연속 참여 신청 자체가 열려 있으나 신규 참여자에게 기회를... 상반기 모집공고를 열람합니다. 거주지와 가까운 기관에서 스쿨존 교통지원, 공공시",
-   "url": "https://cafe.naver.com/senior100s/349?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlbmlvcjEwMHMiLCJhcnRpY2xlSWQiOjM0OSwiaXNzdWVkQXQiOjE3OTcxMzg5Mjg1MDN9.pHheMJpvY5ntkALxx9bCruS3id0kDT0cEdiLftBzekc&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "올 해는 심화과정과 함께 마음근력클럽 활동도 하며 심도있게 내면소통을 배워보고 싶고요. 미래에는 아이들을 위한 명상을 한 번 지도해보고 싶은 꿈이 있습니다. 여러분들께서도 저와 마찬가지로 각자의 상황에서 많은 고민들을 하시다가 이 자리에 오셨을텐데요, 10개월 뒤 수료식에서는 이 선택을 감사하고 자랑스러워 할 것이라고 생각합니다. 따뜻하게 들어주셔서 감사합",
-   "url": "https://cafe.naver.com/joohankimlab/14608?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Impvb2hhbmtpbWxhYiIsImFydGljbGVJZCI6MTQ2MDgsImlzc3VlZEF0IjoxNzk3MTM4OTI4NTAzfQ.3up0tZtToFsanXAa5sQxt2rG0ckYbv-0nsqjw07NQng&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "이재명 정부 구독자 2,620명이슈 시작일 2025.06.05 SNS 보내기 AI 요약 AI가 생성한 요약으로 정확하지 않을 수 있어요. 청와대 한준호 논란 침묵 행안부 장관 후보자 허위 학력 의혹 인사청문회 소명 대기 靑, 한준호 '허위 학력·이력' 논란에 \"특별한 입장 없다\" 2026.12.07. 11:57 #이재명정부 kbc광주방송 다른 이슈 전체보기",
-   "url": "https://cafe.naver.com/greenb0k6k/203058?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMzA1OCwiaXNzdWVkQXQiOjE3OTcxMzg5Mjg1MDN9.JofN3KyjPXCIdrlYRAhsX0WVWhEeHdLY5kz_cJN8NkU&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "지원사업 참여자 5,984명을 뽑아요. 예산은 274억 원이고, 일은 네 가지 유형으로 나뉘어요. 한눈에 보기 모집 인원 5,984명 (공익형 3,502 · 역량형 1,627) 대상 65세 이상, 공동체사업단·취업알선형은 60세 이상 활동비 공익형 월 30시간 29만 원 (시 안내 페이지) 문의 용인시 노인복지과 031-6193-2464 1. 용인 5,98",
-   "url": "https://cafe.naver.com/moajobs/30?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vYWpvYnMiLCJhcnRpY2xlSWQiOjMwLCJpc3N1ZWRBdCI6MTc5NzEzODkyODUwM30._hXdP6KfevgJ_HMNkU4HhZMdcAwj6cqwfGfi2E4ve0I&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "2027년 노인일자리 및 사회활동 지원사업 참여자 모집이 시작됐어요. 당초 118만 개였던 일자리 규모는 국회 예산 확정 과정에서 130만 개로 확대됐는데요. 만 65세가 되지 않아도 신청할 수 있는 일자리가... 공익활동사업에 참여할 수 있어요. 활동시간과 월급은 얼마일까? 학교 주변 안전관리부터 환경정화, 복지시설 업무 지원, 카페 운영까지 다양한 일자",
-   "url": "https://cafe.naver.com/govern1004/11703?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdvdmVybjEwMDQiLCJhcnRpY2xlSWQiOjExNzAzLCJpc3N1ZWRBdCI6MTc5NzEzODkyODUwM30.qSxitrlyiaYSyAlWJeJsSUwyM2tQmAa5NU7RG4wS7uE&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "《전촉예문지》 권38 수록 기문 (〈지진관기〉, 〈재수대자사보현보살기〉, 〈보원사전수비니신소기〉, 〈앵무사리탑기〉, 〈보력사기〉, 〈보제사치립기〉 등 1. 至真觀記 — 隋 辛悳源 [1. 전문 한글 번역] 대개 듣건대 성인이 하나를 안고 하나를 얻으심으로써 참됨을 삼으시고, 군자가 도를 도모하고 도를 밟아 행하심으로써 길함을 일컬으신다. 그러므로 진운씨께서 ",
-   "url": "https://cafe.naver.com/nakmin733212/13894?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTM4OTQsImlzc3VlZEF0IjoxNzk3MTM4OTI4NTAzfQ.bLDpf7jBG83y_yqLImBacRtuNqZxNeUV0KtnKekZpe8&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "1. 교회가 없는 목사님들 미국 남부 캘리포니아 한인 무임 목회자 1,200명 정도 무임 선교사와 전도사, 신학생까지 합하면 2,000명에 달할 것으로 추정 2. 한국의 경우 '기독교사회책임'에 의하면 우리나라 무임목회자가 무려 5만명에 이른다고 하며 무임 목회자 관련 어느 통계는 10만명으로 추정 3. 한국교회 교세 분포 한국 교회의 70-80% 이상이 ",
-   "url": "https://cafe.naver.com/cgsgidowon/39865?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNnc2dpZG93b24iLCJhcnRpY2xlSWQiOjM5ODY1LCJpc3N1ZWRBdCI6MTc5NzEzODkyODUwM30.7cxvLH6M6mL-F2QNq5K_9I4aWgTMZaKjH1nE635NjSs&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "봉사활동 확인서 온라인 발급 가능 자원봉사 보험 가입 및 보장조건에 따라 적용 소득·재산 기준 일반 봉사활동은 통상 없음 모집기간 연중 수시 모집 1365 홈페이지 www.1365.go.kr VMS 홈페이지 www.vms.or.kr... 환경지킴이 봉사활동 환경보호에 관심이 있다면 지역사회 환경정화 활동에 참여할 수 있습니다. 대표적인 활동은 다음과 같습니",
-   "url": "https://cafe.naver.com/itguro/16147?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Iml0Z3VybyIsImFydGljbGVJZCI6MTYxNDcsImlzc3VlZEF0IjoxNzk3MTM4OTI4NTAzfQ.yhkqiEjcnSdi4Bjxj2W2olB-zdq83GapbxCVrQ20jXc&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "[공고] 2027년도 사단법인 대한민국특전사동지회 & 대한민국재난구조협회 대구광역시지부 및 각 지회 합동 봉사활동 참여 단체 및 봉사원 모집 \"안 되면 되게 하라!\" 특전정신으로 지역사회와 함께하는... 구조·예찰 활동, 수중 및 하천 환경 정화, 취약계층 지원 등 다양한 지역사회 공헌 사업을 전개하고 있다. 모집개요 주관 사단법인 대한민국특전사동지회 사단",
-   "url": "https://cafe.naver.com/roksf/278?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJva3NmIiwiYXJ0aWNsZUlkIjoyNzgsImlzc3VlZEF0IjoxNzk3MTM4OTI4NTAzfQ.Ckd4hTCto1OLcfDh-B_3DW2NtlJJKSiIuRUazK-jxsg&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "━━━━━━━━━━ 수강 신청 · 문의 한 분 한 분 챙기기 위해 소수 정예로 모집하며, 자리가 차면 선착순으로 마감합니다. 결정은 나중에 하셔도 됩니다. 아래 링크로 들어오셔서 둘 중 하나만 알려... 입주자모집공고,16평아파트,푸르지오아파트,일광아파트,성호아파트,봉무동아파트,30년된아파트,부동산분양,아파트분양광고,임대아파트조건,식사자이,전국아파트시세,방",
-   "url": "https://cafe.naver.com/jihosoccer123/3813575?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImppaG9zb2NjZXIxMjMiLCJhcnRpY2xlSWQiOjM4MTM1NzUsImlzc3VlZEF0IjoxNzk3MTM4OTI4NTAzfQ.bkZlqXMQPXKEi4a87ozeZgdwIzOo58cfEmawK9aci-g&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "Satish Chandra의 [History of Medieval India(800-1700)]를 계속 살펴보자 제10장 북인도의 제국 패권을 둘러싼 투쟁 ― I(약 1400–1525년) 델리 술탄국(Delhi Sultanat)의 쇠약이 심화되고, 1398년 티무르(Timur)가 델리를 공격한 데 이어 투글루크 왕조(Tughlaq)의 국왕이 수도에서 도주하",
-   "url": "https://cafe.naver.com/booheong/239908?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJvb2hlb25nIiwiYXJ0aWNsZUlkIjoyMzk5MDgsImlzc3VlZEF0IjoxNzk3MTM4OTI4NTAzfQ.Yff4dLoSjrH2NukNrhK28Gngf4zerAiktLbJ3GF6YtI&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "포르투칼인이 오기 전의 인도의 역사는 사실 매우 길고 복잡할 것인데......... 다 다룰 수는 없으나.... 보니 Orient Black Swan 출판사 , Satish Chandra의 [History of Medieval India(800-1700)] 이 있어 이를 번역하는 것으로 하기로 하였다. 5편의 상편은 위 책과 다른 자료로 포르투칼인 도래 이",
-   "url": "https://cafe.naver.com/booheong/239906?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJvb2hlb25nIiwiYXJ0aWNsZUlkIjoyMzk5MDYsImlzc3VlZEF0IjoxNzk3MTM4OTI4NTAzfQ.xE_bmrDCmyzt2zoZGoP0NBaQJUfSr18jmG60x2UV2PU&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "경기지역 학생을 추적한 조사에서는 초4 때 성취도가 낮았던 집단의 12월 2일 19:38‘교권보호전담관 활동 법적 근거 만든다’…경기도교육청, 국회입법조사처와 논의 경기도교육청이 국회입법조사처와... 학부모가 참여한 가운데 ‘2026 구리남양주 AI디지털교육 체험 및 성장나눔’ 행사를 개최했다. ‘AI로 17:52연천교육지원청, 2026 연천 학부모정책지원",
-   "url": "https://cafe.naver.com/greenb0k6k/202803?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMjgwMywiaXNzdWVkQXQiOjE3OTcxMzg5Mjg1MDN9.2Dj1xiNgoLqzKAX8HOny1ERYkI16ikI40jJesOOCWPo&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "아이들이 건강하게 하루하루를 보내다가 좋은 반려인을 만나 새로운 가족을 찾게 된다면 그보다 더 좋은 일은 없을 것입니다. 이를 위해 보호소에서는 청결한 환경을 유지하고 동물들을 돌보는 데 많은 자원봉사자들의 도움이 필요합니다. 유기동물 보호에 관심이 있다면 자원봉사로 작은 도움을 보태 보는 것도 의미 있는 경험이 될 것입니다. 대전 동물보호센터... 새 창",
-   "url": "https://blog.naver.com/yuseong1365/224219238633",
-   "engine": "naver_web",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "2026.11.20.금.대전라온사진봉사단은 동물보호센터를 방문해 버려진 반려견과 반려묘들의 입양 홍보를 돕기 위한 프로필... 이날 봉사단원들은 보호소에서 지내고 있는 유기 멍냥이들이 보다 따뜻하고 매력적인 모습으로 예비 입양자들에게 다가갈 수 있도록 눈높이를 맞춘 세심한 촬영을 진행하였다. 낯선 환경과 상처로 위축되거나 긴장한 동물들이 안심할 수 있도록.",
-   "url": "https://blog.naver.com/seopal8007/224485162609",
-   "engine": "naver_web",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "유기견 입양을 알아보다 보면 보호소마다 어떤 차이가 있는지 궁금해집니다. 단순히 강아지를 보호하는 곳인지, 직접 만나보고 입양까지 진행할 수 있는 곳인지 알고 싶어지죠. 대전동물보호센터는 구조된 유실·유기동물을 보호하고, 원래 보호자를 찾거나 새로운 가족에게 입양될 수 있도록 돕는 공공시설이에요. 센터에서는 보호동물의 건강 상태를 살피고 필요한... 새 창",
-   "url": "https://blog.naver.com/kimsuravita/224461019286",
-   "engine": "naver_web",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "보은쉼터는 대전에 있는 숲 동물의료센터에서 약 1시간 정도 소요되는 동물보호소입니다. 최선을 다해 관리해 주고 계시지만, 여느 보호소와 마찬가지로 지속적인 관심과 후원, 그리고 따뜻한 봉사의 손길이 늘 필요한 상황입니다. 유기동물... 모두 건강하고 행복한 가을 보내세요! https://beaglerescuenetwork.org/ #유기동물보호소 #유기견보",
-   "url": "https://blog.naver.com/damc_soop/224425676917",
-   "engine": "naver_web",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "가족을 맞이할 고민을 해보신 적 있으세요? 오늘은 제가 우연히 알게 된 특별한 장소를 소개해드리려고 해요. 대전의... 반려동물과 함께할 충분한 시간이 있나요? 3. 경제적인 준비는 되어 있으신가요? 사랑을 나누는 방법 생명을 책임지는 일은... 청소나 산책 봉사만으로도 아이들에게는 큰 힘이 돼요. 물품 후원이나 마음을 나누는 일부터 시작해보시는 건 어떨까",
-   "url": "https://blog.naver.com/i8transform/224183900357",
-   "engine": "naver_web",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "지역사회에서 봉사활동을 진행했다. 주요 활동으로는 디지털 소외 어르신을 위한 IT 금융교육과 보이스피싱 예방교육, 이동약자의 보행환경 정보 수집, 취약계층을 위한 공유벤치 제작 등이 있다. 또 발달장애인 도예가와 친환경 텀블러를 만들어 굿윌스토어에 기부했다. 유기동물 보호소의 일손을 도우며... 새 창 열림",
-   "url": "http://www.4th.kr/news/articleView.html?idxno=2122723",
-   "engine": "naver_web",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "네이버뉴스새 창 열림",
-   "url": "https://n.news.naver.com/mnews/article/001/0015767071?sid=102",
-   "engine": "naver_web",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "세종시 1인가구 시민들이 유기동물을 돌보는 등의 재능기부를 하는 뜻깊은 시간을 가졌다. 세종시가족센터(센터장 하미용)는 1인가구의 사회참여 확대와... 14일 대전동물보호센터 유기동물 돌봄 봉사활동으로 구성됐다. 1인가구 참여자들은 체험부스를 직접 운영하고, 유기동물 보호소 봉사활동에도 함께 하며... 새 창 열림",
-   "url": "https://www.the-today.com/news/articleView.html?idxno=75563",
-   "engine": "naver_web",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "그래서 대전유기견보호소 방문을 생각하고 계신다면, 내가 입양 상담을 원하는지, 봉사를 해보고 싶은지, 아니면 방문 전 정보 확인이 먼저 필요한지를 미리 정리해두시면 도움이 될 것 같습니다. 입양은 설렘보다 생활 점검이 먼저였습니다 반려동물을 맞이하는 일은 순간의 감정보다 이후의 생활을 더 많이 생각해야 하는 일이었습니다. 가족 모두가 동의하는지, 집을...",
-   "url": "https://cafe.naver.com/fci/244338?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZjaSIsImFydGljbGVJZCI6MjQ0MzM4LCJpc3N1ZWRBdCI6MTc5NzEzODk5NzA3M30.qrGN3uXqusJPJCHvUt_Vvn8dDa3axC61KwXlgppaap4",
-   "engine": "naver_web",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "/ 편집자 주 대전광역시 동물보호센터 전경 보호에서 입양까지 새로운 가족을 기다리는 유기 동물들 대전동물보호사업소에는 저마다의 사연을 품고 새로운 가족을 기다리는 동물들이 있습니다. 구조 당시 주둥이에 고무줄이 팽팽하게 묶여 상처 입은 채 입소했던 한 유기견은, 수차례 입양 공고가 진행되었지만 아직 새 가족을 만나지 못했습니다. 구조와 치료가... 새 창 ",
-   "url": "https://blog.naver.com/storydaejeon/224463580674",
-   "engine": "naver_web",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "이번 주는 첫 번째로, 김성진 기자가 시민언론 민들레에 기고한 「탄핵 시작되자 \"내란 강경 대응하려 했다\"는 조희대」 글을 검토 두 번째로, 이명재 에디터가 시민언론 민들레에 기고한 「한준호 논란, 진짜 '도둑맞은' 것은 무엇인가」 글을 검토 세 번째로, 한승동 에디터가 시민언론 민들레에 기고한 「‘제조업 초강대국’ 중국, 인건비 뛰어도 질주 안멈춰」 글을",
-   "url": "https://cafe.naver.com/williamzzang/88691?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndpbGxpYW16emFuZyIsImFydGljbGVJZCI6ODg2OTEsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg1fQ.uV2e1ZKJLVZtD71S-MC0TQZANCeVGWQr6ZB1BWOqg1I&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "《민중이학연원고(閩中理學淵源考)》 권18의 〈주자천주문인병교유(朱子泉州門人并交友)〉 주자천주문인병교유(朱子泉州門人并交友) [총설] 【현토】 泉自唐歐陽四門先生開閩學之先迨五季俗敝波靡宋興此邦人文漸著賢哲踵生惟時周程派系多屬上游至子朱子臨莅同安闡明聖學崇獎名教泉之學士斌斌嚮風矣厥後陳後之劉叔文楊至之許順之親承言論蔡白石陳北溪遞衍師說與呂樸鄉丘吉甫後先輩出時謂之清源別派志乘載...",
-   "url": "https://cafe.naver.com/nakmin733212/14033?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTQwMzMsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg1fQ.tsCgm9p0uuBf80emQTJquvsCrY4_fhFOpZHiOgWAlr8&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "신라의 운명을 바꾼 불멸의 명장 - 김유신 (金庾信, 595~673 /78세) 좌] 김유신(金庾信) 장군 표준영정 우] 1926년에 발간된 <조선명현초상화사진첩>에 실린 김유신의 초상화 김유신(金庾信, 595~673 /78세)은 신라의 무신(武臣)이다. 진평왕 때에 처음 출사하여 선덕여왕에서 문무왕에 이르는 다섯 조정을 거치면서 신라 정권의 중추적 인물로 ",
-   "url": "https://cafe.naver.com/songsanalpineclub/3313?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNvbmdzYW5hbHBpbmVjbHViIiwiYXJ0aWNsZUlkIjozMzEzLCJpc3N1ZWRBdCI6MTc5NzEzOTY0NDE4NX0.NYJpzYE2Nn5YlMkQ5O4DHCjoyZN36OTmbw_-kfL7GiQ&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "[제12부] 송대 도학의 집대성자: 주희(朱熹) [1] 주희 회암선생 휘국문공(朱熹 晦菴先生 徽國文公) 표제 및 약력 원문 현토: 宋名臣言行錄外集卷十二 宋 李幼武 纂集 朱熹 晦菴先生 徽國文公 字元晦니 間或自稱曰仲晦라 世爲徽人이나 居紫陽山下하더니 父韋齋官遊建之政和하사 遂居焉하시니라 先生年十四에 韋齋歿하사 託孤於少傅劉子羽하시고 因居崇安縣屏山下하사 從遊於劉子翬하",
-   "url": "https://cafe.naver.com/nakmin733212/14006?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTQwMDYsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg1fQ.zAuVSRlSEqrRxKAitfikr1WkLotTBUsFZzdQOaa53OQ&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "가이드라인 만들기로 연합뉴스 금융위, 정부혁신 국민제안창구 개설…채택되면 내년 과제 반영 뉴스1 이억원 금융위원장, 주택공급 통합지원센터 개소 축사 여성경제신문 중앙회 저축은행 67곳 공동... 온기 나눔…연탄·난방유 전달 YTN 금융감독원, '해킹' 정보유출 현대카드·예탁결제원 현장점검 노컷뉴스 꾸준히 발생하는 보이스피싱…경찰, 금감원과 금융기관 점검 나",
-   "url": "https://cafe.naver.com/coactuary/2427?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvYWN0dWFyeSIsImFydGljbGVJZCI6MjQyNywiaXNzdWVkQXQiOjE3OTcxMzk2NDQxODV9.-Bxt_fYRzBXCohy5U6Yq5mWn8ZPPpqNDYzxWcKPep6g&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "[1] 이성 토벌, 숙위군·전군 확충, 우당 대전과 말년·시호 원문 현토: 李成이 叛할 時에 江東大帥 呂頤浩가 駐軍左蠡하사 以 守其境하되 而 江南招討使 張俊이 方會諸將하사 議所以破賊하실 새 皆欲分道而 進이라 王이 時에 爲右軍都統制官하사 曰 兵分則 力弱이요 又 諸將이 位均하야 不相下라 하시다 岳飛도 亦密爲之定計하시다 俊이 乃急趨南昌하사 與賊으로 夾江而 營하시",
-   "url": "https://cafe.naver.com/nakmin733212/13987?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTM5ODcsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg1fQ.eq1ibiugdw_RTmqpA3DgnsQZWpZrkyn9sNkT4j_X-6M&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "마트나 생활용품 매장의 구매 고객 사은품, 복지기관의 겨울철 나눔 행사처럼 많은 분에게 전달하는 경우 추천해 드립니다. 종이케이스 포장 개당 280원(VAT 별도)을 추가하면 종이케이스 포장을... ⑦ 봉사단체 및 관공서 핫팩이나 무릎담요 등과 함께 겨울철 방한용품 꾸러미를 구성할 때도 추천해 드려요. ⑧ 미용실 및 뷰티숍 단골 고객에게 연말 감사 인사를 ",
-   "url": "https://cafe.naver.com/birch1004/173?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJpcmNoMTAwNCIsImFydGljbGVJZCI6MTczLCJpc3N1ZWRBdCI6MTc5NzEzOTY0NDE4NX0.bjw4WA97qXyB-O9rDpeygjebUMC4TAf0SCqi8hMqlZI&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "onews | 2026.12.11 14:12 | 관련 2건 ▶ 원문보기: https://www.onews.tv/news/articleView.html?idxno=293733 ──────────────────────── ④ 대전시설관리공단 한밭수영장... siminilbo | 2026.12.11 15:46 ▶ 원문보기: https://www.siminilbo",
-   "url": "https://cafe.naver.com/pinkbrgd1/14732?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBpbmticmdkMSIsImFydGljbGVJZCI6MTQ3MzIsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg1fQ.8LrlIwr0WaxtuypBZti5KP-GeTG3-l4oYV_btS07xa0&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "https://blog.naver.com/adevent/224513071337 1. [단독] “묵시적 합의 있었다”…던킨 가맹점주, 본사 상대 차액가맹금 소송 1심 패소 가맹점주 15명, 비알코리아 상대 ‘부당이득금 반환 청구 소송’ 진행 법원, 차액가맹금 묵시적 합의 인정 던킨 가맹점주들이 본사인 비알코리아를 상대로 제기한 차액가맹금 반환 소송에서 패소했",
-   "url": "https://cafe.naver.com/sbiznews/15190?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNiaXpuZXdzIiwiYXJ0aWNsZUlkIjoxNTE5MCwiaXNzdWVkQXQiOjE3OTcxMzk2NDQxODV9.n-uVSly5RWMIb5QNOKksJDKH_sPdwRWBf8bvOjST0pI&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "우리 도마1동의 자랑스러운 수상 오늘은 우리 도마1동이 대전시를 대표해서 청주에서 전국 주민자치 우수사례 발표회에 참석하는 날이다. 함께 식사도 하고 버스를 타고 청주까지 다녀왔다. 최우수상을 기대했지만 결과는 우수상! 상금 1억 2천만원을 행안부 장관이 시상해주었다. 최우수상이 되면 대통령상으로 상금이 3억인데 ㅎ 내가 참여하는 거주자우선주차 봉사, 작은",
-   "url": "https://cafe.naver.com/ghl153/10075?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdobDE1MyIsImFydGljbGVJZCI6MTAwNzUsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg1fQ.hhmvqzqAxPVUcSx5DkoEclXLU2PvHwv0MEmZE97a3AM&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "️ 비가 와도 막을 수 없는 봉사 열정! ❤️ 서울, 부산, 대전, 창원 등 전국 각지에서 모여주신 24명의 봉사자님들! 궂은 날씨에도 아이들을 위해 견사를 구석구석 깨끗하게 청소해 주시고, 맛있는 간식까지 하나하나 나눠주셨어요. 덕분에 아이들은 겨울을 앞두고 깨끗해진 견사에서 맛있는 간식과 화식을 즐길 수 있게 되었답니다. 그리고 아이들의 겨울나기를 더욱",
-   "url": "https://cafe.naver.com/haman1004/3473?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhbWFuMTAwNCIsImFydGljbGVJZCI6MzQ3MywiaXNzdWVkQXQiOjE3OTcxMzk2NDQxODV9.7sjrd856Lo4vFqTW-VnAVVxQ_ACGrV9ExFOkuYxyC3Y&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "- 발표일: 2026년 12월 10일 (언론 보도 기준) - 봉사활동: 2026년 12월 5일, 대한적십자사 서울지사 서부봉사관 - 참여: 임직원 봉사동호회 '쉼'봉사 - 나눔: 빵과 쿠키 약 800개, 개별 꾸러미 포장 → 대한적십자사를 통해 취약계층 가정에 전달 예정 - 그 밖에: 기내 모금 기부금을 대한적십자사 인천광역시지사에 전달 - 평소 활동: 보",
-   "url": "https://cafe.naver.com/imcrew2/2130?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImltY3JldzIiLCJhcnRpY2xlSWQiOjIxMzAsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg2fQ.kfhithvTxFcE9NXq667LG69QEXjQm0FTyL2VqciDwwU&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "안녕하세요, 엔플리입니다 「사회복지시설 완전 정복」 대망의 마지막 6편 — 정신건강 · 의료 · 교육복지 · 노숙인 분야 주요 취업처 5가지입니다! 이 분야는 사회복지시설과 유관기관이 섞여 있어서 법적 근거부터 정리하고 들어갈게요 시작 전에 — 법정 사회복지시설과 유관기관은 다릅니다 • 법정 사회복지시설: 「사회복지사업법」 제2조제4호의 사회복지시설로서, ",
-   "url": "https://cafe.naver.com/welfaremate/918?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndlbGZhcmVtYXRlIiwiYXJ0aWNsZUlkIjo5MTgsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg2fQ.zS8zzhAhIIriS0GconU_TGP7ZHf7UDMnMKPoVBcW9m8&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "급여·보상부터 총무까지, 어떤 업무를 맡을까? 급여·보상, 총무·복리후생과 기타 인사·총무 공고를 모았습니다. 공고별 담당 범위와 근무 조건을 확인해 보세요. 2026년 12월 10일 기준 마감일이 있는 공고부터 빠른 순서로 살펴보고, 상시채용과 마감일 확인이 필요한 공고를 뒤에 정리했습니다. 공고별 담당 업무와 지원 조건을 확인해 보세요. 45건 · 마감",
-   "url": "https://cafe.naver.com/companyrecruit/122?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvbXBhbnlyZWNydWl0IiwiYXJ0aWNsZUlkIjoxMjIsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg2fQ.xcYWwifEpwLal7nLaYd5nv3uG84qdVBDGpm25Nn4Aq4&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "그런데 3박 4일을 보내고 봉사자님을 만났을 때는 그저 너무 기쁘고 감사했습니다. (기쁨을 억누르기 어려웠습니다) 연수에 가기 전에 품었던 궁금함과는 전혀 다른 마음으로 돌아왔습니다. 그때의 충격과... 7년만의 마르코 594차 연수 수료하던 날 물론 연수에서 느낀 기쁨을 그룹봉사나 연수봉사로 이어가고 싶은 마음도 있었습니다. 하지만 당시에는 하고 있던 일",
-   "url": "https://cafe.naver.com/711john/12?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjcxMWpvaG4iLCJhcnRpY2xlSWQiOjEyLCJpc3N1ZWRBdCI6MTc5NzEzOTY0NDE4Nn0.U-hVtaBu_lkU8wd2t8Us6ZeUNlh4W2C4phQcS_ZVtYU&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "빌딩진영쌤아카데미가 2026 지역사회공헌 인정기업으로 선정되어, 12월 10일 열린 서울사회공헌대전에서 인정패를 받았습니다. 늘 저희의 활동을 지켜봐 주시는 회원 여러분께 감사한 마음으로 이 소식을 전합니다. 우리가 이어온 나눔을 인정받았습니다 지역사회공헌... 그 마음으로 시작한 활동이 ‘러브하우스’ 집수리 봉사입니다. 건물을 살피고, 공간을 고치고, 더",
-   "url": "https://cafe.naver.com/kkim9034/2781?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtraW05MDM0IiwiYXJ0aWNsZUlkIjoyNzgxLCJpc3N1ZWRBdCI6MTc5NzEzOTY0NDE4Nn0.wr1oB0jlFmeWZiGgl6h9SYOtia1cu-f03vwwmrR5B6w&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "5조 전망…'55조 통합 생보사'로 비은행 날개 단다 보험매일 ABL생명, 후순위채 확충…기본자본은 과제 한국금융신문 [DCM] ABL생명, 적자 속 후순위채 최대 1400억…우리금융 후광 통할까 FETV [전속 설계사 육성] 내년 통합 앞둔 동양·ABL생명, 5000명 돌파 뉴시스 KB·한화손보, 금융취약계층 보호 앞장…KB라이프는 연말 나눔 데일리한국 ",
-   "url": "https://cafe.naver.com/coactuary/2425?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvYWN0dWFyeSIsImFydGljbGVJZCI6MjQyNSwiaXNzdWVkQXQiOjE3OTcxMzk2NDQxODZ9.KpqURZUOJ7ICwgsr3zPFs4olr2yp8KZ9iRewCajJL20&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "한국 문화 사역 이번 한국문화 쇼설 클럽에는 일본에서 침술을 배우신 분, 한국의 의정부와 대전에서 1년 넘게 지내셨던 이란 부부, 그리고 한국에 여러번 다녀오신 60대 한국화를 배우던 학생과 교회 장로님이 오셔서 즐거운 시간을 가졌습니다. 이 한국문화 쇼설 클럽이 좋은 관계성으로 이어지고 이 지역 내의 다른 한국 사역자들과 잘 연결되어 가는 고리가 될 수 ",
-   "url": "https://cafe.naver.com/elroireh/36?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImVscm9pcmVoIiwiYXJ0aWNsZUlkIjozNiwiaXNzdWVkQXQiOjE3OTcxMzk2NDQxODZ9.zYjU1T8ejktfGkPDEz48erawlyC2BasQ8YFsxFlHN34&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "송명신언행록 전집 권9 (宋名臣言行錄前集卷九) [표제 및 편찬자] 1. 한글 번역 송명신언행록 전집 권9 송나라 주자가 모으고 편집함. 2. 언토 宋名臣言行錄前集卷九 宋朱子(송주자)ㅣ 纂集(찬집)하다 3. 해설 《송명신언행록》 전집 제9권이다. 태종·진종·인종 치세에 직언 간쟁, 고문 운동, 경연과 전고(典故), 사법·재정·외교 현장에서 활약한 명신들인 전",
-   "url": "https://cafe.naver.com/nakmin733212/13942?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTM5NDIsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg2fQ.EFfebylfSrgCDUTzmonhtlKQ08kBZrTirtn4MOzi7no&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "송명신언행록 전집 권7 (宋名臣言行錄前集卷七) [표제 및 편찬자] 1. 한글 번역 송명신언행록 전집 권7 송나라 주자가 모으고 편집함. 2. 언토 宋名臣言行錄前集卷七 宋朱子(송주자)ㅣ 纂集(찬집)하다 3. 해설 《송명신언행록》 전집 제7권입니다. 경력신정(慶曆新政, 1043년)을 주도하며 개혁과 국방에 헌신한 핵심 인물들인 두연(杜衍), 범중엄(范仲淹), ",
-   "url": "https://cafe.naver.com/nakmin733212/13940?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTM5NDAsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg2fQ.wl83umpB143Acv_CR8ni0UwrokErMZ09q5LlKNRZPXQ&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "대전 동구 다자녀가족 사랑 걷기대회 현장 2026년 11월 7일, 대전광역시 동구 세천유원지에서 뜻깊은 행사가 열렸습니다. 바로 ‘2026 다자녀가정 가족사랑 걷기대회’가 개최되어 약 100가정, 400명에 가까운... 행사 종료 시에는 빵 꾸러미와 수건 등 기념품이 제공되었고, 간식도 나누어 가족 간의 정을 더욱 돈독히 하는 시간이 되었습니다. 저출산 극",
-   "url": "https://cafe.naver.com/daejeonzine/1292?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRhZWplb256aW5lIiwiYXJ0aWNsZUlkIjoxMjkyLCJpc3N1ZWRBdCI6MTc5NzEzOTY0NDE4Nn0.kxnmKfnrhqU9gzBrEIfgj0e450conLmeQPVQPneaE0E&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "귀무자님은 대전에 거주하시면서도 김포에서 진행된 RBC 봉사활동에 먼 길 마다하지 않고 달려와 주셨고, 현장에서도 누구보다 적극적으로 함께해 주셨던 분입니다. 그런 분께서 이번에는 귀한 상금까지 어려운 이웃을 위한 나눔으로 내어주셨으니, 그 마음의 깊이를 어찌 말로 다 표현할 수 있겠습니까. 나이는 숫자일 뿐, 사람의 품격과 존경받을 가치는 살아가는 모습과",
-   "url": "https://cafe.naver.com/amoapt/1440261?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFtb2FwdCIsImFydGljbGVJZCI6MTQ0MDI2MSwiaXNzdWVkQXQiOjE3OTcxMzk2NDQxODZ9.JKwhgDCYn1U2Q2cRlEs69tvbv2ROtkS44VgGlZyymrU&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "회원분들과 함께 한가지의목표로 할수있는게 뭘까 생각을 많이했엇답니다..그래서 봉사이야기만했나봐요) 원래는 4일날 아침에 출발하여 도착하려했으나... 당일 납품을 하고나서 긴장이풀리며 피곤이...급격하게 몰려와서 다음날 못일어날까라는 걱정에...급하게 카페에이블 \"근처\" 숙소를잡고 저녁을먹고 바로출발했던거같네요 12월3일 7시쯤 출발 대전톨게이트로나와 10시",
-   "url": "https://cafe.naver.com/cuttalk/6017?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImN1dHRhbGsiLCJhcnRpY2xlSWQiOjYwMTcsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg2fQ.IG3rS9Rs32NkLTFdpU5yLXN26b4VNLvQnFfatVyGUBo&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "gndomin | 2026.12.08 18:15 ▶ 원문보기: http://www.gndomin.com/news/articleView.html?idxno=500153 ──────────────────────── ⑧ 대한적십자사봉사회 남해군협의회 김장 나눔 봉사 대한적십자사 봉사회 남해군협의회 봉사원들이 어려운 이웃을 위해 김장 김치를 준비했습니다. 박은경 ",
-   "url": "https://cafe.naver.com/pinkbrgd1/14502?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBpbmticmdkMSIsImFydGljbGVJZCI6MTQ1MDIsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg2fQ.rP8NU1BdrgHgZA4lXfbfpXE3yHZh42CmikfBvJI0PEM&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "소통·나눔의 장 마련 보험매일 흥국화재 후순위채 미달…자본확충 부담 연합뉴스 흥국화재 후순위채 수요예측 미매각…1천억 모집에 600억 참여 뉴스1 골프공만 한 우박에 차 '와장창'…'자차보험' 들었는데 보상 못 받는다고? 이투데이 눈 대신 비 내리는 겨울⋯자동차보험 손해율 변수는? CBC뉴스 자동차보험 갱신 전 챙길 할인특약…주행거리·자녀·안전운전 놓치지 ",
-   "url": "https://cafe.naver.com/coactuary/2424?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvYWN0dWFyeSIsImFydGljbGVJZCI6MjQyNCwiaXNzdWVkQXQiOjE3OTcxMzk2NDQxODZ9.v55y9zTEKA7It12XwiVJ_qLKqKKq9_D1TXIQwkfZ_Lw&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "그리고 그 밥상에 “우리 곁에 마음을 나누는 이웃이 있구나” 하는 작은 든든함도 함께 전해졌으면 좋겠습니다. 오래오래~ 소소하게~ 우리만의~ 그 향기로~ 앞으로도 함께해요. 함께해주셔서, 도담의 이웃으로 있어주셔서 감사합니다. #도담도담 #도담도담대전맘 #도담도담봉사단 #도담도담골프단 #사랑의김장나눔 #대전봉사 #함께하는나눔",
-   "url": "https://cafe.naver.com/dodamdadam1004/2813911?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRvZGFtZGFkYW0xMDA0IiwiYXJ0aWNsZUlkIjoyODEzOTExLCJpc3N1ZWRBdCI6MTc5NzEzOTY0NDE4Nn0.4ieFowMQe-2NNg7jTslK7NQNE1FRhzWkL9b38sLv1E4&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "《전촉예문지》 권52에 수록된 송 왕상지(王象之)의 《여지기승》 비목(성도부·숭경부·미주·간주·가정·아·위·무·융·영강·노·동천·수녕·순경·자·보·합·영·창 19개 부·주) 宋王象之輿地紀勝碑目 (송 왕상지 여지기승 비목) 1. 成都府碑記 (성도부 비기) [1. 전문 한글 번역] 한 촉태수 하군 조존건각비: 〈《용재수필》에 이르기를 성도에 있고 그 끝에 건무",
-   "url": "https://cafe.naver.com/nakmin733212/13910?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTM5MTAsImlzc3VlZEF0IjoxNzk3MTM5NjQ0MTg2fQ.GmGi6CadIW2-2hrJchAZAAVeGfrLBiZlD9J9-aQXDDk&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "(무~) 해설이 있는 사전, 단어, 신조어, 고어, 방언, 사자성어, 전문 용어 등 (무~) -여응모 정리- →→→→→→→ 무~ ←←←←←←← □. 무궁화원(無窮花, Rose of sharon) 아욱과의 낙엽활엽관목으로 우리나라를 상징하는 꽃으로 '영원히 피고 또 피어서 지지 않는 꽃‘이라는 뜻을 지니고 있다. □. 무기 1. 무기 *. 출처:베르나르 베르",
-   "url": "https://cafe.naver.com/qtscience/773?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InF0c2NpZW5jZSIsImFydGljbGVJZCI6NzczLCJpc3N1ZWRBdCI6MTc5NzEzOTY0NDE4Nn0.N9c8DUq7iKPB72-EtjzUZELiZD_IF5WeXnVvZ9DfeLs&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "1. 교회가 없는 목사님들 미국 남부 캘리포니아 한인 무임 목회자 1,200명 정도 무임 선교사와 전도사, 신학생까지 합하면 2,000명에 달할 것으로 추정 2. 한국의 경우 '기독교사회책임'에 의하면 우리나라 무임목회자가 무려 5만명에 이른다고 하며 무임 목회자 관련 어느 통계는 10만명으로 추정 3. 한국교회 교세 분포 한국 교회의 70-80% 이상이 ",
-   "url": "https://cafe.naver.com/cgsgidowon/39865?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNnc2dpZG93b24iLCJhcnRpY2xlSWQiOjM5ODY1LCJpc3N1ZWRBdCI6MTc5NzEzOTY0NDE4Nn0.cKoK09NnefyZHlSixwlcF1uc6JIpBm-IxeMpfwquHZI&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "그리고 그 과정에서 무엇보다 미미보호소 소장님과 애쓰는 봉사자님들에게 희망과 비젼을 제시해드리기 위해 가장 신경을 썼던 것 같습니다. 그후 미미보호소는 어려운 고비와 과정을 거쳐서 사단법인을... ■ 민간쉼터 자립지원 10년 마스터플랜 향후 스케쥴 지난 8월 25일에 공지한 8월 이후 민간쉼터 정기후원 일정표를 보시면 2028년 4월 예비후원 쉼터인 당진 ",
-   "url": "https://cafe.naver.com/tinkerbellproject/15425?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRpbmtlcmJlbGxwcm9qZWN0IiwiYXJ0aWNsZUlkIjoxNTQyNSwiaXNzdWVkQXQiOjE3OTcxMzk2NDQxODZ9.55CfOv5pvo7FhDDRpAe0qrmtKhpWUDYT2qJX_AbRs1o&q=%eb%8c%80%ec%a0%84%20%eb%82%98%eb%88%94%20%ea%be%b8%eb%9f%ac%eb%af%b8%20%eb%a7%8c%eb%93%a4%ea%b8%b0%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "취미 : 운동 ,드라이브 특기 : 운동 포항시장 300시간인증 봉사 금상 전문직 00시험에 1차합격해서 2차준비중에 있으며 합격하여 미래 고액연봉받으며 풍요로운가정을 이끌고 싶습니다 각종 자젹증 21개 보유 ♥남자 희찬 포항 88년생 공무원 이목구비가 뚜렷하고 깔끔하게 생겼습니다 전체적으로 인상이 선하고 부드러워 보이는 편입니다 단정한 이미지를 유지하려고 ",
-   "url": "https://blog.naver.com/ccddee954/224514406777",
-   "engine": "naver_blog",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "【향우회 타임즈 = 김용휘 기자】 강선운 좋은차만들기 대표는 지난 11일 대전 동구에 위치한 큰집밥상 가양점에서 열린 길벗 동구·대덕구 포럼 송년회에 참석했다. 이에 앞서, 강... 맡은 자리에서 더욱 빛나는 역할을 주길 바란다\"고 전했다. 한편, 강 대표는 자동차 관련 단체 활동은 물론 이웃을 위한 봉사와 나눔으로 주민들과 함께하는 책임 있는 활동을 이어",
-   "url": "https://blog.naver.com/kim980012/224514399439",
-   "engine": "naver_blog",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "돌이켜보면, 인류 역사 대부분은 남성 주도 사회였으나 서구 사회에도 여성 참정권이 보장된 지 백여년 역사이고 동양 사회에는 2차 세계대전 종전 이후이므로 백년 미만... 올해 4월 돌아가신 저의 아버지가 1979년부터 동촌제일교회 시무장로 그리고 원로장로로 50여년 교회에 봉사하신 관계로 같이 열심히 교회 다녀셨고 특히 최근 2년간 호주정부에서... 새 창",
-   "url": "https://blog.naver.com/stockid2/224514389948",
-   "engine": "naver_blog",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "김장 나눔 봉사활동을 펼쳤다. 김정옥 회장을 비롯한 여성단체연합회 회원들은 직접 김장김치를 담그며 어려운 이웃들의 따뜻한 겨울나기를 응원했다. 이날 마련한 김장김치는... 11월 25일에는 휘경이문누리종합사회복지관에서 드림스타트 대상 아동의 양육자 20명이 참여한 가운데 크리스마스 리스 만들기 체험을 진행했다. 프로그램 종료 후 실시한 만족도... 새 창 ",
-   "url": "https://blog.naver.com/bsl1952/224514375585",
-   "engine": "naver_blog",
-   "query": "대전 나눔 꾸러미 만들기 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "2026 청소년어울림마당 「FESTA ON!」 2회차 「ECONOMY ON!」 참가자 모집 경제, 어렵고 복잡하게만 느껴졌나요? 이번에는... 사전신청 바로가기 https://naver.me/FLE1K1VL ※ 보호자도 참여를 희망하시는 경우 자녀의 신청서를 먼저 작성한 후... 체험하고, 배우고, 직접 질문하는 특별한 하루! 9월 5일, 평송에서 만나요!",
-   "url": "https://cafe.naver.com/happy1555/91778?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhcHB5MTU1NSIsImFydGljbGVJZCI6OTE3NzgsImlzc3VlZEF0IjoxNzk3MTQwMjQzNjEzfQ.dmgj1D7e-cFUhOF9ZrFzZTAiMz50WI2OuM7cYDR7JI0",
-   "engine": "naver_all",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "이미지 출처(좌) : 유성구 청소년 수련관 홈페이지 대전지방 보훈청과 유성구 청소년 수련관에서 2026년 4월부터 매달 첫째 주... 무엇보다 가족이 함께 참여할 수 있다는 점이 인상적이었습니다. 초등학생과 중학생은 물론 부모님까지 함께하며 세대가 어우러져 봉사의 의미를 나누는 시간이 되었습니다. 봉사활동은 단순한 체험 프로그램이 아니었습니다. 청소년들이 ",
-   "url": "https://blog.naver.com/yuseonggu/224426114737",
-   "engine": "naver_all",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "나이가 많은 아이도, 몸에 혹을 가진 아이도 있는 그대로 사랑해 주는 가족을 만날 수 있다는 것. 오늘은 그 기적 같은 이야기를 전해드리려고 해요. 웰시코기 태풍이의 입양자님은 대전에 거주하시는 남녀 두 분이셨어요. 유기견 보호센터에서 봉사활동을 하시기도하고, 최근에는 설채현 선생님의 행사에도 참여하실 만큼 반려동물에 대한 애정이 남다른 분들이셨죠. 십여 ",
-   "url": "https://cafe.naver.com/animalshelter/2063?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFuaW1hbHNoZWx0ZXIiLCJhcnRpY2xlSWQiOjIwNjMsImlzc3VlZEF0IjoxNzk3MTQwNTU4NjU1fQ.TR6NB7v6kH6cyEMEM9YfELdXHflp2wxo2cGGbn_WYjo&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "[유기기니 입양홍보] 서로의 곁에서 용기가 샘솟는 기니피그 '우니'와 '모리', 함께할 평생 가족을 기다립니다 • 이름: 우니, 모리 • 나이: 2025년 12월생 (약 1살) • 성별: 암컷 2마리 • 임보지역: 경북 포항... 인천의 한 버스정류장에 버려진 우니와 모리 우니와 모리는 인천 구월동의 한 버스정류장에 버려진 채 발견되어 인천의 한 보호소에 ",
-   "url": "https://cafe.naver.com/todamtorang/996?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRvZGFtdG9yYW5nIiwiYXJ0aWNsZUlkIjo5OTYsImlzc3VlZEF0IjoxNzk3MTQwNTU4NjU1fQ.I7V0j5NO6ARQskZHkuAuyAIh1Q2LQHZ-80i1lko4dlg&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "kr ------ -- 이승기 “갑작스러워 놀라셨죠?”…‘20억 기부’ 병원 찾아 한 일 서울대어린이병원 공연 이승기 “갑작스러워 놀라셨죠?”…‘20억 기부’ 병원 찾아 한 일 이승기 “갑작스러워 놀라셨죠?”…‘20억 기부’ 병원 찾아 한 일 가수 겸 배우 이승기가 자신이 4년 전 20억원을 기부했던 서울대어린이병원을 찾아 환아와 가족들 앞에서 깜짝 공연을",
-   "url": "https://cafe.naver.com/dlxogns01/457327?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRseG9nbnMwMSIsImFydGljbGVJZCI6NDU3MzI3LCJpc3N1ZWRBdCI6MTc5NzE0MDU1ODY1NX0.yCQJpTgRJbNV0lxzMp1d_qaCdLg8Q_hR_0hHtrT9VFQ&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "경험이 없어 주저하시는 분 → 봉사자들이 반려 과정 상담으로 도와드려요! 기존 반려견에게 형제를 만들어주고 싶은 분 → 수고는 두 배, 기쁨은 세 배! 입양은 어렵지만 유기동물이 가족을 찾도록 돕고 싶은 분 → 평생 가족을 만나는 소중한 징검다리가 되어주세요!... (가장 중요!) 입양이 아닌 임시보호지만, 보호소보다 가정에서 생활하면 입양 확률이 훨씬 높",
-   "url": "https://cafe.naver.com/haman1004/3472?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhbWFuMTAwNCIsImFydGljbGVJZCI6MzQ3MiwiaXNzdWVkQXQiOjE3OTcxNDA1NTg2NTV9.Y3C09S8U_nbNfQxsHtvAHdCGbT2KYPE50rgc5TAQPYw&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "소중한 생명들이 따뜻한 가족을 만나 행복한 일상을 보낼 수 있도록 함께하는 동물보육원 부산지부입니다. 반려동물은 우리에게 따뜻한 위로와 사랑을 전해주는 소중한 가족입니다. 함께 산책하며 보내는... 오늘은 동물보육원 부산지부의 반려동물 입소 및 파양 상담, 유기동물 구조, 무료입양에 대해 안내해 드리겠습니다. 동물보육원 부산지부 ☎ 상담 문의 : 010-*",
-   "url": "https://cafe.naver.com/koonya11/10145?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imtvb255YTExIiwiYXJ0aWNsZUlkIjoxMDE0NSwiaXNzdWVkQXQiOjE3OTcxNDA1NTg2NTV9.-Vo5KEHf6DYu26jYyb4_ic1xNZch0dnRPr_xpcxGtf4&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "단체장인 저는 2013년부터 시위탁보호소(경기광주. 용인) 의 시유기동물 (TNR길고양이/유기견) 봉사를 시작했는데요. 지금도 그러할진대..... 제가 시유기견 봉사로 버텨오며 스스로 “너 참 대단하다 !! ” 드는 딱 한가지는 그간 몇백마리의 구조도, 가족찾아준것도, 봉사구력도... 시직영보호소로 가는것에 일조했고 안정화에 일조한 시민이자 그 시민봉사자가",
-   "url": "https://cafe.naver.com/yonginhelpdog/26959?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InlvbmdpbmhlbHBkb2ciLCJhcnRpY2xlSWQiOjI2OTU5LCJpc3N1ZWRBdCI6MTc5NzE0MDU1ODY1NX0.UwS8Eobmo3ejnflSB3gsvETP9o2J5wulKdRCqiA6VUs&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "소중한 생명들의 행복한 내일과 새로운 시작을 함께하는 동물보육원 부산지부입니다. 반려동물은 우리의 평범한 일상을 특별하게 만들어 주는 소중한 가족입니다. 아침마다 반갑게 맞이해 주는 모습, 함께... 오늘은 동물보육원 부산지부의 반려동물 입소, 파양 상담, 유기동물 구조 및 무료입양에 대해 안내해 드리겠습니다. 동물보육원 부산지부 ☎ 상담 문의 : 010-",
-   "url": "https://cafe.naver.com/koonya11/10107?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imtvb255YTExIiwiYXJ0aWNsZUlkIjoxMDEwNywiaXNzdWVkQXQiOjE3OTcxNDA1NTg2NTV9.s9NyxBu3M8jP2wq6Wtbm-wqHmpTLFcNTfgHDJdSO8tw&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "아지네 마을 가족이 되신 것을 환영합니다. 아래의 10개 질문에 성실히 답변 부탁드려요. Q. 성함과 거주지역.연령대를 알려주세요... 쉽지는 않지만 대형견, 노견들에게도 좋은 환경에서 지낼 수 있는 기회를 제공한다는 것에 유기견, 보호소 동물 입양을 긍정적으로... ※ ② 등업신청 방법은 등업신청 게시판에 실명 / 나이 / 성별 /사는 곳 / 연락처 / ",
-   "url": "https://cafe.naver.com/ajinelove/41639?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFqaW5lbG92ZSIsImFydGljbGVJZCI6NDE2MzksImlzc3VlZEF0IjoxNzk3MTQwNTU4NjU1fQ.v2zFAOVz6CzizzXnAoJhdoJh33kPvPvfmpz2ieui1mA&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "경험이 없어 주저하시는 분 → 봉사자들이 반려 과정 상담으로 도와드려요! 기존 반려견에게 형제를 만들어주고 싶은 분 → 수고는 두 배, 기쁨은 세 배! 입양은 어렵지만 유기동물이 가족을 찾도록 돕고 싶은 분 → 평생 가족을 만나는 소중한 징검다리가 되어주세요!... (가장 중요!) 입양이 아닌 임시보호지만, 보호소보다 가정에서 생활하면 입양 확률이 훨씬 높",
-   "url": "https://cafe.naver.com/haman1004/3470?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhbWFuMTAwNCIsImFydGljbGVJZCI6MzQ3MCwiaXNzdWVkQXQiOjE3OTcxNDA1NTg2NTV9.rFQHiUHV5hpo1GRFCliL_uv_ISvlNtiJp2zIgZlfl-Y&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "함안 유기동물보호소 ⚠️아직 어린 강아지들은 면역력이 약해 전염병, 특히 파보바이러스에 취약합니다. 점점 추워지는 날씨에 보호소에서... 경험이 없어 주저하시는 분 → 봉사자들이 반려 과정 상담으로 도와드려요! 기존 반려견에게 형제를 만들어주고 싶은 분 → 수고는 두 배, 기쁨은 세 배! 입양은 어렵지만 유기동물이 가족을 찾도록 돕고 싶은 분 → 평생 가족",
-   "url": "https://cafe.naver.com/haman1004/3464?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhbWFuMTAwNCIsImFydGljbGVJZCI6MzQ2NCwiaXNzdWVkQXQiOjE3OTcxNDA1NTg2NTV9.ypXS-xVBlNj43VLmgtBP6KPA5vua-n9FGrRx4XSAkHM&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "우연한 기회에 알게되어 저희 가족이 아주 가끔(?) 봉사하러 가는 대전역 인근의 노숙인쉼터예요 정부보조금을 안받고 운영하는 곳이라 모든게 귀한 곳.. 예전에 도담도담에서 받은 수건도 얼마나 알차게 쓰고계신지 몰라요~ 전달만 해드리는 역할만 했을 뿐인데 저한테 감사 인사를 어찌나 하시던지. 민망민망^^ 비오는 날 고생 많으셨습니다. 감사드려요!!",
-   "url": "https://cafe.naver.com/dodamdadam1004/2813762?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRvZGFtZGFkYW0xMDA0IiwiYXJ0aWNsZUlkIjoyODEzNzYyLCJpc3N1ZWRBdCI6MTc5NzE0MDU1ODY1NX0.t0rDCRhfYOGBuENiNgmpfDX-xxvdJdvRM4qJrg2dujU&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "아지네 마을 가족이 되신 것을 환영합니다. 아래의 10개 질문에 성실히 답변 부탁드려요. Q. 성함과 거주지역.연령대를 알려주세요... 보호소 주소는 원칙상 공개하고 있지않습니다. 반려동물을 유기하시는 분들이 있기 때문이에요. 성실멤버 이상인 회원만 운영진에게... ※ ② 등업신청 방법은 등업신청 게시판에 실명 / 나이 / 성별 /사는 곳 / 연락처 / 할",
-   "url": "https://cafe.naver.com/ajinelove/41632?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFqaW5lbG92ZSIsImFydGljbGVJZCI6NDE2MzIsImlzc3VlZEF0IjoxNzk3MTQwNTU4NjU1fQ.YogppIaaks63or5h8i3NI1_yQbGz8obXeLOy_5EelJM&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "아지네 마을 가족이 되신 것을 환영합니다. 아래의 10개 질문에 성실히 답변 부탁드려요. Q. 성함과 거주지역.연령대를 알려주세요... 보호소 주소는 원칙상 공개하고 있지않습니다. 반려동물을 유기하시는 분들이 있기 때문이에요. 성실멤버 이상인 회원만 운영진에게... 넹 ※ ② 등업신청 방법은 등업신청 게시판에 실명 / 나이 / 성별 /사는 곳 / 연락처 /",
-   "url": "https://cafe.naver.com/ajinelove/41631?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFqaW5lbG92ZSIsImFydGljbGVJZCI6NDE2MzEsImlzc3VlZEF0IjoxNzk3MTQwNTU4NjU1fQ.AhkaQG-EiWY9biULg5tCrTze0Cd0SckrW0b8eVz89Ms&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "군입대나 이민, 갑작스러운 보호자의 부재 등 다양한 현실적인 문제로 인해 반려동물과 헤어져야만 하는 순간이 찾아오곤 합니다. 이런... 가족의 품으로 돌아갈 수 있도록 최선을 다해 도울 것입니다. 강아지파양 입소 및 무료분양 0505-253-5114 #유성강아지파양 #기분좋은날 #반려견일상 #오늘의기록 #일상 #힐링 #산책코스 #주말나들이 #산책일기 #강아",
-   "url": "https://cafe.naver.com/rhavmfqmffk/30130?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJoYXZtZnFtZmZrIiwiYXJ0aWNsZUlkIjozMDEzMCwiaXNzdWVkQXQiOjE3OTcxNDA1NTg2NTV9.WLhyYE1A2wNuya_J0XxMbNPJcBmmAguGVKMm_OuvutI&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "아지네 마을 가족이 되신 것을 환영합니다. 아래의 10개 질문에 성실히 답변 부탁드려요. Q. 성함과 거주지역.연령대를 알려주세요~ 김포... 보호소 주소는 원칙상 공개하고 있지않습니다. 반려동물을 유기하시는 분들이 있기 때문이에요. 성실멤버 이상인 회원만 운영진에게... 네 ※ ② 등업신청 방법은 등업신청 게시판에 실명 / 나이 / 성별 /사는 곳 / 연",
-   "url": "https://cafe.naver.com/ajinelove/41630?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFqaW5lbG92ZSIsImFydGljbGVJZCI6NDE2MzAsImlzc3VlZEF0IjoxNzk3MTQwNTU4NjU1fQ.DeWx48mJ59KSuZUZ753oER0j35kZTgOTkUevZ9Bafbw&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "필수 선수과목 44학점은 일반생물학·동물학 6학점과 실험 2학점, 일반화학 6학점과 실험 2학점, 유기화학 3학점, 유기화학을 선수과목으로 하는 생화학 3학점, 미생물학 3학점과 실험 1학점, 물리학 6학점, 대학 대수학 이상의 수학 6학점, 작문 중심 영어 6학점이고, 나머지 22학점은 인문·사회 등 교양으로 채웁니다. 모든 선수과목은 C- 이상이어야 하",
-   "url": "https://cafe.naver.com/pharmmedilab/2239?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBoYXJtbWVkaWxhYiIsImFydGljbGVJZCI6MjIzOSwiaXNzdWVkQXQiOjE3OTcxNDA1NTg2NTV9.B3HT0EFCPANfUbUp_9-yx6bsPMm6nCN4UKGBw7Bz9m0&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "양산유기견구조, 양산유기묘구조 및 구조동물 입소와 관련하여 도움이 필요하시다면 동물보육원 부산지부로 문의해 주세요. 발견 장소와 동물의 현재 상태를 확인한 후 필요한 보호 방향과 입소 가능 여부를 상담해 드립니다. 5. 양산고양이무료입양 강아지무료입양, 평생 가족을 기다리는 친구들 새로운 반려동물을 가족으로 맞이할 계획이 있으신가요? 그렇다면 동물보육원에서",
-   "url": "https://cafe.naver.com/koonya11/9956?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imtvb255YTExIiwiYXJ0aWNsZUlkIjo5OTU2LCJpc3N1ZWRBdCI6MTc5NzE0MDU1ODY1NX0.MnL3LxWhg5yU8c8c1cU-FGSMKFeZgS-L0PWpKr8X-40&q=%eb%8c%80%ec%a0%84%20%ec%9c%a0%ea%b8%b0%eb%8f%99%eb%ac%bc%eb%b3%b4%ed%98%b8%ec%86%8c%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 유기동물보호소 가족 봉사",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "초아봉사단 4기 해단식 개최 권선 수원시 권선구 평동 서울식품공업(주), 지역 복지시… 인계 인계 예술공원 내 수원... 1분기(1~3월) 문화… (모집) 2027. 영통청소년청년센터 1분기(1~3… 이재준 수원특례시장, “시민 누구나 일상에서 인권을... 7% 4 가족관계증명서 MBC · 시청률 5.9% 5 나혼자산다 MBC · 시청률 5.4% 요즘 뜨는",
-   "url": "https://cafe.naver.com/plantguide/27?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBsYW50Z3VpZGUiLCJhcnRpY2xlSWQiOjI3LCJpc3N1ZWRBdCI6MTc5NzE0MDcyNDQwNX0.H_4xTHqzVBQ3unmg8_nPA3iGD10cfu5n8DpLiRG-O9k&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "자원봉사 활동 경험자 우대 - 컴퓨터 관련 활용 가능자 우대 - 장애인고용촉진 및 직업 재활법에 정한 장애인 우대 ※장기요양 방문요양서비스 제공자의 겸직 금지 4) 원서접수: ~ 12월 16일까지 5) 접수처: 제주시 월구1길 17-15(오라삼동) 반디노인복지센터 6) 문의: 064-702-7477 2. 정신장애인 직업재활시설 그루터기 1) 모집분야: 재활",
-   "url": "https://cafe.naver.com/jejucarein/133?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplanVjYXJlaW4iLCJhcnRpY2xlSWQiOjEzMywiaXNzdWVkQXQiOjE3OTcxNDA3MjQ0MDV9.yIsMoyFxpuSmVv9tAKIMJ2JZD4eMA1PL0DcyBmAYeKc&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "생명보험(산업, 개별 생명보험회사) 연합뉴스 ABL생명 후순위채 수요예측 700억 모집에 2천억 참여 대한금융신문 ABL생명, 전속 설계사 3000명 돌파 한국금융경제신문 [기획] iM라이프, 해지위험 급증... 통합지원센터 개소 축사 여성경제신문 중앙회 저축은행 67곳 공동 전산망 직접 감시···금융위도 보안 지원 뉴시스 출범 후 정비 나서는 자본시장위…",
-   "url": "https://cafe.naver.com/coactuary/2427?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvYWN0dWFyeSIsImFydGljbGVJZCI6MjQyNywiaXNzdWVkQXQiOjE3OTcxNDA3MjQ0MDV9.BUKxk--4PIrM_Twau4ImzDof4w_kRK9-vXpwMVBiv6k&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "◎ 성당 김장 담그기 봉사자 모집 ▷ 세척 및 속 넣기 : 세척– 2/6(주일) 오전 8시, 속 넣기-12/6(주일) 교중미사 후 (문의: 010-****-**** / 안희진 마리아) ◎ 2027년도 달력 배부 ▷ 전실에 있는 2027년도 달력을 각 세대별로 1부씩 가져가시기 바랍니다. ◎ 대전성모병원 종합검진 ▷ 대전성모병원 종합건강증진센터에서는 우리 교",
-   "url": "https://cafe.naver.com/gijisi8014/1158?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdpamlzaTgwMTQiLCJhcnRpY2xlSWQiOjExNTgsImlzc3VlZEF0IjoxNzk3MTQwNzI0NDA1fQ.OvXoIkekCJaDqDgrrY3Dn-9oIKGNvMRBc17XyKYqF78&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "누리봄봉사단, 일동경로당 찾아 어르신 일상에… 안산 안산페스타 방문객 늘고 만족도 높아졌다 안산 이민근 안산시장... 접수·휴관 <안산반다비체육문화센터 어울림 프로그램 장애인 우선… 2027-1차 안산골프연습장 레슨프로 모집 최종 합… 리콜... 0% 3 가족관계증명서 MBC · 시청률 5.5% 4 한국인의밥상 KBS1 · 시청률 4.3% 5 이혼숙려캠프 ",
-   "url": "https://cafe.naver.com/diabetes11/36?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRpYWJldGVzMTEiLCJhcnRpY2xlSWQiOjM2LCJpc3N1ZWRBdCI6MTc5NzE0MDcyNDQwNX0.icS_odz8d2hVhIpN7Ksbp6AgTjF5kmdON53njXr8GHk&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "Q3 보건복지부 지정 수련기관 1년(1,000시간) 수련은 언제 모집하고 어떻게 선발되나요? 이 글을 끝까지 읽어 보시면 정신건강사회복지사 2급 법정 자격 요건과 수련 시간표, 고졸·전문대졸·대졸 학력별... 학점은행제 17과목 설계 시 '정신건강론', '정신건강사회복지론', '의료사회복지론' 우선 반영 관련 기관 현장실습·봉사: 160시간 사회복지현장실습",
-   "url": "https://cafe.naver.com/notj2/49202?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5vdGoyIiwiYXJ0aWNsZUlkIjo0OTIwMiwiaXNzdWVkQXQiOjE3OTcxNDA3MjQ0MDV9.sPBJcWgSffa70B5JMHKSkgBRnDc6aMfK0Cyjr9vjbcw&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "약사·약무 · 37건 기관 공고·조건 성균관대학교 삼성창원병원 공지 신규 약사 모집 공고 정규직 · 경상남도 창원시 마산회원구 팔용로... 마감 2026년 12월 18일 · 공고 상세 보기 → 국립암센터 야간약사(약제부) 신입·경력 · 계약직·기간제 · 경기 입원 및 외래환자의 처방전... 마감 상시채용 · 공고 상세 보기 → 충남대학교병원 계약직(전문계약",
-   "url": "https://cafe.naver.com/photo123456/40847?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBob3RvMTIzNDU2IiwiYXJ0aWNsZUlkIjo0MDg0NywiaXNzdWVkQXQiOjE3OTcxNDA3MjQ0MDV9.ZD39hdSM11ckYm168MH3vbo00V64g7K8LJ_6SNvazzY&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "마감 2026년 12월 13일 · 공고 상세 보기 → 한림대학교성심병원 한림 대학교성심병원 영상의학과 인터벤션센터 임시직 간호사 채용 공고 계약직·기간제 · 경기도 안양시 동안구 한림대학교성심병원... 마감 2026년 12월 13일 · 공고 상세 보기 → 건양대학교병원 간호부 산부인과 전담 간호사 모집 경력 · 정규직 · 대전광역시 서구 관저동로 158 건",
-   "url": "https://cafe.naver.com/photo123456/40846?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBob3RvMTIzNDU2IiwiYXJ0aWNsZUlkIjo0MDg0NiwiaXNzdWVkQXQiOjE3OTcxNDA3MjQ0MDV9.X53iLGJRBcv33ofMMly-KB0l6hv6vQRII8qZBfuEdYY&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "같은 시·군·구 안에서도 시니어클럽, 노인복지관, 대한노인회 지회, 행정복지센터 등 수행기관마다 모집하는 직무와 현장 접수 날짜가 다르므로 집에서 출퇴근하기 편한 기관과 일자리를 1~2곳 미리 골라... 신분증과 활동비를 수령할 본인 명의 통장 사본을 챙기고, 직역연금 수급자 및 배우자는 연금지급사실확인서와 가족관계증명서, 국가유공자·장애인·요양보호사·간호",
-   "url": "https://cafe.naver.com/alloftaxi/311?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbG9mdGF4aSIsImFydGljbGVJZCI6MzExLCJpc3N1ZWRBdCI6MTc5NzE0MDcyNDQwNX0.qDMY-ZHcPcvcsXnVDyjl-8k0rSH5xXQslU5jdfGoECA&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "연금지급사실확인서와 가족관계증명서, 국가유공자·장애인·관련 자격증 보유자는 해당 증빙서류를 함께 준비해 선발 배점 가점을 챙깁니다. 3단계 · 수행기관 방문 접수 또는 노인일자리 여기·복지로 온라인 신청 지자체별 모집 기한 내 평일 오전 9시부터 오후 6시 사이에 선택한 수행기관이나 주소지 읍·면·동 행정복지센터를 방문해 현장에 비치된 참여신청서와 개인정보",
-   "url": "https://cafe.naver.com/hotissuenews/2396?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhvdGlzc3VlbmV3cyIsImFydGljbGVJZCI6MjM5NiwiaXNzdWVkQXQiOjE3OTcxNDA3MjQ0MDZ9.LvCa5su3XQFaVTL2mfKkuJFaz_mIh5ExFcdXRfry4_g&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "신입생 모집 글 보기 12.12(토) 마감 · [예산군] 예산군가족센터 모두가족봉사단(크리스마스 선물나눔 봉사) 글 보기 12.13(일) 마감 · [홍성군] 홍주문화관광재단 기간제근로자 채용 글 보기 12.14(월) 마감 · [홍성군] 광천읍 주민자치센터 프로그램 강사 모집 글 보기 · [예산군] 예산군 안전보안관 모집 글 보기 · [홍성군] 2027년 장",
-   "url": "https://cafe.naver.com/naepoaljiyu/1015?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5hZXBvYWxqaXl1IiwiYXJ0aWNsZUlkIjoxMDE1LCJpc3N1ZWRBdCI6MTc5NzE0MDcyNDQwNn0.ByrzX6mB-pNKz2wSBdd3x7UnrezKT3MFCc--8MrBVCs&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "대전육아종합지원센터, 우수 보육프로그램 공모전 개최 대전시 가족지원 정책, 전국 무대서 빛났다 동물원에서 산타... 엄마·아이 대전신세계 임직원 봉사단, 크리스마스 앞두고 지역… 초록우산 대전 산타원정대, 아동 200명 소원선물… 나의... I) - 일요일 문 여는 약국 9:00~15:00 송강태평양약국 봉산동 11:00~23:00 도안365약국 상대동 9",
-   "url": "https://cafe.naver.com/flowerstore1/28?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZsb3dlcnN0b3JlMSIsImFydGljbGVJZCI6MjgsImlzc3VlZEF0IjoxNzk3MTQwNzI0NDA2fQ.08RDIH63_htTCogZwIs13FG2kV5YaLYPhXI_519F420&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "kr ------ -- 이승기 “갑작스러워 놀라셨죠?”…‘20억 기부’ 병원 찾아 한 일 서울대어린이병원 공연 이승기 “갑작스러워 놀라셨죠?”…‘20억 기부’ 병원 찾아 한 일 이승기 “갑작스러워 놀라셨죠?”…‘20억 기부’ 병원 찾아 한 일 가수 겸 배우 이승기가 자신이 4년 전 20억원을 기부했던 서울대어린이병원을 찾아 환아와 가족들 앞에서 깜짝 공연을",
-   "url": "https://cafe.naver.com/dlxogns01/457327?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRseG9nbnMwMSIsImFydGljbGVJZCI6NDU3MzI3LCJpc3N1ZWRBdCI6MTc5NzE0MDcyNDQwNn0.Jxxu3eAAYp9T3SAZyHeiabEIr9AYAXXYEbTq400CzFc&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "정신건강복지센터(「정신건강복지법」 제15조에 따른 '기관 또는 단체'), 병원 사회사업실(「의료법」상 의료기관), 학교·교육청의 교육복지·Wee 사업(「초·중등교육법」)이 여기에 해당합니다.... 같은 법 제8조에 따라 교육감은 시·도학생맞춤통합지원센터를, 교육감은 교육지원청에 지역학생맞춤통합지원센터를 설치해야 해요. 다만 \"설치할 수 없는 특별한 사유가 ",
-   "url": "https://cafe.naver.com/welfaremate/918?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndlbGZhcmVtYXRlIiwiYXJ0aWNsZUlkIjo5MTgsImlzc3VlZEF0IjoxNzk3MTQwNzI0NDA2fQ.vQxI3JvsN5suqsCG0OUWNiDQ4c7ZQ0vPdfkY-mXiJhs&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "생계급여를 받고 있거나 가족의 직장건강보험 피부양자로 등록되어 있으면 안 되나요? A. 국민기초생활보장법에 따른 생계급여... 별도로 모집하는 어르신 소일거리 사업이나 상반기 공공근로 일자리가 순차적으로 열리므로 거주지 행정복지센터나 시니어클럽에 대기... 만 65세 이상 기초연금 수급자라면 동네 환경정비나 학교 앞 교통안전 봉사를 하는 노인공익활동사업을 ",
-   "url": "https://cafe.naver.com/brandnew1/418?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJyYW5kbmV3MSIsImFydGljbGVJZCI6NDE4LCJpc3N1ZWRBdCI6MTc5NzE0MDcyNDQwNn0.cKBe0H-ykpv4HhpDp2pX4c9lozOW5m9bpkatv73FGww&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "다만 직장가입자의 가족으로 등록된 건강보험 피부양자와 의료급여·주거급여·교육급여 수급자는 참여할 수 있으므로 본인의 가입... 수시 모집이 이어집니다. 마감일을 넘겼다면 거주지 시니어클럽이나 동 행정복지센터에 대기 등록이 가능한지 전화로 문의해 두시면... 만 65세 이상 기초연금 수급자라면 동네 환경정비나 초등학교 교통봉사를 하는 노인공익활동사업을 선택합",
-   "url": "https://cafe.naver.com/brandnew1/417?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJyYW5kbmV3MSIsImFydGljbGVJZCI6NDE3LCJpc3N1ZWRBdCI6MTc5NzE0MDcyNDQwNn0.zILiqTJiE3G6V9srD7Bcc1OBWKSIykbKrbB9Xn2ULg4&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "다만 직장가입자의 가족으로 올라간 건강보험 피부양자와 의료급여·주거급여·교육급여 수급자는 신청할 수 있으므로 본인의 자격... 수시 모집이 이어집니다. 마감일을 넘겼다면 거주지 시니어클럽이나 동 행정복지센터에 대기 등록이 가능한지 전화로 문의해 두시면... 만 65세 이상 기초연금 수급자라면 동네 환경정비나 학교 급식·교통 봉사를 하는 노인공익활동사업을 선",
-   "url": "https://cafe.naver.com/checknews/478?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNoZWNrbmV3cyIsImFydGljbGVJZCI6NDc4LCJpc3N1ZWRBdCI6MTc5NzE0MDcyNDQwNn0.lN6IpehrSyUNYMMoiFvykFWd8LMAbj09wfAD4rf252w&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "● [인천노동권익센터] 안전보건 낱말 찾고 기프티콘 받자 이벤트!! ㆍ목록번호ㆍ 홈페이지 12-11-001 ㆍ주최회사ㆍ인천노동권익센터 ㆍ응모형태ㆍ 퀴즈/퍼즐 ㆍ경품내역ㆍ기프티콘 - 125명... ● [대전시시설관리공단] 반부패의 날 OX 퀴즈 풀고 커피쿠폰 받자 이벤트!! ㆍ목록번호ㆍ 인스타 12-11-014 ㆍ주최회사ㆍ대전광역시시설관리공단 ㆍ응모형태ㆍ 퀴",
-   "url": "https://cafe.naver.com/koreagift/31853?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtvcmVhZ2lmdCIsImFydGljbGVJZCI6MzE4NTMsImlzc3VlZEF0IjoxNzk3MTQwNzI0NDA2fQ.LcYx1pl1YUtc2Ly52tDnl25n4cEk5wFTMuKAbWqtT1I&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "노인공익활동사업은 근로계약이 아닌 사회참여 봉사 성격이라 시급이 아닌 월 정액 활동비를 지급합니다. 월 30시간 기준 월 29만 원이... 시니어클럽과 행정복지센터 여러 곳에 중복으로 신청해도 되나요? A. 모집 기간 중 여러 수행기관에 복수로 신청서를 내는 것은... 정읍 대전 양양 광양 계룡 음성 곡성 서천 10월 옥천군 화성시 고령 광양시 양산 산청군",
-   "url": "https://cafe.naver.com/startofnews/880?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InN0YXJ0b2ZuZXdzIiwiYXJ0aWNsZUlkIjo4ODAsImlzc3VlZEF0IjoxNzk3MTQwNzI0NDA2fQ.ycUqskPejvids189n_TFvzpeyO_Eza77Jj-LwGfeYzg&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "연간 센터 운영 계획 - 4 - 가. 주요 추진 일정 - 4 - 나. 사업추진 세부내용 - 4 - 1) 시설운영위원회 개최 - 4 - 2) 센터 홍보 및 모집 - 5... 구성 및 역할 구분 지자체 우리동네키움센터 인적자원 지역인프라 구성 - 마포구 아동가족정책과 - 센터장 1명 - 돌봄교사 2명 - 시설운영위원회 외부강사 (예·체능 활동) - 동행일자리사",
-   "url": "https://cafe.naver.com/sungsanafterschool/5096?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InN1bmdzYW5hZnRlcnNjaG9vbCIsImFydGljbGVJZCI6NTA5NiwiaXNzdWVkQXQiOjE3OTcxNDA3MjQ0MDZ9.2sqyN67KTuojJ6-alYVVxNDs2ISVkVd92lity_UqrX8&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "(청년 매입임대주택 기계약자는 동일 지자체 중복 신청 불가) (1) 대전 · 충남 9개 모집단위(주택군)별 공급호수 및 모집인원 지역 구분 모집단위 (주택군) 주요 소재지 (동 단위) 공급호수 예비자... 기준) 월평균 소득 기준 (세전) 총자산 · 자동차 보유 기준 1순위 • 생계·의료·주거급여 수급자 가구 (보장시설 수급자 포함) • 지원대상 한부모가족",
-   "url": "https://cafe.naver.com/lhzip/11164?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxoemlwIiwiYXJ0aWNsZUlkIjoxMTE2NCwiaXNzdWVkQXQiOjE3OTcxNDA3MjQ0MDZ9.TyHtjpPGP9oYTw4ryxxEAHvjmzTy2a4DbCICMtDmazw&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "매달 이어진 가족 봉사 창원시가족센터 가족봉사단은 주말농장 외에도 여러 형태의 봉사활동을 이어왔다. 매달 지역 곳곳을 찾아 환경정화활동을 진행하고, 도자기 만들기 봉사 등 가족이 함께 참여할 수 있는 프로그램을 운영했다. 환경정화활동은 가족들이 생활권 주변을 직접 살피고 정리하는 방식으로 진행됐다. 도자기 만들기 봉사는 가족이 손을 맞춰 결과물을 완성하는 ",
-   "url": "https://cafe.naver.com/gyeongnamzine/1380?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imd5ZW9uZ25hbXppbmUiLCJhcnRpY2xlSWQiOjEzODAsImlzc3VlZEF0IjoxNzk3MTQwNzI0NDA2fQ.WkfjrX5UNoTdQBB4ig27CTYwgqdXd7MgMgVkXOjh7AE&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "<이전> <이후> [채용공고] [프라임보험계리법인] 2026년 하반기 신입 및 경력직 추가 모집(~12/11) [☜ 지원하기] [강의안내] 보험회사취업을 위한 생명/손해 DB 생성 강의 [☜ 신청하기] ※ '좋아요'와 '댓글'은... 임직원 봉사단 3기 활동 마무리…아동·청소년에 연말 나눔 한국보험신문 KB라이프, 청각장애 플로리스트와 함께 연말 나눔 실천",
-   "url": "https://cafe.naver.com/coactuary/2425?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvYWN0dWFyeSIsImFydGljbGVJZCI6MjQyNSwiaXNzdWVkQXQiOjE3OTcxNDA3MjQ0MDZ9.nMn5rntgHAi64q1I4_h_7u-hPPQfcf_qb19jjFAk7qE&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "면접시험은 충청남도 계룡시에 위치한 인재선발센터에서 진행될 예정입니다. 개인별 시험일정과 구체적인 장소 등은 추후 발표되는 안내사항을 확인해야 합니다. 채용일정은 시험 실시기관의 사정에 따라 변경될 수 있으므로 국방통합모집 포털과 대한민국 육군 홈페이지를 수시로 확인하는 것이 좋습니다. 4. 육군 군무원 공통 응시자격 이번 육군 전문군무경력관 및 일반임기제",
-   "url": "https://cafe.naver.com/mileadersofficial/3273?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1pbGVhZGVyc29mZmljaWFsIiwiYXJ0aWNsZUlkIjozMjczLCJpc3N1ZWRBdCI6MTc5NzE0MDcyNDQwNn0.5nrtKD8yE0FvZY6koabsuWZAGVhW3pyL9mx88GrFe-M&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "‘제2우주센터’가 전남광주 고흥에 조성된다. 약 1조원의 국비가 투입되는 사업으로 정부는 2034년까지 주요 시설 구축을 마무리할 계획이다. 우주항공청은 9일 충북 청주의 한 호텔에서 제6회 국가우주위원회를 개최하고 200이상+ 17:04“여기 살면 4인 가족 年 160만원... A씨는 이날 오전 3시쯤 남원시 10이상+ 09:06대전 30대 여성 강도살인",
-   "url": "https://cafe.naver.com/greenb0k6k/203142?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMzE0MiwiaXNzdWVkQXQiOjE3OTcxNDA3MjQ0MDZ9.RE0h5TVBQ51OA6l3BkOR12TaCpP9bxF7xWXJxG3McDI&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "2027년 대전광역시 시내버스 시민모니터단 모집 “우리가 이용하는 시내버스의 서비스 개선을 위해 시민이 직접 나설 때입니다.”... 대전청소년위캔센터 대강당(대전광역시 동구 대전천동로 508) ■ 선정된 모니터단 발표는 2026년 12월 29일(화), 선정되신 분에 한하여... (사회복지자원봉사인증관리)에 등록되어 있거나 등록 가능하신 분 (VMS 연번 제",
-   "url": "https://cafe.naver.com/smtedu/178203?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNtdGVkdSIsImFydGljbGVJZCI6MTc4MjAzLCJpc3N1ZWRBdCI6MTc5NzE0MDcyNDQwNn0.shDtVhOQ1fprZgZy3vZtqWDMoSk2KYMp_4EbWhOvuiE&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "평소 지역아동센터를 이용하지 않았던 아이도 신청할 수 있다는 점이 중요합니다. 다만 신청자가 모집 정원을 초과하면 맞벌이 가정과... 지역아동센터·다함께돌봄센터 대전·광주·세종 지역별 마을돌봄시설 강원·충청·전라·경상·제주 시·군별 참여 돌봄센터... 신분증 ✔ 가족관계 확인 서류 ✔ 필요한 경우 우선순위 확인용 증빙서류 ✔ 아동의 음식 알레르기 및 건강 ",
-   "url": "https://cafe.naver.com/uouv96/123320?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVvdXY5NiIsImFydGljbGVJZCI6MTIzMzIwLCJpc3N1ZWRBdCI6MTc5NzE0MDcyNDQwNn0._zZo3_rJOLsNZqhgXGeQZqyVk1vGBFKVl2_aNwt-CR0&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "차오름센터 문화강좌 강사 □ 부산울산병무청 x 웹툰학과 병역진로설계 브랜드툰 ■ 4. 학과 기획 특강 / 세미나 □ 1/5 독립만화랩 성과공유회 & 4기 모집 (하마탱 장학금 100만원 후원약정식) □ 2/2~7 영산대 x 아마존 AI웹툰 영상제작과정 (+ AWS 자격증 취득)... 캐리커처 봉사 □ 5/16~17 ‘청년작당소’ 웹툰 전시 (2026작당페스",
-   "url": "https://cafe.naver.com/ysutoon/1726?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InlzdXRvb24iLCJhcnRpY2xlSWQiOjE3MjYsImlzc3VlZEF0IjoxNzk3MTQwNzI0NDA2fQ.JZozx4Ya23qVraVQPAFI2estYiTKO0SfLQ3FrB4bsoA&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "접수기간은 오는 12월 18일(금)까지로 모집인원은 공원관리와 독거노인돌봄, 스쿨존봉사단 등 총 3,824명 입니다. 나에게 맞는... 행정복지센터 또는 수행기관 방문 신청 ▪ 공 고 : 유성구청 홈페이지 > 소식 > 고시·공고 ※ 바로가기 : https://buly.kr/3YGkpar... 042-823-3915 ▪ 호동복지재단 ☎ 010-****-***",
-   "url": "https://cafe.naver.com/daejeonsensemom/46856?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRhZWplb25zZW5zZW1vbSIsImFydGljbGVJZCI6NDY4NTYsImlzc3VlZEF0IjoxNzk3MTQwNzI0NDA2fQ.VgVSNLiOM9C8_ARb1D76zUXX3BUf4HVIbWoVUGB0rqA&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "한국연구재단 · 공학단(연구직 대체) 한국연구재단 공학단(연구직 대체) 직무·조건 공학단(연구직 대체) · 프로젝트·PM 신입·경력 · 계약직·기간제 · 서울,대전 마감 2026년 12월 9일 · 공고 상세 보기... 그 가족 대상 방문ㆍ상담 및 조사 ㅇ 발달장애인 조기발견 및 서비스 조정 등 ㅇ 서비스 제공기관 모니터링 및 평가 등 ㅇ 주간활동서비스 제공",
-   "url": "https://cafe.naver.com/photo123456/40832?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBob3RvMTIzNDU2IiwiYXJ0aWNsZUlkIjo0MDgzMiwiaXNzdWVkQXQiOjE3OTcxNDA3MjQ0MDZ9.K387JWRruDl-y9JR-2jZvq_FFekanpuZJUg7jDjju3c&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%eb%b4%89%ec%82%ac%eb%8b%a8%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족센터 가족봉사단 모집",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "DUCKS 유치부 및 초등 저학년 과정 덜위치칼리지에서는 Nursery부터 Year 2까지의 교육과정을 DUCKS라고 부릅니다. 어린 학생들이 놀이와 탐구 활동을 통해 영어 의사소통 능력과 기초 수학적 사고, 사회성 등을 형성하는 시기입니다. Nursery와 Reception에서는 영국의 유아교육 단계에 해당하는 Foundation Stage 교육을 진행하",
-   "url": "https://cafe.naver.com/yoomyungmo/568?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Inlvb215dW5nbW8iLCJhcnRpY2xlSWQiOjU2OCwiaXNzdWVkQXQiOjE3OTcxNDEwMzY4Mzd9.FokeevxNl-8O5034DmzAu1P4t3J_mhjUzMZfE1S0SOA&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "학생 한 명당 50만 원씩, 모두 8천만 원과 장학증서가 전달됐습니다. 대상은 대전의 초·중·고등학교에 재학하면서 학업과 예체능, 봉사활동 등 여러 분야에서 모범을 보인 학생들입니다. 전달식에는 장학생과 학부모, 장학회 및 자원봉사연합회 관계자 등 400여... 대전교육후원회’라는 이름으로 출발했고, 2023년 지금의 이름으로 바꿨습니다. 해마다 장학금을 ",
-   "url": "https://cafe.naver.com/sejongmegacity/39981?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlam9uZ21lZ2FjaXR5IiwiYXJ0aWNsZUlkIjozOTk4MSwiaXNzdWVkQXQiOjE3OTcxNDEwMzY4Mzd9.GWHchhkeI2Aqvpgz8I7zahN3FzmTqTAU6I4kj_jSPu8&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "신라의 운명을 바꾼 불멸의 명장 - 김유신 (金庾信, 595~673 /78세) 좌] 김유신(金庾信) 장군 표준영정 우] 1926년에 발간된 <조선명현초상화사진첩>에 실린 김유신의 초상화 김유신(金庾信, 595~673 /78세)은 신라의 무신(武臣)이다. 진평왕 때에 처음 출사하여 선덕여왕에서 문무왕에 이르는 다섯 조정을 거치면서 신라 정권의 중추적 인물로 ",
-   "url": "https://cafe.naver.com/songsanalpineclub/3313?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNvbmdzYW5hbHBpbmVjbHViIiwiYXJ0aWNsZUlkIjozMzEzLCJpc3N1ZWRBdCI6MTc5NzE0MTAzNjgzN30.bMZcAhRLoRIX28fydjMRvFo1YHvV36QK18LM2tduf84&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "오늘은 절약을 위해 무조건 소비를 줄이는 것보다 이미 가진 자원을 제대로 활용하는 능력이 빛난다. 저녁에는 일주일 식단을 짜면서... 게자리 (6.22~7.22) 오늘의 키워드 - 크리스마스트리를 거부한 가족의 특별한 제안 전체 운세 연말을 맞아 집 안에 크리스마스트리를... 고가의 카메라와 전문 장비를 준비한 사람보다 휴대전화로 가볍게 촬영한 사람이 더 ",
-   "url": "https://cafe.naver.com/rankingking/16000?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJhbmtpbmdraW5nIiwiYXJ0aWNsZUlkIjoxNjAwMCwiaXNzdWVkQXQiOjE3OTcxNDEwMzY4Mzd9.-UsIHglHHeVuAjqKV4atXN-SsGBtKoZkC5uPkTPTCqM&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "드디어 출발 전날, 이것저것 빠진 것이 없나 준비는 하였지만 막상 출발하는 날은 뭔가 빠뜨린 것 같은 허전한 느낌이 드는 것이 초등학생 졸업반 수학여행 가는 그냥 그런 마음으로 들떠 있었던 것 같다.... 수속 통과 후 모노레일을 타고 호텔로 이동하여 씬디님과 상봉, 해외에서 만나니 이산가족 만난 듯 너무 반가웠다. 후다닥 짐을 풀고 사전 등록하러 대회장으",
-   "url": "https://cafe.naver.com/marathon114/139786?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1hcmF0aG9uMTE0IiwiYXJ0aWNsZUlkIjoxMzk3ODYsImlzc3VlZEF0IjoxNzk3MTQxMDM2ODM3fQ.AD7hUajjTQaVbqnY8Rz2PQObkh1-OGwnKfELV3-th5I&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "생명보험(산업, 개별 생명보험회사) 연합뉴스 ABL생명 후순위채 수요예측 700억 모집에 2천억 참여 대한금융신문 ABL생명, 전속 설계사 3000명 돌파 한국금융경제신문 [기획] iM라이프, 해지위험 급증…자본관리 비상 데일리한국 KB라이프, 6000번째 소원 주인공과 특별한 하루…초등생 MC 꿈 응원 뉴스웍스 iM證 \"기업은행, KDB생명 합병 시 자본",
-   "url": "https://cafe.naver.com/coactuary/2427?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvYWN0dWFyeSIsImFydGljbGVJZCI6MjQyNywiaXNzdWVkQXQiOjE3OTcxNDEwMzY4Mzd9.rEsc2rT-1UGRk5xwxSNKSRfvynoDJGcG9gAxhsb5RRY&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "위례신도시 및 대전광역시 트램 도입으로 부작용 속출(기사검색) 3. 이미 하늘도시 경제 인구는 송도, 청라, 마곡, 상암, 여의도 등등 골고루 분포 4. 트램타고 운서역 상권 갈일 별로 없음. 이말은 이용자 없다는 소리이고 추후 운영경비는 영종도 세금으로 보전. 5. 공항근무자 대다수는 운서역 젊은 친구 & 인천 육지에서 출퇴근 함 6. 트램 보다는 버스노",
-   "url": "https://cafe.naver.com/yjfez/106833?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InlqZmV6IiwiYXJ0aWNsZUlkIjoxMDY4MzMsImlzc3VlZEF0IjoxNzk3MTQxMDM2ODM3fQ.Hm5DWvWczvKYb30G7qKwWYfS1vXxk415HScET4BPgg0&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "싶다는 초등학교는 지금 저희가 우리 안성시 관내에 있는 초등학교에 저희가 수요 조사를 했었거든요 그래서 저희 이런 치매 파트너 어린이 치매 파트너 교육을 하니까 신청을 해달라고 해가지고 관내... 경우에는 학생들이 3월에 개방을 해서 6월에 개방을 하고 또 9월에 개강을 해서 12월 상반기 이면은 다 오늘 제가 전공한다고 말씀드렸잖아요 이거를 조금 일찍 말",
-   "url": "https://cafe.naver.com/purplezumd2/873?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InB1cnBsZXp1bWQyIiwiYXJ0aWNsZUlkIjo4NzMsImlzc3VlZEF0IjoxNzk3MTQxMDM2ODM3fQ.IesB7TNksy57in4D7i32tqcJVqmeuun2rPcaNc--NlA&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "원폭 돔 주변에는 많은 자원봉사자들이 있었다. 학생들이 찾아오면 그곳의 역사와 원폭 피해에 대해 설명해 주고 있었고, 조선인 원폭... 게다가 초등학생들도 상당히 많았다. 아이들이 단체로 몰려다니면 장난도 치고 떠들기도 할 텐데, 내가 있는 동안에는 그런 모습을 거의... 원폭이 떨어진 순간보다 그 이후의 모습을 중심으로, 화상을 입고 물을 찾아 헤매는 사",
-   "url": "https://cafe.naver.com/warmall/24577?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Indhcm1hbGwiLCJhcnRpY2xlSWQiOjI0NTc3LCJpc3N1ZWRBdCI6MTc5NzE0MTAzNjgzN30.Yz8WucVIzWn_Ckmq-Gi2d6QzajkugZ0awINVJMDCijc&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "시간과 자원을 허비할 수는 없다\"고 밝혔다. 이 대통령은 이날 오전 청와대에서 국무회의를 주재하고 \"어떻 15:38李 대통령, 만찬 통해 '석청 대전' 중재…갈등의 불씨는 여전 이재명 대통령이 7일 더불어민주당 중진들과의 청와대 만찬을 통해 김민석 대표와 정청래 전 대표간의 중재에 나섰지만, 갈등의 불씨는 여전히 남아 있다. 김 대표가 정 전 대표가 요구한",
-   "url": "https://cafe.naver.com/greenb0k6k/203229?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMzIyOSwiaXNzdWVkQXQiOjE3OTcxNDEwMzY4Mzd9.rmrwgz1I3g7zqo_RaI_ax0JkV1gZi9txi5YQ_lK1Tfo&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "• ① 「학생맞춤통합지원법」: 2025. 1. 21. 제정(법률 제20671호), 2026. 3. 1.부터 시행. 같은 법 제8조에 따라 교육감은 시·도학생맞춤통합지원센터를, 교육감은 교육지원청에... 이용 · 지역사회 · 병원 · 학교 기관 (3곳) 입소·숙식 관리 없이 상담·사례관리·자원연계 중심으로 움직이는 기관들이에요. (편의상 분류) 1. 정신건강",
-   "url": "https://cafe.naver.com/welfaremate/918?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndlbGZhcmVtYXRlIiwiYXJ0aWNsZUlkIjo5MTgsImlzc3VlZEF0IjoxNzk3MTQxMDM2ODM3fQ.vfjQcxVWg2Ex4U2XNiKnZ9RYyzRHJGNbC-vHayH2Heg&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "만6세~12세(초등학생) 아동 입소 우선순위 아동 : ① 맞벌이가정 및 한부모 가정의 부 혹은 모가 일하는 경우 ② 다자녀 가구 및 가구... 자원봉사자 •별별네트워크(마을돌봄기관) - 근로장학생 •서진지역아동센터 •신북, 성원, 중동 초등학교 •마포구어린이급식관리지원센터 •마포구아동복지관 나. 구성 및 역할 구분 지자체 우리동네키움센터 인적자원 지역인프라",
-   "url": "https://cafe.naver.com/sungsanafterschool/5096?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InN1bmdzYW5hZnRlcnNjaG9vbCIsImFydGljbGVJZCI6NTA5NiwiaXNzdWVkQXQiOjE3OTcxNDEwMzY4Mzd9.4Kd24vwPIurh2j0BEZJwFeqR6mqd2QhmFQSgRuxMEWc&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "[독박 야근] 피해자는 2021년부터 5년 가까이 센터에서 생활복지사로 근무했는데 센터에는 시설장과 아들, 시설장의 지인으로 구성된 가족·친분 중심의 폐쇄적 시설이었습니다. 시설장은 본인의 업무를... 출근부, 자원봉사자·비품대장 관리, 인력·4대보험 신고, 법인 경영공시, 홍보자료(팜플렛·씨앗신문), 구청 요청자료 제출 ● (연간계획 일부) ● (전담 총",
-   "url": "https://cafe.naver.com/119union/3415?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjExOXVuaW9uIiwiYXJ0aWNsZUlkIjozNDE1LCJpc3N1ZWRBdCI6MTc5NzE0MTAzNjgzN30.fnria_D-KriGpO6j3ggiwP8wuXZvrSiSn20_D_TStz0&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "한국 문화 사역 이번 한국문화 쇼설 클럽에는 일본에서 침술을 배우신 분, 한국의 의정부와 대전에서 1년 넘게 지내셨던 이란 부부, 그리고 한국에 여러번 다녀오신 60대 한국화를 배우던 학생과 교회 장로님이 오셔서 즐거운 시간을 가졌습니다. 이 한국문화 쇼설 클럽이 좋은 관계성으로 이어지고 이 지역 내의 다른 한국 사역자들과 잘 연결되어 가는 고리가 될 수 ",
-   "url": "https://cafe.naver.com/elroireh/36?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImVscm9pcmVoIiwiYXJ0aWNsZUlkIjozNiwiaXNzdWVkQXQiOjE3OTcxNDEwMzY4Mzd9.u9aW1BlyxHzEffe7p5p7aCQ9VPq_Oz68tEsaevvorfM&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "일반 가족 구성원으로 알려져 있으며, 과거 재단 분쟁 당시 제3자 인수에 찬성하는 입장을 보이기도 했습니다. [1, 2, 3, 4] 3세대... (대학·고교·중·초 등)의 연혁 원하시는 주제를 알려주시면 이어서 설명해 드리겠습니다. 조인성 전 교장은 약 40여 년간... 학생들의 실습 및 생활 환경 개선을 위해 대규모 시설 신축과 증축을 이끌었습니다. 19",
-   "url": "https://cafe.naver.com/bluewvrdn/30212?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJsdWV3dnJkbiIsImFydGljbGVJZCI6MzAyMTIsImlzc3VlZEF0IjoxNzk3MTQxMDM2ODM3fQ.AHfEhNyg0gLKdKm3ZuVoutWwV6k0H-H6C5WOiaaqAbM&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "경기도청소년자원봉사대회 동아리 부문에서 성평등가족부 장관상을 받았습니다. 주요 활동은 다음과 같습니다. 1년간 52회... 피클볼부 학생 14명이 제1회 대구광역시피클볼협회장배 초등부 대회에서 남자복식 개인전과 3복식 단체전에서 우승했다는 소식이 전해졌습니다. 남자 8개교, 여자 5개교가 참가한 학교스포츠클럽 대회로, 초등학생 선수 육성 기반이 만들어지고.",
-   "url": "https://cafe.naver.com/pickleballmart/217?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBpY2tsZWJhbGxtYXJ0IiwiYXJ0aWNsZUlkIjoyMTcsImlzc3VlZEF0IjoxNzk3MTQxMDM2ODM3fQ.lkYZ9lnvxmoU_GpnglHY0shaKF59dw-YDPBcpPVvpc8&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "소방시설관리 대전 **,***,*** **,***,*** 대전광역시 시설관리공단 12/** **:** 12/** **:** 12/** **:** 12/** **:** 12/09 94 2027년 네트워크장비(구정정보망) 유지관리 용역 단가계약 [R00BK00000000-000]... 전국 * **,***,***,*** 대전지방조달청 01/** **:** 01",
-   "url": "https://cafe.naver.com/blue2cumt/86206?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJsdWUyY3VtdCIsImFydGljbGVJZCI6ODYyMDYsImlzc3VlZEF0IjoxNzk3MTQxMDM2ODM3fQ.lX39cEpzozkSIUjinLK_SifCAfMOU2OmdYwOqQ65iek&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "종종 그는 자신이 고등학생 시절 전교회장이었다느니, 지금은 타워팰리스에 산다느니 하는 말을 늘어놓았지만 개의치 않았다. 그가 전교회장이든 말든 타팰에 살든 말든, 같이 당구를 안 칠 것도 술을 안 마실 것도 아니었기 때문이다. 그런 배경은 전혀 중요치 않았다. 그 동기는 성취욕이라 부르기엔 과한, 원하는 바를 기어이 손에 넣으려는 집착이 유독 강했다. 야심",
-   "url": "https://cafe.naver.com/picf/34090?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBpY2YiLCJhcnRpY2xlSWQiOjM0MDkwLCJpc3N1ZWRBdCI6MTc5NzE0MTAzNjgzN30.EgJ9MKZAbbbJu5hlJSffOiVEFPoFIGhjD4BEI09hhFU&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
-  },
-  {
-   "title": "『열일곱 살에 읽는 맹자』(저자 김태진, 출판 메멘토, 2017) - [맹자]에 나오는 원래 뜻대로 '선생'이 되려면 한참 먼 저는 학생들이 무람없이 부르는 '샘'이 휠씬 정답고 친근해요. □. 무력감 1. 『굿바이 게으름 (게으름에서 벗어나 나를 찾는 10가지 열쇠)』(문요한, 더난출판사, 2007) - (77쪽) 학습된 무력감(Learned helple",
-   "url": "https://cafe.naver.com/qtscience/773?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InF0c2NpZW5jZSIsImFydGljbGVJZCI6NzczLCJpc3N1ZWRBdCI6MTc5NzE0MTAzNjgzN30.nV3l5e6Jng-bBTVzP9v6sZaozenivMgaXcG741w3YXI&q=%eb%8c%80%ec%a0%84%20%ea%b0%80%ec%a1%b1%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%20%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 가족 자원봉사 초등학생",
-   "first_seen": "2026-12-13T14:07:51+09:00"
   }
  ],
  "errors": [
-  "gnews '갑천 정화활동 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '유등천 정화 활동 참여자 모집': HTTP Error 503: Service Unavailable",
-  "gnews '대전 가족센터 가족봉사단 모집': HTTP Error 503: Service Unavailable",
-  "gnews '대전 복지관 가족 봉사 프로그램': HTTP Error 503: Service Unavailable",
-  "gnews '대전 자원봉사센터 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 유기동물보호소 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '유성구 가족 자원봉사 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 플로깅 가족 참여': HTTP Error 503: Service Unavailable",
   "gnews '대전 나눔 꾸러미 만들기 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 김장 나눔 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 가족 자원봉사 초등학생': HTTP Error 503: Service Unavailable",
+  "gnews '유성구 가족 자원봉사 모집': HTTP Error 503: Service Unavailable",
+  "gnews '1365 대전 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 나무심기 시민 참여': HTTP Error 503: Service Unavailable",
   "gnews '세종 가족봉사단 모집': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 0
+ "skipped_for_time": 10
 }
