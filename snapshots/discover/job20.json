@@ -1,8 +1,743 @@
 {
- "updated": "2026-12-14T12:07:59+09:00",
+ "updated": "2026-12-14T13:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 190,
+ "new_this_run": 104,
  "hits": [
+  {
+   "title": "진주시 ‘미리 크리스마스’ 겨울 축제 마무리…체험·공연 호응 - 진주뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tTWt5dkx1aUlyeFVBOVFUMU1nMHVaTm1acHB1Rmo3eW9wNTdXZUU5cjJZOHJzczBId0xOR3VNV3U0UXpvWlJYcWZ5QmFZSmhlR0puZnJJSUdBX0k1eU5Xc3NaN2tPbE5xWXc?oc=5",
+   "pub": "Mon, 14 Dec 2026 02:17:11 GMT",
+   "engine": "gnews",
+   "query": "연날리기 대회 가족",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "[동포의 창] 전경은 교장 \"차세대 동포 교육은 대한민국 미래 위한 투자\" - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15eTdIQlozMHFyN19hdlJzeURsekNicVBERjJPWWp4RDZUT2ozZ2NJQUdNZDVybmRjNjUwS2lwbTFfWHJqS2d6aTd1WC12RnZ4RFZzajhLUmUwR2PSAWBBVV95cUxPQUpVZWFQYUdjR1doR1ZxWkUtUElvWWtkVndQYWViTmRZX1lvQjlGRFNrMXFjUF9GeGZYcms2SGNDU0lIdkxCZ1VxU2gtREprbDhqMGpDMzZOMmozU185ZXM?oc=5",
+   "pub": "Tue, 08 Dec 2026 01:09:09 GMT",
+   "engine": "gnews",
+   "query": "연날리기 대회 가족",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "서울 크리스마스 가볼 만한 곳…2026 한강 겨울페스티벌 19일 개막, 무료 체험·요트까지 - 얼리어답터뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhU3ZEQktFMm1rWnJkelZrbUdGcGNwNEZFbVFNM2w4WkcySFIzX2xteDY2UDZuc3ZkTUNlTkJyNUQzdjQ0X1dKQmx3?oc=5",
+   "pub": "Thu, 10 Dec 2026 08:54:30 GMT",
+   "engine": "gnews",
+   "query": "연날리기 대회 가족",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "오늘 밤 별똥별 쏟아진다…쌍둥이자리 유성우 시간당 최대 150개 - 전남일보|진일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PaVh4WjBCVnBQVlBXaTktX0E0NlNXSU9zem1sdk9pa1JLck9wdXJwbTh0TVVqYUw0QS1HS1NBZmlnN2x2SEZVSEpwSTNzOGVkM0taN2FENUJtN20xV1pEWGVhZDY4VDJsOG9JeEwybw?oc=5",
+   "pub": "Mon, 14 Dec 2026 01:37:20 GMT",
+   "engine": "gnews",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "눈-얼음이 빚은 겨울왕국… 강원은 추울수록 즐겁다 - 동아일보",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5URWhFaXZxWUdzY3k2VGxJQVp1dElUTll6U1V2NVNqS3RUZENaU2RqaDdoZTc4YWJpVjdITjI1YkhXdXNZaDJMazJXRUhlY3BLSGVKbzB0TWtKTjYtNTZ5MjR6TFVNZ9IBZkFVX3lxTE5URWhFaXZxWUdzY3k2VGxJQVp1dElUTll6U1V2NVNqS3RUZENaU2RqaDdoZTc4YWJpVjdITjI1YkhXdXNZaDJMazJXRUhlY3BLSGVKbzB0TWtKTjYtNTZ5MjR6TFVNZw?oc=5",
+   "pub": "Thu, 10 Dec 2026 19:30:00 GMT",
+   "engine": "gnews",
+   "query": "맨손 물고기잡기 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "부안상설시장 12월 11~12일 설숭어 축제, 맨손 숭어잡기 - 여행픽",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51NHo2b2FaXzFLT21lUTNPNkdHZklIRUJQOWtZR0NRMDBLU0dFcURHQ0xyenJEemc4eDhYaVlMVjc0NWhuU0hNM1BUMnlaTG9xb2JsTFc1MUJkYWxVc0I3Qk5RYmQ0bVdiZWx3dA?oc=5",
+   "pub": "Tue, 08 Dec 2026 00:46:41 GMT",
+   "engine": "gnews",
+   "query": "맨손 물고기잡기 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "꽝찌 문화관광 주간, 제2부: \"메리 크리스마스 - 해피 뉴 이어 2027\" - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHpKU2xQTEQwYjRFU1dfcGNfUlYyeXdEUGFoRllteUpLSHNDTlFvUXlkb0hrajhjcGJsMHpRLXVMQ2NhRUk2REFfOUNvM0dXSG1YeEx2UzdnZE5ycE91QXVGVk5mWWM5bVl6Mks1dnJFUkx3bmdPMVl4TVZSWWRlVGhCbjJGSXRhUFhDS3lvWXBZZTVGdVZPc0cxNTh0YUsx?oc=5",
+   "pub": "Mon, 14 Dec 2026 03:16:01 GMT",
+   "engine": "gnews",
+   "query": "열기구 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "반딧불이 곤충축제",
+   "url": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=4070513",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "www.firefly.or.kr새 창 열림",
+   "url": "https://www.firefly.or.kr/",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "사전 예약 프로그램새 창 열림",
+   "url": "https://www.firefly.or.kr/content/index.sgk?gubun=bookprogram&dname=F02",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "프로그램 일정표새 창 열림",
+   "url": "https://www.firefly.or.kr/content/index.sgk?gubun=schedule&dname=F03",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "행사장 안내도새 창 열림",
+   "url": "https://www.firefly.or.kr/content/index.sgk?gubun=f0204&dname=F03",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "인사말새 창 열림",
+   "url": "https://www.firefly.or.kr/content/index.sgk?gubun=f0101&dname=F01",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "반딧불이 주제관새 창 열림",
+   "url": "https://www.firefly.or.kr/content/index.sgk?gubun=bandi_nuri&dname=F07",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "어린이 참여 공연새 창 열림",
+   "url": "https://www.firefly.or.kr/content/index.sgk?gubun=busking_day&dname=F06",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "• 환불규정 : 7일 전 100% / 6~5일 전 70% / 4~3일 전 50% / 2일 전~당일 불가 ; ※ 본 프로그램은 회차별 정원제로 운영되어, 임박 취소 시 다른 분께 참여 기회를 드리기 어려워 위와 같은 환불규정을 운영하고 있습니다. 너그러운 양해 부탁드립니다. ※ 행사 중 촬영된 사진·영상은 홍보를 위해 홈페이지, SNS 등에 활용될 수 있습니",
+   "url": "https://www.firefly.or.kr/content/index.sgk?dname=F02&gubun=f0202",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "무주반딧불축제는 천연기념물인 반딧불이와 청정 자연환경을 테마로 한 대한민국 대표 환경축제이다. 매년 8월 말에서 9월 초경 무주군 일원에서 개최되며, 청정 자연 속에서 반딧불이가 뿜어내는 신비로운 불빛을 직접 관찰하며 자연의 소중함과 생태환경 보전의 가치를 느낄 수 있새 창 열림",
+   "url": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=0e803334-1e3d-4c57-9005-e4ec9c87657f",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "오늘부터 제30회 무주반딧불축제가 시작됐다고 합니다. 기간 : 2026년 9월 4일(금) ~ 9월 12일(토) 장소 : 전북특별자치도 무주군 일원 입장료 : 기본 무료 (반딧불이 신비탐사 등 일부 체험은 유료·사전예약) 올해 30회를 맞았다고 하는데요. 반딧불이뿐만 아니라 불꽃놀이, 낙화놀이, 드론쇼 등 밤에 볼거리도 다양하다고 하네요. ✨ 어린이 체험 공",
+   "url": "https://cafe.naver.com/ungsangjang/873408?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4NzM0MDgsImlzc3VlZEF0IjoxNzk3MjIxMjc4NjYwfQ.IWhPCiB53b9VGDPDospJg8XMxNj8hXtaiiSJcTFMbLo",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "■ 무주 반딧불축제는 어떤 축제인가요 무주 반딧불축제는 천연기념물인 반딧불이와 청정 자연환경을 주제로 한 국내 대표 환경축제입니다. 문화체육관광부가 선정한 대한민국 명예문화관광 대표축제로, 올해 30회를 맞아 반디가 그린 빛이라는 주제로 진행됩니다. 축제 공간은 무주군 일원에 걸쳐 있고 등나무운동장과 지남공원, 남대천이 주요 무대로 쓰입니다.... 새 창 ",
+   "url": "https://cafe.naver.com/uccplus/2420050?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVjY3BsdXMiLCJhcnRpY2xlSWQiOjI0MjAwNTAsImlzc3VlZEF0IjoxNzk3MjIxMjc4NjYwfQ.aKmdPzUKpIKv0sp7-2cMUnRsZLqLOVdMLYfFMHD_Nc4",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "영암 반딧불이축제 3천500만원으로 8천명 모은 알짜 평가 가수 공연.대형 무대 없이 자연 및 체험으로 축제 흥행 대성공 지역경제 환류.반딧불이 서식지 생태 보전이 다음 과제로 남아 영암군의 대표 축제인 왕인문화축제, 국화축제 등이 수십억원대의 예산과 화려한 유명 가수 초청 공연 위주로 치러지며 일종의 ‘흥행 공식’처럼 자리 잡은 가운데, 이에 반기를 들고",
+   "url": "https://blog.naver.com/yanews_net/224450086733",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "무주반딧불축제는 자연과 인간이 공존하는 삶의 가치를 공유하며 환경보전의 중요성을 알리는 축제로 자리매김하고 있다. [행사내용] 1. 메인프로그램 : 반딧불이신비탐사, 반딧불이주제관 2. 부대프로그램 : 반디키즈월드, 반디별소풍, 남대천생명플러스, 문화예술공연 등 3. 소비자 참여 프로그램 : 체험프로그램, 물벼락페스티벌, 각종 플리마켓 등 주제 - 반디의 ",
+   "url": "https://cafe.naver.com/no1kumsan/66729?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5vMWt1bXNhbiIsImFydGljbGVJZCI6NjY3MjksImlzc3VlZEF0IjoxNzk3MjIxMjc4NjYwfQ.wecihkJSCwcjfDXhm5fOvWo5nWrVO6KsC5ObqkaOiMc",
+   "engine": "naver_all",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "구분링크비고10월 16일(금)https://naver.me/5JqlSUMZ마감10월 17일(토)https://naver.me/G2YwUqRb마감10월 18일(일)https://naver.me/Fka35MV1마감새 창 열림",
+   "url": "https://www.dctf.or.kr/board/bbs/board.php?bo_table=event&wr_id=31",
+   "engine": "naver_all",
+   "query": "열기구 탑승 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "열기구 탑승 행운까지 더해져 지금까지도 잊지 못할 추억으로 남아 있습니다. 1. 원리를 배우고 직접 만드는 '열기구 & 헬륨기구 수업' (feat. 마을 상품권 식사까지!) 페스타 당일, 가장... 바로 열기구 탑승 체험 이벤트에 당첨된 것인데요. 수업만 듣고 끝난 줄 알았는데, 며칠 뒤 다시 열기구를 타러 가는 날까지 아이도 저도 얼마나 설레며 기다렸는지",
+   "url": "https://blog.naver.com/pyjb12/224494699244",
+   "engine": "naver_all",
+   "query": "열기구 탑승 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "아이들과 잊지 못할 추억 이번주말 아이들과 함께 아주 특별하고 이색적인 체험을 하고 왔어요 바로 동해문화관광재단에서 주관 및 운영한 동해의 달 열기구 탑승 체험 프로그램인데요 동해에서는 쉽게 접하기 힘든 열기구 체험이라 소식을 듣자마자 선착순 사전 예약에 도전했고 다행히 성공해서 기대 가득 안고 다녀왔답니다! 동해의 달 열기구 체험 정보 & 예약... 새 ",
+   "url": "https://blog.naver.com/choheeya-/224452936682",
+   "engine": "naver_all",
+   "query": "열기구 탑승 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "공주시 석송초등학교는 18일 전교생을 대상으로 ‘학생 다모임의 날’을 운영하며 학생들에게 특별한 체험 중심 배움의 시간을 제공했다고 밝혔다.이날 행사의 핵심 프로그램으로 운동장에서 열기구 탑승 체험이 진행돼 학생들에게 잊지 못할 경험을 선사했다.학생들은 전문 운영 인력의 안내에 따라 사전 안전교육을 받은 뒤 차례로 열기구에 탑승했다.천천히 상승하는 열...",
+   "url": "https://www.pwnews.co.kr/news/articleView.html?idxno=95826",
+   "engine": "naver_all",
+   "query": "열기구 탑승 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "제28회 김제지평선축제새 창 열림",
+   "url": "https://festival.gimje.go.kr/",
+   "engine": "naver_all",
+   "query": "물고기잡기 체험 사전예약",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "물고기 맨손잡기 체험 ; 지평선 종이비거 날리기 ; 무동력 글라이더 경연대회(예약후 네이버폼 신청 필수)새 창 열림",
+   "url": "https://festival.gimje.go.kr/board/board03.do",
+   "engine": "naver_all",
+   "query": "물고기잡기 체험 사전예약",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "가기 전에 체크하세요 은은한맘의 방문 팁 1. 사전예약을 하면 1인당 4,000원 저렴해요. 2. 36개월 미만 아기는 증빙서류를 꼭 챙기세요. 3. 물고기 잡기 체험은 물티슈와 갈아입힐 옷이 있으면 편해요. 4. 수유가 필요하면 4A 주최자사무실 옆 유아휴게실을 이용하세요. 한 줄 정리 추운 겨울, 아이와 실내에서 특별한 체험을 하고 싶다면 파충류 동반자",
+   "url": "https://blog.naver.com/pilgrim016/224507683252",
+   "engine": "naver_all",
+   "query": "물고기잡기 체험 사전예약",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "2026 양평 빙송어축제 겨울여행 2026 양평 빙송어축제 12월 5일 개막｜수미마을 송어잡기·빙어낚시·눈썰매, 체험 가격과 사전예약·가족여행 경비 총정리 2026 양평 빙송어축제가 12월... 장갑 속 작은 메모 한 장에서 시작된 겨울여행 “아빠, 이번 겨울에는 물고기를 직접 잡아보고 싶어.” 아이의 말에 달력을 펼친 가족이 있다고 가정해보겠습니다. 토요",
+   "url": "https://blog.naver.com/worldstoryfactory/224496848861",
+   "engine": "naver_all",
+   "query": "물고기잡기 체험 사전예약",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "한국과학관협회새 창 열림",
+   "url": "https://www.scicenter.or.kr/",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "일시체험내용8.10.( 월 )10:30~12:30캄브리아기 삼엽충8.10.( 월 )14:00~16:00고생대 후기 석탄층의 주인공 식물화석8.11.( 화 )10:30~12:30캄브리아기 삼엽충새 창 열림",
+   "url": "https://www.scicenter.or.kr/bbs/board.php?bo_table=member_news&wr_id=15665",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "주말에 아이와 함께 색다른 실내외 체험 나들이 장소를 찾으신다면 갤러리 카페 더 베인(The Vein)을 한 번 둘러보셔도 좋을 것 같습니다. #더베인 #나노갤러리 #광물카페 #갤러리카페 #화석발굴체험 #광물발굴체험 #아이와가볼만한곳 #주말나들이 #이색카페 #자수정전시 #삼엽충화석새 창 열림",
+   "url": "https://blog.naver.com/agrippa0603/224507139033",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "✔ 다양한 천연 광물과 화석 전시 ✔ 지질 시대별 자연과학 교육 ✔ 실제 삼엽충 화석 발굴 체험 ✔ 직접 발굴한 화석 소장 가능 ✔ 독특하고 맛있는 테마 디저트 특히 광물과 화석, 공룡을 좋아하는 아이가 있다면 한 번쯤 방문해 보시길 추천해요. 부모는 커피와 디저트를 즐기고 아이는 자연과학을 경험할 수 있는 공간. 이번 청주 가족여행에서 특별한 추억을 만들",
+   "url": "https://blog.naver.com/oneholic1/224506559053",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "프로그램은 반려광물 만들기 15,000원, 지질시대별 화석 관찰 체험 12,000원, 광물·화석 발굴 체험 25,000원, 실제 삼엽충 발굴 체험 38,000원 나만의 광물 팔찌 만들기까지 있으니까 취향대로 골라서 하면 돼요. 프로그램마다 시간대가 나뉘어 있으니까 가기 전에 네이버 예약으로 확인하는 게 좋아요! 체험 프로그램 안내판 체험 재료로 쓰는 원석들",
+   "url": "https://blog.naver.com/kimbg2082/224489874770",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "* 직접 발굴한 삼엽충 화석 포장 제공 ③ 단체 대관 및 관람 * 인원 : 1~50명 * 어린이 체험을 위한 단체 대관 및 관람 문의 가능 저희는 세 가지 중에서 고민하다가 두 번째 프로그램인 실제 삼엽충 발굴 체험을 선택했어요! 아들이 직접 화석을 찾아보는 경험을 하면 정말 좋아할 것 같았거든요. 삼엽충 화석 발굴 체험 체험을 시작하기 전에 선생님께서 먼",
+   "url": "https://blog.naver.com/pocketzip/224487285775",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "스크린 영상과 함께 터치스크린 방식의 ‘화석 발굴 체험 시스템’을 무료로 이용할 수 있어요. 화면 속 암석을 깎아내며 숨겨진 화석을 발굴하는 과정이라 게임처럼 재미있게 참여하게 됩니다. 어린아이들도 발판을 딛고 올라서서 화면을 조작할 수 있어요. 화석 표본을 관람한 뒤 발굴 과정을 체험하며 관람을 이어 가면 좋겠습니다. 다양한 암석과 광물 표본을... 새 ",
+   "url": "https://blog.naver.com/daejeondime/224491269203",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "탁본체험을 은근 좋아했고 공룡 발자국 모양 만들기도 좋아했습니다ㅎㅎ 공룡의 흔적을 찾아보기 위해 직접 들어가서 발굴작업도 해봄ㅋㅋ 생물의 화석들을 돋보기로 보기도 하고 스탬프로 찍는 활동도 있었는데 요것도 열정적으로 하더라구요 공룡 x-ray도 있음ㅎㅎ! 마지막으로 북카페가 있는 2층 쉼의 성, 우리의 성에도 가보았어요 신발은 벗고 이용해야 하고... 새 ",
+   "url": "https://blog.naver.com/guswl5628/224512040680",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "예약 타이밍 하나로 받는 게 달라진다 포켓몬 화석박물관, 정체가 뭘까 포켓몬 화석박물관은 단순 전시가 아니라 화석을 직접 발굴해보는 체험 부스와 포켓몬 카드·굿즈 판매, 포토존이 함께 묶인 복합 전시 형태로 알려져 있습니다. 이름에 '화석'이 들어간 이유도 실제 화석 발굴 체험 콘텐츠가 핵심 코너이기 때문입니다. 포켓몬은 워낙 세대를 아우르는 캐릭터라서 전",
+   "url": "https://blog.naver.com/alscjf270918/224509227977",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "바로 공룡 화석 발굴 체험이야. 공룡을 구경하는 데서 끝나는 게 아니라 직접 발굴하는 느낌으로 놀이할 수 있어서 아이들의 호기심을 자극하기 딱 좋더라고. 평소 공룡을 좋아해서 그런지 이런 체험 공간에서도 관심을 보이는 모습이 어찌나 귀엽던지 ㅋㅋㅋ 아이들이 직접 손으로 탐색하고 발굴하는 과정 자체가 재미있는 놀이가 되니, 단순히 전시물을 눈으로 보는... ",
+   "url": "https://blog.naver.com/jomw906/224492575107",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "⛏️ 집중해서 즐긴 화석발굴 체험 화석발굴도 아이들이 무척 좋아했던 체험이에요. 숨겨진 화석을 찾아보는 과정에 집중하면서 열심히 참여하더라고요. 무엇이 나올지 궁금해하며 하나씩 발굴하는 모습이 어찌나 진지하던지요. 아이들마다 좋아하는 체험은 다를 수 있지만, 저희 아이들은 병원놀이와 화석발굴을 가장 재미있어했어요. 용인다이노베이에 방문한다면... 새 창 열",
+   "url": "https://blog.naver.com/yoonzmom3/224486325398",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "쪼그려 않아 열심히 화석을 발굴하는 은둥이들 발굴하는 모습도 벽면의 큰 화면으로 볼 수 있답니다. 화석 발굴 체험 외에도 공룡 퍼즐 맞추기, 스탬프 찍기 등 다양한 놀 거리가 마련되어 있었어요. 중간중간 책 읽을 수 있는 공간도 있었고 선생님들이 계셨는데 안내도 해주시고 아이들도 너무 이뻐해 주셨어요. 눈으로만 보는 것이 아니라 직접 체험할 수 있어서...",
+   "url": "https://blog.naver.com/twins_daily/224499629374",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "삼엽충 발굴 체험 (실제) 광물과 화석을 직접 발굴하고 체험할 수 있는 이색적인 갤러리 카페. ★주소: 청주 서원구 남이면 대림로 314-9, 1층 ♥ 정기휴무: 매주 월요일 ☆ 영업시간 : 10... 우리가 시킨 후에 품절!~ 화석 발굴 현장입니다. 예약해서 수업 진행되는 곳인듯했는데, 돌을 깨니 안에 화석이 보이는 게 신기했어요. (수업할 때 살짝 구경",
+   "url": "https://blog.naver.com/soopia612/224479671264",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "태백관광새 창 열림",
+   "url": "https://tour.taebaek.go.kr/tour",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "화석을 다양한 방법으로 재미있게 체험할 수 있습니다. 몸으로 화석 체험하기, 탁본 만들기, 붓으로 이물질 제거하기, 크로마키 등 화석과 연관된 체험을 할 수 있습니다....AI 생성위 스니펫은 네이버의 AI 기반 검색 기술을 활용하여 이용자의 편의를 위해 검색어에 적합한 주제의 문서에서 핵심 내용을 발췌하여 적합한 형식으로 제공한 결과입니다. AI 모델이 ",
+   "url": "https://tour.taebaek.go.kr/tpmuseum/information/information_showroom",
+   "engine": "naver_all",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "• 엄마·아빠 휴대폰 번호와 집 주소를 외워서 말할 수 있다 • 집에 혼자 있을 때는 가족에게만 문을 열어 준다 • 택배나 모르는 사람이 오면 \"문 앞에 두고 가 주세요\" 또는... 혼자 두고 외출하기 전에 현관에서 \"가족 말고는 문 열지 않기\" 약속을 아이와 직접 연습해 보세요. 4. 짧게 시작해서, 끝나면 꼭 이야기 나누기 처음부터 반나절을 맡기기보다 ",
+   "url": "https://blog.naver.com/ehdgusstudy/224515491992",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "비닐 포대를 깔고 60m 전용 슬로프를 내려오는 '스노위 포대 레이싱', 가족이 원형 튜브에 함께 타고 빙글빙글 도는 회전 썰매, 직접 빙어를 낚는 빙어잡기 체험장이에요. 어릴 적 비료... 스노우모빌이 끄는 래프팅 보트, 가족이 함께 타는 래프팅 썰매, 회전썰매, 튜브썰매, 얼음썰매까지 있어요. 하이원은 올겨울 모빌 래프팅 공간을 약 63% 넓히고 푸드존",
+   "url": "https://blog.naver.com/hendrix_free/224512998845",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "⑩ 임실 산타축제 크리스마스 테마와 지역 먹거리, 가족 체험을 함께 즐길 수 있는 겨울 축제 후보입니다. ※ 전국 축제는 시즌별 일정이 다르므로 방문 전 해당 지자체의 2026년 공식 운영 공지를 확인하세요. 3. 어떤 겨울축제가 가장 좋을까? 방문 목적 추천 축제 무료 데이트 서울빛초롱축제 크리스마스 분위기 광화문 마켓 인생 사진 촬영 서울라이트 DDP.",
+   "url": "https://blog.naver.com/sky_my/224515482679",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "장난감도서관 운영요원 근무기관: 육아종합지원센터, 장난감도서관, 지자체 육아지원시설 등 주요 업무 장난감 및 도서 대여·반납 관리 교재·교구 소독 및 관리 이용자 안내 회원 및... 가족센터 사업 담당자 근무기관: 지역별 가족센터 주요 업무 가족지원 프로그램 기획 및 운영 부모교육 및 가족관계 지원 가족 대상 문화·체험 프로그램 운영 아이돌봄지원사업 운영 ",
+   "url": "https://blog.naver.com/na0jeong/224515480175",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "대기업과 공기업, 지자체 등에서 ‘자신의 인생 경험을 토대로 도전정신’, ‘일 하는 열정은 아름답다’등의 주제를 가지고 강연을 진행하며 큰 사랑을 받고 있는 임성민은 다음... 일일극 <가족을 지켜라> 이후 미국 진출 등의 이유 때문에 한국 드라마 활동을 잠정 중단했다. 그러나, <가족을 지켜라>가 시청층이 제한된 일일극이라 KBS 연기자 복귀작이었던 2T",
+   "url": "https://blog.naver.com/ruthkim88/224515473287",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "오는 12월 12일부터 내년 1월 3일까지 개최되는 후유마츠리 겨울 축제는 연인과 가족 방문객들에게 특별한 추억을... 실내 체험 시설을 갖추고 있어 아이와 방문하기 좋습니다. Q. 눈썰매장 개장 시기는 보통 언제인가요? A. 대부분의 경기도 눈썰매장은 12월 중순 이후 순차적으로 개장합니다. 다만 기상 상황에 따라 변동이 있으므로 방문 전 공식 홈페이지나",
+   "url": "https://blog.naver.com/hunimo88/224514807936",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "코끼리열차 기차 형태의 놀이시설로 어린이와 가족 단위 방문객을 위한 체험 콘텐츠로 활용을 검토할 수 있습니다. 행사장 공간과 운영 환경에 맞춰 대여 가능 여부를 확인하는 것이... 지자체·축제 대행사·행사 담당자라면? 새해맞이 행사와 해맞이 축제는 행사 목적과 장소에 따라 필요한 시설이 달라집니다. 나라ENG는 지자체 축제, 지역 행사, 어린이 행사 등 다",
+   "url": "https://blog.naver.com/naraeng2020/224515468970",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "국가·지자체 차원의 지원·보상 체계를 보완하려는 「학교안전사고 예방 및 보상에 관한 법률」 개정 추진 흐름이... 야외 체험이나 이동 중 발생할 수 있는 찰과상, 염좌, 멀미, 신체 이상 징후에 대한 초기 관찰과 기본 응급처치, 인솔 교사 공유 및 119 연계에 강점을 발휘합니다. * 청소년 이해와 교육적 소통 역량 청소년학 학사·청소년지도사 2급(여성가족",
+   "url": "https://blog.naver.com/taddtera/224515466960",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "입장이 무료인 곳이 생각보다 많고, 대형 트리와 마켓, 아이랑 하기 좋은 체험까지 골라봤어요. 아래 날짜와 요금은 각 행사 공식 포스터, 지자체 보도자료, 공식 홈페이지에서 확인한 내용입니다. 눈이나 강풍이 오면 야외 프로그램이 줄거나 시간이 바뀔 수 있으니 출발 전에 공식 채널을 한 번 더 보는 게 안전합니다. 영동권, 집에서 가까운 곳부터 강릉... 새",
+   "url": "https://blog.naver.com/kindsuiii/224515465987",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "원(지자체 매칭 포함) / 국비 기준 수도권 10만 원·비수도권 15만 원 · 사용 분야: 공연·전시·영화·도서 / 여기에... 스포츠 관람이나 체험에도 쓸 수 있게 돼요. 다만 어떤 시설과 종목까지인지는 공고를 더 지켜봐야 해요. 신청은 공식... 공연은 토크콘서트·팬미팅·강연·아동가족 장르가 빠지고, 영화는 영화진흥위원회 코드 등록작만, 도서는 전자책.",
+   "url": "https://blog.naver.com/hg0323_/224515463655",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "국내 온천 여행, 족욕탕에 발을 담근 가족 (속초 척산온천 족욕공원) (사진: Dr. Thomas Liptak, CC BY-SA 4.0, 글씨 넣어... 족욕체험장 ✅ 12~1월은 족욕장 시간이 짧아져요 ✅ 행안부 지정 온천도시 : 충주·아산·창녕·동래 국내 온천 여섯 곳... 각 지자체·시설 안내에 나온 숫자 그대로예요. '어디가 더 뜨거운 물인지' 정도",
+   "url": "https://blog.naver.com/fill--up/224512216115",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "행정안전부 기준대로면 울산 남구·중구·동구·북구와 다른 시·도 지자체에는 기부할 수 있습니다. 울산 4개 구에 사는 분은 울산광역시와 내가 사는 구에는 기부할 수 없지만 울주군에는 기부할 수 있습니다. 다른 시·도에 사는 가족이... 내년 답례품에 야영장 할인권과 관람·체험 상품권 같은 문화·관광형 품목이 추가된다고 울주군이 11월 27일... 새 창 열림",
+   "url": "https://blog.naver.com/aptgd/224515433705",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "답례품은 기부한 지자체가 마련한 품목 중에서 고릅니다. 지역 특산품이나 지역상품권, 관광·체험 이용권 등이 있으며, 지역마다 선택할 수 있는 품목이 다릅니다. 10만 원을 기부할... 한 곳에 모아서 내거나 여러 곳에 나눠 낼 수 있고, 한도를 확인할 때는 올해 모든 지자체에 낸 금액을 합산합니다. 가족이 각자 기부했다면 공제도 기부한 본인에게 적용되므로.",
+   "url": "https://blog.naver.com/hisbid/224510974398",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "기준은 지자체마다 다릅니다. 그래서 여행할 지역을 정했다면 바로 신청하기보다 공고의 대상 조건부터 살펴보는 순서가 필요해요. 구분 환급 기준 개인 사용 경비의 50%, 최대 10만 원 2인 이상 가족·단체 사용 경비의 50%, 최대 20만 원 인정 항목 숙박비·식사비·체험비 등 지급 방식 모바일 지역사랑상품권 환급을 받을려면 여행 전에 일정과 동행 인원을 ",
+   "url": "https://blog.naver.com/cmdall/224514039752",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "위자료는 사고 경위와 결과, 사망자의 나이와 가족관계 등을 고려해 별도로 산정했다. [법원이 산정한 인제군의 손해배상액] 손해배상 항목 산정 금액 장례비 500만원 중 30% 150만원 사망자 본인 위자료 1,000만원 배우자 위자료 500만원 아들 2명 위자료 각 250만원 최종 합계 2,150만원 ■ 배상책임 인정하고도 추가 지급액은 0원…왜? 법원은 ",
+   "url": "https://blog.naver.com/haesongsonsa/224515350980",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "2027년 전국 해맞이 행사 한눈에 보기 (2027년 행사 일정 확인) 현재 공식 관광·지자체 자료에서 확인되는 주요... 나눔 체험부스 및 울주 홍보관 방한텐트 운영 교통 및 주차 자가용: 울산 시내에서 간절곶 방향 이동 대중교통: 동해선... 장점 동해 바다에서 맞이하는 아름다운 일출 드론쇼와 불꽃쇼 등 다양한 볼거리 가족 단위 방문객을 위한 편의시설 ",
+   "url": "https://blog.naver.com/nala100_00/224515340115",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "지자체 거점형 돌봄센터 (우리동네키움센터·다함께돌봄센터 등) - 각 시·군·구청에서 운영하는 생활권 중심 돌봄 공간으로, 겨울방학 기간에 맞춰 방학 집중 돌봄이나 일시·틈새돌봄을 운영하는 곳이 많습니다. - 독서, 보드게임, 만들기, 체험... - 기본 제출 서류: 주민등록등본 또는 가족관계증명서(자녀 연령 및 가구 구성 확인용) - 맞벌이 증빙 서류: 재",
+   "url": "https://blog.naver.com/flower0114/224514829192",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "4종 가족이 함께하는 부모참여 12가지 포용 특별활동 6가지와 통합 자연체험 장애이해교육과 교직원 전문성 평가와 질 관리: 질 관리 지표, 연간 운영 일정, 장애아 예산 산출 예시... 위탁 신청 시에는 해당 지자체 공고문과 「2026년도 보육사업안내」 원문으로 확인해 주세요. 태그: #장애아통합보육 #통합보육 #장애아어린이집 #개별화교육계획 #IEP #국",
+   "url": "https://blog.naver.com/jayai76/224515340487",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "현장 사진 가운데 오래 남은 장면은 버블체험존의 가족들이었습니다. 아이들이 비눗방울을 쫓아 뛰어다니는 동안 부모님들도 아이와 함께 체험하며 즐거운 시간을 보냈습니다. 이번... ♥ 춘천·원주·강릉 등 강원 지역에서 걷기대회, 마라톤,시민 축제를 준비하시는 지자체·언론사·기관 담당자님이 계신다면 편하게 문의 남겨주세요. 체험부스 운영과 사회·진행... 새 창",
+   "url": "https://blog.naver.com/bravobest/224515334642",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "가족과 친구에게 추천하고 싶은 장소가 되고, 사진과 영상으로 공유하고 싶은 관광 콘텐츠가 되기도 합니다. 2. 짚라인은 설치 장소에 따라 전혀 다른 시설이 됩니다 모든 관광지에... 설계사무소와 엔지니어링 회사의 관광개발 프로젝트부터 지자체의 공공 관광시설 조성사업까지, 공간의 가능성을 실제 체험시설로 구현하는 전문 파트너가 되겠습니다. 새로운 공간을...",
+   "url": "https://blog.naver.com/challenge_1001/224515327648",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "약 200m 슬로프와 어린이·유아 썰매장, 얼음 썰매장이 있고 빙어잡기 체험은 1인 1회 6,000원(별도)입니다. ※ 위 내용은 입장권 판매처 정보입니다. 양주시나 축제 측 공식... 래프팅&가족썰매, 튜브썰매, 얼음썰매 등을 탈 수 있습니다. • 입장권 40,000원 (대/소인 공통, 마운틴 케이블카 왕복 1회 포함) • 10:00 ~ 16:00 (발권",
+   "url": "https://blog.naver.com/foxmapia2/224513387159",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "▪ 가족 맞춤도 ★★★★☆: 스노우래프팅은 아이들이, 온천·대욕장은 부모님이 좋아할 구성이에요. 다만 이동이 많아 체력 안배는 필요해요. ❄️ 비에이·후라노, 겨울 홋카이도의... 특전 스노우래프팅 [사진: 스노우래프팅] 스노모빌이 고무보트를 끌고 눈밭을 달리는 체험이에요. 패키지 특전으로 포함돼 있어서 따로 예약할 필요가 없는 게 편해요. 겨울방학... ",
+   "url": "https://blog.naver.com/smartlife_curator/224513571127",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "숙박·관광 체험권까지 실생활에서 어차피 돈 주고 살 먹거리와 생활필수품이 가득합니다. ③ '지정기부'로 내 돈이 어디 쓰이는지 직접 선택 가능 단순히 지자체 일반 예산에 넣는 것뿐만 아니라, 취약계층 아동 지원, 어르신 돌봄, 유기동물... 만약 소득이 적거나, 이미 부양가족·의료비·교육비·월세 공제 등으로 올해 낼 세금(결정세액)이 0원이라면 10만 원을",
+   "url": "https://blog.naver.com/chubby_pigeon/224515325298",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "특히 이번 노랑풍선 삿포로 상품에는 스노우래프팅 체험이 포함되어 있어요. 눈 위에서 즐기는 겨울 액티비티로 관광 위주의 여행과는 또 다른 추억을 만들 수 있는 구성이에요. 다만... 부모님과 함께하는 효도여행이나 중년 부부의 겨울 온천여행, 가족과 함께하는 눈꽃여행을 계획하는 분들도 살펴보세요. 겨울철 홋카이도는 눈이 많아 직접 운전하거나 대중교통으로...",
+   "url": "https://blog.naver.com/ahm7029/224515309754",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "우리 동네 시설은 지자체·육아종합지원센터 홈페이지에서 찾아보세요. ‘공공형 키즈카페’ 외에 놀이체험실·공동육아방처럼 다른 이름으로 운영되는 공간도 함께 살펴보세요. 결국 공공형 키즈카페 선택은 우리 가족의 이용 자격 → 전체 비용 → 보호자 역할 순서로 좁혀보는 게 좋겠습니다. 여러분은 아이 놀이공간을 고를 때 가까운 거리와 저렴한 요금 중 무엇에 더...",
+   "url": "https://blog.naver.com/sevar2/224515289498",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "만들기 체험, 신체 놀이 및 급·간식 제공 2. 기관별 신청방법 및 절차 겨울방학 틈새돌봄은 크게 학교(교육청)와 지자체 돌봄센터 두 곳을 통해 신청할 수 있습니다. 거주하시는 지역의... 가정통신문 및 알림장 확인: 12월 중순~말경 학교에서 발송하는 ‘겨울방학 돌봄교실(틈새돌봄) 안내’ 공지 확인 신청서 작성: 동봉된 신청서 및 증빙서류(재직증명서, 가",
+   "url": "https://blog.naver.com/djvjqjfu1361/224515289681",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "축제장에서 차로 멀지 않은 거리라 가족 나들이 동선으로 짜기 좋았다. 곶감 가격대와 택배 주문, 입장료는 얼마일까... 전국 곶감 산지 축제 비교 구분 논산 양촌 경북 상주 충북 영동 특징 텐트 상설 판매장+체험행사 곶감·한과 축제 병행 곶감·한과 특화 축제 개최 시기 매년 11월 말~12월 초 보통 11월 중순경 11~12월경 이번 방문 규모 13만5천여",
+   "url": "https://blog.naver.com/nanum2010-/224515267092",
+   "engine": "naver_blog",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "실제 월 검색량 쌍둥이자리유성우 — PC 430 / 모바일 1480 / 합계 1,910회 / 광고 경쟁도 낮음 유성우 — PC 850 / 모바일 5080 / 합계 5,930회 / 광고 경쟁도 중간 별똥별 — PC 1270 / 모바일 10100 / 합계 11,370회 / 광고 경쟁도 중간 유성우관측 — PC < 10 / 모바일 350 / 정확한 합계 미산출 ",
+   "url": "https://cafe.naver.com/drchallenge/892?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRyY2hhbGxlbmdlIiwiYXJ0aWNsZUlkIjo4OTIsImlzc3VlZEF0IjoxNzk3MjIyMTU3OTA4fQ.BIkw2elkrToSOAbw6U4W3XAtLwW1tGbtzSb4xS7dnh0&q=%ec%9c%a0%ec%84%b1%ec%9a%b0%20%ea%b3%b5%ea%b0%9c%20%ea%b4%80%ec%b8%a1%ed%9a%8c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "유성우 공개 관측회",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/666/0000136501?sid=103",
+   "engine": "naver_news",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "전시는 ▲트리케라톱스와 만나는‘ 공룡숲이 살아났어요!’ ▲우리나라와 경기도의 공룡을 만나는 ‘우리 땅의 공룡을 찾아라!’ ▲화석 발굴과 공룡 복원 체험 ‘꼭꼭 숨은 화석을 찾아라’ ▲동작 인식 체험 ‘내가 깨우는 공룡시대’ ▲생성형AI 체험‘ 나도 공룡 연구원!’ ▲공룡 창작 체험 ‘상상팡팡... 새 창 열림",
+   "url": "https://www.kyeonggi.com/article/20261214580118",
+   "engine": "naver_news",
+   "query": "화석 발굴 체험",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "곶자왈 반딧불이축제 – 한경면 휴애리 수국축제 – 남원읍 한림공원 수국축제 – 한림읍 제주국제관광마라톤축제 – 제주, 5~6월 참고 삼다공원 야간콘서트 – 제주시 제주해비치아트페스티벌 – 제주 용연선상음악회 – 제주시 추천 여행 : 혼인지, 종달리 수국길, 안덕면 수국 명소, 곶자왈 ━━━━━━━━━━━━━━━━━━ ️ 7월 제주 축제 해수욕장·여름바다·생",
+   "url": "https://cafe.naver.com/jejusch/160275?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplanVzY2giLCJhcnRpY2xlSWQiOjE2MDI3NSwiaXNzdWVkQXQiOjE3OTcyMjI3NTk2Nzd9.HsL_3Ftm8dSAR-bnAeQznpBzbeX8K9aa7I-jWkW0wOM&q=%eb%b0%98%eb%94%a7%eb%b6%88%ec%9d%b4%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "서울 겨울축제 한눈에 한강페스티벌 겨울 2026 한강페스티벌 겨울은 12월 19일부터 27일까지 9일 동안 여의도한강공원과 반포한강공원에서 열린다. 주제는 ‘수고했어요 올 한 해도, 쓰담쓰담 한강’이다.... 대나무숲을 밝히는 반딧불이 형태의 조명과 한복의 색채를 담은 사계절 조명이 죽림원과 지당원 일대를 비춘다. 운영 시간은 계절과 기상 여건에 따라 탄력",
+   "url": "https://cafe.naver.com/seoulzine/1366?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlb3VsemluZSIsImFydGljbGVJZCI6MTM2NiwiaXNzdWVkQXQiOjE3OTcyMjI3NTk2Nzd9.SHqEecqZjkJZEmPosHeJ_o3fCX0B5SQVSniAIoVOilY&q=%eb%b0%98%eb%94%a7%eb%b6%88%ec%9d%b4%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "2027년 서울비엔날레 맛보기 한강 사우나, 겨울잠대회…서울윈터페스티벌 이색 체험 막차 걱정 없이 서울의 밤을 즐긴다! 새로 생긴 '반딧불이버스' 타봤어요 앞으로 10년, 서울과 수도권 철도 지도 어떻게 바뀔까? 드라마 속 저택부터 빛의 예술까지! 주말엔 여기 가요 황홀한 빛 축제 '서울라이트 광화문' 11일 개막…카운트다운도 여기!",
+   "url": "https://cafe.naver.com/miseonnama66/33545?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1pc2Vvbm5hbWE2NiIsImFydGljbGVJZCI6MzM1NDUsImlzc3VlZEF0IjoxNzk3MjIyNzU5Njc3fQ.8BDmtUDdWwtud_TrRrSYhdh-tUF4VV3UO7FeYI2n3X4&q=%eb%b0%98%eb%94%a7%eb%b6%88%ec%9d%b4%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "심야버스 - 반딧불이버스와 올빼미버스 노선 및 운행시간 요금 - 24시간 활력경제란 우리 동네도 들어 있어요. 구파발천 은평 에피소드가 물과 빛이 어우러진 힐링 공간으로 소개됐어요. 아이랑 밤 산책하기 좋은 곳이라 주말 저녁에 한 번 가 보셔도 좋겠어요. ■ 온라인 이벤트 세 가지 (12월 10일부터 31일까지) - 서울윈터페스티벌 스탬프 투어 - 축제 지",
+   "url": "https://cafe.naver.com/momscafee/1687?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vbXNjYWZlZSIsImFydGljbGVJZCI6MTY4NywiaXNzdWVkQXQiOjE3OTcyMjI3NTk2Nzd9.i_a7gAnwaTx8KgZcvESRwmvfOix5hUpQYYDxVhX4D24&q=%eb%b0%98%eb%94%a7%eb%b6%88%ec%9d%b4%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "아이에게 먹일 용도로 이 글을 보신다면, 저희 천패비파고는 소아용이 아닌 어른 대상 한약임을 미리 말씀드리고 시작하겠습니다. 십수년간 데스크를 지키며 자주 받은 질문 중 대부분은 비용이 얼마인지 부터였어요. 그래서 다음과 같이 추려봤습니다. 1. 가격 2. 달라지는 비대면 절차 3. 어떤 기침에 쓰나 4. 복용 횟수 5. 주의 사항 하나씩 설명드리겠습니다.",
+   "url": "https://cafe.naver.com/naraeomc/1903?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5hcmFlb21jIiwiYXJ0aWNsZUlkIjoxOTAzLCJpc3N1ZWRBdCI6MTc5NzIyMjc1OTY3N30.TMPUv0-eoC0plTqiD4ELLb2xeG0WiPahvTxCZn8QinU&q=%eb%b0%98%eb%94%a7%eb%b6%88%ec%9d%b4%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "서울의 주요 관광지와 야간 명소를 연결하는 반딧불이버스의 운행시간과 배차간격, 이용요금을 비롯해 심야 시간대에 운행하는 올빼미버스의 주요 노선을 확인할 수 있다. 서울시는 야간 축제와 관광시설을 확대하는 데 그치지 않고 늦은 시간까지 활동하는 시민과 관광객의 이동 편의를 높여 야간 관광과 지역상권이 함께 성장할 수 있는 환경을 구축한다는 구상이다. 캠페인 ",
+   "url": "https://cafe.naver.com/rankingking/15979?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJhbmtpbmdraW5nIiwiYXJ0aWNsZUlkIjoxNTk3OSwiaXNzdWVkQXQiOjE3OTcyMjI3NTk2Nzd9.X-w6VGqvCylWx4KiMMA09OnvtneojaCptKQA9RQ52ZQ&q=%eb%b0%98%eb%94%a7%eb%b6%88%ec%9d%b4%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "반딧불이 축제와 불꽃축제 등 관광 콘텐츠 교류도 제안됐습니다. 한국과의 지역 관광 교류가 확대될 가능성이 있어 관심을 가져볼 만한 소식입니다. 3. 꾸라오참 항구 3,500억 동 투자 승인 다낭시가 꾸라오참(Cù Lao Chàm) 내륙 수상교통 항구 사업을 승인했습니다. 총사업비는 약 3,500억 베트남 동입니다. 2026~2030년 사업으로 추진됩니다. ",
+   "url": "https://cafe.naver.com/warcraftgamemap/3555312?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndhcmNyYWZ0Z2FtZW1hcCIsImFydGljbGVJZCI6MzU1NTMxMiwiaXNzdWVkQXQiOjE3OTcyMjI3NTk2Nzd9.Hau4KbAkzG0dGBNwtGCF0o3O6gZBfrk7-QlcWPNtbq0&q=%eb%b0%98%eb%94%a7%eb%b6%88%ec%9d%b4%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "겨울축제부터 낭만 골목길, 야간 운동시설, 심야버스까지 알찬 밤마실 정보를 한눈에 볼 수 있어요. 스탬프 투어, 보드게임 등 온라인 이벤트에 참여하시면 추첨을 통해 푸짐한 경품도 드립니다. 12월... 새로 생긴 '반딧불이버스' 타봤어요 시민기자 김아름 서울의 미래, 시민과 함께 그린다! 제6회 서울도시건축비엔날레 미리보기 시민기자 이봉덕 서순라길 뒷 골목",
+   "url": "https://cafe.naver.com/miseonnama66/33541?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1pc2Vvbm5hbWE2NiIsImFydGljbGVJZCI6MzM1NDEsImlzc3VlZEF0IjoxNzk3MjIyNzU5Njc3fQ.ho3flO2Wx24CvZPS_QXYgY1tf8hBuJRdnCKC8sUU62E&q=%eb%b0%98%eb%94%a7%eb%b6%88%ec%9d%b4%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "이를 영양 반딧불이 축제의 여름밤 분위기에 맞춰, 수직에서 살짝 기울어진 각도(11°)로 축제 프로그램 문구가 별똥별처럼 천천히 낙하하는 모션으로 재해석했습니다. 여름철 밤하늘 별자리 데이터: 실제 여름밤 하늘에서 관측되는 대표 별자리 4종(거문고자리, 남쪽왕관자리, 망원경자리, 궁수자리)의 실제 별 위치와 연결선 형태를 참조하여 밤하늘 배경 그래픽으로 구",
+   "url": "https://cafe.naver.com/2026inuvd/490?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjIwMjZpbnV2ZCIsImFydGljbGVJZCI6NDkwLCJpc3N1ZWRBdCI6MTc5NzIyMjc1OTY3N30.rn2gKlIoURhO4mZxzdbjBD8fEgKVLdqwbiU15S6UsWk&q=%eb%b0%98%eb%94%a7%eb%b6%88%ec%9d%b4%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "반딧불이 축제 시인 박종화 어둠이 내려오는 초여름의 밤 초록빛 반딧불이 하나둘 떠오르면 별빛과 달빛 사이 흐르는 그 불빛은 잊고 지낸 마음들을 다시 불러오네 누가 더 아름답게 빛을 밝히는지 말없이 바라보며 나는 웃고 있네 초여름 밤 반딧불이 별빛 되어 날아오면 짧은 사랑 하나 품고 밤하늘을 수놓네 스쳐 가는 순간에도 영원 같은 그 빛으로 내 가슴 깊은 곳까",
+   "url": "https://cafe.naver.com/worldliter/1162?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndvcmxkbGl0ZXIiLCJhcnRpY2xlSWQiOjExNjIsImlzc3VlZEF0IjoxNzk3MjIyNzU5Njc3fQ.RoxHfcifnHcIulSPrQYI2z8eRTq9PwL1TT09ENdd6x4&q=%eb%b0%98%eb%94%a7%eb%b6%88%ec%9d%b4%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "과연 슈퍼윙스와 곤충 친구들은 반딧불이들이 좋아하는 행복한 축제를 만들어 빛을 다시 되찾을 수 있을까? 소개 2026.12.26 ~ 2026.12.27 김해칠암도서관 공연장 티켓 가격: 전석 19,900원 공연 시간 정보 2026년 12월 26일(토) ~ 2026년 12월 27일(일) 토 14시, 16시 / 일 11시, 14시, 16시 (총 5회) 공지 사",
+   "url": "https://cafe.naver.com/bluegraydnbk8/163810?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJsdWVncmF5ZG5iazgiLCJhcnRpY2xlSWQiOjE2MzgxMCwiaXNzdWVkQXQiOjE3OTcyMjI3NTk2Nzd9.d9ZPyz3fZL42a-ZWr_-utb5IwdtTZmxOaYicavCemkM&q=%eb%b0%98%eb%94%a7%eb%b6%88%ec%9d%b4%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "무료로 즐길 수 있는 겨울 빛축제라 연말 나들이로 좋습니다. ◆ 언제 어디서 열리나요? 11월 21일(토)부터 12월 31일(목)까지, 안산문화광장 일원에서 열려요. 썬큰광장부터 갤러리광장까지 이어집니다.... 몰입존은 오로라와 반딧불이 조명으로 꾸민 야간 산책 공간입니다. 추위를 피할 수 있는 별빛쉼터도 마련돼 있어요. ◆ 회전목마는 이렇게 이용해요 올해",
+   "url": "https://cafe.naver.com/mathaeng/1947?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1hdGhhZW5nIiwiYXJ0aWNsZUlkIjoxOTQ3LCJpc3N1ZWRBdCI6MTc5NzIyMjc1OTY3N30.bN7oZrt22MhaEdPJdXPU7SGukOQ_7ydnRB5DhblNnC8&q=%eb%b0%98%eb%94%a7%eb%b6%88%ec%9d%b4%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "프로그램이라 가족 여행객에게 추천할 만합니다 황금송어 맨손잡기 평창송어축제에서 빼놓을 수 없는 이색 체험이 바로 맨손잡기입니다 얼음낚시와는 달리 송어가 있는 체험 공간에서 직접 송어를 잡는 프로그램인데요 물속에서 빠르게 움직이는 송어를 직접 잡아보는 색다른 경험을 할 수 있습니다 출처: 평창송어축제 맨손잡기 이용정보 이용요금 : 20,000원... 새 창 ",
+   "url": "https://blog.naver.com/sudal_21/224510314618",
+   "engine": "naver_all",
+   "query": "송어 맨손잡기 체험 가족",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "직접 빙어를 잡고, 팔딱팔딱 뛰는 송어를 맨손으로 잡아보는 양평빙송어축제가 지난 12월 5일 개장했습니다. 실내 체험장도 마련되어 있어 추위가 걱정되는 가족들에게도... 송어 맨손잡기 미끌미끌한 송어를 맨손으로 잡는 체험입니다. 눈앞에 있는 물고기를 잡으려다 놓치고, 다시 쫓아가는 과정 자체가 재미있는 추억이 될 것 같아요. 빙어·송어 낚시... 새 창 열",
+   "url": "https://blog.naver.com/soscomdoctor/224509944644",
+   "engine": "naver_all",
+   "query": "송어 맨손잡기 체험 가족",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "홍천강 꽁꽁축제는 일부 체험 이용권 구매 시 상품권을 제공하는 방식으로 운영됩니다 체험 제공 상품권 얼음·부교낚시 홍천사랑상품권 10,000원 맨손 인삼송어잡기 농·특산물 상품권 5,000원 가족 실내낚시터 농·특산물 상품권 5,000원 여기서 중요한 점! 상품권은 체험 종류에 따라 지급되는 종류와 금액이 다릅니다 또한 미취학 아동 무료 이용은 상품권 지급",
+   "url": "https://blog.naver.com/sudal_21/224510409081",
+   "engine": "naver_all",
+   "query": "송어 맨손잡기 체험 가족",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "실내 돔 시설을 이용하므로 야외 얼음판에 오래 머무르는 것이 부담스러운 가족도 고려할 만합니다. 2. 실내 돔송어 맨손잡기 송어가 헤엄치는 수조에서 직접 물고기를 잡는 체험입니다. 빙어 뜰채잡기와 달리 송어는 몸집이 크고 움직임도 힘차기 때문에 색다른 재미를 느낄 수 있는 프로그램입니다. 물에 들어가는 체험을 선택한다면 방수복과 장화 제공... 새 창 열림",
+   "url": "https://blog.naver.com/kidoong3/224505226327",
+   "engine": "naver_all",
+   "query": "송어 맨손잡기 체험 가족",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "빙어 잡기부터 송어 맨손잡기, 눈썰매와 다양한 만들기 체험까지 가족이나 친구들과 함께 즐길 수 있는 프로그램이 준비되어 있습니다. 방문 전에는 체험별 가격과 예약 가능 여부, 주차장 운영 상황을 확인하고 따뜻하게 준비해서 방문하시길 바랍니다. 올겨울에는 양평에서 조금 특별한 겨울 추억을 만들어 보는 건 어떨까요? 이미지 출처: AI 생성 이미지새 창 열림",
+   "url": "https://blog.naver.com/cute_rog/224511874640",
+   "engine": "naver_all",
+   "query": "송어 맨손잡기 체험 가족",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "양평 빙송어축제가 지난 12월 5일 문을 열었어요 송어 맨손잡기, 빙어 뜰채, 얼음낚시에 눈썰매와 만들기 체험까지 하루에 다 즐길 수 있는 겨울 가족 축제예요. 기간이 내년 3월 초까지라 여유 있게 계획할 수 있어요 ✔️ 한 줄 요약 \"손으로 잡고, 뜰채로 뜨고, 낚싯대로 낚고. 겨울 물고기 3종 세트를 한 번에!\" 수미마을은 어떤 곳? 양평 단월면에 있는",
+   "url": "https://blog.naver.com/recon0202/224511984767",
+   "engine": "naver_all",
+   "query": "송어 맨손잡기 체험 가족",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "※ 패키지 가격과 체험 운영 여부는 현장 상황에 따라 달라질 수 있으니 방문 전 공식 홈페이지에서 확인해 주세요. 공식 홈페이지 #양평빙송어축제 #양평겨울축제 #양평가볼만한곳 #경기도겨울축제 #빙어낚시 #송어맨손잡기 #겨울체험 #가족나들이 #양평수미마을 #겨울방학가볼만한곳새 창 열림",
+   "url": "https://blog.naver.com/mysa84/224509585645",
+   "engine": "naver_all",
+   "query": "송어 맨손잡기 체험 가족",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "텐트낚시까지 즐기는 큰 축제가 궁금하다면 평창송어축제 2027 일정·예약 정리 ▲ 빙어잡이 체험장은 보통 이렇게 수조를 크게... 뜰채·송어 맨손잡기·빙송어 낚시를 패키지로 즐길 수 있어요. 할인가 기준 1만 원부터라 부담도 적고, 눈썰매장과 만들기 체험까지 있어서 멀리 강원도까지 가기 부담스러운 가족에게 딱 맞는 겨울 나들이예요. 이번 주말 어디 갈지..",
+   "url": "https://blog.naver.com/hi1321/224509171712",
+   "engine": "naver_all",
+   "query": "송어 맨손잡기 체험 가족",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "동강래프팅 뿐만 아니라 전기 카드, 서바이벌 게임, 무제한 바베큐, 펜션까지 전부 패키지로 이용할 수 있어 따로 일정 짤 필요 없이 편하게 영월 가볼만한곳 즐길 수 있더라고요. 2. 전기카트 체험 저희는 오전 10시쯤 한반도 전기카트 도착해서... 친구끼리나 가족 단위로 와도 부담없이 즐길 수 있을거랍니다. 3. 서바이벌 전멸전 두근두근 기대했던 서바이벌 ",
+   "url": "https://blog.naver.com/0026_j/224369409723",
+   "engine": "naver_all",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "가격이 부담스럽지 않아서 더 즐거웠는지도 몰라요. 호호호 홍천 가볼만한곳 찾는 분들 중 친구들과 신나게 놀고 싶은 분들, 아이와 특별한 추억 만들고 싶은 가족 여행이라면 코스로 짜보세요. 강원도 여름 여행 계획 중이라면 홍천 래프팅과 홍천강 ATV 합리적인 가격으로 즐겨보세요~!!새 창 열림",
+   "url": "https://blog.naver.com/angel100406/224298210417",
+   "engine": "naver_all",
+   "query": "가족 래프팅 체험 지자체",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "공개관측회는 오후 9시에 종료될 예정이므로, 유성우 극대 시각까지 관측하고 싶다면 행사 종료 후 안전하게 이용할 수 있는 별도의 관측 장소를 고려하는 것이 좋겠습니다. 쌍둥이자리 유성우는 왜 발생할까? 우리가 흔히 별똥별이라고 부르는 유성은 실제 별이 떨어지는 현상이 아닙니다. 우주 공간에 존재하는 작은 입자가 빠른 속도로 지구 대기권에 진입하면서... 새",
+   "url": "https://blog.naver.com/vhqltkfkd00/224504655777",
+   "engine": "naver_web",
+   "query": "유성우 공개 관측회",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "보통 별똥별이나 소행성은 특이한 넘버링과 이름이 붙기 마련인데 이 유성우는 별자리 이름을 썼는데요. 유성의... 12월 14일 밤, 내가 있는 지역에서는 어디가 좋을까요?(명소 찾기) 아래는 14일 운영 공지가 있는 관측회와, 예약... 확인처: https://www.gogostar.kr/52/?bmode=view&idx=176070703 충남 천안 | 천",
+   "url": "https://blog.naver.com/microeconomic/224508846956",
+   "engine": "naver_web",
+   "query": "유성우 공개 관측회",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "이번 행사는 정규대원이 천문대를 다니지 않는 친구와 친구 가족을 초대하여 함께 별을 보는 특별 관측 행사입니다. 친구와 함께 별하늘을 바라보며 망원경으로 아름다운 천체를 관측하고, 별똥별도 기다려보세요. ※ 유성우는 자연 현상이므로 관측이 어려울 수 있으며, 당일 날씨와 관측 환경에 따라 별똥별을 보지 못할 수도 있는 점 양해 부탁드립니다. ■ 행사... ",
+   "url": "https://cafe.naver.com/astrocamp7/12936?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFzdHJvY2FtcDciLCJhcnRpY2xlSWQiOjEyOTM2LCJpc3N1ZWRBdCI6MTc5NzIyMzAyNTQ5MX0.LdIcOmdJ8542tx_e6CPk_rUbf8RKBYNAsRcNuarC3Cc",
+   "engine": "naver_web",
+   "query": "유성우 공개 관측회",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "여름밤의 유성우 관측회를 개최해요. 이번 행사는 매년 여름철 많은 유성을 관측할 수 있는 페르세우스자리 유성우 시기에 맞춰 마련됐으며, 참가자들은 야외 운동장에 돗자리를 펴고 누워 밤하늘을 감상할 수 있어요. 행사는 오후 10시 개회식을 시작으로 전문 강사의 유성우 특별 강연이 약 30분간 진행돼요. 대전 근처 계신 분들이라면 공식 관측회... 새 창 열림",
+   "url": "https://cafe.naver.com/cantsb/3474405?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNhbnRzYiIsImFydGljbGVJZCI6MzQ3NDQwNSwiaXNzdWVkQXQiOjE3OTcyMjMwMjU0OTF9.glCIU8m0vStqUCbpEXp7I0qLOLwz_M1LIgw5ef9ghVQ",
+   "engine": "naver_web",
+   "query": "유성우 공개 관측회",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "충남 천안 — 천안홍대용과학관 14일 오후 8시부터 자정까지 공개 관측행사가 안내돼 있습니다. 행사 운영 시간에 방문해... 전국과학관길라잡이 행사 안내 · 과학관 홈페이지 5. 충북 충주 — 충주고구려천문과학관 13일과 14일 각각 밤 9시 30분에 시작해 다음 날 새벽 1시까지 진행하는 심야 관측회가 공지됐습니다. 유성우 설명과 천체투영실 관람, 자유 ",
+   "url": "https://blog.naver.com/daily_pick365_/224505377209",
+   "engine": "naver_web",
+   "query": "유성우 공개 관측회",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "오늘부터 제30회 무주반딧불축제가 시작됐다고 합니다. 기간 : 2026년 9월 4일(금) ~ 9월 12일(토) 장소 : 전북특별자치도 무주군 일원 입장료 : 기본 무료 (반딧불이 신비탐사 등 일부 체험은 유료·사전예약) 올해 30회를 맞았다고 하는데요. 반딧불이뿐만 아니라 불꽃놀이, 낙화놀이, 드론쇼 등 밤에 볼거리도 다양하다고 하네요. ✨ 어린이 체험 공",
+   "url": "https://cafe.naver.com/ungsangjang/873408?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4NzM0MDgsImlzc3VlZEF0IjoxNzk3MjIzMzM5Nzk1fQ.4mtPAHJ6f3VWjwXkTWM0bpCZnlX_OyGYz3SRglH6wNM",
+   "engine": "naver_web",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "■ 무주 반딧불축제는 어떤 축제인가요 무주 반딧불축제는 천연기념물인 반딧불이와 청정 자연환경을 주제로 한 국내 대표 환경축제입니다. 문화체육관광부가 선정한 대한민국 명예문화관광 대표축제로, 올해 30회를 맞아 반디가 그린 빛이라는 주제로 진행됩니다. 축제 공간은 무주군 일원에 걸쳐 있고 등나무운동장과 지남공원, 남대천이 주요 무대로 쓰입니다.... 새 창 ",
+   "url": "https://cafe.naver.com/uccplus/2420050?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVjY3BsdXMiLCJhcnRpY2xlSWQiOjI0MjAwNTAsImlzc3VlZEF0IjoxNzk3MjIzMzM5Nzk1fQ.-DKqvw4Srx2mvWVxjQCeltk6hdTAYnDqguE8vVWQuaU",
+   "engine": "naver_web",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
+  {
+   "title": "무주반딧불축제는 자연과 인간이 공존하는 삶의 가치를 공유하며 환경보전의 중요성을 알리는 축제로 자리매김하고 있다. [행사내용] 1. 메인프로그램 : 반딧불이신비탐사, 반딧불이주제관 2. 부대프로그램 : 반디키즈월드, 반디별소풍, 남대천생명플러스, 문화예술공연 등 3. 소비자 참여 프로그램 : 체험프로그램, 물벼락페스티벌, 각종 플리마켓 등 주제 - 반디의 ",
+   "url": "https://cafe.naver.com/no1kumsan/66729?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5vMWt1bXNhbiIsImFydGljbGVJZCI6NjY3MjksImlzc3VlZEF0IjoxNzk3MjIzMzM5Nzk1fQ.i3g46k5wo0CbPb6OPIuo-mxyMom-NGP3UlnRQOsDmGE",
+   "engine": "naver_web",
+   "query": "반딧불이 축제",
+   "first_seen": "2026-12-14T13:07:51+09:00"
+  },
   {
    "title": "위에서 물고기를 낚는 축제부터 대형 눈 조각이 전시된 눈축제, 새해 일출을 구경하며 소망을 기원하는 해맞이축제 등 다양한 축제가 관광객을 기다리고 있다. 매서운 추위도 겨울 낭만이 되는 강원도에서 겨울의 매력을 마음껏 느낄 수 있다. 강원의 1, 2월은 겨울...",
    "url": "http://v.daum.net/v/20261211043328960",
@@ -20304,755 +21039,19 @@
    "engine": "naver_blog",
    "query": "가족 래프팅 체험 지자체",
    "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "그래서 연인·친구·가족으로 나누고, 그 안에서 숙소 유형별로 살펴볼 만한 곳을 골랐어요. 직접 묵어 본 후기가 아니라 한국관광공사 관광정보(TourAPI 기반 숙박 안내), 숙소·지자체 공식 안내, 언론 보도를 바탕으로 정리한 비교 정보글이에요.... 고택체험(숙박)은 영주시 선비촌 공지 기준 2025년 11월 12일부터 공사 완료 시까지 관람과 함께 중단",
-   "url": "https://blog.naver.com/ckm22c/224514218861",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "기부 후에는 포인트가 부여되고, 그 포인트로 기부한 지자체의 특산물, 관광·체험 상품, 지역화폐 등을 고르는 방식입니다. 포인트 유효기간은 5년입니다. 당장 마음에 드는 물품이... 가족 구성원 수와 보관 공간도 중요합니다. 냉동식품이나 신선식품은 배송 시점과 보관 가능 여부를 확인해야 합니다. 지역 특산물을 고르는 재미도 이 제도의 장점입니다. 평소...",
-   "url": "https://blog.naver.com/ka6310k/224514218726",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "시키사이노오카에서는 광활한 설원을 가르며 달리는 스노우래프팅이나 눈썰매 체험이 포함되어 있어, 단순히 보는 관광을 넘어 온몸으로 겨울을 즐길 수 있어요. 아이들과 함께하는 가족 여행객들에게 특히 인기가 많은 순서이기도 해요. 해 질 녘 방문하게 되는 닝구르 테라스는 마치 숲속 요정들이 살 것 같은 통나무집들이 모여 있는 곳이에요. 어둠이 깔리고 조명이...",
-   "url": "https://blog.naver.com/moonartmoon/224513887785",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "있어서, 가족 명의로 낸 기부금을 내 연말정산에 합칠 수도 없습니다. ⑤ 답례품, 이렇게 받습니다 기부하면 기부액의 30% 한도로 답례품 포인트가 지급됩니다. 10만 원이면 3만 원, 20만 원이면 6만 원어치입니다. 포인트는 기부한 지자체의... 과일, 한우, 수산물, 가공식품 같은 농수산물과 지역 상품권, 숙박권, 체험 이용권도 있습니다. 현금과 귀금속",
-   "url": "https://blog.naver.com/dkpalace77/224514216661",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "시기 체험형 인턴, NCS 직업교육 보강, 대형 기획 및 데이터 공모전 집중 완주 보건복지부, 지자체, 공공기관 정책/ESG/청렴/숏폼 공모전 출품, 상반기 탈락 원인 보완 및 BEI 에피소드 5~8개 재정비 하반기 시즌 (9월 ~ 12월 중순) 건보공단 하반기 공채 및 연말 TO 소진 하반기 집중 지원, 필기(10월) 및 면접(11월) 실전 몰입 비시즌에",
-   "url": "https://blog.naver.com/mentormason/224514214394",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "방치자전거 체인·브레이크 디스크·톱니·바퀴 지자체는 수거 뒤 처분공고(수원 14일)를 거쳐 처리합니다. 서울은 사유지 방치자전거를 지역자활센터가 무료로 수거합니다. 개인이... 서울새활용플라자도 행사 인쇄물을 체험교육 재료로 씁니다. 집과 가족 헌 옷·청바지·자투리 천·깨진 그릇 가장 가까운 재료입니다. 세척과 소독을 먼저 하세요. 출처... 새 창 열림",
-   "url": "https://blog.naver.com/yimcoach/224514208166",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "예를 들어 뚝섬한강공원에서 열리는 한강 나이트 사우나 같은 체험형 프로그램은 신청 기간이 따로 정해져 있다고 하니... 지난해 3곳이었던 참여 지자체가 올해는 6곳, 30개 농가로 늘었다고 하니 제철 먹거리를 사기에도 좋은 기회입니다. 결제는... 저녁에 가족이나 친구와 함께 산책하듯 둘러보기 좋은 코스라, 연말 데이트나 나들이 장소를 고민하고 있다면 광화",
-   "url": "https://blog.naver.com/dominus55/224514200194",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "주말까지 이어지는 3일 연휴 덕분에 가족, 연인, 친구와 함께 새해 첫 국내여행을 떠나기 좋은 일정입니다. 울산... 위치: 울산 울주군 서생면 대송리 예상 일출: 오전 7시 31분 추천: 가족여행, 해맞이 축제 주의: 차량 통제 및 주차 혼잡 ②... 위치: 경북 포항시 남구 호미곶면 해맞이로 136 예상 일출: 오전 7시 32분 추천: 사진 여행, 가족",
-   "url": "https://blog.naver.com/hipsunni/224514077793",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "산책로나 숲 체험 프로그램을 함께 운영하는 곳도 있으니 일정을 짤 때 참고해 보세요. 야영데크는 텐트와 장비를 직접... 가족끼리 여러 번 중복 신청할 수 있는지 등 세부 규칙은 신청 화면의 안내를 따르세요. 숲나들e 공립 사립 휴양림은 따로 확인 숲나들e에는 국립뿐 아니라 지자체가 운영하는 공립 휴양림과 사립 휴양림도 함께 올라와 있습니다. 이곳들은 예약",
-   "url": "https://blog.naver.com/gurwls2345/224514192072",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "지자체는 불필요한 접경지역의 마찰과 주민 불안을 최소화하기 위해 야외 대형 점등 행사를 취소하는 대신, 차분한 연말 분위기를 조성하는 방향으로 일정을 조정했습니다. 숏뉴스 ◆ 국제정세 ● 미 연방상원 임시예산안 처리 임박…연방정부 셧다운 위기 모면 수순 미국 연방 의회가 연방정부 셧다운(일시적 업무정지) 시한을 앞두고 현재 수준의 예산을 유지하는... 새 ",
-   "url": "https://blog.naver.com/dmzenglish2016/224514188307",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "체험관입니다. 감염병은 일상생활 속 다양한 경로를 통해 전파될 수 있기 때문에 평소 개인위생을 철저히 관리하고 올바른 예방수칙을 실천하는 것이 중요합니다. 특히 감염병 확산을 예방하기 위해서는 나 자신의 건강뿐만 아니라 가족과 주변... ✔️ 질병관리청 등 공식 기관 정보 확인하기 ✔️ 확인되지 않은 소문과 가짜뉴스 공유하지 않기 ✔️ 정부·지자체의... ",
-   "url": "https://blog.naver.com/iuss2022/224514186656",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "6.0m 와이드형 광폭 거실과 계절용품 수납에 최적화된 알파 공간, 77㎡ ~ 84㎡B까지 다양한 평면은 가족 모두에게 쾌적하고... 더불어 둔포 센트럴파크 도시개발사업, 반도체 메가 프로젝트 등 국가와 지자체의 대규모 개발 호재가 지속 중이며... 모델하우스 방문을 통해 직접 공간과 커뮤니티 시설, 분양가와 계약 조건을 꼼꼼히 체험하는 것이 최선의 선택입",
-   "url": "https://blog.naver.com/pparky/224514175534",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "1) 세종로공원 · 광화문마켓 연계 서로장터 • 위치: 광화문광장 바로 옆 세종로공원 일대 (지하철 5호선 광화문역 2번·9번 출구 도보 3분) • 특징: 전국 각 지자체가 보증하는 우수 농특산물과 겨울철 먹거리 부스가 알차게 들어섭니다. 일반 대형마트보다 중간 유통 단계가 줄어들어 신선도가 높고, 1~2인 가구나 소가족도 부담 없이 살 수 있는 소포장 상",
-   "url": "https://blog.naver.com/kisu991114/224514175185",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "특히 예산이 정해진 지자체 행사라면 우선순위 조정이 핵심입니다. 저희 와이엠컴퍼니는 축제대행을 기획부터 철수까지... 이번 현장도 잔디 마당에 무대와 천막을 세우고 가족 관람객이 돗자리에 앉아 공연을 즐기는 구성이었습니다. 이런 야외... 계절과 주 관람층을 먼저 분석하면 체험 부스와 공연 비중이 자연스럽게 정해집니다. 창원처럼 공공 축제와 지역 특화 행사",
-   "url": "https://blog.naver.com/okskduddl07/224510156620",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "얼음낚시 외에도 빙어 뜰채 체험, 얼음 썰매장, 고소한 빙어튀김까지 갖춰져 가족 나들이 코스로 반응이 너무 좋아요! 강화 양오빙어축제 개장 및 빙질 공지 확인 안성 동막골 빙어축제랑 청평 설빙 송어빙어축제 경기 남부·충청권이라면 안성 동막골 빙어축제가 편해요. 안성시 죽산면 광혜원저수지 상류에서 열리며 1급수 계곡형 저수지라 수질이 맑기로... 새 창 열림",
-   "url": "https://blog.naver.com/so_onie/224513711742",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "학교 진로체험 및 직업체험 반려동물 관련 학과 펫푸드 실습 평생학습관 및 문화센터 교육 공공기관 및 지자체 지역주민 체험 가족센터 부모 자녀 체험 프로그램 기업 및 기관 단체 체험 반려동물 축제 및 지역축제 체험부스 교육 목적과 참여 대상에 따라 다양한 형태의 프로그램으로 구성할 수 있습니다. 망고당 펫푸드 교육 및 외부출강 문의 망고당은 실제 반려동물..",
-   "url": "https://blog.naver.com/mango-dang/224514166857",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "내외(지자체별 상이)로 동물등록을 마칠 수 있습니다. 중성화 수술비 & 펫보험 지원: 유기동물 입양 가정이나 기초생활수급자·차상위계층·한부모가족 등 사회적 배려대상자(및 길고양이 TNR 사업)를 대상으로 중성화 수술비를 지원하며, 유기동물... 및 체험 프로그램까지 함께 활용할 수 있습니다. 3. 반려견 놀이터 & 펫 동반 공공 공원 이용 체크포인트 서울 ",
-   "url": "https://blog.naver.com/mykoreamyseoul/224511156385",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "전문 가이드가 동행하며 출발 전 안전 교육도 진행하기 때문에 처음 래프팅에 도전하는 분들도 체험할 수 있습니다. 가족, 커플, 친구들과 함께 발리에서 특별한 추억을 만들고 싶은 분들에게 좋은 선택입니다. 권장 최소 연령은 만 7세이며, 어린이는 반드시 성인과 동반해야 합니다. 4. 예약 전 확인해 주세요 보다 편안한 래프팅 체험을 위해 다음... 새 창 열",
-   "url": "https://blog.naver.com/agungss/224514153385",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "우붓래프팅 #소벡래프팅 #소벡아융래프팅 #발리래프팅준비물 #래프팅준비물 #발리액티비티 #우붓액티비티 #우붓여행 #발리우붓 #발리체험 #발리어드벤처 #발리자연 #발리열대우림 #아융강 #발리폭포 #발리여행팁 #발리여행정보 #발리여행코스 #발리추천액티비티 #발리가볼만한곳 #발리호텔픽업 #발리투어 #발리가족여행 #발리커플여행 #BaliRafting #AgungJo",
-   "url": "https://blog.naver.com/agungss/224514152298",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "#발리여행 #발리자유여행 #발리래프팅 #아융강래프팅 #우붓래프팅 #발리우붓 #우붓여행 #우붓액티비티 #발리자연 #발리열대우림 #발리정글 #발리폭포 #아융강 #발리계곡 #발리어드벤처 #발리액티비티 #발리체험 #발리추천액티비티 #발리여행코스 #발리가볼만한곳 #소벡래프팅 #소벡아융래프팅 #소벡어드벤처 #발리투어 #발리프라이빗투어 #발리가족여... 새 창 열림",
-   "url": "https://blog.naver.com/agungss/224514151167",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "1단계: 모바일 ‘손택스’ 앱에서 자녀 부양가족 정보 조회 스마트폰에서 국세청 손택스 앱 실행 후 간편인증(카카오·네이버·PASS)으로 로그인합니다. [조회/발급] → [연말정산... 수강료·체험학습비(연 30만 원 한도)와 예체능 학원비를 모두 합산해 300만 원까지만 15% 공제가 적용됩니다. 지자체 바우처·지원금 결제분 제외: 스포츠강좌이용권이나 지자",
-   "url": "https://blog.naver.com/choj1030/224514130369",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "지자체 공식 누리집에서 여행 계획을 사전 신청합니다. 3. 승인 후 숙박·식사·체험 비용을 결제합니다. 4. 여행이 끝나면 영수증과 결제 내역을 첨부해 정산합니다. 대한민국... 가족 여행을 준비하며 신청 화면을 따라가 보니 지역명을 정하지 않은 상태에서는 안내 페이지가 여러 곳으로 나뉘어 있어 시작 지점을 찾기 어려웠습니다. 지역을 먼저 선택하는 것이 가",
-   "url": "https://blog.naver.com/ctrcva/224514123369",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "과정명: 2027 AI정보생산자교육 ver.1 — AI 비서가 예약하는 농장 만들기 대상: 농촌체험농장·교육농장·치유농장·체험휴양마을 운영자와 사무장, 지자체 농촌관광 담당자 인원: 15~20명 권장. 실습 보조 인력이 있으면 30명까지 가능합니다. 시간: 4시간(휴식 10분 포함), 6차시, 실습 8개 방식: 사전 질문을 받아 현장에서 답하는 질의응답 중",
-   "url": "https://blog.naver.com/dreamfarm_/224513384784",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "실패를 막는 단계별 준비 4단계 가족과의 충분한 합의: 부부 중 한 사람만 전원생활을 원하고 다른 한 사람은 도시의 편의시설과 지인 모임을 떠나기 싫어한다면 갈등이 생길 수밖에... 지자체 교육 및 '농촌에서 살아보기' 체험: 농림축산식품부 귀농귀촌종합센터(그린대로)나 각 지자체 농업기술센터에서 운영하는 기초 교육과 1~6개월 단기 거주 체험 프로그램을 먼",
-   "url": "https://blog.naver.com/thomas99/224514100016",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "구분 주요 내용 기부 대상 개인(법인 제외) 기부 지역 주민등록상 주소지 지자체 제외 연간 기부 한도 2,000만 원 세액공제 기부금액 구간별 차등 적용 답례품 기부금액의 최대 30... 관광·체험 숙박권, 관광시설 이용권 개인적으로는 평소 구매해서 사용하는 쌀이나 고기, 과일, 참기름 등 실생활에 필요한 답례품을 선택하는 것도 좋은 방법이라고 생각합니다.",
-   "url": "https://blog.naver.com/twinstar76/224513916318",
-   "engine": "naver_blog",
-   "query": "가족 래프팅 체험 지자체",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "오늘 국제사회에서는 이재명 대통령이 미국 마이애미 G20 정상회의 참석을 위해 출국할 예정인 가운데 도널드 트럼프 미국 대통령과 시진핑 중국 국가주석의 별도 만찬 일정이 공개... 오라클·마이크론 실적 발표 임박…AI 반도체 투자 수익성 시험대 오는 14~18일 글로벌 증시는 미국 주요 기술기업들의 실적 발표와 경제지표 공개를 앞두고 변동성이 확대될 가능성",
-   "url": "https://blog.naver.com/hwarang3721/224514205069",
-   "engine": "naver_blog",
-   "query": "유성우 공개 관측회",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "출처: 청와대 순방 브리핑 · 정책브리핑 의제·일정 · G20 사진 원본 · 사진 이용조건 · NASA 2026 관측 안내 · 국제유성기구 자료 · 유성우 사진 원본 · 사진 이용조건 · NOAA 12월 ENSO... 14일 공개·15일 정식 출시 부산면 | 부산, 오늘 늦은 오후부터 가끔 비 13일 하루 강수량으로 5~20mm를 해석하면 안 됩니다. 11",
-   "url": "https://blog.naver.com/cmj4u/224514165179",
-   "engine": "naver_blog",
-   "query": "유성우 공개 관측회",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "한국천문연구원은 2026년 쌍둥이자리 유성우의 극대 시각을 12월 14일 23시로 발표했고, 관측 조건이 좋은 때를 12월 14일 밤부터 12월 15일 새벽까지로 봤어요. 해외 달력에는 절정 밤이 '12월 13~14일'로 적힌 곳이 있어서 헷갈리기 쉬운데, 그건 세계시 12월 14일 14시인 극대가 현지 한밤중이거나 새벽인 지역, 곧 미주 쪽 밤을 기준으로",
-   "url": "https://blog.naver.com/firstman84/224514137203",
-   "engine": "naver_blog",
-   "query": "유성우 공개 관측회",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "기기 공개 2027년으로 연기 - 별똥별: 쌍둥이자리 유성우 오늘 밤 절정, 시간당 최대 120개 1. 날씨 — 남부 비, 강원 산지 밤부터 폭설 일요일인 오늘은 전국이 대체로 흐리고... 조건이 좋으면 시간당 최대 120개의 별똥별을 볼 수 있는, 한 해 가장 화려한 유성우 중 하나입니다. 다만 오늘 밤 전국이 대체로 흐리고 남부와 강원 산지에는 비·눈이",
-   "url": "https://blog.naver.com/ljw0620/224514136118",
-   "engine": "naver_blog",
-   "query": "유성우 공개 관측회",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "주말 방문 후보, 061-830-6691 나주 영산강 체육공원 일대 공개 야외공간의 조명 적고 안전한 구역 후보. 야간 개방·주차 확인 특히 14일은 월요일이라 장흥과 고흥 천문시설의 일반 운영일이 아닙니다. 전남에서 늦은 시간 직접 관측한다면 개방된 공공장소 중 시야가 넓고 차량과 수변에서 안전하게 떨어진 곳을 선택하세요. 4. 전국 유성우 특별행사도..",
-   "url": "https://blog.naver.com/kih_3082/224513082828",
-   "engine": "naver_blog",
-   "query": "유성우 공개 관측회",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "12월 14일(월) 밤, 쌍둥이자리 유성우가 가장 많이 떨어져요. 한국천문연구원 발표로 극대 시각은 14일 밤 11시, 14일 밤부터 15일 새벽까지가 보기 가장 좋은 때래요. 올해는 가는... 부산 금련산 공개관측회도 2~11월에만 열려요. 14일 밤엔 직접 어두운 곳을 찾아가야 해요. 산간의 밤은 영하로 떨어지고 밤 산길은 어두워요. 출발 전에 길을 꼭",
-   "url": "https://blog.naver.com/nadeulappa/224512207638",
-   "engine": "naver_blog",
-   "query": "유성우 공개 관측회",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "(E-THEMIS) 관측 이미지를 공개했습니다. 유로파 클리퍼가 포착한 적외선 지구 모습. 출처: Nasa JPL 선정 이유 (중요도): 연료를 절약해 목성계 도달 속도를 높이는 핵심 기동에... 2026년 밤하늘의 하이라이트: '쌍둥이자리 유성우' 극대기 도래 일자: 2026년 12월 13일 밤 ~ 14일 새벽 핵심 내용: 연중 가장 화려한 3대 유성우 ",
-   "url": "https://blog.naver.com/gulasil/224511607571",
-   "engine": "naver_blog",
-   "query": "유성우 공개 관측회",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "[쌍둥이자리 유성우 극대기] 14일(월) 밤 11시, 서울에선 몇 개? '시간당 150개'가 내 하늘에선 얼마인지 계산했어요... 천안홍대용과학관 공개관측 20~24시 무료·생중계(보도) 영양 밤하늘보호공원 상시 개방 무료 강화는 13일(일)에도... 해 질 녘 망원경을 세우는 관측 행사 진행자들(미국 국립공원). 사진 Chris Wonderly (Publ",
-   "url": "https://blog.naver.com/ai_living/224510350102",
-   "engine": "naver_blog",
-   "query": "유성우 공개 관측회",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "* 8월 페르세우스자리 유성우와 12월 쌍둥이자리 유성우는 달빛이 관측의 변수가 될 것으로 보인다. * 2월에는 목성과 화성, 10월에는 토성을 관측하기 좋은 시기가 찾아온다. ※ 2026년 12월 8일 기준 NASA와 국제유성기구(IMO) 등의 공개 예측자료를 바탕으로 정리했다. 1. 2027년 주요 천문현상 월별 일정 ■ 1월 * 1월 3~4일 : 사분",
-   "url": "https://blog.naver.com/kimynghwi123/224508493430",
-   "engine": "naver_blog",
-   "query": "유성우 공개 관측회",
-   "first_seen": "2026-12-13T10:07:55+09:00"
-  },
-  {
-   "title": "우선.. 제 여행기는 여행 정보차원에서는 거의 아무런 도움이 되질 않을 겁니다. 순전히 개인적인, 주관적인 여행기입니다. 작년 3월부터 시작해서 이번까지 모두 9번 미얀마로 여행을 갔습니다. 때론 친구들과 함께 나름 럭셔리(?)하게 양곤으로 골프투어를 갔었고 또 때론 혼자 양곤을 여행하거나 배낭을 매고 다른 지역으로 여행을 다녀왔습니다. 현재 미얀마는 다들",
-   "url": "https://cafe.naver.com/templar777/6346?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRlbXBsYXI3NzciLCJhcnRpY2xlSWQiOjYzNDYsImlzc3VlZEF0IjoxNzk3MTIwNzMyNjExfQ.0tDOIWx4ESZ4DFURiTTa0WZnSLQ-m1xLI6tRXldYVvQ&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "대천겨울바다사랑축제 | 12. 24.(목)~12. 27.(일) <청양군> ❶ 장곡사 충남 청양군 대치면 장곡길 241 상시 개방 ⭐ 국내에서 보기 드문 상·하 대웅전을 함께 갖춘 천년 고찰 ❷ 칠갑산골식당 충남 청양군 대치면 장곡길 147 10:00~20:00 참게매운탕·산채정식 ❸ 칠갑타워 충남 청양군 대치면 칠갑산로 704-10 10:00~17:00 (",
-   "url": "https://cafe.naver.com/00auto/18253?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjAwYXV0byIsImFydGljbGVJZCI6MTgyNTMsImlzc3VlZEF0IjoxNzk3MTIwNzMyNjExfQ.KXoGRwf70cmUqEYZW2nf0TkY6sHc9HTEKNh4DQVUtWM&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "이 날은 열기구까지 보여서 기억에 오래 남네요 ️ Contax S2b + Carl Zeiss Sonnar 2,8/85 T* fujifilm 400 f/11 ss 1/250s Vang Vieng, 5/I/2026 V - 15 방비엥의 어느 초등학교에서...... 5 fujifilm 200 f/8-11 ss 1/250s Vang Vieng, 14/IV/2026",
-   "url": "https://cafe.naver.com/35mmcamera/594170?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjM1bW1jYW1lcmEiLCJhcnRpY2xlSWQiOjU5NDE3MCwiaXNzdWVkQXQiOjE3OTcxMjA3MzI2MTF9.i6B_jxVIUelBqJgvWHCu0Avlwa-dhfGo2OjdxNINy4g&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "이외에도 클래식 자동차 축제인 Hot August Nights, 서부 지역의 대표적인 로데오 행사인 Reno Rodeo, 대규모 열기구 축제인 Great Reno Balloon Race 등이 리노를 대표하는 행사로 자리 잡고 있습니다. 리노 북쪽의 블랙록 사막에서는 세계적으로 유명한 예술 및 커뮤니티 축제인 Burning Man이 개최됩니다. 전 세계 예술",
-   "url": "https://cafe.naver.com/hp0167976436/33864?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhwMDE2Nzk3NjQzNiIsImFydGljbGVJZCI6MzM4NjQsImlzc3VlZEF0IjoxNzk3MTIwNzMyNjExfQ.6_7skPI_wv3sxiekfDR6r8nha4iBHWxL38s8Z7AmLx4&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "매년 가을에는 세계 최대 규모의 국제 열기구 축제가 열려 수백 개의 형형색색 열기구가 푸른 하늘을 수놓는 환상적인 광경이 펼쳐진다. 예술과 자연을 사랑한 화가 조지아 오키프의 발자취를 따라가는 여정 역시 뉴멕시코를 깊이 이해하는 좋은 방법이다. 그녀가 말년을 보내며 수많은 명작을 탄생시킨 아비퀴우와 고스트 랜치는 붉은 절벽과 기암괴석이 어우러진 황량하면서도",
-   "url": "https://cafe.naver.com/androidmycall/1034?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFuZHJvaWRteWNhbGwiLCJhcnRpY2xlSWQiOjEwMzQsImlzc3VlZEF0IjoxNzk3MTIwNzMyNjExfQ.xtDMj-IRX9tZFv27bQs3-egLBuongMI1A-rHiCtt8M0&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "1월 1일 개막 예정이던 평창송어축제는 개막을 미루는 방안을 검토 중이래요. 얼음낚시를 하려면 하천이 꽁꽁 얼어야 하니까요. 18일 문 열 예정인 뚝섬·여의도한강공원 눈썰매장도 날씨만 보고... ✔ 미 해양대기청(NOAA) → ‘매우 강함’, 이른바 슈퍼 엘니뇨 단계 (마지막 슈퍼 엘니뇨는 2015~2016년) ✔ 세계기상기구(WMO) → 1950년 현대적",
-   "url": "https://cafe.naver.com/baseballmama/12051?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJhc2ViYWxsbWFtYSIsImFydGljbGVJZCI6MTIwNTEsImlzc3VlZEF0IjoxNzk3MTIwNzMyNjExfQ.pOhHQe3l59B-XGxC36vWwmX3nUkMUVo55jo4iHU5HuE&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "츠상 논길부터 삼선대, 여름 열기구 축제, 화롄에서 가는 법까지 담았습니다 타이둥(台東)은 대만 남동부 태평양에 면한 지역이에요. 높은 빌딩 대신 논과 산, 바다가 이어지는 풍경이 매력이고, 화롄과 함께 대만 '동해안 힐링 루트'의 남쪽 축을 맡고 있습니다. 서두르는 여행보다 자전거로 논길을 달리고 온천에 몸을 담그는 느린 여행에 어울려요 츠상 금성대도(보",
-   "url": "https://cafe.naver.com/smartravelapp/1616?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNtYXJ0cmF2ZWxhcHAiLCJhcnRpY2xlSWQiOjE2MTYsImlzc3VlZEF0IjoxNzk3MTIwNzMyNjExfQ.A-_sX56EBD04PCBeyx2Sm91WG3JabSoXR7GP-duBNUg&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "송명신언행록 전집 권7 (宋名臣言行錄前集卷七) [표제 및 편찬자] 1. 한글 번역 송명신언행록 전집 권7 송나라 주자가 모으고 편집함. 2. 언토 宋名臣言行錄前集卷七 宋朱子(송주자)ㅣ 纂集(찬집)하다 3. 해설 《송명신언행록》 전집 제7권입니다. 경력신정(慶曆新政, 1043년)을 주도하며 개혁과 국방에 헌신한 핵심 인물들인 두연(杜衍), 범중엄(范仲淹), ",
-   "url": "https://cafe.naver.com/nakmin733212/13940?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTM5NDAsImlzc3VlZEF0IjoxNzk3MTIwNzMyNjExfQ.yaRLKs9zIJRIQMbi6aAjCBMfn0ioz3T3m4xZOtQ_X2s&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "1️⃣ 앞산 겨울정원 (남구 앞산빨래터공원) 12월 1일(화) ~ 2027년 2월 9일(화) 앞산 크리스마스 축제 : 12월 19일(토)~20일(일) 오후 2시~9시 - 'LOVE APSAN' 대형 트리, 산타·루돌프·열기구 조형물 - 12월 주말마다 무대 공연이 있고, 축제 때는 퍼레이드·가족 뮤지컬·체험부스·크리스마스 마켓도 열려요 대구 남구 앞산순환로",
-   "url": "https://cafe.naver.com/heredaegumom/7?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhlcmVkYWVndW1vbSIsImFydGljbGVJZCI6NywiaXNzdWVkQXQiOjE3OTcxMjA3MzI2MTF9.4uRys1ufRnF057jX1cpV-KyU0ighoXZJOnDRfZuseEE&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "\"세빛섬에서는 한강을 배경으로 환영 만찬을 열 수 있습니다. DDP는 곡선이 돋보이는 건축물 자체가 볼거리인 데다 연중 다양한... 브뤼셀은 EU 기구와 국제단체 본부가 밀집해 정기회의만으로도 실적이 쌓이는 도시다. 반면 서울에는 국제기구 본부가 거의 없다. 김... 재단은 한국무역협회·코엑스와 함께 관광지·음식점·쇼핑·축제 정보를 한 화면에 담는 플랫폼을",
-   "url": "https://cafe.naver.com/8persons/98590?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjhwZXJzb25zIiwiYXJ0aWNsZUlkIjo5ODU5MCwiaXNzdWVkQXQiOjE3OTcxMjA3MzI2MTF9.XJHZZAU5nDEgCup94taXqIofMERv3HTzwnJ1t-TcMMA&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "\"가게를 알리고 싶은데, 방법을 모르겠다.\" \"퇴근 후에 뭐라도 해 보고 싶은데, 뭘 해야 할지 모르겠다.\" 출발점은 달라도, 두 고민의 답은 같은 곳에 있습니다. 사람들이 검색하는 자리에, 내 글이 보이는 것. 안녕하세요. 마케팅 현장에서 11년, 1만여 명의 회원분들과 함께하고 있는 J&M RICH 대표입니다. 요즘 손님은 가게에 오기 전에 먼저 검색합",
-   "url": "https://cafe.naver.com/busanjungonara/6173186?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJ1c2FuanVuZ29uYXJhIiwiYXJ0aWNsZUlkIjo2MTczMTg2LCJpc3N1ZWRBdCI6MTc5NzEyMDczMjYxMX0.xMKqLUMw_O-LSSH1RpUXX7SP7Jq7_3v0IuUDVf-UXI0&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "──────────── 볼거리 • 'LOVE APSAN' 핑크 포인트의 대형 크리스마스트리 • 대형 산타와 루돌프 • 하늘을 여행하는 듯한 열기구 • 산타나라로 여행을 떠나는 곰돌이 • 크리스마스 선물마차 ──────────── 2026 앞산 크리스마스 축제 • 일정: 2026. 12. 19.(토) ~ 12. 20.(일) • 장소: 앞산빨래터공원 일원 • ",
-   "url": "https://cafe.naver.com/bluegraydnbk8/163844?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJsdWVncmF5ZG5iazgiLCJhcnRpY2xlSWQiOjE2Mzg0NCwiaXNzdWVkQXQiOjE3OTcxMjA3MzI2MTF9.TxXB3VxPlad4Djcctjq202_OOfMkjhFTS4BJsyvw0MM&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "진 쪽 언덕 한 편은 (결락) 불타는 듯하고, 오직 승패만을 (결락) 양쪽 언덕 열 척의 배가 서로 오가며, 잠시 뒤 놀이가 끝나자 각기 동서로 흩어지네. 다투어 문신한 몸을 벗고 장부에 적어 달라고 청하니, 내가 이제 경도하는 아이들을 자세히 살펴보건대, 당로에서 권세를 다투며 제자리를 생각지 않음이 어찌 다르겠는가. 각기 멈추고 물러가거라, 모름지기 배",
-   "url": "https://cafe.naver.com/nakmin733212/13873?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTM4NzMsImlzc3VlZEF0IjoxNzk3MTIwNzMyNjExfQ.5DJ6nxvC7TUbdSZhB03AGKCbZDQD64rPrBtHul1VBag&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "2) 수업하시는 선생님께서도 마지막에 나가시기 전에 전열기구가 잘 꺼져 있는지 한 번씩만 확인해 주세요. 5. 교무실 옷걸이 비치 가. 교무실에 옷걸이를 비치해 두었으니, 외투를 걸어 두고... 고석정 꽃축제 입장료 220,000 고석정꽃축제 54명 14 10. 31. 꽃축제 깡통버스 45,000 고석정두부촌 1인당 5,000원 15 10. 31. 1일차 ",
-   "url": "https://cafe.naver.com/smallove/6350?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNtYWxsb3ZlIiwiYXJ0aWNsZUlkIjo2MzUwLCJpc3N1ZWRBdCI6MTc5NzEyMDczMjYxMX0.YMMi2fxjcorsly9ejGmAqsJjjkCu6GR_I5riw45YJOE&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "유전자 가위 독서와 논문 분석, 점자 기구 원리 탐구를 비롯해 달걀 낙하, 오호 물병, 열 감지 슬라임, 유압 리프트, 자동 점등 가로등 실험까지 폭넓은 탐구를 이어왔으며, 완주 교육 한마당에서도 직접... 특히 천체 망원경으로 달과 토성, 그리고 다양한 별들을 관측한 ‘별빛 축제’는 학생들에게 생생한 천문학 체험과 과학적 호기심, 공동체 의식을 심어 준 ",
-   "url": "https://cafe.naver.com/hwasansohwajeon/30360?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imh3YXNhbnNvaHdhamVvbiIsImFydGljbGVJZCI6MzAzNjAsImlzc3VlZEF0IjoxNzk3MTIwNzMyNjExfQ.-06PFfEFTg9_xCQzOZNBf3tyiWz8bZ7947v95vyXMek&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "사장님, 매출은 그대로인데 나가는 돈만 늘고 있다면. 임대료, 재료비, 인건비. 줄일 수 있는 건 다 줄였는데 남는 게 없습니다. 결국 답은 하나입니다. 손님이 더 와야 합니다. 그런데 요즘 손님은 가게에 오기 전에 휴대폰으로 먼저 검색합니다. 매출은, 손님 눈에 보이는 데서 시작합니다. 안녕하세요. 마케팅 현장에서 11년, 1만여 명의 회원분들과 함께하고",
-   "url": "https://cafe.naver.com/jihosoccer123/3813575?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImppaG9zb2NjZXIxMjMiLCJhcnRpY2xlSWQiOjM4MTM1NzUsImlzc3VlZEF0IjoxNzk3MTIwNzMyNjExfQ.JxDmxE20uR8H8f6B5IWAIm3_0Y6s3Qt-yt0BQRvWoN0&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "안녕하세요 다고 삐니땅주입니다 오늘 다낭 미케비치 열기구 행사 소식 베트남 대형 약국 체인 롱쩌우(Long Chau)에서 3,900만 고객을 기념하는 감사 축제를 진행합니다. 장소 : 다낭 미케비치 일대 일정 : 12월 6일(일), 단 하루 ✔️ 대형 열기구 포토존 ✔️ 체크인 및 미니게임 이벤트 ✔️ 무료 선물 증정 ✔️ 무료 아이스크림 제공 아이들과 선",
-   "url": "https://cafe.naver.com/warcraftgamemap/3552049?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndhcmNyYWZ0Z2FtZW1hcCIsImFydGljbGVJZCI6MzU1MjA0OSwiaXNzdWVkQXQiOjE3OTcxMjA3MzI2MTF9.E5PRzOGRS8l0qV6gGqpvDnIl-aiwDf5VNg9jbRr0I28&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "■ 감자부터 문어까지, 먼저 고를 재료 하나 공모로 선정된 열 팀이 각 부스에서 음식을 조리해요. 강릉 감자·옥수수·초당두부·문어... 행사장에는 난방기구를 갖춘 취식용 텐트 20동이 마련돼 있어요. 겨울 먹거리를 사서 추운 길가에 서 있는 대신, 현장에서 잠시 앉아... 날짜를 고를 수 있다면 12월 23일부터 27일까지는 인근 월화거리의 강릉 크리스마스",
-   "url": "https://cafe.naver.com/daesungokvilla/243904?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRhZXN1bmdva3ZpbGxhIiwiYXJ0aWNsZUlkIjoyNDM5MDQsImlzc3VlZEF0IjoxNzk3MTIwNzMyNjExfQ.h5J28KGzoObRIXmEXq96Oz4C6lZ_yJ6E_gu-utaSNxQ&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "미얀마 따웅지 열기구 축제｜밤하늘을 밝힌 불꽃",
-   "url": "https://cafe.naver.com/greenbkv5k/60?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYmt2NWsiLCJhcnRpY2xlSWQiOjYwLCJpc3N1ZWRBdCI6MTc5NzEyMDczMjYxMX0.7kGTQy25Yw-h4xjA1Q1Zo0IGoMyuuf1LIHv4l2ktkSs&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "경기·인천 교육 구독자 143명이슈 시작일 2026.07.04 SNS 보내기 AI 요약 AI가 생성한 요약으로 정확하지 않을 수 있어요. 경기도교육청 수업권 보호 분당 초교 북한 명절 수업 논란 교육과정 준수 및 교사 자율성 존중 경기도교육청, 분당 초교 통일교육 논란에 “이념 논쟁은 교사 수업권 침해” 2026.12.05. 00:28댓글 30이상+ #안민",
-   "url": "https://cafe.naver.com/greenb0k6k/202803?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMjgwMywiaXNzdWVkQXQiOjE3OTcxMjA3MzI2MTF9.qE9C89UESRIjx0Sc2iESe1scS-1KQbVGFvvISRISzpg&q=%ec%97%b4%ea%b8%b0%ea%b5%ac%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "열기구 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "근데 엄청 꼼꼼하게 여러곳을 찌르네요. 저는 이마. 미간.눈끝.턱 4부위인데 턱서비스로 해서 15만원에 받았어요. 나름 만족합니다. 나이가 드니 얼룩덜룩 기미도 생기고 자꾸 돈 들어가네요. 나이들수록 품위유지비가 많이 듭니다ㅋㅋㅋ #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼핑몰 #고성장난감도서관 #맘쓰허그 ",
-   "url": "https://cafe.naver.com/goseonglove/288259?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyNTksImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.x4PihXWDQ576oafKDFZ1usZDfj-g-CgT97nf6NfEQUA&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "❌❌자유게시판은 안됩니다❌❌ *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*--* 나이가 들어가니 오돌뼈나 오징어등 씹는거좋아하는데 하나씩 고장나네요 ㅜ 이번에만 이2개뽑고 뼈이식하고 상악동거상술 무튼 해마다 임플란트3개 이상해야될것같아요 무엇보다슬픈건 주님을 함께하지못한다는거죠 제목그대로 이빨빠진 도장구넹ㅛ 모두 이 ",
-   "url": "https://cafe.naver.com/goseonglove/288258?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyNTgsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.Op_ZyryFt_RrEXruGqePEwkCmf8YK7Khh9evBs65S4A&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "경남 고성 상족암군립공원 공룡발자국과 신비로운 해안 절벽을 만나는 자연여행 상족암군립공원은 독특한 해안 침식 지형과 공룡발자국 화석을 감상할 수 있는 경남 고성의 대표적인 자연 관광지입니다.... 고성공룡박물관과 함께 방문하면 아이들과 즐기는 자연학습 여행으로도 좋습니다. 기본 여행정보 위치 : 경상남도 고성군 하이면 덕명리 일반 해안 관람 : 무료 개방구",
-   "url": "https://cafe.naver.com/traveldiscovery/199?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRyYXZlbGRpc2NvdmVyeSIsImFydGljbGVJZCI6MTk5LCJpc3N1ZWRBdCI6MTc5NzEyMDgyNTI4OH0.245szUsa6ivVFIEqQqyk0-uI3rfdNLlavCMjGZQgwIE&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "❌❌자유게시판은 안됩니다❌❌ *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*--* 저번에도 사러가다가 애가 안먹는다 해서 못가고 오늘 사러 갔다왔어요 너무 기대를 했는지 팥도 꽉차 있다 했는데 그렇지 않았어요 싸이즈도 흠~~ 맛은 괜찮았어요 동외 주공 아파트 가는곳 붕어빵 이모는 붕어빵 안하고 계셨어요 #고성군 #고성읍",
-   "url": "https://cafe.naver.com/goseonglove/288256?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyNTYsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.Kr-D9jJg-QrPuz3uopI4hPnnaV9UVhRwoU1i4v2H7is&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "한번 만들어 봤어요 ㅎㅎ 그냥 남아 있던걸로~~~ 안쓰고 버리긴 아깝고 해서리~~~~ㅎㅎ 선 고정 줄로 업그레이드 시켰어요 ㅎㅎ 손으로 꼼지락대니 조금 불편해도 끈이 너무 길고, 선 정리도 할겸~~~~겸사겸사~~~~ 아주 좋네요ㅎㅎ 똑딱이도 남았고 끈도 남았으니 더 만들어 볼까 하네요 #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 ",
-   "url": "https://cafe.naver.com/goseonglove/288253?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyNTMsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.e2gpFoSGPIyOXSr3dwhBltFav-VoVdpHdyuGOgMQzwo&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "❌❌자유게시판은 안됩니다❌❌ *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*--* 첫째가 사달라고 노래를 불러서 마트 오픈런 ^^ ( 마트 카톡보고 오늘 행사하는거 알았네요 ㅋㅋ ) 생각보다 아무도 관심 없는데 우리집만 이런거니... ㅠ #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 ",
-   "url": "https://cafe.naver.com/goseonglove/288252?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyNTIsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.juq_pJsMzYXNIl2yS0fKvZ4jL9sIAxakK848xsmjfAg&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "어두워서 잘 못 보고 뭐지? 했는데.... 피클이 한가득 들어있는 봉지 ㅋㅋㅋ 남은 피클 버리기 아까워 들고 왔대요 우리집에 피클 먹는 사람은 오빠씨랑 나밖에 없는데 오늘부터 끼니따마다 한통씩 먹어치우기로 했네요~ #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼핑몰 #고성장난감도서관 #맘쓰허그 #고성군종합사회복",
-   "url": "https://cafe.naver.com/goseonglove/288251?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyNTEsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.5EmCAW333cquLeg6cjkM46URacItj97vtDolBkHgXno&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "자유게시판 작성안됩니다❌❌ ex:) 궁금해요 추천해주세요 공유해주세요 조언해주세요 질문글에 해당됩니다. ❌❌자유게시판은 안됩니다❌❌ *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*--* #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼핑몰 #고성장난감도서관 #맘쓰허그 #고성군",
-   "url": "https://cafe.naver.com/goseonglove/288248?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyNDgsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.em9cplaWfr-1qAWb8yXxhUrOoJb8u3qv7dcJVe2AVXk&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "RE와우~~~ 이거 공룡의 세계~ 란 제목의 어린이 동화책 표지느낌~!!! 구석구석 꼼꼼하게 정성껏 색칠한 것이 너무 보입니다~~~ 예쁘고 정겹고 귀엽고 그러네요~~~",
-   "url": "https://cafe.naver.com/healingcoloring/118043?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhlYWxpbmdjb2xvcmluZyIsImFydGljbGVJZCI6MTE4MDQzLCJpc3N1ZWRBdCI6MTc5NzEyMDgyNTI4OH0.61cdesGKcl2m9wf16rKFLkuNFf0WCGt5mMfHBJjxwOk&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "ㅎㅎ 그 덕에 부산서 헤매다가...이제서야 통영행..... 보조 베터리는 챙겨 왔지만......충전 선도 없고.ㅠㅜ 오늘 완전 돈다 돌아.... 집엘 도착하면 또 늦은 시간 되겠지..... #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼핑몰 #고성장난감도서관 #맘쓰허그 #고성군종합사회복지관 #고성군 온센터",
-   "url": "https://cafe.naver.com/goseonglove/288244?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyNDQsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.ckmbwY2jrxk0ZI-WfBNP9ZDjxGpnTheKj6sIFCFxsJY&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "애는 지렁이, 똥이나 만들고있고ㅋㅋ 두덩어리로 그나마 실생활에 좀 쓸만하게 만들었는데 넘 무거워요ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 싱크대에 쳐박힐것같은데.... 여기는 물로 매끈하게 다듬으라고 안하더라구요 #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼핑몰 #고성장난감도서관 #맘쓰허그 #고성군종합사회복지관 #고성군 온센터",
-   "url": "https://cafe.naver.com/goseonglove/288243?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyNDMsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.Idwqarasztu-Wv9q1jyCDRAGkBZZkFRcXy8koShIcv8&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "1:1 채팅은 알람이 오지 않아 확인이 늦습니다 *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* 패딩이랑 니트원피스 얼룩진거 드라이 하려고 하는데 어디로 가시나요?? 그리고 가격이 어떻게 될까요 옷은 얼마 안하는데 드라이비용이 어마어마 하다더라구요ㅜㅜ #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고",
-   "url": "https://cafe.naver.com/goseonglove/288242?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyNDIsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.mcpZ402_i5-gtLbASW59mwr-1uJB0sV-iL4g-Kh0mJM&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "❌❌자유게시판은 안됩니다❌❌ *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*--* 어피치님이 댓글 달아주셔서 이른 퇴근해서 다녀왔는데 가격 저렴하니 좋네요 ㅎㅎ 많이 사두면 아직은 빨리 물러질까봐 두팩만 사왓어요 트렁크에 싣고와도 딸기향이 더 비싼 딸기도 잇던데 전 저렴한걸로 ㅋㅋㅋㅋㅋㅋㅋㅋ #고성군 #고성읍 #공룡엑스",
-   "url": "https://cafe.naver.com/goseonglove/288241?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyNDEsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.0EM6_tIrNYPY9JeVo1HtvtVjxoD9Fz0_Sr4gIL9U5G8&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "자유게시판 작성안됩니다❌❌ ex:) 궁금해요 추천해주세요 공유해주세요 조언해주세요 질문글에 해당됩니다. ❌❌자유게시판은 안됩니다❌❌ *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*--* 오늘 입금됐네요 신청하신분들 통장 확인해보셔요^^ #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #",
-   "url": "https://cafe.naver.com/goseonglove/288240?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyNDAsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.qpykls1pGm7NBY-XgQmwOTJdTiZ1mWk5dIZlHYasZqs&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "낮에는 땀나다가 밤 되면 쌀쌀하고~ 일교차 장난 아니네요 다들 감기 안 걸리게 조심하세요 ㅠㅠ 저는 얼마 전에 제대로 앓고 지나갔어요 얼른 10월 왔으면 좋겠네요 ㅎㅎ 지난번에 고성 다녀왔는데 마침 10월에 공룡엑스포 열린대요~ 날도 선선할 때라 애들 데리고 가기 딱 좋을 것 같아요 ㅎㅎ",
-   "url": "https://cafe.naver.com/formerment/7863?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZvcm1lcm1lbnQiLCJhcnRpY2xlSWQiOjc4NjMsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.gu8VexZjF8X50H5bqlu8K7OYmldHYGNxtEpyCIN3v9Y&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "카페활동문의는 \"스탭에게\" 게시판으로 문의해주세요 1:1 채팅은 알람이 오지 않아 확인이 늦습니다 *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* 장에 아이들 옷 판매하시는 분 오셨나요?? 조금 있다 갈려고 하는데 알고 계신분 댓글 부탁드려요~^^ #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군",
-   "url": "https://cafe.naver.com/goseonglove/288239?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMzksImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.YM-4KkuJ_tFIVbDmAxtFPEakxoi0EKSNC_2Az0F9k6A&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "❌❌자유게시판은 안됩니다❌❌ *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*--* 겨울장마가 온거마냥 비가 계속 오더니 오늘은 햇빛나고 햇살이 따뜻하니 산책하기 너무좋네요~ 메ga커피 오뎅탕이 핫하던데 고성읍도 지점에 한번 가봐야겠어요ㅎㅎ #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청",
-   "url": "https://cafe.naver.com/goseonglove/288237?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMzcsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.6wlv7xwDoNM2yiFYknU_M7SPE_4ONemJ8-M49HbWkB8&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "카페활동문의는 \"스탭에게\" 게시판으로 문의해주세요 1:1 채팅은 알람이 오지 않아 확인이 늦습니다 *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* 마트가 나을지 장이 나을지 ㅎㅎ #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼핑몰 #고성장난감도서관 #맘쓰허그 #고성군종합사회복지관 ",
-   "url": "https://cafe.naver.com/goseonglove/288236?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMzYsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.ZROVPSRE2Qqj6TnL3MKK9CVb1oH1a67I3TijBx0AagE&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "❌❌자유게시판은 안됩니다❌❌ *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*--* 장기간 휘발유1822원에서 안내려가더니 오늘보니 내려갔네요 오늘 기름넣어야겠어요 ㅎㅎ 추운듯하면서 해가있으니 또 괜찮은거같네요 비그치니 기분도 좋네요 ㅋㅋ #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 ",
-   "url": "https://cafe.naver.com/goseonglove/288234?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMzQsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.EAb7xwXDmyWZtKOQ0kNecrI21K0FdvR7a284GfqBQDc&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "❌❌자유게시판은 안됩니다❌❌ *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*--* 첫찌가 비빔면을 좋아해서 마트에 할인하길래 2봉지나 집어 왔는데 집에와서 보니 유통기한이 한달도 안 남았네요 ㅠㅠ 두봉지씩 마구마구 끓여줘야 겠어요... #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #",
-   "url": "https://cafe.naver.com/goseonglove/288232?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMzIsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.xmK8o3-gJSuac8OBCBXhNm2rnGdrpOZ8xziuq_C4-oM&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "자유게시판 작성안됩니다❌❌ ex:) 궁금해요 추천해주세요 공유해주세요 조언해주세요 질문글에 해당됩니다. ❌❌자유게시판은 안됩니다❌❌ *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*--* 짝수년도래요 얼른 받으러가셔요들~~~~! #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼",
-   "url": "https://cafe.naver.com/goseonglove/288231?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMzEsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.3x53qdwPGu6Ioa2kMIc0QdeyeEnAsUas-5ccCJI9JeQ&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "ㅠㅠ 인터넷 찾아보면 유튜브나 인스타에 대기 오래 걸리는 헤어디자이너들만 주구장창 뜨더라구요 지역도 거의 대구까지 가야하고.. ㅠㅠ똥손이라 커트만 잘해도 만족하거든요 펌은 머리 상해서 할 마음이 없는데 커트 잘하는 곳 아시나요? #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼핑몰 #고성장난감도서관 #맘쓰허그 #",
-   "url": "https://cafe.naver.com/goseonglove/288229?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMjksImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.Y8yvtahz4WUTcnw9BMZHa6ZppGSMx7MlPInv05AoM2s&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "❌❌자유게시판은 안됩니다❌❌ *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*--* 고성 바다 언제 보아도 좋아요 비오는날 유스호스텔 2층카페 방문 비오는 날이라 아쉽기는 했지만 잠시 머물다갑니다~~~ #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼핑몰 #고성장난감도서관 #맘",
-   "url": "https://cafe.naver.com/goseonglove/288228?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMjgsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.VI-Xg9HkP56Ncg8EC6gPCCr86782A77MpFV-DouXVJU&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "축제와 문화 즐기기 고성을 대표하는 행사로는 경남고성공룡세계엑스포가 있습니다. 공룡 퍼레이드와 테마 전시, 로봇 공룡 라이브쇼, 화석 발굴 체험 등 다양한 프로그램으로 가족 단위 방문객들에게 인기가 높은 축제입니다. 2026년 행사는 9월 22일부터 11월 1일까지 당항포관광지에서 진행되어 현재는 종료됐으며, 다음 회차 일정은 추후 공식 공지를 확인하는 것",
-   "url": "https://cafe.naver.com/ungsangjang/891330?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTEzMzAsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.4wMiw2Q13vIzrfMsc-sk4LnjTHcTtkbnPmOEzaLCOO0&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "제가 그기서 예전에 소갈비찜 먹은거 같은데 매콤하니 괜찮았는데 혹시 돼지갈비찜 드셔보신분 계실까요? 오늘저녁으로 먹을까해서요 #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼핑몰 #고성장난감도서관 #맘쓰허그 #고성군종합사회복지관 #고성군 온센터",
-   "url": "https://cafe.naver.com/goseonglove/288227?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMjcsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.NeHhvkuQwMf1UuBjLbU3WhvSj9i-HuscnBikjEaaR2M&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "했지만 해피밀ㅡ맥모닝은 내스타일 아님. 치이카와 하치~~~머시기만 있으면돼서 이름도 다모르는데 뭐하러 오늘아침 느무 힘들었네요 경제활동도 안하면서 이렇게 바삐 다닐수가없네요 #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼핑몰 #고성장난감도서관 #맘쓰허그 #고성군종합사회복지관 #고성군 온센터",
-   "url": "https://cafe.naver.com/goseonglove/288221?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMjEsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.Tp8twZ5SF4IEgLgLqZOHkskpRryFQZaSd2fy0Wv-tsg&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* ❌❌질문글은 자유게시판 작성안됩니다❌❌ ex:) 궁금해요 추천해주세요 공유해주세요 조언해주세요 질문글에 해당됩니다. ❌❌자유게시판은 안됩니다❌❌ *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*--* #고성군 #고성읍 #공룡엑스포",
-   "url": "https://cafe.naver.com/goseonglove/288219?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMTksImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.yMXcNioiVtjtZstXSpELxz1Pjr-klXOiA0nD1fF-BXg&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "겨울비가 추적추적 내리는 아침이네요........ 오랜만에 여수 들러 잠시 놀다 가려고 ..... 그런데 어제부터 계속 내리는 비에........ 해도 없고, 안개 낀 바닷가만 눈앞에 있고..... 비가 없는 날이면 여기는 갯벌인데.......ㅎㅎ 비가 오니 늑장부립니다 #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공",
-   "url": "https://cafe.naver.com/goseonglove/288216?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMTYsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.bBaNDXsVXY0gGQndNrT_64d51AlpibGqt2fzMdG0RY0&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "카페활동문의는 \"스탭에게\" 게시판으로 문의해주세요 1:1 채팅은 알람이 오지 않아 확인이 늦습니다 *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-* 보건소에서도 가능할까요? 정보 부탁드립니다 #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼핑몰 #고성장난감도서관 #맘쓰허그 #고성군종합",
-   "url": "https://cafe.naver.com/goseonglove/288212?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMTIsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.3qC7qOAcqE8OyvfYke4M7_5DdpiqDzscQrXNv973Odg&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "종류별로 사다줬어용ㅋㅋ 초록이 젤맛잇다며 2개 예전 허니버터칩 보다 더 인기라던데, 저는 이과자 보다는 허니버터칩 처음 먹었을때가 더 맛이있는것 같아용~~^^ 그래도 유행이라면 또 먹어봐야줭ㅎㅎ 김장김치맛 과자도 보이면 사봐야겠어요~ㅋㅋ #고성군 #고성읍 #공룡엑스포 #당항포공룡엑스포 #고성해피맘 #고성시장 #고성군청 #공룡나라쇼핑몰 #고성장난감도서관 #맘",
-   "url": "https://cafe.naver.com/goseonglove/288211?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc2Vvbmdsb3ZlIiwiYXJ0aWNsZUlkIjoyODgyMTEsImlzc3VlZEF0IjoxNzk3MTIwODI1Mjg4fQ.E_LqBZjQ5cGrIFYOdzd73fDehwO1r8He0mk54qNxbEk&q=%ea%b3%b5%eb%a3%a1%20%ec%97%91%ec%8a%a4%ed%8f%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "숙소나, 여행 일정에 따라서 그 근처로 가면 될 듯 9월 22일 안내문자 고성에서 공룡엑스포를 하는데 입장권, 예매권은 사용경비로 인정 안된다는 문자를 받았다. 엑스포를 갈까 말까 고민하다가 안가기로 하긴했는데 고성에서 행사하는건데도 안된다고 하니 이건 좀 아쉽; 관광지 방문으로는 인정되면서 정산은 안된다니...뭐임새 창 열림",
-   "url": "https://blog.naver.com/gile1003/224507656612",
-   "engine": "naver_blog",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "여수 엑스포 일대에 위치하고 있어 주변 관광지와 함께 여행 일정을 구성하기에도 괜찮습니다. 장소명: 아쿠아플라넷 여수 위치: 여수시 오동도로 61-11 입장료: 유료 분위기: 신비로운 바닷속 세상 ✨ 장소 특징 ✅ 다양한 해양생물 관람 ✅ 아이와 함께 즐기는 실내 여행 ✅ 여수 실내 데이트 추천 장소 사진 출처 : Pexels, GURYAN 02. 공룡을 ",
-   "url": "https://blog.naver.com/yusul0216/224513592181",
-   "engine": "naver_blog",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "⛵ ④ 이순신 장군의 숨결과 탁 트인 바다 산책로, 당항포관광지 충무공 이순신 장군이 왜군을 크게 물리친 역사적인 승전지이자 고성공룡세계엑스포의 주 무대인 당항포관광지는 겨울철 드라이브와 해안 산책을 즐기기에 제격입니다. 잔잔한 호수처럼 평온한 당항만 바다를 옆에 두고 길게 뻗 은 나무 데크 산책로와 고풍스러운 정자를 거닐며 시원한 바닷바람을 맞다... 새",
-   "url": "https://blog.naver.com/mitman/224513374209",
-   "engine": "naver_blog",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "공룡과 화석을 좋아하는 아이부터 로봇과 미래기술, 우주에 관심이 많은 아이까지 각자 좋아하는 분야를 찾아 즐길 수 있다는 점도 매력적이에요. 추운 겨울에도 따뜻한 실내에서... 공룡과 화석을 만나는 자연사관 공룡을 좋아하는 아이들이라면 자연사관을 꼭 둘러보세요. 자연사관에서는 지구의 역사와 생명의 진화, 다양한 생물과 화석 등 자연에 관한 전시를 만날...",
-   "url": "https://blog.naver.com/white_3018/224512954465",
-   "engine": "naver_blog",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "경북 - , 보통휘발유 금액 상호 도로명 주소 1 1755 대경제5주유소 경북 칠곡군 북삼읍 칠곡대로 254 2 1755 행운에너지 경북 칠곡군 약목면 칠곡대로 504 3 1774 만남의주유소 경북 칠곡군 가산면 경북대로 1883 4 1782 청하self주유소 경북 포항시 북구 청하면 동해대로 **** * **** (주)송라오일뱅크 경북 포항시 북구 동해대",
-   "url": "https://unicornkukuri.tistory.com/15001",
-   "engine": "naver_blog",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "서울 - , 보통휘발유 금액 상호 도로명 주소 1 1792 ㈜선진문성주유소 서울 관악구 문성로 97 2 1792 ㈜자연에너지 관악주유소 서울 관악구 남부순환로 1520 3 1792 ㈜씨더블유창원금천 서울 금천구 남부순환로 1410 4 1794 (주)디오티디 은평유니콘주유소 서울 은평구 통일로 1151 5 1794 (주)연우에너지 신관주유소 서울 관악구 신림",
-   "url": "https://unicornkukuri.tistory.com/15000",
-   "engine": "naver_blog",
-   "query": "공룡 엑스포",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "체험존은 17시에 닫고 발권기는 16시 30분에 마감해요. 가족 단위라면 현장 패키지가 있어요. 4인 패키지는 입장, 썰매이용권, 체험 1회권 2매(1만 원 상당)가 포함돼 123... 크로스컨트리 스키와 바이애슬론 사격, 컬링을 해 보는 미니 올림픽, 대관령 하늘목장 양 먹이 체험, 눈썰매장, 어울마당 실내 체험도 공식 프로그램 안내에 올라 있어요. 이어",
-   "url": "https://blog.naver.com/with_art_official/224513282675",
-   "engine": "naver_blog",
-   "query": "사격장 가족 체험의 날",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "다음 날인 13일에는 같은 곳에서 윈터 익스트림 체험데이가 이어져, 레이저 사격과 크로스컨트리, 스카이타워를... 가족이 종목을 나눠 뛴다면 출발 시각이 서로 다르니 만날 곳을 미리 정해 두세요. 인천에서는 시즌마감마라톤이... 대회 날 아침 기온을 전날 저녁에 보세요 ✅ 갈아입을 옷과 따뜻한 음료를 챙기세요 이번 주말 마라톤 정리는 여기까지예요.... 새",
-   "url": "https://blog.naver.com/monthly-check/224513292276",
-   "engine": "naver_blog",
-   "query": "사격장 가족 체험의 날",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "동호인부터 가족 단위 참가자까지, 자기 페이스에 맞는 부문을 고를 수 있다. 참가 신청 여부와 현장 운영은 평창군 공식 안내로 확인하는 게 좋다. 겨울 대회는 날씨에 따라... 바이애슬론 레이저 사격, 크로스컨트리 스키, 스카이타워 관람을 무료로 체험할 수 있다. 바이애슬론 레이저 사격은 평소에 접하기 어려운 종목이다. 크로스컨트리 스키는 설원 위를... ",
-   "url": "https://blog.naver.com/writepro24/224513223600",
-   "engine": "naver_blog",
-   "query": "사격장 가족 체험의 날",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "2027년 겨울 가족여행 계획 있다면, 대관령 눈꽃축제 일정부터 확인해 보세요. 공식 홈페이지 첫 화면에 2027년 1월 29일(금)부터 2월 9일(화)까지, 12일간으로 떠 있어요. 설 연휴... 체험도 알차요. 크로스컨트리와 바이애슬론 사격, 컬링을 해보는 미니 올림픽에 양 먹이 주기, 실내 만들기까지 하루가 금방 가요. 아이랑 가면 눈썰매장부터 가게 ",
-   "url": "https://blog.naver.com/bbory_unni2/224513221097",
-   "engine": "naver_blog",
-   "query": "사격장 가족 체험의 날",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "\"뷰리플, 뷰리플, 위 아 베스트 화이러 (좋아, 좋아, 우린 최고 사격수야).” “댓츠 잇(맞았어). 으하하하.....” “헤헤헤헤.... \"총은 왜 쏜 건가?\" \"사격연습이었습니다.\" \"장교님, 죄송합니다만 장교님의 부하는 장교님을 계속 속이고 있습니다. 난... 당신의 두 부하는 사격연습을 한 것이 아니라 우리나라 여자들이 식수를 담아 머리에 이고 다",
-   "url": "https://blog.naver.com/tkddnl01/224513110337",
-   "engine": "naver_blog",
-   "query": "사격장 가족 체험의 날",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "매년 겨울 많은 사람들이 찾는 칠갑산 얼음분수축제가 올해도 돌아오는데요. 이번에는 정식 축제에 앞서 12월 24일부터 임시 개장을 시작한다고 해요. 제19회 칠갑산 얼음분수축제 펌 - 임시 개장 : 2026년... 그 밖에도 빙어낚시와 맨손빙어잡기, 짚트랙 등 다양한 체험 프로그램이 소개되어 있습니다. 체험에 따라 별도 이용요금이 발생할 수 있고 운영 여부",
-   "url": "https://cafe.naver.com/ungsangjang/891739?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTE3MzksImlzc3VlZEF0IjoxNzk3MTIxMjgxMDQ3fQ.KNRXT6GGyz0KyHm2yM0Gb0R7XqdbrACNKOF3scwGjLI&q=%eb%a7%a8%ec%86%90%20%eb%ac%bc%ea%b3%a0%ea%b8%b0%ec%9e%a1%ea%b8%b0%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "맨손 물고기잡기 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "자세한 내용 보러가기 2027 얼음나라 화천 산천어축제는 2027년 1월 9일(토)부터 1월 31일(일)까지 강원특별자치도 화천군 화천천 일원에서 개최된다. 아이와 방문한다면 오전에는 산천어 얼음낚시를 하고... 또한 산천어 맨손잡기는 14세 이상만 참여할 수 있다. 어린 자녀와 방문한다면 얼음낚시나 얼음썰매처럼 연령 조건을 확인할 수 있는 다른 프로그램을",
-   "url": "https://cafe.naver.com/allinfonews/3505?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjozNTA1LCJpc3N1ZWRBdCI6MTc5NzEyMTI4MTA0N30.0S6MBGzIx-geXXvETHnmgjN71UkLsHNg09gnrUUnpN8&q=%eb%a7%a8%ec%86%90%20%eb%ac%bc%ea%b3%a0%ea%b8%b0%ec%9e%a1%ea%b8%b0%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "맨손 물고기잡기 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "매임잡앗다 잡기어려..워.. 반성. 미리 전임 돌릴걸 목표 7시기상 준비 목실감 매임 #토욜매임. 임장도 일부 #일욜팸..을 가장한 임장 # 아침 6시반 기상부터 해보자 12월 독서목록... 110\"물고기는 존재하지 않는다/ 룰루 밀러完 111\"인생의 오후에도 축제는 벌어진다/ 와카타케 치사코完 112\"운과 실력의 성공방정식 /마이클 모부신完 113\"내가 ",
-   "url": "https://cafe.naver.com/ttuttostudy/2885?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InR0dXR0b3N0dWR5IiwiYXJ0aWNsZUlkIjoyODg1LCJpc3N1ZWRBdCI6MTc5NzEyMTI4MTA0N30.OZp1zQVH1PoziOfK1KSSuBC41zeC1bjMagLb4vc2YDI&q=%eb%a7%a8%ec%86%90%20%eb%ac%bc%ea%b3%a0%ea%b8%b0%ec%9e%a1%ea%b8%b0%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "맨손 물고기잡기 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "오늘 저녁 서울 광화문광장에서는 대규모 겨울축제 개막식이 열립니다. ━━━━━━━━━━━━━━━━━━ 한국 | 사건·사고 및... ━━━━━━━━━━━━━━━━━━ 한국 | 주말 주요 겨울축제 18. ✨ 서울윈터페스티벌, 오늘 통합 개막식 * 전체 기간: 12월 11일... 올해 축제는 역대 최장인 52일간 이어집니다. 19. 부안 설숭어축제, 오늘 마지막",
-   "url": "https://cafe.naver.com/philsogoodman/32990?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBoaWxzb2dvb2RtYW4iLCJhcnRpY2xlSWQiOjMyOTkwLCJpc3N1ZWRBdCI6MTc5NzEyMTI4MTA0N30.I63qCsSZQ6sEWvI_PFlWL8mQZpOI1Gmp74-1M0MApog&q=%eb%a7%a8%ec%86%90%20%eb%ac%bc%ea%b3%a0%ea%b8%b0%ec%9e%a1%ea%b8%b0%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "맨손 물고기잡기 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "양평빙송어축제, 3월 7일까지 수미마을 양평 수미마을은 사계절 농촌 체험이 열리는 휴양마을이에요. 겨울에는 빙어와 송어 체험이 중심이고, 빙어 뜰채 잡기, 송어 맨손 잡기, 눈썰매 체험과 빙어·송어 낚시터가 마련돼요. 손수 만드는 피자, 찐빵, 다육이 만들기 체험과 넓은 들판에서 타는 ATV도 있어요. 기간: 2026년 12월 5일 ~ 2027년 3월 7일",
-   "url": "https://cafe.naver.com/hotinform/964?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhvdGluZm9ybSIsImFydGljbGVJZCI6OTY0LCJpc3N1ZWRBdCI6MTc5NzEyMTI4MTA0N30.KOmxw34CeBYmm0LA3MpUhWGA7lZsImpEpK3VGWx5N2I&q=%eb%a7%a8%ec%86%90%20%eb%ac%bc%ea%b3%a0%ea%b8%b0%ec%9e%a1%ea%b8%b0%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "맨손 물고기잡기 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "얼음 위에서 직접 잡는 송어 평창송어축제의 대표 체험은 얼음낚시입니다. 얼음에 뚫린 구멍으로 낚싯대를 내려 송어를 기다리는 재미와 직접 물고기를 잡았을 때의 짜릿한 손맛을 느낄 수 있습니다.... [사진 1번 – 송어 맨손잡기] 낚싯대 없이 직접 송어를 잡는 맨손잡기 역시 평창송어축제의 대표적인 체험입니다. 축제 안내자료에는 주말 송어낚시대회와 황금송어잡기",
-   "url": "https://cafe.naver.com/todaygeugot/20?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRvZGF5Z2V1Z290IiwiYXJ0aWNsZUlkIjoyMCwiaXNzdWVkQXQiOjE3OTcxMjEyODEwNDd9.FRF6ML3KigDfdB8WyFYTWurL0F7MZOmSxTKNue8vi3w&q=%eb%a7%a8%ec%86%90%20%eb%ac%bc%ea%b3%a0%ea%b8%b0%ec%9e%a1%ea%b8%b0%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "맨손 물고기잡기 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "오후 6:00 아귀 잡으러 갔는데 20배 비싼 물고기가 줄줄이 올라오기 시작한다! 두 번의 투망 끝에 대박 터진 어선｜극한직업｜#골라듄다큐 골라듄몰(golladune.com) X 트렉스타 : 최저가보다 더욱 강력한... 여러 악조건 속에서도 아귀를 잡기 위해 출항을 결심한다. 지금이 가장 맛있는 아귀를 잡기 위한 고군분투기, 만나보자.✔ 프로그램명 : 극한",
-   "url": "https://cafe.naver.com/jmsong0829/77846?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imptc29uZzA4MjkiLCJhcnRpY2xlSWQiOjc3ODQ2LCJpc3N1ZWRBdCI6MTc5NzEyMTI4MTA0N30.7sHibcAzwwVPdLQ-7Ei4gFrPcSzujTX7jwRALuYXwDs&q=%eb%a7%a8%ec%86%90%20%eb%ac%bc%ea%b3%a0%ea%b8%b0%ec%9e%a1%ea%b8%b0%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "맨손 물고기잡기 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "송어를 맨손으로 잡을 계획이라면 아이 여벌 옷을 한 벌 챙기세요. 잡은 물고기를 가져갈지, 현장에서 구워 먹을지는 체험마다 다를 수 있으니 접수할 때 물어보세요. 겨울 낚시 축제는 강원도에도... 빙어 뜰채 vs 송어 맨손 잡기, 아이들은 어느 쪽을 더 좋아했나요? 후기 나눠 주세요! 겨울 낚시 축제는 전국에 많아요. 지방 축제까지 다녀오실 계획이라면 여행",
-   "url": "https://cafe.naver.com/fritain/127?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZyaXRhaW4iLCJhcnRpY2xlSWQiOjEyNywiaXNzdWVkQXQiOjE3OTcxMjEyODEwNDd9.q0gO7S5zHCsTJhusEvoB0Nfpi_TsU-m2QjaU5lPEDmw&q=%eb%a7%a8%ec%86%90%20%eb%ac%bc%ea%b3%a0%ea%b8%b0%ec%9e%a1%ea%b8%b0%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "맨손 물고기잡기 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
-  },
-  {
-   "title": "2026년 12월 11일 금요일 | 오늘의 주요 뉴스 한국 중심 · 필리핀 · 세계 12월 11일 오후 12시 9분(필리핀 시간) 기준 한국에서는 환자에게 투여할 주사액에 락스 등을 섞은 혐의를 받는 방사선사가 구속됐습니다. 경제에서는 서울 아파트 매매가격이 2주 연속 하락했지만 전셋값은 96주 연속 상승했습니다. 스포츠에서는 프로야구 홍창기 선수가 100",
-   "url": "https://cafe.naver.com/philsogoodman/32982?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBoaWxzb2dvb2RtYW4iLCJhcnRpY2xlSWQiOjMyOTgyLCJpc3N1ZWRBdCI6MTc5NzEyMTI4MTA0N30.7iC39dvRQQIKZf4xJ7QC7svIe8cXgGlt6yEAY31xxuk&q=%eb%a7%a8%ec%86%90%20%eb%ac%bc%ea%b3%a0%ea%b8%b0%ec%9e%a1%ea%b8%b0%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "맨손 물고기잡기 축제",
-   "first_seen": "2026-12-13T09:07:49+09:00"
   }
  ],
  "errors": [
-  "gnews '화석 발굴 체험': HTTP Error 503: Service Unavailable",
-  "gnews '어린이 사격 체험 행사': HTTP Error 429: Too Many Requests",
+  "gnews '은어 맨손잡기 축제': HTTP Error 503: Service Unavailable",
   "gnews '사격장 가족 체험의 날': HTTP Error 503: Service Unavailable",
-  "gnews '메기 잡기 체험 축제': HTTP Error 503: Service Unavailable",
-  "gnews '월식 관측 행사': HTTP Error 503: Service Unavailable",
-  "gnews '열기구 탑승 체험': HTTP Error 503: Service Unavailable",
-  "gnews '반딧불이 관찰 체험 예약': HTTP Error 503: Service Unavailable",
-  "gnews '연날리기 대회 가족': HTTP Error 503: Service Unavailable",
-  "gnews '반딧불이 축제': HTTP Error 503: Service Unavailable",
-  "gnews '공룡발자국 체험 행사': HTTP Error 503: Service Unavailable",
-  "gnews '맨손 물고기잡기 축제': HTTP Error 503: Service Unavailable",
-  "gnews '자연사박물관 특별전 공룡': HTTP Error 503: Service Unavailable",
   "gnews '유성우 공개 관측회': HTTP Error 503: Service Unavailable",
+  "gnews '송어 맨손잡기 체험 가족': HTTP Error 503: Service Unavailable",
+  "gnews '공룡발자국 체험 행사': HTTP Error 503: Service Unavailable",
+  "gnews '월식 관측 행사': HTTP Error 503: Service Unavailable",
+  "gnews '어린이 사격 체험 행사': HTTP Error 503: Service Unavailable",
   "gnews '물고기잡기 체험 사전예약': HTTP Error 503: Service Unavailable",
   "gnews '공룡 엑스포': HTTP Error 503: Service Unavailable",
-  "gnews '은어 맨손잡기 축제': HTTP Error 503: Service Unavailable",
-  "gnews '열기구 축제': HTTP Error 503: Service Unavailable",
-  "gnews '송어 맨손잡기 체험 가족': HTTP Error 503: Service Unavailable"
+  "gnews '가족 카누 체험 무료': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 13
+ "skipped_for_time": 0
 }
