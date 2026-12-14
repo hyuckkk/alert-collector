@@ -30,6 +30,8 @@ jobs:
         run: node worker/test/friend.mjs
       - name: 묶음 알림 버튼 시험
         run: node worker/test/multikb.mjs
+      - name: 좋아요·싫어요 버튼 시험
+        run: node worker/test/thumbs.mjs
       - name: Upload worker/worker.js to Cloudflare (keeps existing secrets/vars)
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
