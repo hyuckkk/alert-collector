@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-15-rich-v2-family";
+const BUILD = "2026-12-15-rich-v3-multi";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -286,8 +286,9 @@ export function richBody(text) {
   if (!marked) body += `<p>${CAL_MARK}</p>`;   // 날짜 줄이 없으면 버튼 줄 바로 위
   return body;
 }
-function richAct(nid, itemNo, state) {
-  const S = "\u3000", cb = (t, d) => `<tg-button type="callback_data" data="${d}:${nid}:${itemNo}">${hx(t)}</tg-button>`;
+function richAct(nid, itemNo, state, st) {
+  const tail = st ? `${itemNo}-${st}` : itemNo;   // 묶음: 행사별 상태(0 없음·1 좋아요·2 싫어요)를 버튼 데이터에 같이 실어 누를 때 전체를 다시 그림
+  const S = "\u3000", cb = (t, d) => `<tg-button type="callback_data" data="${d}:${nid}:${tail}">${hx(t)}</tg-button>`;
   return state === "ACKNOWLEDGED" ? cb(" ✓ 좋아요" + S, "unack") + "  의견이 전달됐어요"
     : state === "MUTED" ? cb(" ✓ 싫어요" + S, "unmute") + "  의견이 전달됐어요"
     : cb(S + "좋아요" + S, "ack") + S + cb(S + "싫어요" + S, "mute");
@@ -296,6 +297,61 @@ export function richFull(nid, itemNo, it, body, state, owner) {
   if (!body) return richHtml(nid, itemNo, it, state, owner);
   const cal = owner && state === "ACKNOWLEDGED" ? `  <tg-button type="url" url="${hx(gcalUrl(it))}">일정 추가</tg-button>` : "";
   return body.split(`<p>${CAL_MARK}</p>`).join(cal ? `<p>${cal.trim()}</p>` : "").split(CAL_MARK).join(cal) + `<p>${richAct(nid, itemNo, state)}</p>`;
+}
+// 12-15 사용자 "레저봇 좋아요 싫어요 옛날 형식 그대로" → 묶음(2건 이상)도 글 안 회색 버튼. Codex 1안: 행사 블록마다 마지막 줄에
+// [좋아요][싫어요], 본인 좋아요면 그 행사 날짜 줄 끝에 [일정 추가]. 블록을 행사와 짝짓지 못하면(글 하나에 여러 건 섞인 형식)
+// 맨 아래에 행사마다 "제목 줄 + 버튼 줄"을 둔다. 자리 표시: ⁣A<n>⁣(버튼), ⁣C<n>⁣(일정 추가).
+const RICH_ST = { NONE: "0", ACKNOWLEDGED: "1", MUTED: "2" }, RICH_ST_R = { 0: "NONE", 1: "ACKNOWLEDGED", 2: "MUTED" };
+const MDATE_RE = /(\d{4}-\d{1,2}-\d{1,2}|\d{1,2}[./]\d{1,2}(?!\d)|\d{1,2}월\s*\d{1,2}일|일시|날짜|기간|일정|대회)/;
+const normT = (t) => String(t || "").replace(/<[^>]+>|\*\*/g, "").replace(/[^\p{L}\d]/gu, "");
+export function richBodyMulti(text, items) {
+  const paras = renderHtml(text).split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean).map((x) => x.split("\n"));
+  const at = [];   // 행사 i → 문단 번호
+  let from = 1;
+  for (let i = 0; i < items.length; i++) {
+    const key = normT(items[i].title).slice(0, 6), num = new RegExp(`^\\s*${i + 1}[.)]\\s`);
+    let k = -1;
+    for (let j = from; j < paras.length && k < 0; j++) {
+      const head = paras[j][0].replace(/<[^>]+>/g, "");
+      if ((key.length >= 2 && normT(head).includes(key)) || num.test(head)) k = j;
+    }
+    if (k < 0) { at.length = 0; break; }
+    at.push(k); from = k + 1;
+  }
+  if (at.length === items.length) {
+    at.forEach((k, i) => {
+      const L = paras[k]; let d = -1;
+      for (let x = 1; x < L.length && d < 0; x++) if (MDATE_RE.test(L[x].replace(/<[^>]+>/g, ""))) d = x;
+      if (d >= 0) L[d] += `⁣C${i + 1}⁣`;
+      L.push(`⁣A${i + 1}⁣` + (d < 0 ? `⁣C${i + 1}⁣` : ""));
+    });
+    return paras.map((L) => `<p>${L.join("<br>")}</p>`).join("");
+  }
+  // 한 줄에 한 건씩 나열한 형식(체육 대회 목록 등): 그 줄 바로 아래에 버튼
+  const pos = []; let pi = 0, li = 1;
+  for (const it of items) {
+    const key = normT(it.title).slice(0, 6); let hit = null;
+    if (key.length >= 4) for (let a = pi; a < paras.length && !hit; a++) for (let b = a === pi ? li : 0; b < paras[a].length && !hit; b++)
+      if (normT(paras[a][b].replace(/<[^>]+>/g, "")).includes(key)) hit = [a, b];
+    if (!hit) { pos.length = 0; break; }
+    pos.push(hit); [pi, li] = [hit[0], hit[1] + 1];
+  }
+  if (pos.length === items.length) {
+    pos.forEach(([a, b], i) => { paras[a][b] += `<br>\u2063A${i + 1}\u2063\u2063C${i + 1}\u2063`; });
+    return paras.map((L) => `<p>${L.join("<br>")}</p>`).join("");
+  }
+  return paras.map((L) => `<p>${L.join("<br>")}</p>`).join("")
+    + items.map((it, i) => `<p><b>${hx(String(it.title || "").replace(/\*\*/g, ""))}</b><br>⁣A${i + 1}⁣⁣C${i + 1}⁣</p>`).join("");
+}
+export function richMulti(nid, items, body, st, owner) {
+  st = String(st || "").padEnd(items.length, "0").slice(0, items.length);
+  let h = body || richBodyMulti(items.map((it, i) => `**${i + 1}. ${it.title || ""}**\n${it.date || ""}`).join("\n\n"), items);
+  items.forEach((it, i) => {
+    const state = RICH_ST_R[st[i]] || "NONE";
+    const cal = owner && state === "ACKNOWLEDGED" ? `  <tg-button type="url" url="${hx(gcalUrl(it))}">일정 추가</tg-button>` : "";
+    h = h.split(`⁣C${i + 1}⁣`).join(cal).split(`⁣A${i + 1}⁣`).join(richAct(nid, i + 1, state, st));
+  });
+  return h;
 }
 export function richHtml(nid, itemNo, it, state, owner) {
   const S = "\u3000", cb = (t, d) => `<tg-button type="callback_data" data="${d}:${nid}:${itemNo}">${hx(t)}</tg-button>`;
@@ -645,7 +701,7 @@ async function run(env) {
     // 버튼용 작은 파일: 묶음 이름 + 👍 뒤 [📅 일정 추가] 링크를 만들 제목·날짜·장소·출처(12-14부터 한 건짜리도)
     files[`state/kb/${nid}.json`] = dumpJson({ titles: items.map((it) => it.title || ""), cal: items.length > 1 ? calKind(items) : null,
       items: items.map((it) => ({ title: it.title || "", date: it.date || "", location: it.location || "", source_url: it.source_url || "" })),
-      rich: items.length === 1, body: items.length === 1 && !data.rich_demo ? richBody(text) : "" });
+      rich: true, body: data.rich_demo ? "" : items.length === 1 ? richBody(text) : richBodyMulti(text, items) });
     plan.push({ oid, nid, data, category, text, items, textHash, kept: kept.map((k) => k[0]), dropped: dropped.map((d) => d[0]) });
     for (const k of kept) plannedEvents.add(items[k[0] - 1].event_id);
   }
@@ -693,9 +749,11 @@ async function run(env) {
       origin_id: p.data.origin_id || null, created_at: nowIso(), sent_at: null, message_id: null, ok: false, error: null, retracted: false, via: "worker" };
     if (multi) rec.kb = 2;
     let r;
-    if (!multi && tok && env.RICH_OFF !== "1") {   // 12-15 글 안 회색 버튼(소유자 쪽만 먼저). 실패하면 예전 방식으로 다시 보냄
-      const body = p.data.rich_demo ? "" : richBody(p.text);
-      r = await tg(tok, "sendRichMessage", { chat_id: Number(env.CHAT_ID), rich_message: { html: richFull(p.nid, 1, p.items[0], body, "NONE", true) } });
+    // 12-15 묶음도 글 안 버튼(행사별 상태 0…0으로 시작)
+    const richFor = (owner) => multi ? richMulti(p.nid, p.items, richBodyMulti(p.text, p.items), "0".repeat(p.items.length), owner)
+      : richFull(p.nid, 1, p.items[0], p.data.rich_demo ? "" : richBody(p.text), "NONE", owner);
+    if (tok && env.RICH_OFF !== "1") {   // 12-15 글 안 회색 버튼. 실패하면 예전 방식으로 다시 보냄
+      r = await tg(tok, "sendRichMessage", { chat_id: Number(env.CHAT_ID), rich_message: { html: richFor(true) } });
       if (r.ok) rec.rich = true; else { rec.rich_error = String(r.description || "").slice(0, 200); r = await tg(tok, "sendMessage", { chat_id: env.CHAT_ID, ...payload }); }
     } else r = tok ? await tg(tok, "sendMessage", { chat_id: env.CHAT_ID, ...payload }) : { ok: false, description: "no token" };
     // 서식(굵게·링크)이 텔레그램에서 거절되면(can't parse entities) 꾸밈 없이 원문 글자로 한 번 더 보낸다(2026-12-10)
@@ -712,7 +770,7 @@ async function run(env) {
         // 12-15 사용자 "마누라 쪽도 같이": 한 건짜리는 추가 구독자도 글 안 버튼(일정 추가 없음). 실패하면 예전 방식
         let rr = null;
         if (rec.rich) {
-          rr = await tg(tok, "sendRichMessage", { chat_id: Number(x.chat_id), rich_message: { html: richFull(p.nid, 1, p.items[0], p.data.rich_demo ? "" : richBody(p.text), "NONE", false) } });
+          rr = await tg(tok, "sendRichMessage", { chat_id: Number(x.chat_id), rich_message: { html: richFor(false) } });
           if (!rr.ok) rr = null;
         }
         if (!rr) rr = await tg(tok, "sendMessage", { chat_id: x.chat_id, ...payload, reply_markup: await markupFor(x.chat_id) });
@@ -829,8 +887,12 @@ async function handleCallback(env, cat, cq) {
   const msg = cq.message || {};
   const kb = ((msg.reply_markup || {}).inline_keyboard || []).map((r) => r.slice());
   if (msg.rich_message || !kb.length) {   // 글 안 버튼(Rich Message): 같은 메시지를 새 모양으로 고친다
-    const info = await kbInfo(env, nid); const it = (info.items || [])[itemNo - 1];
-    if (it && msg.message_id) await tg(tok, "editMessageText", { chat_id: msg.chat.id, message_id: msg.message_id, rich_message: { html: richFull(nid, itemNo, it, info.body || "", newState, owner) } });
+    const info = await kbInfo(env, nid); const its = info.items || []; const it = its[itemNo - 1];
+    if (it && msg.message_id && its.length > 1) {   // 묶음: 버튼 데이터에 실린 행사별 상태에서 누른 행사만 바꿔 전체를 다시 그림
+      const st = (String(itemStr).split("-")[1] || "").padEnd(its.length, "0").slice(0, its.length).split("");
+      st[itemNo - 1] = RICH_ST[newState];
+      await tg(tok, "editMessageText", { chat_id: msg.chat.id, message_id: msg.message_id, rich_message: { html: richMulti(nid, its, info.body || "", st.join(""), owner) } });
+    } else if (it && msg.message_id) await tg(tok, "editMessageText", { chat_id: msg.chat.id, message_id: msg.message_id, rich_message: { html: richFull(nid, itemNo, it, info.body || "", newState, owner) } });
     const ok2 = await saveReaction(env, { kind: "callback", category: cat, action, user_state: newState, notification_id: nid, item_no: itemNo,
       message_id: msg.message_id || null, update_id: cq._update_id, from_id: from, at: nowIso() });
     if (ok2 !== true) await tg(tok, "sendMessage", { chat_id: msg.chat.id, text: `저장하지 못했습니다. 다시 눌러 주세요. (GitHub ${ok2.status})` });
