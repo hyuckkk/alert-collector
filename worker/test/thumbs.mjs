@@ -64,3 +64,19 @@ if (fb.pending.length !== 3 || r) fail("취소하면 빠짐", fb);
   { event_id: "e5", category: "show", title: "유아 뮤지컬 5", vote: "down", who: "가족B" }, { event_id: "e6", category: "leisure", title: "진안 축제", vote: "down", who: "owner" }]));
 if (!r || !r.includes("싫어요 5") || !r.includes("좋아요 1") || /[👍👎📊]/u.test(r) || !r.includes("[공연] 유아 뮤지컬 5 — 가족B") || !r.includes("[레저] 진안 축제") || fb.pending.length !== 0 || fb.reported.length !== 6) fail("5개면 리포트", { r, fb });
 console.log("ok thumbs");
+// 12-15 글 안 버튼(Rich Message) 데모
+const it0 = { title: "별별동지축제", date: "2026-12-19 14:00~18:00", location: "유교전통의례관", source_url: "" };
+let h = W.richHtml("n00010", 1, it0, "NONE", true);
+if (!h.includes('data="ack:n00010:1"') || !h.includes('data="mute:n00010:1"') || h.includes("일정 추가") || h.includes("전달")) fail("데모 처음", h);
+h = W.richHtml("n00010", 1, it0, "ACKNOWLEDGED", true);
+if (!h.includes('data="unack:n00010:1"') || !h.includes("의견이 전달됐어요") || !h.includes("일정 추가") || h.includes('data="mute')) fail("데모 좋아요(본인)", h);
+if (W.richHtml("n00010", 1, it0, "ACKNOWLEDGED", false).includes("일정 추가")) fail("데모 좋아요(아내)엔 일정 추가 X");
+h = W.richHtml("n00010", 1, it0, "MUTED", true);
+if (!h.includes('data="unmute:n00010:1"') || h.includes("일정 추가") || h.includes('data="ack')) fail("데모 싫어요", h);
+calls.length = 0;
+await W.default.fetch(new Request("https://w/hook/sale", { method: "POST", headers: { "x-telegram-bot-api-secret-token": "s" },
+  body: JSON.stringify({ update_id: 6, callback_query: { id: "q", data: "ack:n00010:1", from: { id: 1 }, message: { message_id: 9, chat: { id: 1 }, rich_message: { blocks: [] } } } }) }), env, {});
+const ed = calls.find((c) => c.m === "editMessageText");
+if (!ed || !ed.b.rich_message.html.includes("의견이 전달됐어요") || calls.some((c) => c.m === "answerCallbackQuery" && c.b.text)) fail("데모 누르면 같은 메시지 고침", calls);
+console.log("ok rich demo");
+

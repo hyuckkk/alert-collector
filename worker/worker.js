@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-14-thumbs-v2";
+const BUILD = "2026-12-15-rich-demo";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -268,6 +268,20 @@ function label(action, itemNo, multi) {
   const s = multi ? ` ${itemNo}` : "";
   return { ack: [`좋아요${s}`, "ack"], unack: [`✓ 좋아요${s}`, "unack"], mute: [`싫어요${s}`, "mute"],
     unmute: [`✓ 싫어요${s}`, "unmute"] }[action];
+}
+// 12-15 사용자: 글 안 회색 버튼(Rich Message) 시안 1안 — 누르면 반대 버튼이 사라지고 [✓ 좋아요] 옆에 "의견이 전달됐어요",
+// 본인 좋아요면 날짜 줄 옆에 [일정 추가]. ✓ 버튼을 다시 누르면 처음으로. 같은 메시지를 고쳐 새 메시지를 남기지 않는다.
+// 지금은 outbox 의 rich_demo:true(소유자만) 알림에만 쓴다(데모). 버튼 데이터는 예전과 같은 ack|mute|unack|unmute:<nid>:<n>.
+const hx = (t) => String(t == null ? "" : t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+export function richHtml(nid, itemNo, it, state, owner) {
+  const S = "\u3000", cb = (t, d) => `<tg-button type="callback_data" data="${d}:${nid}:${itemNo}">${hx(t)}</tg-button>`;
+  const title = String(it.title || "").replace(/\*\*/g, "");
+  const cal = owner && state === "ACKNOWLEDGED" ? `  <tg-button type="url" url="${hx(gcalUrl(it))}">일정 추가</tg-button>` : "";
+  const info = [hx(it.date || "") + cal, hx(it.location || "")].filter(Boolean).join("<br>");
+  const act = state === "ACKNOWLEDGED" ? cb(" ✓ 좋아요" + S, "unack") + "  의견이 전달됐어요"
+    : state === "MUTED" ? cb(" ✓ 싫어요" + S, "unmute") + "  의견이 전달됐어요"
+    : cb(S + "좋아요" + S, "ack") + S + cb(S + "싫어요" + S, "mute");
+  return `<p><b>${hx(title)}</b></p>` + (info ? `<p>${info}</p>` : "") + `<p>${act}</p>`;
 }
 function rebuildRow(nid, itemNo, newState, multi, calUrl) {
   const mk = (a) => { const [text, d] = label(a, itemNo, multi); return { text, callback_data: `${d}:${nid}:${itemNo}` }; };
@@ -583,7 +597,8 @@ async function run(env) {
     sending[oid] = { at: nowIso(), nid, done: false };
     // 버튼용 작은 파일: 묶음 이름 + 👍 뒤 [📅 일정 추가] 링크를 만들 제목·날짜·장소·출처(12-14부터 한 건짜리도)
     files[`state/kb/${nid}.json`] = dumpJson({ titles: items.map((it) => it.title || ""), cal: items.length > 1 ? calKind(items) : null,
-      items: items.map((it) => ({ title: it.title || "", date: it.date || "", location: it.location || "", source_url: it.source_url || "" })) });
+      items: items.map((it) => ({ title: it.title || "", date: it.date || "", location: it.location || "", source_url: it.source_url || "" })),
+      rich: !!(data.rich_demo && data.owner_only && items.length === 1) });
     plan.push({ oid, nid, data, category, text, items, textHash, kept: kept.map((k) => k[0]), dropped: dropped.map((d) => d[0]) });
     for (const k of kept) plannedEvents.add(items[k[0] - 1].event_id);
   }
@@ -630,7 +645,11 @@ async function run(env) {
       event_ids: p.items.map((i) => i.event_id), item_count: p.items.length, dropped_items: p.dropped, content_hash: p.textHash,
       origin_id: p.data.origin_id || null, created_at: nowIso(), sent_at: null, message_id: null, ok: false, error: null, retracted: false, via: "worker" };
     if (multi) rec.kb = 2;
-    let r = tok ? await tg(tok, "sendMessage", { chat_id: env.CHAT_ID, ...payload }) : { ok: false, description: "no token" };
+    let r;
+    if (p.data.rich_demo && p.data.owner_only && !multi && tok) {   // 12-15 글 안 버튼 데모(소유자만)
+      r = await tg(tok, "sendRichMessage", { chat_id: Number(env.CHAT_ID), rich_message: { html: richHtml(p.nid, 1, p.items[0], "NONE", true) } });
+      rec.rich = true;
+    } else r = tok ? await tg(tok, "sendMessage", { chat_id: env.CHAT_ID, ...payload }) : { ok: false, description: "no token" };
     // 서식(굵게·링크)이 텔레그램에서 거절되면(can't parse entities) 꾸밈 없이 원문 글자로 한 번 더 보낸다(2026-12-10)
     if (!r.ok && /parse entities|can't parse/i.test(String(r.description || "")) && SUB + 8 < SUB_LIMIT) {
       delete payload.parse_mode; payload.text = plainText(p.text); rec.format_fallback = true;
@@ -755,6 +774,14 @@ async function handleCallback(env, cat, cq) {
   await tg(tok, "answerCallbackQuery", { callback_query_id: cq.id });
   const msg = cq.message || {};
   const kb = ((msg.reply_markup || {}).inline_keyboard || []).map((r) => r.slice());
+  if (msg.rich_message || !kb.length) {   // 글 안 버튼(Rich Message): 같은 메시지를 새 모양으로 고친다
+    const info = await kbInfo(env, nid); const it = (info.items || [])[itemNo - 1];
+    if (it && msg.message_id) await tg(tok, "editMessageText", { chat_id: msg.chat.id, message_id: msg.message_id, rich_message: { html: richHtml(nid, itemNo, it, newState, owner) } });
+    const ok2 = await saveReaction(env, { kind: "callback", category: cat, action, user_state: newState, notification_id: nid, item_no: itemNo,
+      message_id: msg.message_id || null, update_id: cq._update_id, from_id: from, at: nowIso() });
+    if (ok2 !== true) await tg(tok, "sendMessage", { chat_id: msg.chat.id, text: `저장하지 못했습니다. 다시 눌러 주세요. (GitHub ${ok2.status})` });
+    return;
+  }
   const multi = kb.length > 1;
   // 👍(소유자만): 발송 때 적어 둔 kb 파일의 제목·날짜로 구글 캘린더 새 일정 링크. 12-14 전 알림은 파일에 날짜가 없어 메시지 글에서 뽑는다.
   let calUrl = null;
