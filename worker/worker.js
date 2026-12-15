@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-15-rich-v1-fbauto";
+const BUILD = "2026-12-15-rich-v2-family";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -709,7 +709,13 @@ async function run(env) {
       for (const x of (p.data.owner_only ? [] : (recipients[p.category] || []))) {
         if (!x.chat_id || SUB + 8 >= SUB_LIMIT) continue;
         if (!p.items.some((it) => recipientWants(events[it.event_id], it, x.chat_id))) { extras[String(x.chat_id)] = { ok: false, skipped: "recipient state" }; continue; }
-        const rr = await tg(tok, "sendMessage", { chat_id: x.chat_id, ...payload, reply_markup: await markupFor(x.chat_id) });
+        // 12-15 사용자 "마누라 쪽도 같이": 한 건짜리는 추가 구독자도 글 안 버튼(일정 추가 없음). 실패하면 예전 방식
+        let rr = null;
+        if (rec.rich) {
+          rr = await tg(tok, "sendRichMessage", { chat_id: Number(x.chat_id), rich_message: { html: richFull(p.nid, 1, p.items[0], p.data.rich_demo ? "" : richBody(p.text), "NONE", false) } });
+          if (!rr.ok) rr = null;
+        }
+        if (!rr) rr = await tg(tok, "sendMessage", { chat_id: x.chat_id, ...payload, reply_markup: await markupFor(x.chat_id) });
         extras[String(x.chat_id)] = rr.ok ? { ok: true, message_id: rr.result.message_id, sent_at: nowIso() } : { ok: false, error: String(rr.description).slice(0, 200) };
       }
       if (Object.keys(extras).length) rec.extra_deliveries = extras;
