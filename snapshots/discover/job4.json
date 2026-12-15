@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T13:59:00+09:00",
+ "updated": "2026-12-15T14:50:05+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 84,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "공원의 가치와 센텀의 미래를 잇는 곳 공원을 가진 새로운 센텀시티 공원 그 이상 부산에 없던 파크라이프 명장 공원 파크뷰, 수영강 리버뷰, 센텀 시티뷰 사계절 바뀌는 힐링 조망권 아파트 공원의 가치와 센텀의 미래를 잇는 곳 BRIDGE TO CENTUM 해운대에 없던 약 78만㎡(23만여 평) 예술 공원 속에 단 1,644세대 브랜드 아파트 단지와 맞닿은 ",
@@ -21031,18 +21031,17 @@
   }
  ],
  "errors": [
-  "gnews 'site:council.sejong.go.kr 불꽃': HTTP Error 429: Too Many Requests",
-  "gnews '세종 낙화놀이 예산': HTTP Error 503: Service Unavailable",
-  "gnews '공주 불꽃놀이': HTTP Error 503: Service Unavailable",
-  "gnews '세종 불꽃 예산 사업계획 회의록': HTTP Error 503: Service Unavailable",
-  "gnews '세종 낙화축제 내년 개최': HTTP Error 503: Service Unavailable",
-  "gnews '엑스포다리 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '대전 불꽃놀이': HTTP Error 503: Service Unavailable",
-  "gnews '유성국화축제 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews 'site:g2b.go.kr 세종 불꽃': HTTP Error 429: Too Many Requests",
-  "gnews '대전 구 축제 불꽃 시간표': HTTP Error 503: Service Unavailable",
-  "gnews '옥천 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '불꽃놀이 대신 드론쇼 대전': HTTP Error 503: Service Unavailable"
+  "gnews '세종낙화축제 개최 장소 나성동 중앙공원': HTTP Error 503: Service Unavailable",
+  "gnews '세종시의회 낙화 행정사무감사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 야구 불꽃 피날레': HTTP Error 503: Service Unavailable",
+  "gnews '세종 불꽃 행사 용역 과업지시서': HTTP Error 503: Service Unavailable",
+  "gnews '동구동락 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '제야 불꽃 대전 근교 12월 31일': HTTP Error 503: Service Unavailable",
+  "gnews '딜라잇 엑스포 브릿지': HTTP Error 503: Service Unavailable",
+  "gnews 'site:council.sejong.go.kr 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '대전 송년 불꽃놀이': HTTP Error 503: Service Unavailable",
+  "gnews '금산 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '세종 낙화축제 내년 개최': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 17
+ "skipped_for_time": 0
 }
