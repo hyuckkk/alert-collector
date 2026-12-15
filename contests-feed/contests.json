@@ -17588,6 +17588,7 @@
    "url": "https://sgcc.or.kr/page/renta/hall"
   },
   {
+   "also": [],
    "apply_end": null,
    "apply_method": null,
    "apply_start": null,
@@ -17605,10 +17606,53 @@
    "fields": [
     "음악 종합"
    ],
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-15",
    "format": "현장",
    "host": "동아프라임",
-   "id": "sgcc:2027-05-22-전국음악경연대회동아프라임:0",
+   "id": "sgcc:2027-05-15-전국음악경연대회동아프라임:0",
+   "kids_ok": true,
+   "note": "공연장 대관 달력에서 찾음(대상·접수는 요강 확인)",
+   "prize": null,
+   "region": "대전",
+   "result_date": null,
+   "rounds": [
+    {
+     "address": null,
+     "city": "대전",
+     "end": "2027-05-15",
+     "label": "대회",
+     "place": "대전서구문화원 공연장",
+     "start": "2027-05-15"
+    }
+   ],
+   "source": "sgcc",
+   "source_name": "대전서구문화원 공연장 달력",
+   "target_text": null,
+   "title": "전국음악 경연대회 (동아프라임)",
+   "url": "https://sgcc.or.kr/page/renta/hall"
+  },
+  {
+   "apply_end": null,
+   "apply_method": null,
+   "apply_start": null,
+   "audience": null,
+   "cond": {
+    "ages": null,
+    "birth": null,
+    "gender": "any",
+    "grades": null,
+    "none": false,
+    "residence": [],
+    "unclear": "공연장 대관 달력에는 참가 대상이 없음 — 요강 확인 필요"
+   },
+   "fee": null,
+   "fields": [
+    "피아노"
+   ],
+   "first_seen": "2026-12-15",
+   "format": "현장",
+   "host": "중앙음악교육협회",
+   "id": "sgcc:2027-05-22-피아노콩쿨중앙음악교육협회:0",
    "kids_ok": true,
    "note": "공연장 대관 달력에서 찾음(대상·접수는 요강 확인)",
    "prize": null,
@@ -17627,7 +17671,7 @@
    "source": "sgcc",
    "source_name": "대전서구문화원 공연장 달력",
    "target_text": null,
-   "title": "전국음악경연대회 (동아프라임)",
+   "title": "피아노 콩쿨 (중앙음악교육협회)",
    "url": "https://sgcc.or.kr/page/renta/hall"
   },
   {
@@ -17809,7 +17853,7 @@
    "listed": 115,
    "name": "콘테스트코리아",
    "ok": true,
-   "secs": 48,
+   "secs": 53,
    "source": "contestkorea"
   },
   {
@@ -17841,7 +17885,7 @@
    "listed": 35,
    "name": "세종시청 공지",
    "ok": true,
-   "secs": 17,
+   "secs": 16,
    "source": "sejong_notice"
   },
   {
@@ -17883,7 +17927,7 @@
    "listed": 11,
    "name": "대전교육청 보도자료",
    "ok": true,
-   "secs": 17,
+   "secs": 18,
    "source": "dje_press"
   },
   {
@@ -17916,7 +17960,7 @@
    "name": "대전시 보도자료",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 15,
+   "secs": 14,
    "source": "dj_press"
   },
   {
@@ -18018,8 +18062,8 @@
    "source": "tjmbc"
   },
   {
-   "count": 53,
-   "listed": 53,
+   "count": 54,
+   "listed": 54,
    "name": "대전서구문화원 공연장 달력",
    "ok": true,
    "secs": 17,
@@ -18030,7 +18074,7 @@
    "listed": 11,
    "name": "대전평생학습관 대관 달력",
    "ok": true,
-   "secs": 917,
+   "secs": 2,
    "source": "dllc"
   },
   {
@@ -18062,7 +18106,7 @@
    "listed": 15,
    "name": "중구·동구·대덕 문화원 행사 달력",
    "ok": true,
-   "secs": 40,
+   "secs": 39,
    "source": "cc_centers"
   },
   {
@@ -18070,7 +18114,7 @@
    "listed": 2,
    "name": "세종 비오케이아트센터",
    "ok": true,
-   "secs": 5,
+   "secs": 11,
    "source": "bok"
   },
   {
@@ -18094,7 +18138,7 @@
    "listed": 2,
    "name": "충남대 정심화홀 일정",
    "ok": true,
-   "secs": 34,
+   "secs": 33,
    "source": "cnu_hall"
   },
   {
@@ -18118,7 +18162,7 @@
    "listed": 18,
    "name": "문화원 공지(중구·동구·대덕·서구·유성)",
    "ok": true,
-   "secs": 13,
+   "secs": 9,
    "source": "cc_notices"
   },
   {
@@ -18196,7 +18240,7 @@
    "listed": 11,
    "name": "세종시 보도자료",
    "ok": true,
-   "secs": 6,
+   "secs": 5,
    "source": "sejong_press"
   },
   {
@@ -18214,7 +18258,7 @@
    "name": "위비티(어린이)",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 3,
+   "secs": 1,
    "source": "wevity"
   },
   {
@@ -18222,7 +18266,7 @@
    "listed": 70,
    "name": "씽굿(어린이·초등)",
    "ok": true,
-   "secs": 10,
+   "secs": 9,
    "source": "thinkgood"
   },
   {
@@ -18234,5 +18278,5 @@
    "source": "ggilbo"
   }
  ],
- "updated": "2026-12-15T05:47:05+09:00"
+ "updated": "2026-12-15T17:47:04+09:00"
 }
