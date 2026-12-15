@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T21:07:51+09:00",
+ "updated": "2026-12-15T22:07:54+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 14,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "대구 7시 36분, 광주·전주 7시 41분, 대전·청주·목포 7시 42분이에요. 집 근처 산이나 공원에서 본다면 이 시각보다 조금 일찍 자리 잡으면 돼요 ^^ 높은 곳은 조금 더 빨라요! 기사에... 무료이고 드론쇼, 불꽃놀이, 해돋이 공연, 떡국 나눔이 있다고 해요!! 셔틀버스와 교통 통제는 기사가 나온 12월 3일 기준 아직 발표 전이었어요. 가기 전에",
@@ -21034,19 +21034,7 @@
   }
  ],
  "errors": [
-  "gnews '대전 오월드 불꽃 취소 우천': HTTP Error 503: Service Unavailable",
-  "gnews '유성국화축제 드론쇼': HTTP Error 503: Service Unavailable",
-  "gnews '세종낙화축제 개최 장소 나성동 중앙공원': HTTP Error 503: Service Unavailable",
-  "gnews '대전 야구 불꽃 피날레': HTTP Error 503: Service Unavailable",
-  "gnews '세종시의회 낙화 행정사무감사': HTTP Error 503: Service Unavailable",
-  "gnews '세종 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '엑스포다리 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '대전 불꽃놀이': HTTP Error 503: Service Unavailable",
-  "gnews '금산 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '대전 불꽃쇼': HTTP Error 503: Service Unavailable",
-  "gnews '2027 세종낙화축제 예산 계수조정': HTTP Error 503: Service Unavailable",
-  "gnews '세종 낙화축제': HTTP Error 503: Service Unavailable",
-  "gnews '불꽃놀이 대신 드론쇼 대전': HTTP Error 503: Service Unavailable"
+  "gnews '불꽃놀이 대신 드론쇼 대전': HTTP Error 429: Too Many Requests"
  ],
  "skipped_for_time": 0
 }
