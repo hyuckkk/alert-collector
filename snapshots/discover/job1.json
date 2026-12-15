@@ -1,8 +1,938 @@
 {
- "updated": "2026-12-16T00:07:58+09:00",
+ "updated": "2026-12-16T01:07:53+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 17,
+ "new_this_run": 132,
  "hits": [
+  {
+   "title": "\"대전오월드에서 특별한 크리스마스와 연말 보내세요\" - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FQS1XTmlsT3JxdmU3MVprb1NWcXhKQ2dTcm5yMFVFM1J6YWFaellmU1B3bE5lbkpUckxublJkdnNRY1YwQ3k3d2JaSDdRN2dDMWc2OUdkdW1EMnNWVFdVQw?oc=5",
+   "pub": "Thu, 10 Dec 2026 06:25:07 GMT",
+   "engine": "gnews",
+   "query": "대전 크리스마스 가족뮤지컬",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "‘모차르트!’ 장르 통합 1위…스트레이 키즈 서울 콘서트 2위 [12월 9일 공연 예매순위] - ER 이코노믹리뷰",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUQVExaTJTUGp5TTg0UTlia1JZWnd5VnpacmkzZHlpZzV0Um1saUFFMUlCa0lSVklPNVl4dWxUMExpcmU0TGNFR1ZIOXpxVVJGV0I2UWVEczBVN1lDMEl0aE9rajdBaDN0MTA4Qw?oc=5",
+   "pub": "Thu, 10 Dec 2026 01:40:48 GMT",
+   "engine": "gnews",
+   "query": "대전 12월 어린이 공연 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "‘피리와 생황, 전통의 선율을 잇다’ - www.briefingcc.com",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mMFdJVGJSa1pHRFdGajlsMmhONi15aEVIcVA4elBHZlVsQUtsYS1lQXJSc05aMlRwWDhicnZzbmF0Nzl2UXZSZ1BRSlBxRS1GTXJlZWh2cENSMjZjbmVkXzlGTVo2clR0R2UzNA?oc=5",
+   "pub": "Tue, 15 Dec 2026 06:38:42 GMT",
+   "engine": "gnews",
+   "query": "대전 12월 어린이 공연 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "공군, 계룡대 가족사랑 송년음악회 개최 - 중앙매일",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1URnFNbFFVY09tNk80b0NnWWZEY2lPWFl4MjE2cDVEbnM5QjRrQndlU1FIMWlpN1o0clRMbjhSazB2REpFZmtiUVFaRHNtMURFZFVKUWtEaDhab0haNkVIdk9DOTNBZw?oc=5",
+   "pub": "Tue, 15 Dec 2026 06:53:53 GMT",
+   "engine": "gnews",
+   "query": "대전 가족 퍼포먼스 공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "대전시립청소년합창단, 19일 “설레임 가득한 우리들의 크리스마스 파티” - 글로컬타임스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WSlg4eGJvZjF5dEhId2JiekU5MmFfaGFjTG9mZV8yNlp0MTJ0bzhPYlpHRDJCaHpKazlpSGFwdktEZlY5YXRJajVDcWFhRHVIYk5DMEFMSmpMZ002SExwMHRzWWwzZ09wdVdJbNIBbEFVX3lxTE9WSlg4eGJvZjF5dEhId2JiekU5MmFfaGFjTG9mZV8yNlp0MTJ0bzhPYlpHRDJCaHpKazlpSGFwdktEZlY5YXRJajVDcWFhRHVIYk5DMEFMSmpMZ002SExwMHRzWWwzZ09wdVdJbA?oc=5",
+   "pub": "Sun, 13 Dec 2026 14:42:36 GMT",
+   "engine": "gnews",
+   "query": "대전 가족 퍼포먼스 공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "구리시 어린이 사회복지급식관리지원센터, ‘튼튼! 채소 탐정’ 운영 - 뉴스미터",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJOG1PYVRGNjktbDViZ0pGTmZyaDBYVjEtQ2pLLWxuTzRqNTN5TDNsdTZKMFN2VHJobEpGVk42QWVsTDhxYWlkUnA0MWw0bFlx?oc=5",
+   "pub": "Tue, 15 Dec 2026 06:51:33 GMT",
+   "engine": "gnews",
+   "query": "대전 도서관 어린이 공연 시간표",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "공연기간 : 2026.11.21(토) ~ 2026.11.22(일), 공연장소 : 수원SK아트리움 소공연장, 공연시간 : 토요일 ~ 일요일(16:00) · *주말 16시, 관람연령 : 24개월 이상, 티켓가격 : R석 49,000원 · S석 39,000원, 출연진 : 신현석, 최한규, 신이수, 제작진 : 해당정보 없음, 주최·주관 : 마술상점(주최·주관), ",
+   "url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20Id=PF302210",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "요즘 색다른 데이트 코스나 특별한 문화생활을 즐길 만한 곳을 찾다가 수원에 있는 환상극장에 다녀옴 ㅎ 평소에 마술쇼나 공연을 좋아하는 편이지만 막상 직접 보러 갈 기회는 생각보다 많지 않더라구용 ㅠ 영화나 유튜브로 보는 마술과 실제로 펼쳐지는 마술은 얼마나 다를지 궁금하기도 했구 오랜만에 지겨운 ㅜ일상에서 벗어나서 새로운 경험을 해보고 싶어서... 새 창 ",
+   "url": "https://blog.naver.com/uu_iio/224487079101",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "이번에는 7살 고운이와 함께 수원SK아트리움에서 열린 환상극장 마술쇼를 보고 왔어요. 마술 공연이라고 하면 아이들만 좋아할 것 같지만, 이번 공연은 달랐어요. 신기한 마술은 물론이고 마술사님의 재치 있는 입담까지 더해져 엄마 아빠도 소리 내어 웃었던 시간이었답니다. 무엇보다 고운이가 처음으로 무대에 나가고 싶다고 손을 들었던 공연이라 더욱 기억에... 새 ",
+   "url": "https://blog.naver.com/youmi0504/224488046967",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "ㅋㅋ 작은 아이가 마술사와 함께하는 모습을 보는데 저절로 미소가 지어지고, 더 집중해서 보게 되더라구요ㅋㅋㅋㅋ 관객 참여가 잦지 않고 적당하게 진행되서 공연 흐름도 좋았고, 마술사의 재치있는 진행 덕분에 아이들과 어른 모두 재미있게 즐길 수 있었어요ㅎㅎ 이번 환상극장을 보고 느낀 건 마술공연은 아이들만 즐기는게 아니라는 거에요ㅎㅎ 비록 무대에는... 새 창",
+   "url": "https://blog.naver.com/o0loveu0o/224488998389",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "실내데이트 추천 가족공연 신현석 마술쇼 환상극장 후기 실내데이트 추천 가족공연 신현석 마술쇼 환상극장 후기 주말 나들이로 수원 SK아트리움에서 열린 마술쇼 '환상극장'을 관람 소공연장 무대 덕분에 마술사의 손짓과 연출을 생생하게 즐길수있음 아이들의 눈높이에 맞춘 유쾌하고 재미있는 마술쇼 안녕하세요! 주말을 맞아 기분 전환도 할 겸 문화생활을 즐기기... 새",
+   "url": "https://blog.naver.com/jinjin_diary/224488087973",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "환상극장 마술쇼 관람 마술 관람중에는 사진은 찍을 수 없었고 공연 시작 전, 공연 후에만 사진을 찍을 수 있었어요! 이 날 굉장히 추운 날이었는데 공연장은 히터가 빵빵하게 틀어져 있어서 오히려 더웠답니다. 따뜻한 분위기에서 관람 할 수 있었어요. 보는동안 마술사분의 재미있는 말솜씨로 분위기가 밝았어요!! 카드마술부터 시작해서 사람들 집중할 수 있는... 새",
+   "url": "https://blog.naver.com/key1789/224488982664",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/658/0000163398?sid=103",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "부산시, 크리스마스 특집 매직 갈라쇼…마술과 서커스의 환상적 조화새 창 열림",
+   "url": "https://www.newspim.com/news/view/20261208000049",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "매직페스티벌 피날레, 마술·저글링·벌룬쇼 펼쳐지는 크리스마스새 창 열림",
+   "url": "https://www.nc.press/news/articleView.html?idxno=632888",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/021/0002838695?sid=103",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "바실리 바이노넨의 안무를 바탕으로 한 무대에 마임과 마술이 더해지고, ‘과자의 나라’ 장면과 ‘생쥐 군단’의 익살스러운 군무가 볼거리다. 초연... 1984년 국립극장 무대 이후 42년 만에 다시 발레 슈즈를 신는다. 박 이사장은 “젊은 무용수들과 같은 신체 조건으로 공연하기는 쉽지 않겠지만... 새 창 열림",
+   "url": "https://www.munhwa.com/article/11637334?ref=naver",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "Flute)를 공연한다. 크리스마스 시즌 가족 단위 관객들에게 최고 인기인 메트 오페라의 ‘마술피리’는 즐겁고 환상적인 동화, 요정 이야기의 토대... 이번 마술피리의 밤의 여왕 역에는 메트 오페라에 데뷔하는 러시아 마린스키 극장의 주역 솔리스트 올가 푸도바와 함께 화려한 고음과 정교한... 새 창 열림",
+   "url": "https://www.koreatimes.com/article/11633715?utm_source=naver",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "안녕하세요, 티켓링크입니다. 마술공연 「환상극장」 티켓오픈 안내입니다. 공연정보공연 기간 : 2026년 11월 21일(토) ~ 2026년 11월 22일(일)공연 시간 : 16시공연 장소 : 수원SK아트리움 소공연장티켓 가격 : R석 30,000원 / S석 20,000원새 창 열림",
+   "url": "https://www.ticketlink.co.kr/help/notice/66067",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "그래서 괜히 더 반가웠어요ㅎㅎ 환상극장 안산 마술쇼 공연일시 공연일시 2026.9.20 (일) 11:00 13:30 16:00 이번에 안산에서 열린 환상극장 마술공연 신현석의 매직쇼는 9월 20일 일요일 11시, 1시 반, 4시에 열렸어요. 딱 하루동안만 3타임 공연을 했습니다. 저는 1시 반에 예약을 해서 방문했어요. 제가 방문했을 때는 가족단위로 많이 ",
+   "url": "https://blog.naver.com/seoyheo1/224419132513",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "지나간 주말 저는 아이들과 마술 공연을 보고 왔습니다 안산 아이와 가볼만한 곳 환상극장 마술쇼 후기 들려드릴게요 솔직히 처음엔 아이들 마술 공연 보여주려고 한거라 그냥 옆에서... 있는 마술 도구들이에요 아이랑 공연 보러 다닐 때 가장 신경 쓰이는 부분은 바로 좌석이에요 소규모 극장도 나름 아늑하고 좋지만 아이들이 빽빽하게 앉아 있다 보면 덥기도 하고...",
+   "url": "https://blog.naver.com/kuku5kuku5/224420948030",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "안녕하세요, 티켓링크입니다. 마술공연 「환상극장」 티켓오픈 안내입니다. 공연정보공연 기간 : 2026년 11월 21일(토) ~ 2026년 11월 22일(일)공연 시간 : 16시공연 장소 : 수원SK아트리움 소공연장티켓 가격 : R석 30,000원 / S석 20,000원새 창 열림",
+   "url": "https://facility.ticketlink.co.kr/help/notice/66067",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "여유로운 주차 공간과 기분 좋은 첫인상 올림픽 기념관 공연장 오실때는 저는 주차를 공연장 쪽으로 안찍어서 올림픽 수영장 쪽으로 오ㄱㅔ 되었는데요~ 뭐 거리는 바로 옆이라 둘중... 시작된 환상적인 마술쇼의 세계 3. 드디어 시작된 '환상극장' 마술쇼! (신현석 마술사님 최고) 좌석 배치도를 미리 꼼꼼히 확인하고 들어갔죠! 자리를 좋은 곳을 선택해서 탁트이게",
+   "url": "https://blog.naver.com/toktokmadam/224420105767",
+   "engine": "naver_web",
+   "query": "환상극장 마술공연",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "(금) ~ 11월 28일(토) 횟수: 2일 2회 장소: 대전예술의전당 아트홀 11월 마지막 주에는 대전시립무용단의 제80회 정기공연이 열립니다. [Re:Motion 11 이중의 울림]이라는 제목으로 진행되는 이번 공연은 무용을 통해 움직임과 감정의 표현을 만날 수 있는 무대입니다. 음악과 신체의 움직임이 만들어내는 공연예술의 매력을 느끼고 싶은 분들에게 어",
+   "url": "https://blog.naver.com/yagazago/224481900549",
+   "engine": "naver_all",
+   "query": "대전예술의전당 가족 발레 11월",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "유니버설발레단의 〈호두까기인형〉에서 눈의 왈츠를 아이와 보고 싶다면 공연일에 아이가 48개월이 되는지 먼저 확인하세요. 12월 11~12일 대전예술의전당 아트홀에서 세 번 공연하고, 저녁에 긴 외출이 어려운 가족은 12일 토요일 오후 3시... 첫 공연이라면 반주와 쉬는 시간도 확인해요 이번 대전 회차는 공연장 공지에 녹음 반주로 안내돼요. 아이가 발레를.",
+   "url": "https://blog.naver.com/culturemoa/224503109643",
+   "engine": "naver_all",
+   "query": "대전예술의전당 가족 발레 11월",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/082/0001324233?sid=103",
+   "engine": "naver_all",
+   "query": "대전예술의전당 가족 발레 11월",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "대전예술의전당이 [2022 그랜드시즌] 라인업을 공개했다. 국내·외 최고 예술가들의 무대는 물론 지역예술가 협업 프로젝트와 올해 10월 열리는... 국립발레단 [해적] ⓒKorean National Ballet ▲무용&오페라 먼저 무용은 3월 국립발레단의 해적을 시작으로, 11월 현대무용계의 거장 아크람 칸의 신작 정글북... 새 창 열림",
+   "url": "http://www.dtnews24.com/news/articleView.html?idxno=717612",
+   "engine": "naver_all",
+   "query": "대전예술의전당 가족 발레 11월",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "대전예술의전당 '2022 그랜드시즌 라인업' 공개새 창 열림",
+   "url": "http://www.shinailbo.co.kr/news/articleView.html?idxno=1503131",
+   "engine": "naver_all",
+   "query": "대전예술의전당 가족 발레 11월",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/421/0005831637?sid=102",
+   "engine": "naver_all",
+   "query": "대전예술의전당 가족 발레 11월",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "공연 기본정보 공연명 유니버설발레단 호두까기인형 공연장 대전 서구 둔산대로 135 대전예술의전당 아트홀 공연일정 12월 11일(금)... 가는 가족이라면 꼭 확인하는 게 좋겠어요. 호두까기인형 주요 할인 혜택 할인 대상 할인율 조기예매(공연일 60일 이전) 10% 어린이·청소년(고등학생 이하) 50% 19~24세 30% 65세 이상 50% 꿈나무 사랑카드 ",
+   "url": "https://blog.naver.com/blackbetween/224475019859",
+   "engine": "naver_all",
+   "query": "대전예술의전당 가족 발레 11월",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "※ 모든 할인은 실 관람자 기준으로 적용되며, 공연 당일 현장에서 할인 대상 본인이 직접 신분증 확인 후 티켓 수령이 가능합니다. · 할인 권종 선택에 대한 책임은 예매자(관람자)에게 있으며, 공연 당일 현장에서 할인 권종 변경은 불가합니다. · 신분증 미지참으로 할인 대상 확인이 어려운 경우 현장에서 차액을 지불하셔야 합니다. · 신분증은 본인 임을 확인",
+   "url": "https://www.daejeon.go.kr/djac/performanceView.do?code=5386&menuSeq=6709",
+   "engine": "naver_all",
+   "query": "대전예술의전당 가족 발레 11월",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "~ 2026.11.28.창원 3ㆍ15아트홀 대극장 : 11월 27일(금)~11월 28일(토) 3·15아트홀 대극장 #호두까기인형군산 유니버설발레단 호두까기 인형 - 군산 클래식 2026.12.04. ~ 2026.12.05.군산예술의전당 : 12월 4일(금)~12월 5일(토) 군산예술의전당 대공연장 #호두까기인형대전 유니버설발레단 [호두까기인형] - 대전 클",
+   "url": "https://blog.naver.com/tjsdudrhadl/224503048270",
+   "engine": "naver_all",
+   "query": "대전예술의전당 가족 발레 11월",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "고(故) 박용오 전 두산그룹 회장과 부인 고(故) 최금숙 여사 사이에는 딸이 없습니다. [1, 2] 두 사람 슬하의 자녀는 모두 아들로, 장남 박경원과 차남 박중원 등 2남만을 두었습니다. [1, 2] 참고로 부인 최금숙 여사는 최낙원 씨의 딸로, 두산그룹 박용오 전 회장과 1962년 결혼했으며 2004년 지병으로 별세했습니다. [1, 2] 두산가(家)나 ",
+   "url": "https://cafe.naver.com/black9atlm/954?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJsYWNrOWF0bG0iLCJhcnRpY2xlSWQiOjk1NCwiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjh9.fXrzdDZVIgPCd_Rhckx2X9AxQcDJmOClMS08mVy5yzg&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "익산의 겨울을 잇는 한 주 12월 14일 일정 스마트덴탈 키즈매니저사업 간담회가 오전 10시 30분 원광대학교 멀티미디어센터에서 열린다.... 12월 16일 일정 이날은 창업 정책 현장평가부터 청년 행사와 문화공연까지 세 가지 일정이 이어진다. 창업도시 조성사업 공모... 같은 시각 모현도서관 야외무대에서는 내일의 어린이실 개관식이 개최된다. 어린이 공간의",
+   "url": "https://cafe.naver.com/jeonbukzine/1394?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Implb25idWt6aW5lIiwiYXJ0aWNsZUlkIjoxMzk0LCJpc3N1ZWRBdCI6MTc5NzM1MTA0MjMyOH0.Nd7Jug8jxEkRgkxtAjo4VbCPVvs0Q-3fU-cGJSKE3_4&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "com/100papa/38093 <02 인천> [인천 1탄] 개항장 역사문화 투어: https://cafe.naver.com/100papa/38415 [인천 2탄] 대이작도해양생태관: https://cafe.naver.com/100papa/38417 [인천 3탄] 백령 점박이물범 생태관광체험센터: https://cafe.naver.com/100papa...",
+   "url": "https://cafe.naver.com/100papa/44509?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjEwMHBhcGEiLCJhcnRpY2xlSWQiOjQ0NTA5LCJpc3N1ZWRBdCI6MTc5NzM1MTA0MjMyOH0.1r5I9yhu-MkbotRkzt0HFLgG25a1XUWbFw6QEnhLPUI&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "예술·문화·생태의 공간이 어우러진 파크라이프 1,644세대만의 특권 예술과 자연이 어우러진 꿈의 주거 공간 향후 판교급 미래 가치 센텀 2지구 착공과 풍산 이전으로 본격화 수혜를 한몸에 누릴 배후... (작은 도서관) 책과 함께 생각이 자라는 우리 가족의 서재 키즈 카페 아이들의 웃음과 상상이 커지는 놀이 공간 다함께 돌봄 센터 아이도 부모도 안심하는 따뜻",
+   "url": "https://cafe.naver.com/myeventcom/76925?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im15ZXZlbnRjb20iLCJhcnRpY2xlSWQiOjc2OTI1LCJpc3N1ZWRBdCI6MTc5NzM1MTA0MjMyOH0.l18ieePOfNQLFEjtS8K1Q2j-wCTC4m2amJ6uw5jBgSo&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "- 80명 ㆍ응모기간ㆍ12/11~ 12/16 (12/22) ㆍ응모주소ㆍ홈 | 폼양식 | 이벤트주소 ● [대구시마을공동체만들기지원센터] 달팽이 독자 퀴즈풀고 커피 기프티콘 받자 이벤트!! ㆍ목록번호ㆍ 블로그 12-16-015 ㆍ주최회사ㆍ대구시마을공동체만들기지원센.. ㆍ응모형태ㆍ 퀴즈/퍼즐 ㆍ경품내역ㆍ커피 기프티콘 - 25명 ㆍ응모기간ㆍ12/11~ 12/16 ",
+   "url": "https://cafe.naver.com/koreagift/31891?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtvcmVhZ2lmdCIsImFydGljbGVJZCI6MzE4OTEsImlzc3VlZEF0IjoxNzk3MzUxMDQyMzI4fQ.DUdL1goWfui5bRioopAEMD6FXdnq7TS3XBgsCAhZH4I&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "2026-12-16(수) 발표 경품이벤트 144건 ㆍ 당첨자명단을 검색해서 찾으려면 아래 링크를 클릭한 후 이용하면 됩니다!! ㆍ 오늘발표 메뉴를 다양한 기능으로 사용하고 싶으면 여기를 클릭하세요! ● [키움증권] 빈칸퀴즈 풀고 BBQ치킨 기프티콘 받자 이벤트!! ㆍ경품번호ㆍ 인스타 12-16-001 ㆍ주최회사ㆍ키움증권 ㆍ응모형태ㆍ퀴즈/퍼즐 ㆍ경품내역ㆍBB",
+   "url": "https://cafe.naver.com/koreagift/31890?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtvcmVhZ2lmdCIsImFydGljbGVJZCI6MzE4OTAsImlzc3VlZEF0IjoxNzk3MzUxMDQyMzI4fQ.CN-3214ZVgSfs84JGzwBtFKmwD8TEBEPVsIMbAOLHq4&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "평거시장과 탑마트를 통해 일상적인 장보기를 해결할 수 있고, 갤러리아백화점에서는 다양한 쇼핑과 문화생활을 즐길 수 있습니다. 또한... 작은도서관과 다함께돌봄센터도 마련될 예정인데요. 입주민들이 운동과 독서, 자녀 돌봄 등 여러 활동을 단지 내부에서 해결할 수 있도록 생활 편의시설을 계획했다는 점에서 관심을 가져볼 만합니다. 외부 공간에는 어린이놀이터와 산",
+   "url": "https://cafe.naver.com/taeyeon7989/507066?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRhZXllb243OTg5IiwiYXJ0aWNsZUlkIjo1MDcwNjYsImlzc3VlZEF0IjoxNzk3MzUxMDQyMzI4fQ.LOYSgh__HjiWLUJHEtgHeEGSsAm7NVOgj26ObsBH9Tg&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼... 당진시립도서관에서 2027년 겨울특강 독서문화 프로그램 수강생을 모집합니다. 신청 일정 ■ 신청 날짜 : 2026년 12월 22일 화요일... 당진시립도서관 #당진중앙도서관 #합덕도서관 #송악도서관 #당진작은도서관 #배움나루",
+   "url": "https://cafe.naver.com/ccmomedu/6548?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTQ4LCJpc3N1ZWRBdCI6MTc5NzM1MTA0MjMyOH0.ncano93r6ifKwfafLrIcEmAr1ixiCIk_nvKf49zUGEU&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "열한 번째 후보는 2026년 12월 개관을 준비한 하남시어린이영어도서관이다. 원어민 교사 4명을 포함한 전문인력 8명이 영어 그림책 읽기와 스토리텔링, 여러 나라의 문화 체험 프로그램을 준비했다. 개관·운영 자문위원회에서는 영어교육과 도서관 분야 전문가, 학부모 대표가 어린이 눈높이에 맞춘 서비스와 운영 방향을 논의했다. 열두 번째 후보는 2026학년도 하",
+   "url": "https://cafe.naver.com/ggzine/1438?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdnemluZSIsImFydGljbGVJZCI6MTQzOCwiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjh9.hbtwToAbZoAcYUzQONLD8_rbZclejwsZ7SUfvwgKCnc&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "한국생명공학연구원(대전 유성구 소재)에서 반도체 연구실의 화학안전 관리 강화를 위한 업무협약을 체결한다고 밝혔다. 이번... KOREA.KR / 외교부2026.12.14 (보도설명) 정부의 '27년 성장률 전망치는 아직 정해진 바 없습니다. 자세한 내용은 첨부파일을... 역사·문화·지질·생태 자원을 활용한 현장 체험 교육 확대 - 양 기관의 노하우와 자원을",
+   "url": "https://cafe.naver.com/jungamironware/22191?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imp1bmdhbWlyb253YXJlIiwiYXJ0aWNsZUlkIjoyMjE5MSwiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjh9.lRFRpoXDomhDa_O61C2Xwrbdb0dTPEypIkdYeelXJpg&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "전시실, 미술도서실, 교육실, 어린이놀이터, 카페와 야외전시공간 등이 들어섭니다. 사업 추진 기간은 2029년까지이며, 정확한 개관일은 아직 미확인입니다. ━━━━━━━━━━━━━━ 오늘의... 행정복지센터에서 새로 등록할 공지는 확인되지 않았습니다. 봉담도서관·시립도서관과 문화관광재단 공연장 홈페이지는 직접 접속에 실패하여 통합예약에서 확인 가능한 내용까",
+   "url": "https://cafe.naver.com/bongdamkorea/115440?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJvbmdkYW1rb3JlYSIsImFydGljbGVJZCI6MTE1NDQwLCJpc3N1ZWRBdCI6MTc5NzM1MTA0MjMyOH0.mGnEB4ufdaour2BQoJzZb3-_0FDgtRMsfUXoUyiDPL8&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "잠실 롯데타운에는 백화점, 쇼핑몰, 마트, 테마파크, 영화관, 공연장, 아쿠아리움, 전망대, 호텔, 면세점, 미술관 등 다양한 롯데그룹 계열의 쇼핑·문화·엔터테인먼트 시설이 집약되어 있다. 이러한 상업·문화 인프라와 더불어 롯데건설이 시공한 주거 단지인 롯데캐슬골드와 잠실 르엘까지 더해져 잠실역 일대는 쇼핑·문화·주거가 유기적으로 결합된 복합도시를 형성한다",
+   "url": "https://cafe.naver.com/treevia/451?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRyZWV2aWEiLCJhcnRpY2xlSWQiOjQ1MSwiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjh9.5MwKDWNIoHN1DdoP9Dph4rT86mP5orYrScPzFRW4xC0&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "DDP는 오늘 빛 공연이 없습니다. 12/17 개막 전까지 크리스마스 포토존만 운영하니, DDP를 저녁 코스로 잡았다면 12/17 이후로... · 별마당 도서관 — 10:30~22:00, 무료. 더현대 서울 — 10:30~20:00(월~목), 식당가 22:00. · 한강유람선(여의도) — 낮 한강투어... 2.28, 2층 6·25전쟁지도자실 옆 특별전시공간",
+   "url": "https://cafe.naver.com/tcstourguide/2068?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRjc3RvdXJndWlkZSIsImFydGljbGVJZCI6MjA2OCwiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjh9.t-eFe6p2tOnQ5ralkmHDUYVRaLFroh6_1XNoEWwMt0Y&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "그런 점에서 집 가까이에 초등학교가 있고 도로까지 건너지 않아도 된다는 것은 상당히 큰 장점이라고 생각한다. 단지 내에는 어린이집도 자리하고 있으며 상가에는 피아노학원과 영어학원, 수학학원, 태권도학원 등이 눈에 들어왔다. 주변 상권에도 다양한 학원들이 자리하고 있어 초등학교 자녀를 둔 가정이라면 교육",
+   "url": "https://cafe.naver.com/lovekikii/7114?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxvdmVraWtpaSIsImFydGljbGVJZCI6NzExNCwiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjh9.3CSCRe2g4PlFfndUCAPVe2CbihoHjrq_h7BHzV9WqFs&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "3억원 법무부 대전지방교정청 대전교도소 2027년 대전교도소 전자경비시스템 유지관리용역 12/22(화) 10:00 제한경쟁 정보통신공사업(0036) + 소프트웨어사업자(1468) 적격심사 [공고보기] 13 9... 2억원 사회복지법인어린이재단 [변경공고] 초록우산 홈페이지 리뉴얼 구축 1/22(금) 11:00 제한경쟁 소프트웨어사업자(1468) 협상 [공고",
+   "url": "https://cafe.naver.com/itpro/39015?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Iml0cHJvIiwiYXJ0aWNsZUlkIjozOTAxNSwiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjh9.NpGCv-Vl_eG_UEu_Wq5UmTOxSDHU6GadRWxWBmdtMUg&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "참고 도서·문장·소식 1. 주간 핵심 요약 금리미국 기준금리 인상과 한국은행 긴축 기조 유지 발언 미국 Fed는 기준금리를 4.00... 대·내외 시장 환경 거시경제·정책·사회·인문환경 중심 경제지표 (2026년 12월 13일 기준) 구분 지표 환율(매매기준율) USD 1,327원... 환승센터 신규 사업안2030년 64.8분 목표 신규 사업안에 성남역·용",
+   "url": "https://cafe.naver.com/rem8949/104339?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJlbTg5NDkiLCJhcnRpY2xlSWQiOjEwNDMzOSwiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjh9.BFTkXGFxurZ--YLIM-gntBd-yaGidoEqNKPBLsMdsmg&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "이후 티엘레-빙클러 가문이 제2차 세계대전이 끝날 때까지 거주했습니다. 모슈나 성의 가장 큰 특징은 한 가지 건축 양식으로... 도서관: 과거 귀족 저택의 지적·문화적 공간 갤러리: 성 내부의 장식과 예술적 분위기를 살펴볼 수 있는 공간 골든 스위트(Golden Suite)... 온라인 예매: 모슈나 성 공식 티켓 페이지 공식 안내: 모슈나 성 방문 정보 ",
+   "url": "https://cafe.naver.com/archeagewer/28246?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFyY2hlYWdld2VyIiwiYXJ0aWNsZUlkIjoyODI0NiwiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjh9.X-B1OFNpQlE15RYKv8ZaORTrWEdWc4I74LW-gTlFtIQ&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "소아전문응급의료센터, 달빛어린이병원(야간·휴일 소아진료), 공공심야약국, 다중이송전원협진망을 촘촘히 연계합니다. 공공문화시설 관람료 30% 할인 & 공공체육시설 이용료 50% 감면: 대구간송미술관, 대구오페라하우스 등 주요 공공문화시설의 공연·전시 관람료를 30% 할인하고, 공공체육시설 이용료를 50% 감면해 가족 단위 여가...",
+   "url": "https://cafe.naver.com/reds3eic/76?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJlZHMzZWljIiwiYXJ0aWNsZUlkIjo3NiwiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjh9.A_YU8DhDNsKjFWMcHzylLsON2gh6VLI5uTppmpSv8F4&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "홍성군건강생활지원센터 위생원 채용 글 보기 12.15(화) 마감 · [홍성군] 이응노의 집 (12/16) 예술문화자료실 이용 예약 글 보기... 예산군공공도서관 통통이와 달콤한 케잌 만들기 신청 글 보기 · [당진시] 샌드 아트 공연 글 보기 [충남도청] 충남육아종합지원센터 (12... 19(토) 마감 · [충남도청] 충남스포츠센터 2027년 겨울방학 어린",
+   "url": "https://cafe.naver.com/naepoaljiyu/1032?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5hZXBvYWxqaXl1IiwiYXJ0aWNsZUlkIjoxMDMyLCJpc3N1ZWRBdCI6MTc5NzM1MTA0MjMyOH0.g4x9mOV68KuOXq4prP8T537PU3sbJ1jtU6XUut1FTvU&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "<공기업 서포터즈 149기> 모집 중 (~12/15까지) 모집기간기업명공고명 ~12/21 국가보훈부 대구지방보훈청 제대군인지원센터 무기계약직... 주택관리공단 대전충남지사 정규직(공동주택 관리) 채용 ~12/22 국토교통부 대전지방국토관리청 무기계약직(도로보수원 8명) 채용... 청소) 채용 ~12/17 국가유산청 한국전통문화대학교 무기계약직(조리원) 채용",
+   "url": "https://cafe.naver.com/uccplus/2444958?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVjY3BsdXMiLCJhcnRpY2xlSWQiOjI0NDQ5NTgsImlzc3VlZEF0IjoxNzk3MzUxMDQyMzI4fQ.0GrjQGCYWQxh0i5i0yiyddm8aAlip_Fasjxh2kzKroE&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "빛 공연 없음. 크리스마스 포토존만 운영(12/11~12/31), 메인 미디어파사드는 12/17(목) 개막 · 서울광장 스케이트장 — 12/18(금)... · 별마당 도서관 — 10:30~22:00, 무료. 더현대 서울 — 10:30~20:00(월~목), 식당가 22:00. · 한강유람선(여의도) — 낮 한강투어... 어린이박물관은 11/24~12/16 공",
+   "url": "https://cafe.naver.com/tcstourguide/2067?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRjc3RvdXJndWlkZSIsImFydGljbGVJZCI6MjA2NywiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjh9.7R2Ugq-gPC4Km7aX4gucuWUyhdQeh6Ii9hAbgO-lxH0&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "상록도서관, 어린이생태학습도서관, 서빛마루도서관이 문을 닫고, 문화의숲도서관(첫째·셋째 월요일 휴관)은 오늘 정상... 어린이문화원 앞 40인승 회전목마는 1,000원입니다. 지역 소상공인 마켓 50부스와 푸드트럭(군고구마·붕어빵·호떡 등), 버스킹 공연이... - 서구가 다함께돌봄센터를 기존 2곳에서 5곳으로 늘립니다. 새 센터는 농성동 벚꽃누리(건강지원",
+   "url": "https://cafe.naver.com/gjgeumho/11943?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdqZ2V1bWhvIiwiYXJ0aWNsZUlkIjoxMTk0MywiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjh9.FVxi7NUyH4rpFb1heQVat11Il1equKxLLJe6WUoiGro&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "인천 공공의료타운 변경 산후조리원 대신 지원금 확대 어린이병원은 재활 특성화 전환 검토 “24시간 소아응급·공공산후조리원 어디로”…첫발 떼기도 전 바뀌는 ‘인천 공공의료복지타운’ 2026.12.13.... 박찬대 인천시장은 11일 오후 5시 서울 중구 한국프레스센터 국화실에서 신용한 충청북도지사, 박수현 충청남도지사 14:44인천시, 제44회 문화상 8개 ",
+   "url": "https://cafe.naver.com/greenb0k6k/203467?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMzQ2NywiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjl9.vvO-UGMsQxsLnmhCV0g8wgIx5G3gayPFwFKZz2QXPK8&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "통일플러스 센터 명칭 설문하고 상품권 받자 이벤트!! ㆍ목록번호ㆍ 홈페이지 12-14-005 ㆍ주최회사ㆍ통일부 ㆍ응모형태ㆍ 설문조사/투표 ㆍ경품내역ㆍ1만원권 상품권 - 200명 ㆍ응모기간ㆍ12/01~ 12... - 150명 ㆍ응모기간ㆍ12/07~ 12/14 (12/17) ㆍ응모주소ㆍ홈 | 이벤트주소 ● [대한민국 정부] 사진 속 인물 맞히고 도서문화상품권 ",
+   "url": "https://cafe.naver.com/koreagift/31877?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtvcmVhZ2lmdCIsImFydGljbGVJZCI6MzE4NzcsImlzc3VlZEF0IjoxNzk3MzUxMDQyMzI5fQ.sXy4ugKAFntr38JyCaHENFa6IbbHlelNvKVHA-A14Ck&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "서빛마루도서관 상상마루(풍암공원로 30). 10:00 '나는 빵점!', 13:30 '우주최강 붕어빵', 15:30 '산타할아버지의 첫 크리스마스'(클리커 키링·펜 만들기). 세 회차 모두 정원 마감이고 13:30 회차만 대기 접수 중입니다. 문의 062-350-4097. - [오늘 마지막] 국립아시아문화전당 《식객: 맛의 뒤편》 — 어린이문화원 다목적홀, ",
+   "url": "https://cafe.naver.com/gjgeumho/11935?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdqZ2V1bWhvIiwiYXJ0aWNsZUlkIjoxMTkzNSwiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjl9.zAsQ1Hxed2xMs0n96x3ig-fF60cKFEEMVzJvfhNAg_Y&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "여행도 문화센터도 많이 다니기 시작했던 것 같아 290일이 되던 날 나는 제주도 한 달 살기에 도전했고 제주도에서 아름다운 첫 가을을... 가베, 도서관, 미술놀이도 열심히 다녔던것 같아 엄마랑 친구들과 함께하는 시간이 나는 너무 즐거워!! 나율이랑도 계속 사이좋게... 특히 어린이날에는 공연도 보고 재미있는 예술체험도 했어. 그리고 요즘 나는 야구에 푹 ",
+   "url": "https://cafe.naver.com/yongsankindergarten/21992?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InlvbmdzYW5raW5kZXJnYXJ0ZW4iLCJhcnRpY2xlSWQiOjIxOTkyLCJpc3N1ZWRBdCI6MTc5NzM1MTA0MjMyOX0.U-hafAkXpi-LgffP_paqAVCl5y4XwXD4PzX7B-b1Pzo&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "자녀를 위한 교육환경 대평초등학교 금호중학교 주변 유치원 및 어린이집 대평동 상업지역 학원가 대평동 복합커뮤니티센터... 세종시와 대전을 연결하는 교통환경 대평동의 장점 중 하나는 광역교통 접근성입니다. 세종고속시외버스터미널 대평동 BRT 정류장... 대평동 행정복지센터 대평동 도서관 주민자치 프로그램 문화·체육 관련 시설 대평동 도서관은 대평1길 10, ",
+   "url": "https://cafe.naver.com/foofqwe/33974?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZvb2Zxd2UiLCJhcnRpY2xlSWQiOjMzOTc0LCJpc3N1ZWRBdCI6MTc5NzM1MTA0MjMyOX0.XT5tDzFjZfL1jQhWtDQJNJjC8oUaGbZUmze8Fn_IDwM&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "사파건강생활지원센터 2027년 생활체육… 이번 주 마감 ~12/16 제3회 창원시 역량강화사업 성과공유회 실습체험 희망… ~12/18 2027년 고향의봄도서관 어린이독서회 신규회원 모집 ~12/18 성과공유회 서예 체험 사전 모집 엄마·아이 2026. 초등 기초학력 이음-성장 성과공유회 이번 주 공연·전시 12/22 제1회 경상남도 시니어 합창대축제 무료 ",
+   "url": "https://cafe.naver.com/masanmam/7579691?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1hc2FubWFtIiwiYXJ0aWNsZUlkIjo3NTc5NjkxLCJpc3N1ZWRBdCI6MTc5NzM1MTA0MjMyOX0.jL21OhHkPbk5p0eazQTz8flgs6UNAzXYDCmN4KY7Tsc&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "오늘(토) 서구에서 - [오늘 10:00] 상록도서관 '혹부리 영감 혹 뗐다!' 가족공연 — 상록도서관 2층 다목적실, 무료, 6세~초등 자녀를... - [오늘 10:30] 어린이생태학습도서관 '12월 그림책 읽어주는 방' — 4~7세 15명, 무료, 1층 생태체험존. 정원 마감(문의 062-350-4584). - [오늘·내일] 어린이 뮤지컬 '헬로카봇: ",
+   "url": "https://cafe.naver.com/gjgeumho/11917?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdqZ2V1bWhvIiwiYXJ0aWNsZUlkIjoxMTkxNywiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjl9.j52_mEpv1vIB0oVrTsTq7vHt9bshxO9OilpzU8zEtJ4&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "건물에는 한국공예관과 충북시청자미디어센터 등이 함께 있으며, 5층에는 어린이를 위한 놀이공간인 키즈카페도 마련돼 있다. 청주열린도서관은 일반적인 도서대출 서비스보다 시민들이 공간 안에서 책과 문화를 접하도록 구성한 개방형 도서관이다. 넓게 열린 공간에... 특화 도서관이다. 건물은 지하 1층과 지상 3층 규모로 조성됐다. 1층에는 어린이자료실과 공연장, 커",
+   "url": "https://cafe.naver.com/chungbukzine/1301?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNodW5nYnVremluZSIsImFydGljbGVJZCI6MTMwMSwiaXNzdWVkQXQiOjE3OTczNTEwNDIzMjl9.TgWLQUC05ovPInrpT0VyfG1nIzFCSO5nSiIGlXYmt_0&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b8%ed%99%94%ec%84%bc%ed%84%b0%20%eb%8f%84%ec%84%9c%ea%b4%80&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "공연기간 : 2026.09.20(일) ~ 2026.09.20(일), 공연장소 : 대전평송청소년문화센터 어울림홀(소극장), 공연시간 : 일요일(12:00,14:00,16:00) · *일 12시, 14시, 16시, 관람연령 : 24개월 이상, 티켓가격 : 현장판매 40,000원 · 사전예약 10,000원, 출연진 : 해당정보 없음, 제작진 : 해당정보 없음, ",
+   "url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20Id=PF297232",
+   "engine": "naver_web",
+   "query": "대전 어린이 매직 페인팅쇼 드로잉쇼",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "10월 10일 공연…마술·LED·레이저 결합한 참여형 공연 ; [대전=뉴스핌] 박정하 기자 = 대전학생교육문화원이 어린이들이 마술과 빛을 활용한 공연을 즐길 수 있는 참여형 문화예술 프로그램을 마련한다. 29일 학생교육문화원에 따르면 다음 달 10일 마루홀에서 유·초등학생과 학부모 등 100여명을 대상으로 어린이 공연 'LED 별빛 레이저 매직쇼'를 진행한",
+   "url": "https://m.news.nate.com/view/20260929n20897",
+   "engine": "naver_web",
+   "query": "대전 어린이 매직 페인팅쇼 드로잉쇼",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "페이스페인팅 등 2026꿈돌이키즈페스티벌 2026 꿈돌이 키즈 페스티벌 날짜 : 2026.05.05 ⏰시간 : 13:00-18:00 위치 : 대전 엑스포과학공원 일원 ✔주요 행사 공연 : 매직버블쇼, 레크리에이션 등 체험 : 스포츠게임, 떡 만들기, 스탬프 챌린지 등 상점 : 어린이 상점, 플리마켓 등 DCC, 시민 천문대, 국립 중앙과학관, 엑스포과학공원",
+   "url": "https://blog.naver.com/jisubaik1/224273814685",
+   "engine": "naver_web",
+   "query": "대전 어린이 매직 페인팅쇼 드로잉쇼",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "세종예술의전당새 창 열림",
+   "url": "https://www.sjac.or.kr/",
+   "engine": "naver_web",
+   "query": "세종문화예술회관 어린이",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "2026 세종리틀싱어즈 제4회 정기연주회 – <세상에서 가장 빛나는 노래>2026 세종문화예술회관 송년특별공연〈A Winter Symphony〉ES생활문화 만원대의행복 <슈퍼윙스> - 세종새 창 열림",
+   "url": "https://www.sjac.or.kr/culture/main/view?month=3&year=2023",
+   "engine": "naver_web",
+   "query": "세종문화예술회관 어린이",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "공연을 보고 난 뒤 그림책을 다시 읽어보면 이야기가 더욱 특별하게 다가올 것 같아요. 혜원이와 함께한 오늘의 문화생활, 오래 기억에 남을 따뜻한 추억으로 간직해 봅니다. (작가님과의 사진촬영도 너무 좋았어요!!) #강아지똥연극 #세종문화예술회관 #세종아이와가볼만한곳 #혜원이와문화생활 #어린이연극 #가족공연 #그림책연극새 창 열림",
+   "url": "https://blog.naver.com/kongmom_19_25/224489464280",
+   "engine": "naver_web",
+   "query": "세종문화예술회관 어린이",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "세종에 사시는 분들이라면 크리스마스 계획 한 번쯤 고민하실 텐데요, 조치원에 있는 세종문화예술회관에서 딱 좋은 어린이 뮤지컬이 열립니다. 《산타클로스와... 한눈에 정리 - 일시: 12월 25일(금)~26일(토), 매일 11:00·14:00·16:00 - 장소: 세종문화예술회관 대공연장(조치원읍 문예회관길 22) - 관람료: 전석 4만 원 - 대상: 24개",
+   "url": "https://blog.naver.com/rettyun/224517243412",
+   "engine": "naver_web",
+   "query": "세종문화예술회관 어린이",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "예술의전당은 R·S·A·B석에 어린이 본인 30% 할인 조건을 안내하고 있습니다. C석은 할인 대상이 아니며, 할인에 필요한 연령 증빙을 지참해야 합니다. 세종문화회관은 이 공연의 예매 취소를 관람 전날 오후 5시까지로 안내합니다. 다른 예매처를 쓰거나 할인 예매를 할 경우, 결제 화면에 나온 취소 기한과 증빙 조건을 다시 확인하세요. 12월 19일 저녁이",
+   "url": "https://blog.naver.com/doorway2/224514754877",
+   "engine": "naver_web",
+   "query": "세종문화예술회관 어린이",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "정가는 예술의전당 1만~12만 원, 세종문화회관 3만~14만 원이에요. 가격표에서 본 최저가 좌석이 원하는 회차에 남아 있는지는 좌석도에서 따로 확인하세요. 할인 기간에 평일도... 예술의전당은 48개월 이상~만 12세 어린이 본인에게 R·S·A·B석 30% 할인을 안내해요. 어린이 할인표를 고른다면 현장에서 생년월일을 확인할 서류가 필요해요. 한 줄 요약",
+   "url": "https://blog.naver.com/weekendpicknote/224512834829",
+   "engine": "naver_web",
+   "query": "세종문화예술회관 어린이",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "ES생활문화 만원대의행복 《슈퍼윙스》 공연 기본정보 구분 공연 정보 공연명 ES생활문화 만원대의행복 슈퍼윙스 - 세종 공연 장르 어린이 가족뮤지컬 공연일 2026년 12월 12일 토요일 공연장 세종문화예술회관 대공연장 공연 횟수 총 3회 공연시간 오전 11시 / 오후 2시 / 오후 4시 30분 러닝타임 약 70분 관람연령 전체 관람가 입장권 1인 1티켓 정",
+   "url": "https://blog.naver.com/cheori0421/224510349866",
+   "engine": "naver_web",
+   "query": "세종문화예술회관 어린이",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "❚ 기본정보 ❚ ▶ 공연명 ES생활문화 만원대의행복 〈슈퍼윙스〉 - 세종 ▶ 공연일 2026년 12월 12일(토)... 내비게이션에 ‘세종문화예술회관’이나 ‘조치원읍 문예회관길 22’를 찍으면 돼요. 공연장 주차장은... menuLevel=2&menuNo=176&performanceNo=733&type=B1 #세종슈퍼윙스 #슈퍼윙스뮤지컬 #세종어린이뮤지컬 ",
+   "url": "https://blog.naver.com/042mom/224500874125",
+   "engine": "naver_web",
+   "query": "세종문화예술회관 어린이",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "비롯해 어린이 공연과 전시까지 다양한 문화행사가 준비되어 있어요. 세종예술의전당과 세종문화예술회관에서 열리는 공연부터 아이들과 함께 즐기기 좋은 가족 공연까지... 세종예술의전당 주소 : 세종특별자치시 국립박물관로 21 홈페이지 : 세종예술의전당 바로가기 세종문화예술회관 주소 : 세종특별자치시 조치원읍 문예회관길 22 홈페이지... 새 창 열림",
+   "url": "https://blog.naver.com/rorome0729/224496297676",
+   "engine": "naver_web",
+   "query": "세종문화예술회관 어린이",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "연말에 아이랑 뭘 할지 고민 중이라면, 이번 주말 나들이 후보에 넣어보세요. 공연 보고 나와서 “어떤 친구가 제일 좋았어?” 하고 묻는 순간까지, 아이와 함께 즐기기 좋은 하루가 될 것 같아요. #세종시아이랑 #세종시아이랑가볼만한곳 #조치원아이랑 #세종문화예술회관 #슈퍼윙스 #참여형뮤지컬 #세종시가족공연 #어린이연말공연 #더봄기획새 창 열림",
+   "url": "https://blog.naver.com/munain-/224503580535",
+   "engine": "naver_web",
+   "query": "세종문화예술회관 어린이",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "기간 : 2024.05.04 ~ 2024.05.05, 장소 : 세종문화예술회관, 일시 : 11:00, 14:00, 관람등급 : 만 5세 이상, 가격정보 : 전석 2만 5천원, 주최 : 세종특별자치시, 주관 : 세종문화관광재단, 문의 : 044-850-8969새 창 열림",
+   "url": "https://www.sjac.or.kr/culture/nrr/performance/read?performanceNo=328&menuLevel=2&menuNo=76",
+   "engine": "naver_web",
+   "query": "세종문화예술회관 어린이",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "청년작가 드로잉쇼 (매주) □ 4/30 홀트사회복지관 페이스페인팅, 캐리커처 봉사 □ 5/16~17 ‘청년작당소’ 웹툰 전시... 부산국제어린이영화제 웹툰학과 캐리커처 부스 □ 7/24~26 K-일러스트페어 부스 운영 □ 7/22 홍콩 JCI 웹툰학과 방문 리사이클... (CAT)치 드로잉 시연 & 사인회 □ 11/4~6 2026 대학만화웹툰대전 (영산대 ",
+   "url": "https://cafe.naver.com/ysutoon/1726?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InlzdXRvb24iLCJhcnRpY2xlSWQiOjE3MjYsImlzc3VlZEF0IjoxNzk3MzUxMTgxNjQzfQ.hk4e4zBN4wFhXr30qAbaNIWZV1zOs14Cg4SiRJq8Wzw&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%eb%a7%a4%ec%a7%81%20%ed%8e%98%ec%9d%b8%ed%8c%85%ec%87%bc%20%eb%93%9c%eb%a1%9c%ec%9e%89%ec%87%bc&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "대전 어린이 매직 페인팅쇼 드로잉쇼",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "#놀까쉴까 #에그박사 #에그박사와아마존대탐험 #에그박사뮤지컬 #에그박사대전 #웅박사 #양박사 #대전뮤지컬 #대전어린이뮤지컬 #대전가족뮤지컬 #한밭대학교아트홀 #한밭대하모니홀 #대전공연 #대전12월공연 #대전아이와가볼만한곳 #대전주말나들이 #대전실내가볼만한곳 #대전유성구가볼만한곳 #대전크리스마스시즌 #곤충좋아하는아이... 새 창 열림",
+   "url": "https://blog.naver.com/042mom/224488576892",
+   "engine": "naver_web",
+   "query": "한밭대 아트홀 가족뮤지컬",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/468/0000421241?sid=103",
+   "engine": "naver_web",
+   "query": "한밭대 아트홀 가족뮤지컬",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "특히 오창, 오송, 세종 대전 등 인근 지역으로 출퇴근하거나 업무상 이동이 잦은 분들이 관심 있게 살펴볼 만합니다.... NC백화점, 롯데마트, 가경동 중심 상업시설 등 일상적인 장보기부터 의류 쇼핑, 외식, 문화생활까지 할 수 있는... 주요 커뮤니티 시설로 피트니스센터, 실내골프연습장, 어린이집, 작은도서관, 시니어라운지 등 운동과 독서, 육아, 여가생",
+   "url": "https://blog.naver.com/dbrwltnr79/224517887679",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "서울 강서구 가양도서관·가양레포츠센터 방문 후기, 주차장 4시간 무료 이용 및 운영시간 안내 안녕하세요. 오늘은 서울... 아이들과 함께 즐기는 가양도서관 문화 프로그램 가양도서관은 단순히 책을 빌리고 읽는 공간만은 아닙니다. 어린이부터 성인까지 참여할 수 있는 다양한 문화 프로그램과 독서 활동, 특별공연 등이 마련되어 있습니다. 이번 2026년 12월 방",
+   "url": "https://blog.naver.com/sss77_/224517721884",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "낙동아트센터 (강서구 명지) • 2026년 1월 10일 개관 • 서부산 첫 클래식 전용 공연장 (콘서트홀 987석, 앙상블극장 292석)... 부산복합문화공간 '새모' (영도구) • 2026년 3월 29일 개관 • 어린이 공간 '들락날락' — AR·AI 체험, 놀이시설, 8천 권 작은도서관 • ⏰ 들락날락 하루 4회 (주말 미운영) • 부산 영도구 해양로3",
+   "url": "https://blog.naver.com/jdwell24/224517669750",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "라이브 공연과 크리스마스 오너먼트 만들기 체험, 대형 포토존을 함께 즐길 수 있습니다. 출처: 오슬로우 마켓 공식... cotId=APD24061910001290339 - 연수문화재단 크리스마스트리 문화축제: https://www.ysfac.or.kr/user/cultural/events_view.php?sq=417... 오슬로우크리스마스마켓 #연수구청크리",
+   "url": "https://blog.naver.com/leejinhee0621/224517620332",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "40%, 도서·공연·문화체육 30% · 기본한도 — 총급여 7천만원 이하 300만원, 7천만원 초과 250만원 · 2026년부터 — 자녀 1명 350만원(7천만원 초과 275만원), 자녀 2명 이상 400만원... 휴대전화 소액결제로 산 도서·공연 티켓, 박물관·미술관 입장료도 30%가 적용됩니다. 간편결제는 결제 서비스별로 소득공제 자료 제공 여부가 달라",
+   "url": "https://systemmania.tistory.com/287",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "날짜별 공연 정보를 정리해 봤어요. 서울식물원 크리스마스 야간개장 기본정보 구분 내용 운영 기간 2026.12.24~12.27 운영시간 18:30~20:30 예약 확인 18:00부터 장소 서울식물원 식물문화센터 전시온실 주소 서울 강서구 마곡동로 161 모집인원... 어린이를 동반한 가족이라면 달빛 식물탐정단에 참여해 보세요. 미션 카드와 UV 손전등을 활",
+   "url": "https://blog.naver.com/shoontrip/224515192296",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "3,000원 / 어린이 2,000원 • 무료·할인: 6세 미만·65세 이상 무료, 30인 이상 단체 30% 할인, 기후동행패스·모두의카드... 오후 7시부터는 온실 안에서 특별 음악공연이 있고, 18:00부터 입장 확인이 시작됩니다. TIP. 야간개장 예약을... 가는 길 · 주차 • 지하철 9호선·공항철도 마곡나루역 (3·4번 출구와 연결) / 9호선 양",
+   "url": "https://blog.naver.com/yuhki2023/224517485954",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "어린이 요금이 2,000원이고, 역에서 식물원 공원 구역으로 바로 이어지거든요. 온실은 식물문화센터 건물에 있고, 같은 건물 지하에 주차장이 있어요. 추운 날 바깥을 오래 걷기... 온실 특별공연, 크리스마스 캐롤, 보타닉시네마, 달빛 식물탐정단이 함께 열려요. 씨앗을 책처럼 빌려주는 씨앗도서관도 있어요. 식물에 관심을 보이기 시작한 아이라면 관람 뒤에 들",
+   "url": "https://blog.naver.com/bull_bear_fight/224517525853",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "주민들은 당국이 당초 이 부지를 공공 어린이집으로 활용할 계획이었으나 갑자기 계획을 바꿔 여명학교에 내줬다고 주장한다. 이 전단은 학교의 신축 계획에 반대하는 강서구 주민 위원회가 만든 것이다. '여명학교 설립 반대 주민'이라는 이름의 카카오톡 오픈채팅방에는 400명 가까이 참여하고 있었다. 모임 운영진은 회원들에게 이 지역구를 대표하는 여당... 새 창 ",
+   "url": "https://blog.naver.com/noworry21/224517286532",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "교통·의료·통신·공과금·문화·세금까지 한 번에 끝내는 '시니어 숨은 복지·할인 25선 총정리', 임플란트 지르코니아 급여... 주민센터·협약 은행 등)에서 어르신 우대용 교통카드를 발급받으면 수도권 1–9호선·신분당선·경전철·공항철도 일반열차와 부산·대구·광주·대전 등 도시철도 운임이 100% 무료입니다. ( 예외 주의: GTX-A는 무료가 아닌 30% 경",
+   "url": "https://blog.naver.com/nohulife50/224517265354",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "문화체육 사용분은 도서·신문 구독, 공연·박물관·미술관·영화 관람, 체육시설 이용에 쓴 금액입니다. 총급여가 7,000만 원을 넘으면 이 칸이 따로 없고, 결제한 수단의 일반 공제율로 계산됩니다. 총급여가 정확히 7,000만 원이면 '이하'에 속합니다. 문턱 계산: 25%는 신용카드분부터 채웁니다 법은 공제액을 '수단별 사용액 × 공제율'의 합계에서 '문턱",
+   "url": "https://blog.naver.com/world_economy_issue/224517166821",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "2025년에는 공영주차장과 도서관, 청소년문화시설을 갖춘 창신소담 복합시설이 조성되었으며, 2026년 12월 4일에는 창신동 수족관거리의 환경정비가 완료되었다. 서울의 대표적인... • 2027학년도 창신동 초등학교 통학구역 중부교육지원청은 2026년 11월 30일 관할 주민센터에 2027학년도 공립초등학교 통학구역 현황을 안내했다. 2026년 12월 2일",
+   "url": "https://blog.naver.com/integral2you/224495240588",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "이 글은 2026년 12월 14일 기준으로, 국가법령정보센터의 「조세특례제한법」 제126조의2와 같은 법 시행령... 문화체육 사용분에는 총급여 기준이 붙는다. 도서·신문·공연·박물관·미술관·영화상영관·수영장·체력단련장은 등록... 유치원·학교·어린이집 수업료·입학금·보육비용도 빠진다. 국세·지방세와 전기·수도·가스·전화·인터넷 요금... 새 창 열림",
+   "url": "https://blog.naver.com/loyal90/224516091301",
+   "engine": "naver_blog",
+   "query": "대전 어린이 공연 문화센터 도서관",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "⑧ 산타의 선물 26일(토) 13시·15시·17시 27일(일) 11시·14시·16시 어울림홀(소극장) · 55분 · 전석 40,000원 크리스마스 가족 매직쇼예요. ⑨ 산타와 루돌프 26일(토)~27일(일)... #크리스마스아이랑공연 #크리스마스아이랑 #대전어린이공연 #대전아이랑 #대전크리스마스공연 #세종아이랑 #어린이뮤지컬 #평송청소년문화센터 #크리스마스",
+   "url": "https://blog.naver.com/powermankkk/224511317952",
+   "engine": "naver_blog",
+   "query": "평송 어울림홀 1월 뮤지컬",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "1. 크리스마스 영화음악 & 캐롤 FESTA 12월 20일(일) 오후 3시 대전예술의전당 아트홀 ⏱ 약 120분 A석 6만 원 / S석 8만 원 / R석 10만 원 2021년생 및 이전 출생자 입장 가능 NOL 티켓에서... 대전평송청소년문화센터 대전 서구 둔산대로 201 스크루지 뮤지컬은 **어울림홀(소극장)**이에요. 차로 간다면 내비에 센터 이름을 검",
+   "url": "https://blog.naver.com/dbfk0837/224511076256",
+   "engine": "naver_blog",
+   "query": "평송 어울림홀 1월 뮤지컬",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "XIA 뮤지컬 콘서트 with Orchestra Vol.9 장소: 서울 SK핸드볼경기장 오케스트라와 함께하는 특별한 무대를 선보입니다.... 이찬원 콘서트 장소: 경기 고양 킨텍스 제1전시장 트로트 팬들과 가족 단위 관객이 관심을 가질 만한 공연입니다. 12월 19일(토) 다이나믹 듀오 단독 콘서트 장소: 대전 충남대학교 정심화홀 힙합 특유의 에너지 넘치는",
+   "url": "https://blog.naver.com/ttm-s/224516184338",
+   "engine": "naver_blog",
+   "query": "정심화홀 가족뮤지컬",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "사랑하는 가족, 연인, 친구와 함께 아름다운 음악을 들으며 한 해를 마무리하는 것도 특별한 추억이 될 것입니다.... 충남대 정심화홀 12월 19일 엠씨더맥스 이수 대구 엑스코 12월 19~20일 거미 대구 엑스코 12월 19~20일 노을 서울 코엑스... 클래식·뮤지컬·공연 공연예술통합전산망 전국 공연 일정 조회 인기 가수의 콘서트는 예매 시작과 동시에 ",
+   "url": "https://blog.naver.com/wbimath/224514123225",
+   "engine": "naver_blog",
+   "query": "정심화홀 가족뮤지컬",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "12일 오전 11시·오후 2시 큰마당서 판소리 가족음악극 무대 ‘수궁가’ 현대적 재해석…창작국악그룹 ‘그림’ 세련된 연주·팝업북 연출 [로컬투데이=이지윤 기자]전래동화와 판소리 ‘수궁가’ 속에서 토끼의 꾀에 넘어가 헛걸음하는 조연으로만 기억되던 별주부 자라가 무대의 당당한 주인공으로 다시 태어났다. 전통 판소리의 해학에 현대적인 음악과 동화적 상상력을 덧입",
+   "url": "https://www.localtoday.co.kr/news/articleView.html?idxno=418557",
+   "engine": "naver_web",
+   "query": "대전 동화 콘서트 가족",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "*본 공연은 만 4세 이상 관람가입니다. *본 공연의 프로그램과 순서는 출연진 사정에 의해 예고 없이 변경될 수 있습니다. *공연 시 꽃다발과 선물은 물품 보관함에 보관 가능하며 화환은 야외에만 게시 가능합니다. (반환 필수) *매표소 운영시간: 공연 1시간 전 ~ 공연 후 30분 까지 ※ 교통 혼잡 및 주차 지연으로 인한 당일 취소 및 환불, 변경은 불가",
+   "url": "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6710&code=5045",
+   "engine": "naver_web",
+   "query": "대전 동화 콘서트 가족",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "[성평등가족부] ▲ 원민경 장관 10:00 국무회의(정부서울청사) 16:00 양육비 이행 제도개선 전문가 간담회(정부서울청사) ▲ 정구창 차관 14:00... 토크콘서트(13:00 K-기업가정신센터) [충북] ▲ 충북도의회 제439회 정례회 본회의(10:00 의회 본회의장) ▲ 청주 사모2구역 조합장 총회 위법 주장 기자회견... 새 창 열림",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248532",
+   "engine": "naver_web",
+   "query": "대전 동화 콘서트 가족",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "분홍색과 노란색 국화로 화려하게 장식된 성벽과 푸른색 지붕, 아치형 출입구가 어우러져 마치 동화책의 한 장면을 옮겨놓은 듯했다. 성문 앞에서는 가족들이 나란히 서서 기념사진을 촬영했고, 어린이들은 알록달록한 꽃으로 만들어진 성을 신기한 듯 바라봤다. 친구들과 함께 온 대전 서구 주민 박향미(54, 여)... 새 창 열림",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3441424",
+   "engine": "naver_web",
+   "query": "대전 동화 콘서트 가족",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "대전문화재단의 '생애주기별 문화예술교육 지원사업'에 선정돼 2000만 원의 사업비를 지원받아 운영된다. 앞서 상반기에는 총 10회에 걸쳐 동화구연, 연극놀이, 비주얼 싱킹 등 다양한 활동을 통해 가족 이야기를 구성하고 여러 예술기법을 활용해 그림책 원화를 제작했다. 하반기에는 그림책 디자인과 제본... 새 창 열림",
+   "url": "https://www.newspim.com/news/view/20260909001002",
+   "engine": "naver_web",
+   "query": "대전 동화 콘서트 가족",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "대전시립연정국악원이 봄을 맞아 치유와 상상, 흥을 아우르는 다채로운 무대로 관객을 맞는다. 국악 브런치 콘서트에서는 콜라주앙상블그룹 하바해가 위로의 울림을 전하고, 무대 위에서는 전래동화와 오페라가 만난 가족 공연이 펼쳐진다. 여기에 조선 이야기꾼 전기수를 현대적으로 풀어낸 창작 뮤지컬까지 더해져 어린이부터 어른까지 함께 즐길 수 있는 공연이 이어진다...",
+   "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2271879",
+   "engine": "naver_web",
+   "query": "대전 동화 콘서트 가족",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "같은 동화 콘서트가 그려진다. 마지막 작품으로 뮤지컬 '꿈돌이: 사라진 바다왕국'이 오는 10월 9~10일 큰마당 무대에 오른다. 이 작품은 대전시 마스크트 꿈돌이를 공연 콘텐츠로 활용해 바다왕국의 비밀을 찾아 떠나는 타임슬립 모험형식의 국악과 현대 음악이 조화를 이루는 환경 보호 메시지를 담은 가족뮤지컬로, 아신아트컴퍼니와 국악원이 함께 대전을 대표하는.",
+   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=873139",
+   "engine": "naver_web",
+   "query": "대전 동화 콘서트 가족",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "직사광선을 피하고 어린이나 반려동물이 닿지 않는 곳에 보관하는 것이 좋습니다. 온도 변화가 큰 장소는 액상의 맛에... 상담 및 예약 항상 친절히 모시겠습니다 010 - **** - ****(카톡, 문자, 전화 , 네이버 톡톡 문의 가능해요) #대전전자담배이벤트... 둔산동전자담배 #유성전자담배 #전자담배상담 #액상정보 #전자담배기기 #전자담배취향 #과일액",
+   "url": "https://blog.naver.com/jinaida84/224517975350",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "수업 자료 오히려 조아 4월 첫주에 벚꽃 만개한다고 해서 이 때로 예약했는데 벚꽃만 안 펴서 벚꽃 제외 봄꽃 왕왕 보기 그래도 수선화도 넘 예뻤다요 햇빛 가려주시는 중 그래도 해... 환경뮤지컬 민정아 강의 어디서 들어? 내 중대 여친 참솔웅니한테 연락와서 강의 끝나고 나갔더니 세상에나.. 자기처럼 깜찍한 서프라이즈 케이크를 준비해왔다요 사범대 복도에서..",
+   "url": "https://blog.naver.com/sarah980411/224517937751",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "ANDONG / DECEMBER 2026 2026 안동 산성마을의 크리스마스 루돌프의 첫 휴가 예약·주차·포토존 산타가 기와지붕에 매달리고... 한옥 산책과 뮤지컬이 목적이라면 먼저 공연 잔석을 보고 날짜를 정해도 좋아요. 행사명 산성마을의 크리스마스... 12월 23일(수) 18시까지 / 어린이 대회 신청서 · 커플 대회 신청서 12월 25일, 어린이 루",
+   "url": "https://blog.naver.com/popo_travel/224517927296",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "어린이 트로트 / 청소년 트로트 / 성인 트로트 / 시니어 트로트(가수, 노래지도강사) 모두 환영합니다 ╰(*°▽°*)╯ 2026 보컬 1:1 특가 - 단, 15만원!! ☎️02-977-4005 | 010-****-**** (방문상담예약/유선상담/문자상담/네이버톡톡) 국내 유일무이 착한실용음악학원의 수강 혜택 명문대 출신 강사진 최강, 최다 보유 (버클리음",
+   "url": "https://blog.naver.com/shrmsfl535/224517525908",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "주문 및 상담 문의 안내 네이버 톡톡은 알림 확인이 늦어 답변이 지연될 수 있습니다. 빠른 일정 확인 및 맞춤 상담을... 대전 유성구 복용동에서 정성껏 수제오란다를 만들고 있는 하일렁입니다 어느덧 크리스마스가 열흘 앞으로 다가왔어요!... 감사하게도 많은 분께서 관심 가져주시고, 어린이집·유치원 단체 주문부터 지인 선물용 예약까지 꾸준히 이어지고 있답니다",
+   "url": "https://blog.naver.com/heilung-work/224517471150",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "네이버에서 '서울빛초롱축제' 검색도 개막을 앞두고 눈에 띄게 늘었는데요. 올해는 내년 1월 31일까지 52일 동안 열려서... EMK뮤지컬컴퍼니 : 뮤지컬 <레베카>의 'R' 조형물과 음향 카카오맵 : 작품 위치와 편의시설을 보여 주는 축제 전용 지도... 대형 트리와 천사 조형물, 어린이용 '꿈빛기차' 체험이 있대요. 꿈빛기차는 키 120cm 이하 어린이",
+   "url": "https://blog.naver.com/9419591/224517418401",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "이 글에는 네이버 쇼핑 커넥트 링크가 포함되어 있으며, 링크를 통해 구매가 이뤄지면 일정 수수료를 받을 수... 세부는 예약할 숙소에 맞춰 바꿔 주세요. 공식 자료에서 찾지 못한 정보는 방문 전 확인으로 표시했어요. 요약 · 지금... 이 밖에 마법 성냥과 꿈꾸는 밤, 어린이 캐릭터 뮤지컬 로티스 페어리테일 매지컬 타임(공연 10분 전 입장)도 있어요...",
+   "url": "https://blog.naver.com/snakeleg/224517314806",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "상호 : 그린플레임커피 주소 : 대전 유성구 전민로 10 (전민동 448-10) 전화 : 042-867-5779 ⏰ 영업시간 : 월~금 08:30 ~ 18:00 (방문 전 네이버 플레이스 확인 추천, 베이킹&선물세트 준비 시... 그리고 그저 보기에만 귀여운게 아니라 버터 풍미 진하고 바삭해서 맛까지 보장되고 미리 예약하면 아침 일찍 픽업도 가능하니까 어린",
+   "url": "https://blog.naver.com/lucidzilch/224517311264",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "지하철은 7호선 어린이대공원역 2번 출구에서 299m라고 네이버 플레이스에 나와요. 1975 씨어터 주차 요금과 할인 조건은 공연장 공지로 확인하세요. 1975 씨어터는 서울 광진구 광나루로 441, 옛 능동 어린이회관이에요. 뮤지컬 〈이상한 변호사 우영우〉 캐스팅은 다섯 역이 더블이에요 우영우 · 이준호 · 정명석 · 우광호 · 동그라미 다섯 역은 배우 ",
+   "url": "https://blog.naver.com/mentorjo-/224517063180",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "이브 16:00에는 마술, 성탄절 15:30에는 청소년 뮤지컬이 예정돼 있습니다. 산타까산이 과자 만들기의 접수·비용은... 홈페이지에서 12월 19일 1~7회차 중 하나를 예약합니다. 일반 입장료는 어른 3,000원, 청소년·군경 2,000원, 어린이 1... 두 공연권에 정원 입장과 식사가 포함되며 네이버 예약은 12월 22일 마감입니다. 무료 주차장은",
+   "url": "https://blog.naver.com/life_ondo/224517268070",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "1일권 요금과 나이 기준 디즈니랜드: 2026년 12월 공식 사이트 기준으로 날짜 지정 1일권은 일반(General Admission) HK$669부터, 어린이(3~11세)·시니어(60세 이상) HK$499부터입니다. \"부터... 공식 사이트 공연 목록에는 낮 퍼레이드 \"Friendtastic!\" 퍼레이드, 야간 공연 \"Momentous\", 뮤지컬 \"미키와",
+   "url": "https://blog.naver.com/tourblox_official/224517234871",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "✔ 크리스마스 퍼레이드와 개막 축하공연 ✔ 가족 뮤지컬 갈라 '산타빌리지, 소원상자가 사라졌다' ✔ 국악과 발레의 만남 '윈터 판타지' ✔ 산타 선물 배송 대작전... 28(일) 장소: 대구 달서구 두류공원로 200 입장료: 유료 (한국관광공사 안내 기준 종일권 어른 49,000원, 야간권 17시 이후 어른 35,000원 · 청소년/어린이 33,000원) ",
+   "url": "https://blog.naver.com/maisonbom/224517219472",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "영어·어린이 전용 프로그램을 별도 운영하며, 일반 해설 투어는 한국어 단일 언어와 전 연령 통합 진행이 기본이에요 · 몰입형 투어는 '창경궁 기담', '경복궁 피의 역사' 등 드라마틱한... 예약은 주로 타임크로싱 공식 홈페이지, 네이버쇼핑, 마이리얼트립, 클룩 같은 온라인 플랫폼을 통해 사전에 진행되며, 정해진 일정에 맞춰 참여하는 구조예요. 반면 국가유",
+   "url": "https://blog.naver.com/timecrossing/224516861707",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "실제 대한항공 비행기 내부 체험부터 뮤지컬까지, 항공우주박물관 50% 할인 이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다. 안녕하세요!... ⚠️ 예약 전 알아두면 좋은 꿀팁 항공기 체험과 뮤지컬은 회차별 운영시간이 다릅니다. 어린이와 성인의 티켓 구매 조건을 확인하세요. 미취학 아동의 보호자 동반 규정을... 새 창",
+   "url": "https://blog.naver.com/skymylush/224516858699",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "클래식과 가곡, 뮤지컬과 동요까지! 다양한 음악으로 세대를 잇고, 음악의 감동을 이웃을 위한 나눔으로 이어가는... 30.(수) 19:30 장소 시흥시청 늠내홀 예약방법 네이버 예약 예약 바로가기 < > 관람료 전석 10,000원 ⭐ 티켓 수익금은... 플룻 신주용 ※ 특별출연: 어린이 중창단 별빛키즈하모니 카드뉴스 한 눈에 보기 문의 ☎ 010-****-",
+   "url": "https://blog.naver.com/siheungblog/224516764412",
+   "engine": "naver_blog",
+   "query": "유성 어린이 뮤지컬 네이버예약",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "중학생 이상 25,000원 15,000원 초등학생 및 우대자 20,000원 15,000원 미취학 아동 무료 보호자 동반 상품권과 교환권... 온라인 예매 시작일과 예약 방법은 2026년 12월 20일 이후 공지될 예정입니다. 주말에는 이른 아침 현장 발권이 마감된... ✔️ 운영 : 14:00~22:00 ✔️ 매주 월요일 및 신정·설·추석 당일 휴관 ✔️ ",
+   "url": "https://blog.naver.com/kjjang5462/224517737245",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "참여 대상은 어린이와 초등학생이며, 예약을 마친 가족은 신청한 날짜와 회차, 제작 품목을 미리 확인하는 것이 좋습니다. 예약 마감과 취소 기한 공식 예약 기간은 2026년 12월 11일... 서울시설공단 어린이대공원 공식 행사 일정에 따르면 12월 19일과 20일 오전 11시부터 오후 4시까지 후문 일대에서 프리마켓과 버스킹 공연 등이 진행될 예정이며, 이",
+   "url": "https://blog.naver.com/ddobot17/224517929102",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "• 어디서 누구와 - 대전 국립중앙과학관 과학기술관·자연사관 일원, 유아부터 초등학생까지 온 가족 실내 나들이로... 과학기술관·자연사관·어린이과학관 등 상설관 무료 입장 • 방탈출 체험 별도 참가비 및 사전 예약 여부: 공식 공지... 필요 ★★☆☆☆ (초등 이상 추천) 시내버스 (지하철 환승 포함) 정부청사역 등에서 301·318·604번 등 환승...",
+   "url": "https://blog.naver.com/shffjrkwkwnakfdp/224513330797",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "방문하는 가족에게 추천합니다. ② 버스킹 및 문화공연 ✔ 전문 공연시간 : 오후 6시 ~ 오후 7시 ✔ 아마추어 공연팀 장소 제공... 어린이는 보호자와 함께 안전요원의 안내에 따라 참여하는 것이 좋습니다. 6. 온천천 빛축제 푸드트럭 운영시간 및 먹거리 가격 겨울 축제에서 빼놓을 수 없는 즐거움이 바로 따뜻한 먹거리입니다. 이번 축제에서는 수안초등학교 앞",
+   "url": "https://blog.naver.com/sk_lawyer/224517180369",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "성인이나 초등학생 대상 무대처럼 설명이 길거나 전개가 빠르면 어린 아이들은 금세 흥미를 잃기 쉽고, 반대로 자극적인... 아이들의 웃음소리 유아기의 정서적 특성과 인지 눈높이에 맞추어 진행 호흡을 조율한 광주·나주·화순 유치원 마술공연... 아이들의 눈높이에 맞춘 무대 계절 특별활동 행사 새봄컴퍼니는 어린이날 기념 무대와 가족 초청 행사, 계절 특별활동, ",
+   "url": "https://blog.naver.com/bizzz11/224517839060",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "전시 내용부터 주요 유물, 입장료, 할인, 예매 방법, 도슨트까지 방문 전에 알아두면 좋은 내용을 살펴보겠습니다. 1.... ④ 니카라와 가족상 공물 창고 서기관의 감독관이었던 니카라와 아내, 아들의 모습을 함께 표현한 조각입니다. 왕이나... 전시 자문에는 한국이집트학연구소장 곽민수 소장이 참여했으며, 모바일 오디오가이드도 제공됩니다. 연합뉴스+1 5. ",
+   "url": "https://blog.naver.com/amugeona-up/224516909897",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "방문 전 꼭 챙겨야 할 준비물 & 예매 꿀팁] 가장 먼저 말씀드리고 싶은 건 두 가지입니다. 첫째, 발바닥 전체가 미끄럼방지 처리된... 구미어린이놀이터 #구미유아놀이터 #구미초등학생놀이터 #구미비오는날가볼만한곳 #구미겨울실내데이트 #구미아이랑갈만한곳 #구미핫플 #구미공단키즈카페 #광평동키즈카페 #신평동키즈카페 #인동키즈카페 #구미가족나들이 #아이와함께..",
+   "url": "https://blog.naver.com/hwangsm79/224517693428",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "건물은 지상 3층과 지하 공간으로 구성되어 있으며, 전시실 외에도 교육실과 공연장, 가족쉼터 등 여러 편의시설을 갖추고... 찾는 가족 유아부터 초등학생까지 즐길 수 있는 체험 공간을 찾는 분 과학과 예술을 놀이로 경험하게 해주고 싶은 부모님 비 오는 날이나 추운 날에도 즐길 수 있는 어린이 체험관을 찾는 분 자주 묻는 Q & A Q1. 서울상상나라는 성인",
+   "url": "https://blog.naver.com/chinwoo88/224516452884",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "재즈와 어쿠스틱, 프렌치 샹송, 시티팝, 라틴 음악, DJ 공연 등 총 11팀 아티스트가 참여하며 행사 기간 매일 다양한 라이브 무대를 선보여요. 12월 18일~20일 마지막 회차 공연 일정... 일반 입장권은 현장 구입 시 1인 10,000원이며, 공식 홈페이지에서 온라인으로 예매하면 8,000원에 이용할 수 있어요. 초등학생 이하는 무료로 입장할 수 있",
+   "url": "https://blog.naver.com/seoul-lee1m/224517638513",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "공연과 장터를 둘러보는 일정인지, 만들기 수업까지 참여하는 일정인지 먼저 정해 보세요. 이해를 돕기 위한 창작... 클래스 어린이 및 초등학생, 보호자 동반 필수 문의 공원 운영팀 02-450-9311 / 체험 02-323-2053 2. 지하철로 가는 법과 출입구... 공연 시간표와 세부 입장 조건은 현장 안내를 확인해야 합니다. 겨울 야외 행사라 유아 동",
+   "url": "https://blog.naver.com/didznal3/224517628231",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "세계아동미술대회는 한국미술교육학회가 주최하고 한국학생미술교육연구회가 주관하는 어린이 미술대회예요. 올해 상반기 제98회 공고를 보면 5세(한국 나이)부터 13세, 초등학교 6학년까지 어린이가 학교·미술학원 같은 단체를... 이런 분께 추천해요 · 그림 그리기 좋아하는 초등학생 : 또래 친구들이 그린 우수작품을 한자리에서 볼 수 있어요.... 새 창 열림",
+   "url": "https://blog.naver.com/woongsmeta/224517600235",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "시행 공연계 부정예매 단속의 출발점 문체부가 2026년 12월 14일에 공개한 100일 실적을 보면 일평균 암표 신고가 전년의 약 21배 수준으로 뛰었는데요. 신고 제도가 바뀌고 팬들의 참여가 늘어난 영향이 함께 섞인 숫자이긴 하지만, 그만큼 온라인 암표 감시망이 촘촘해졌다는 신호로 받아들이셔야 해요. 특히 2025년 7월 데이식스 팬미팅 당시에는 학생증.",
+   "url": "https://blog.naver.com/5minsnack/224517551999",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "방법, 예매처가 공식 홈페이지를 통해 안내될 예정입니다. 홍보마당 주말이나 가족 여행 일정을 계획하고 있다면 해당... 중학생 이상 25,000원 15,000원 상당 우대 대상자 20,000원 15,000원 상당 초등학생 미만 무료 별도 제공 없음 얼음낚시와 루어낚시, 산천어 맨손잡기에는 위 체험료 기준이 적용됩니다. 다만 맨손잡기는 14세 이상부터 참여할",
+   "url": "https://blog.naver.com/jehohanan/224517407933",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
+  {
+   "title": "카카오톡으로 KTX 승차권을 예매하고, 거실에서 TV를 보다가 필요한 생활정보를 찾아보는 것도 가능합니다. 2026년 12월... 에이닷올 전화번호는 1532-1000 휴대전화에서 평소 전화를 걸듯이 1532-1000 번호를 입력해 전화를 걸면 됩니다. AI가 연결되면... “초등학생 자녀가 받을 수 있는 교육비 지원 제도를 알려줘.” “겨울방학 돌봄 프로",
+   "url": "https://blog.naver.com/hsk8341/224517511395",
+   "engine": "naver_blog",
+   "query": "대전 어린이 참여공연 초등학생 가족 예매",
+   "first_seen": "2026-12-16T01:07:53+09:00"
+  },
   {
    "title": "대전문화재단 차세대 artiStar 하은비, 피리 독주회 개최 - 충청메트로",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OdDgtb19WRkhwQl84QXVqU2pDQ25aUjJ6ZzJJcHlfVGhlRjV5ZERNaVU1bHZ3SktZRFIzaWtycERvMkNya0Z3Ujh6M29HTjEyOFMyQ2p5REhiMjJBVkNlODU2LUlUek5ubnFR?oc=5",
@@ -20274,963 +21204,39 @@
    "engine": "naver_cafe",
    "query": "대전 어린이 공연 무료 예약",
    "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "마켓 관람과 공연 관람에는 참여권이 필요하지 않다. 다만 일부 체험은 별도 비용이 발생한다. 미션투어에 참여하는 사람만 참여권을 구매하면 되며, 동행하는 가족과 36개월 미만 영유아는 무료다. 참여권과 사전예약 혜택 사전예약은 네이버 예약을 통해 진행된다.... 먹구름 고양이 꾸물냥이 잠든 뒤 색을 잃은 마을이라는 설정은 어린이도 쉽게 이해할 수 있도록 구",
-   "url": "https://cafe.naver.com/gyeongnamzine/1435?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imd5ZW9uZ25hbXppbmUiLCJhcnRpY2xlSWQiOjE0MzUsImlzc3VlZEF0IjoxNzk3MzIyMjQyODEwfQ.7qHJJ6AsolBB7nqJIdvimoLd_bJrAXZOvS-4MG5ynJ0&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "15 화학물질안전원-한국생명공학연구원, 연구실 화학안전 강화위해 손잡는다 ▷ 반도체 연구실 화학사고 예방을 위한 전문기관 간 협력체계 구축 ▷ 화학안전관리 강화로 안전한 연구환경 조성 기후에너지환경부 소속 화학물질안전원(원장 박봉균)은 한국생명공학연구원(원장 권석윤)과 12월 15일 한국생명공학연구원(대전 유성구 소재)에서 반도체 연구실의 화학안전 관리 강",
-   "url": "https://cafe.naver.com/jungamironware/22191?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imp1bmdhbWlyb253YXJlIiwiYXJ0aWNsZUlkIjoyMjE5MSwiaXNzdWVkQXQiOjE3OTczMjIyNDI4MTB9.Qfc2VT_Gdy5dTMuOuf3VpQ8SQhE9IMcRHzWfYR4JhbI&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "청년 무료 생활체육 프로그램 참가자 모집 오늘부터 12월 28일까지 신청받습니다. 화성시청년지원센터에서 2027년 1월부터 청년들의... 전시실, 미술도서실, 교육실, 어린이놀이터, 카페와 야외전시공간 등이 들어섭니다. 사업 추진 기간은 2029년까지이며, 정확한... 봉담도서관·시립도서관과 문화관광재단 공연장 홈페이지는 직접 접속에 실패하여 통합예약에서 ",
-   "url": "https://cafe.naver.com/bongdamkorea/115440?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJvbmdkYW1rb3JlYSIsImFydGljbGVJZCI6MTE1NDQwLCJpc3N1ZWRBdCI6MTc5NzMyMjI0MjgxMH0.x3FFXz9t7_XEXPKNEE-g1ejY8KNaLvC2Sj041M8nR2g&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "* 일정: 2026년 12월 31일(목) 15:30 ~ 2027년 1월 1일(금) 00:30 (예정) * 주요 내용: 대형 야외 콘서트, DJ 공연, 신년 카운트다운 (공공... 사전 예약이 필수이며, 바 구역은 21시 이후 만 18세 미만 출입이 제한됩니다. VinWonders Nha Trang(빈원더스 나트랑)은 혼째섬에서... 31일 어린이 스탬프 투",
-   "url": "https://cafe.naver.com/mindy7857/5582450?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1pbmR5Nzg1NyIsImFydGljbGVJZCI6NTU4MjQ1MCwiaXNzdWVkQXQiOjE3OTczMjIyNDI4MTB9.DEXk_AKPv9m_BFB9lnGb0vVgAtcamNaK2bjG2lzKBHE&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "DDP는 오늘 빛 공연이 없습니다. 12/17 개막 전까지 크리스마스 포토존만 운영하니, DDP를 저녁 코스로 잡았다면 12/17 이후로... 《구정아: 우스모스》~12/27(단일 18,000원·통합 25,000원), 사전예약(14일 전~, 1인 4매). 월 휴관. · 전쟁기념관 — 운영 09:30~17:40(입장 17:00), 무료. 〈'25–'26 특별",
-   "url": "https://cafe.naver.com/tcstourguide/2068?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRjc3RvdXJndWlkZSIsImFydGljbGVJZCI6MjA2OCwiaXNzdWVkQXQiOjE3OTczMjIyNDI4MTB9.69hnV1NahR7zMNhE_NLO2_Fep0ESMG5hnM74QHR0fmU&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "주위를 잘 둘러보면 국가에서 운영하거나 공공기관에서 운영하는 문학관, 박물관, 미술관, 과학관, 전시관 등은 대부분 무료로... 홈페이지에서 사전 예약을 통해 프로그램에 참여할 수 있습니다. 자녀의 진로와 적성, 관심과 흥미를 파악하기 위해 꼭 방문하기를... 독서의 세계로 빠지는 시간 여행, 국립중앙도서관 / 국립어린이청소년도서관 자녀가 독서에 관심이 많",
-   "url": "https://cafe.naver.com/visangmomntalk/179863?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InZpc2FuZ21vbW50YWxrIiwiYXJ0aWNsZUlkIjoxNzk4NjMsImlzc3VlZEF0IjoxNzk3MzIyMjQyODEwfQ.1VovJH-9XovnEb8jF9XkeSNfuHW2BqMb1LPvAhr0oOo&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "두바이 여행 중 아이와 함께 페스티벌 베이에 간다면, DSF Nights 무료 등록 콘서트를 가족 저녁 일정의 중심으로 두기 전에 입장할... 그날 프로그램을 열어 어린이 참여 가능 여부, 시간, 유료 표나 별도 예약 여부를 각각 보면 충분해요. 아이가 밤에 일찍 자는 가족이라면 저녁 식사와 짧은 수변 산책만 정해 두고, 여유가 있으면 공연을 추가하는 편이",
-   "url": "https://cafe.naver.com/dailytour1/5177?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRhaWx5dG91cjEiLCJhcnRpY2xlSWQiOjUxNzcsImlzc3VlZEF0IjoxNzk3MzIyMjQyODEwfQ.ati8AC1eTZwnmyOBmPax-ak2JrMMjRGAC8QjTqA8mL4&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "대전 유성온천은 무료 족욕체험장도 마련되어 있어 부담 없이 온천 여행 분위기를 느껴볼 수 있답니다. 5. 경북 온천 여행 추천 5곳 울진 덕구온천 울진 백암온천 청송 솔샘온천 문경 문경온천 경주 보문온천... 입장료 및 주말·공휴일 요금 영업시간과 정기휴무일 겨울철 노천탕 운영 여부 가족탕 예약 가능 여부 수영복 및 수영모 착용 규정 어린이 입장 가능 연령",
-   "url": "https://cafe.naver.com/7dutyfree/65266?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjdkdXR5ZnJlZSIsImFydGljbGVJZCI6NjUyNjYsImlzc3VlZEF0IjoxNzk3MzIyMjQyODEwfQ.tjCWOWUNR-RO2oR7zSa6qKfB3udw5PmjgdLrFNb2yNo&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "특히 대전, 광주, 부산 지역에 계신 팬분들은 앞으로 공개될 공연 일정도 꼭 체크해 보세요. 내 밥을 먹고 자라는 나만의 고양이 다머거찌 출시 전 사전예약중!! 사전예약 해주시면 한정판 배경을 무료제공 받을수 있어용! https://soulboundpets.com 내가 만든앱ㆍ내가 발견한 앱을 화면과 영상으로 미리보고 평점과 버그 제보ㆍ댓글로 이야기 하는 ",
-   "url": "https://cafe.naver.com/zilm/269?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InppbG0iLCJhcnRpY2xlSWQiOjI2OSwiaXNzdWVkQXQiOjE3OTczMjIyNDI4MTB9.aAPh3Iukve2Si_h9H3fkzKXN6mtD-pr3i4yL0lfkGeU&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "사전예약 육거리야시장 윈터페스타 ▪ 일시 : 12. 19.(토), 12. 25.(금) ▪ 장소 : 육거리야시장 ▪ 크리스마스 포토존, 온누리상품권 지급 이벤트, 산타 경품 이벤트, 한강라면 무료 쿠폰 증정 등 청주시립교향악단 송년음악회 Finale 2026 ▪ 일시 : 12. 17.(목) 19:30 ▪ 장소 : 청주예술의전당 대공연장 ▪ 아름다운 클래식 선",
-   "url": "https://cafe.naver.com/cjjeil043/7014?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNqamVpbDA0MyIsImFydGljbGVJZCI6NzAxNCwiaXNzdWVkQXQiOjE3OTczMjIyNDI4MTB9.t-cMPU7L4cZOeTdF2tVf9ISid1IhoCSCzxjEYY_JvZ8&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "· 30분 이내 출차: 무료 · 전시 관객: 3시간 4,000원 · 주말·공휴일 혼잡 할증 시: 6,000원 예술의전당 전시 주차요금은 공연과 전시가 겹치는... 카카오 예약하기, 놀티켓 중 골라서 예매할 수 있어요. Q. 예술의전당 와일드스미스 주차요금은 얼마인가요? A. 음악당 주차장 기준 30분 이내 무료, 전시 관객은 3시간 4,000원이에요. 주말",
-   "url": "https://cafe.naver.com/firenote/389?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZpcmVub3RlIiwiYXJ0aWNsZUlkIjozODksImlzc3VlZEF0IjoxNzk3MzIyMjQyODEwfQ.VS1z6pMqVmYTv53UdDCzBY14gKkxaTvXzZ78pwO22Fs&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "12세미만 어린이 무료 (하겐다츠아이스크림 무한대로 ㅎ, 게,랍스터,굴등 실컷먹어요) 저녁에 무료제공되는 스모어쿠키 맛있어요 풀사이드바: 저녁공연 바다보며 즐기기에 넘 좋았어요 화덕피자 소문대로 맛있었어요 ㅎ 저녁에 식은거 먹었는데도 괜찮았어요 ㅎ ■단점:창문은 있는데 문이 안 열리고 주차장뷰ㅜㅜ 사람들이 물 많이 쓰는 시간대에 물이 시원하게 안 나와요ㅜㅜ",
-   "url": "https://cafe.naver.com/guamfree/3020277?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imd1YW1mcmVlIiwiYXJ0aWNsZUlkIjozMDIwMjc3LCJpc3N1ZWRBdCI6MTc5NzMyMjI0MjgxMH0.7-rgC7piHJi_VRjPYTDVOvlfZSuQyJiotWIkoot79mo&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "제2차 세계대전 이후 극동 국제군사재판소와 난징군사재판소의 조사와 판결에 따르면, 학살 당시 일본군에 의해 20만에서 30만 명이 넘는 중국 민간인과 전쟁포로가 살해되었다는 결론이 내려졌다. 첫 달 동안 약 2만 명의 중국 여성이 일본군에 의해 강간당하고 살해되었고, 난징 건물의 3분의 1이 일본군에 의해 방화되었다[14] [15][16][17]. 학살에 ",
-   "url": "https://cafe.naver.com/dhleepaul/30398?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRobGVlcGF1bCIsImFydGljbGVJZCI6MzAzOTgsImlzc3VlZEF0IjoxNzk3MzIyMjQyODEwfQ._sbug_aPVcu32JXEFsnnyu-YH68u8l2u30uGIPWRxp4&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "다만 축제 입장이 무료라고 해서 모든 체험과 판매 상품이 무료라는 의미는 아닙니다. 체험별 참가비와 운영시간, 사전예약 여부 등은 현장 안내나 공식 행사 공지를 확인해야 합니다. 4. 크리스마스와... 두꺼운 외투 장갑과 목도리 핫팩 걷기 편한 신발 휴대전화 보조배터리 어린이 방한용품 야외 공연이나 퍼레이드는 기상 상황에 따라 변경될 수 있으므로 출발 전 ",
-   "url": "https://cafe.naver.com/redekpvg/1288?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJlZGVrcHZnIiwiYXJ0aWNsZUlkIjoxMjg4LCJpc3N1ZWRBdCI6MTc5NzMyMjI0MjgxMH0.IlbW4IS-uoCRPCCgkyIQNguAS25sFxsnZtKGiUgZL7w&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "이후 티엘레-빙클러 가문이 제2차 세계대전이 끝날 때까지 거주했습니다. 모슈나 성의 가장 큰 특징은 한 가지 건축 양식으로... 입장이 무료로 표시되어 있으며, 빛의 공원 행사는 별도 티켓을 구매해야 합니다. 가격과 운영 시간은 변경될 수 있으므로 예약... 온라인 예매: 모슈나 성 공식 티켓 페이지 공식 안내: 모슈나 성 방문 정보 할인 요금은 어린이·학",
-   "url": "https://cafe.naver.com/archeagewer/28246?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFyY2hlYWdld2VyIiwiYXJ0aWNsZUlkIjoyODI0NiwiaXNzdWVkQXQiOjE3OTczMjIyNDI4MTB9._Erz7rvVke0lE1P3-pW5tqIoIO88UkDpUqlBWf9hiSE&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "어린이 놀이터와 미니 골프, 정원 미로, 스포츠 코트까지 갖춘 '더 파크'에서는 온 가족이 함께 신나서 시간을 보낼 수 있어요. 체크인할 때 받는 웰컴 아이스크림과 아이스크림 바도 아이들이 특히 좋아할 거예요. 야간 공연 밤에는 세일링 클럽 푸꾸옥에서 매일 저녁 8시 서커스 쇼, 9시 파이어 쇼가 열려요. 호텔 안에서 특별한 밤을 즐겨보세요. 호텔 부대시설",
-   "url": "https://cafe.naver.com/vinpearl/583900?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InZpbnBlYXJsIiwiYXJ0aWNsZUlkIjo1ODM5MDAsImlzc3VlZEF0IjoxNzk3MzIyMjQyODEwfQ.0Ewv2imRYkG7nKV1u4Aru0dHOBp0sjfmoKikzv9V0qA&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "관람료 : 무료 공연시간 : 약 15분 일반적인 공연시간 : 20:00 / 21:00 일부 요일에는 추가 공연이 진행됩니다. 추천 관람장소 : 마리나베이 샌즈 이벤트 플라자 ※ 특별행사와 기상상황에 따라... 2일차 A코스 – 센토사섬 유니버설 스튜디오 포함 ━━━━━━━━━━━━━━━━━━ 어린이 동반 가족여행 및 놀이기구를 좋아하는 여행객에게 추천합니다",
-   "url": "https://cafe.naver.com/jejusch/160297?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplanVzY2giLCJhcnRpY2xlSWQiOjE2MDI5NywiaXNzdWVkQXQiOjE3OTczMjIyNDI4MTB9.FBSIyPiSz9-8a-zzgbpoBbNzN75nXPyuk0nZJ4rtA3U&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "대구, 부산, 대전, 광주, 제주 5개 도시의 미술관과 박물관 15곳을 골랐습니다. 1. 대구 전시 장소 기간 달구벌: 이어진 터전, 펼쳐진 세계... 부산현대미술관은 무료입니다. 12월 19일과 20일에는 버려진 플라스틱과 자연 재료로 리스를 만들고 나무를 심는 프로그램이 열립니다. 어린이 동반 가족 30팀을 받고, 부산시 통합예약에서 미리 신청합니다. ",
-   "url": "https://cafe.naver.com/tantcollector/2059?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRhbnRjb2xsZWN0b3IiLCJhcnRpY2xlSWQiOjIwNTksImlzc3VlZEF0IjoxNzk3MzIyMjQyODEwfQ.KlQVlGNPKwbSLnq9NQZ48ymSVye8CcO8_9z2cyeJgB4&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "제주 겨울 가족여행 3박4일 맞춤 추천코스 ｜해비치 리조트 3박 ｜우도·유람선·공연·아이들 체험·어머님을 위한 고품격 맛집 세계의제주 무료 맞춤 여행코스 안내... 20,000~22,000원 어린이 : 약 18,000~20,000원 5인 가족 예상 관람료 : 약 113,000~117,000원 문의전화 : 064-787-2258 온라인 사전예약 할인도 비교해",
-   "url": "https://cafe.naver.com/jejusch/160296?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplanVzY2giLCJhcnRpY2xlSWQiOjE2MDI5NiwiaXNzdWVkQXQiOjE3OTczMjIyNDI4MTB9.co572QFBGFh9DdL5uQmfVoJMDCjVcOWE1HlH5edFkxc&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "하니 예약하실 때 참고하세요! 크리스마스 이브엔 무료 콘서트! 12. 24.(목) 18:00~19:30 송하예 · 김첼로 밴드 · 레디스 · 킹스밴드 출연... 캠핑을 하지 않아도 누구나 무료 관람 가능해요! 따뜻~한 에어돔 안에서 추위 걱정 없이 관람 가능! 아이들이 좋아할 특별 프로그램도 가득! 크리스마스 소원길, 특별공연, AR 산타 방탈출, 어린이 ",
-   "url": "https://cafe.naver.com/momspanggju/4690891?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vbXNwYW5nZ2p1IiwiYXJ0aWNsZUlkIjo0NjkwODkxLCJpc3N1ZWRBdCI6MTc5NzMyMjI0MjgxMH0.zba3wkPk1LpqkaFGuK2vQVfjlpEF-UUSmygqZD6PR-8&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "일반적인 공연시간 : 오후 20:00 관람료 : 무료 추천 관람장소 : 침사추이 해안 산책로, 스타의 거리 ※ 기상상황과 특별행사에 따라 변경되거나 취소될 수 있습니다. ※ 첫날 피크트램 대기시간이 길... 이후 – 예약한 홍콩행 페리 탑승 22:30~23:00 – 홍콩 호텔 복귀 예상 ▶ 마카오 주요 관광지 상세안내 ① 세나도 광장 포르투갈풍 건축물과 물",
-   "url": "https://cafe.naver.com/jejusch/160294?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplanVzY2giLCJhcnRpY2xlSWQiOjE2MDI5NCwiaXNzdWVkQXQiOjE3OTczMjIyNDI4MTB9.517mNmgaVUlvhhWyMd4bfijKP_KxKV4rb55YeuL_LbI&q=%eb%8c%80%ec%a0%84%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b3%b5%ec%97%b0%20%eb%ac%b4%eb%a3%8c%20%ec%98%88%ec%95%bd&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "1대1 대전을 펼친다. 대기 줄에는 최대 30명까지 설 수 있으며, 시청자는 무료로 참여할 수 있다. -튀르키예의 1인 개발자 Ekin가 개발한 'IRON CURTAIN CALL... 이번 놀이북은 미취학 아동과 초등학교 저학년인 5~9세 어린이를 주요 대상으로 기획됐다. '고양이와 스프' 특유의 아기자기한 일러스트와 따뜻한... 새 창 열림",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63177",
-   "engine": "naver_news",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "이은결 30주년 〈ONE OF ONE〉 ✅장소: 고양어울림누리 어울림극장 ✅기간: 2026.12.24~12.26 ✅공연시간: 120분 ✅관람연령: 6세 이상 ✅티켓: VIP 110,000원 / R 88,000원 / S 66,000원 어린이 공연이라고 하면 대부분 캐릭터 뮤지컬이나 동화 이야기를 떠올리게 되는데요. 이번에는 조금 색다른 공연도 추천해 봐요. ",
-   "url": "https://blog.naver.com/jmax0311/224516656809",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "글·사진 © 레아린 지난번 고양어울림극장에서 뽀로로타요 뮤지컬을 관람한 이후 한 가지 확신이 생겼어요. 아, 우리 딸은 이런 걸 좋아하는구나. 놀이기구를 타거나 다른 무언가를... 주말마다 아이랑 어디를 가야 하나 뭘 해주면 좋아할까 고민했는데 앞으로는 어린이 뮤지컬 일정도 부지런히 챙겨봐야겠어요. 그나저나 다음 공연 갈 때는 응원봉부터 챙기자. 파란색도.",
-   "url": "https://blog.naver.com/nomadmk/224516568531",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "· 어린이체험실: 무료, 7일 전 예약 6. 대전시립박물관 특별전 <조선 선비 인생게임> · 기간: ~2027. 3. 31. / 무료 [충청권] 겨울방학 공연 1. 대전예술의전당 · <지브리 & 디즈니 영화음악 오케스트라 콘서트> 2027. 1. 9. · <월드... 대전평송청소년문화센터 가족 뮤지컬 <사과가 쿵!> · 기간: 2027. 2. 20. ~ 2",
-   "url": "https://blog.naver.com/losttime84/224516389881",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "서울 도심과 한강, 잠실에서 12월 18일 ~ 20일에 실제로 여는 축제·마켓·공연 8곳을 공식 안내로 확인했어요. · 12월 18일(금) — 구름 조금, 최고 3도·최저 -1도, 강수 0% · 12월... · 기간 — 2026년 12월 17일(목) ~ 12월 31일(목) · 시간 — 일~목 18:00~22:00 / 금·토, 12월 24~25일 23:00까",
-   "url": "https://blog.naver.com/jjunipapapa/224515104963",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "홍성가족어울림센터 크리스마스 공연 공연장에는 크리스마스 시즌 분위기를 담은 무대와 가족 단위 관객이 함께할 수 있는 객석이 마련됐습니다. 어린이집·유치원 행사, 육아종합지원센터와 가족센터 프로그램, 관공서·문화시설의 시즌 기획공연처럼 아이와 부모가 함께 보는 공연에서는 짧은 집중 시간 안에도 장면이 계속 바뀌는 구성이 중요합니다.... 새 창 열림",
-   "url": "https://blog.naver.com/madeindonggam/224515052908",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(토) 06:30 ○ 2026 순천만 흑두루미 탐조과 장 (15인) 순천만습지관광과 10:00 ○ 제25회 순천시장배 호남권 탁구대회과 장 (1,200인) 팔마실내 체육관 체육산업과 10:30 ○ 순천 어린이 독서회_은 경 작가와의 만남과 장 (48인) 기적의도서관 강당 도서관운영과 13:00 ○ 순천 평화의 소녀상 건립 10주년 기념 평화 글쓰기, 그리기",
-   "url": "https://blog.naver.com/inhyangin/224514964558",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "여러분이라면 이번 크리스마스에 아이와 어떤 공연을 보러 가시겠어요? #경기도크리스마스공연 #경기도마술쇼 #어린이서커스매직쇼 #시흥아이와가볼만한곳 #과학에빠진마술사 #수원AK홀 #수원어린이공연 #이은결마술쇼 #고양어울림누리 #크리스마스가족공연 #초등학생공연 #경기도연말공연새 창 열림",
-   "url": "https://blog.naver.com/redblood0827/224514566067",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "대구어린이세상 꾀꼬리극장 - 12/12(토)–13(일) | 서울 | 영등포아트홀 - 12/19(토)–20(일) | 대전 | 평송청소년문화센터 - 12/25(금) | 창원 | 창원 3.15아트센터 대극장 - 1/16(토)–17(일) | 진주 | 경남문화예술회관 대공연장 - 1/23(토)–24(일) | 구리 | 구리아트홀 코스모스 대극장 - 1/23(토)–24",
-   "url": "https://blog.naver.com/record_something_0/224514527654",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "크리스마스에는 가족이나 연인, 친구들과 특별한 추억을 만들고 싶지만 공연 티켓과 관광지 입장료까지 생각하면... 2026년 축제 주제는 '함께 그리고 어울림'입니다. 주요 볼거리 대형 크리스마스트리 분성광장과 김해시민의 종 일원에... 추천 대상 : 어린이 동반 가족 5. 창원 창동눈꽃축제｜무료 크리스마스 거리 나들이 행사명 : 제7회 창동눈꽃축제 기간..",
-   "url": "https://blog.naver.com/desk555/224513935584",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "LP·CD·악보 등 음악 특화 자료 열람, 턴테이블과 헤드폰을 이용한 개별 청음 공간, 미니 공연장, 연습·창작 스튜디오 등을... 공립 박물관이라 상설전시, 기획전시, 1층 어울림홀 모두 입장료 없이 이용할 수 있습니다. 단, 도서관처럼 책을 집으로 빌려 가는 관외 대출은 불가하고 관내 열람만 가능합니다. 취학 전 어린이를 위한 공간인 ‘북키움’은 무료이",
-   "url": "https://blog.naver.com/ho_track/224513569864",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "강연이나 공연이 열릴 때를 빼면 누구나 자유롭게 앉아 읽을 수 있습니다. 입장료를 내지 않고도 반나절을 보낼 수 있는 공간이라는 게 이 박물관의 가장 큰 장점이에요. 1층-안내도... · 미디어 라이브러리·어울림홀·북 스튜디오: 예약 없이 이용, 무료. · 북키움(1층): 온라인 사전예약 필수. 단, 취학 전 어린이만 입장 가능. · 단체(학교·기관 15~",
-   "url": "https://blog.naver.com/sosolog7/224513093894",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "12:00~18:00 — 어울림광장 카운트다운을 끝까지 볼 계획이라면 귀가 날짜도 새해로 넘어가요. 공연 시작 시각에 맞추기보다, 예매 화면의 입장·본인확인 안내를 보고 도착 시간을 정하면 됩니다. 어린이·청소년과 함께라면 카운트다운의 20세 이상 조건부터 보세요. 다른 프로그램의 연령과 무료 여부까지 이 조건으로 묶을 수는 없어요. 행사장에 가는 것과..",
-   "url": "https://blog.naver.com/dalnim12_/224505799236",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "성남 공연 일정 자세히 보기 7. 고양｜가족뮤지컬 겨울이야기 12월 25~26일 · 고양어울림누리 별모래극장 오전 11시, 오후 2시, 오후 4시 중 가족 식사 시간에 맞춰 고를 수 있어요.... #경기도어린이공연 #경기도가족뮤지컬 #크리스마스공연 #경기도아이와가볼만한곳 #호두까기인형 #동탄아이와가볼만한곳 #경기겨울나들이새 창 열림",
-   "url": "https://blog.naver.com/redblood0827/224512781198",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "대구생활문화센터 어울림홀에서는 이성우와 올리버 파르타쉬-나이니의 기타 듀오 콘서트가 마련됩니다. 두 연주자가 함께하는 공연이라는 점에서 독주와는 다른 감상 방법을... 어린이도 치료 결정을 이해할 수 있는 범위에서 참여할 수 있습니다. 아이가 아직 원치 않는다고 하면, 지금은 설명만 듣고 다시 이야기할 수 있는지 확인해 보세요. 아이가 울거나 움츠러든...",
-   "url": "https://blog.naver.com/alsdjd256/224512671738",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "아이키·훅 공연, 시민합창단 공연, 점등식 관람료: 무료 서울시 안내에는 오후 6시, 축제 공식 홈페이지에는 오후 7시로 개막 시간이 표시되어 있는데요. 12월 11일 공개된 세부 일정을 살펴보면 오후 6시부터 사전공연이 시작되고, 오후 7시부터 빛의 퍼레이드가 진행됩니다. 따라서 처음부터 개막식을 관람하고 싶다면 오후 6시 이전에 도착하는 것이... 새 ",
-   "url": "https://blog.naver.com/anyddingyouneed/224512453560",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "2026 한강 나이트 사우나 예약 방법, 가격·준비물·뚝섬한강공원 핀란드 사우나 총정리 2026 한강 나이트 사우나 예약 방법부터 이용 가격 확인, 운영 기간, 준비물, 어린이 이용... 한강 핀란드 사우나 체험 프로그램 이번 행사는 단순히 사우나만 이용하는 것이 아니라 휴식과 야경, 먹거리, 공연 등을 함께 즐길 수 있도록 구성됩니다. ① 사우나 ZONE",
-   "url": "https://blog.naver.com/onsumway/224512357504",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "ㅤ 만 14세 미만은 보호자가 등록 ㅤ 만 14세 미만 어린이는 보호자가 사전등록을 해야 합니다. ㅤ 아이 몫을 신청할 때는 신청 화면에 나오는 보호자 정보 입력 안내를 함께... ㅤ 개막식은 오프닝 공연, 공식 개회, 경진대회 주제 영상과 성과·비전 발표, 대표 시상 순서로 진행되고 주요 내빈 기념식과 이벤트로 마무리됩니다. ㅤ 오후 1시 30분부터...",
-   "url": "https://blog.naver.com/newyork26-/224512302819",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "■ 12월 12일 서울윈터페스티벌 개막식 날짜 : 2026년 12월 12일 토요일 시간 : 오후 6시 장소 : 광화문광장 특설무대 주요 행사 : 뮤지컬 갈라쇼, 빛 퍼레이드, 시민합창단 공연... 장갑 등 개인 준비물과 어린이 이용 조건도 방문 전 확인하시기 바랍니다. ■ 서울라이트 DDP, 건물 전체가 초대형 스크린으로 전체 행사 기간 : 12월 11일~",
-   "url": "https://blog.naver.com/mangrim/224512299157",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "일반 현장등록은 1만 원, 13세 이하 어린이는 무료라고 주최 측이 안내했어요. 무료 초대권이나 바이어... 12월 12일 거리공연 특집도 예정돼 있어 야간 나들이에 활용할 수 있습니다. 개별 체험 비용과 공연 시간은 따로... DDP 어울림광장과 아트홀 1층 라운지에서는 12월 10~13일 미디어아트 행사가 열립니다. 서울 공식 관광정보는... 새 창 열",
-   "url": "https://blog.naver.com/calvin1027/224512068215",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "고양시 어린이 뮤지컬 공연 일정 뮤지컬명 뮤지컬 일정 장소 산타클로스와 브레멘음악대 12월 18일 ~20일 현대백화점 킨텍스점 9층 문화홀 겨울왕국: 겨울이야기 12월 25일 ~26일 고양어울림누리 별모래극장 호두까기인형 12월 25일 ~27일 현대백화점 킨텍스점 9층 문화홀 세 공연 모두 24개월 이상 관람할 수 있으며, 크리스마스 전후로 일정이 잡혀 있",
-   "url": "https://blog.naver.com/today_records/224511568989",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "국립과천과학관 어울림홀에서 진행된 가족 뮤지컬을 관람했다. 전국 투어 공연으로 진행되는 작품이었고, 네이버와 예스24에서도 티켓을 판매하고 있어 기대하는 마음으로 방문했다. 어린이 뮤지컬은 아이와 종종 관람하는 편이다. 그동안... 공연 후 폴라로이드 촬영 이벤트 공연이 모두 끝난 후에는 홀 출입구 쪽에서 배우들과 함께 사진을 촬영할 수 있는 이벤트도...",
-   "url": "https://blog.naver.com/i_am_your_mother/224511437828",
-   "engine": "naver_blog",
-   "query": "평송 어울림홀 어린이 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "공원의 가치와 센텀의 미래를 잇는 곳 공원을 가진 새로운 센텀시티 공원 그 이상 부산에 없던 파크라이프 명장 공원 파크뷰, 수영강 리버뷰, 센텀 시티뷰 사계절 바뀌는 힐링 조망권 아파트 공원의 가치와 센텀의 미래를 잇는 곳 BRIDGE TO CENTUM 해운대에 없던 약 78만㎡(23만여 평) 예술 공원 속에 단 1,644세대 브랜드 아파트 단지와 맞닿은 ",
-   "url": "https://cafe.naver.com/dunandfieter/705389?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImR1bmFuZGZpZXRlciIsImFydGljbGVJZCI6NzA1Mzg5LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NH0.83Ut99lfbyHMpcrmcG3g-XAjgxgOHnsQHG0ItDMeWaw&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "크리스마스 인형극을 관람해요 크리스마스를 주제로 한 짧은 인형극을 관람했다. 인형이 등장하자 영아들이 손을 흔들거나 등장인물의 이름을 따라 말했으며, 익숙한 노래가 나오자 몸을 움직였다. 교사는 영아 곁에서 “토끼가 선물을 찾고 있네”라고 짧게 이야기하며 관람을 도왔다. 자리를 벗어나고 싶어 하는 영아는 뒤쪽의 여유 있는 공간에서 보거나 잠시 쉬도록 했다.",
-   "url": "https://cafe.naver.com/kimslow/1204?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtpbXNsb3ciLCJhcnRpY2xlSWQiOjEyMDQsImlzc3VlZEF0IjoxNzk3MzIyMzc0Mzk0fQ.ivw8VwI1DrLKeApySZ2TIe1Hi-p-U9iVtG9U5iWRs8o&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "포켓몬과 화석이라는 친숙한 소재를 통해 두 세계를 함께 만나는 전시로, 어린이와 청소년을 포함한 전 연령이 관람할 수 있다. 온라인 예매는 정가로 진행되며, 할인 대상자는 관련 증빙자료를 준비해야... 2026 함평 겨울 빛축제 함평의 겨울밤을 빛으로 채우는 야간 축제다. 국향대전에서 활용한 대형 조형물과 함평엑스포공원의 야간 경관조명을 활용해 빛과 자연이",
-   "url": "https://cafe.naver.com/gwangjuzine/1171?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imd3YW5nanV6aW5lIiwiYXJ0aWNsZUlkIjoxMTcxLCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NH0.d7o8Q7i7ljXWmNAtKgVMuwBXExXq2ONVlHgsOGbniIc&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 예시) [충청맘] 논산 딸기축제 소식 공유 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만 지켜주시면 더... 모집 안내 ■ 모집 대상 : 5~7세 미취학 어린이 동반 가족 ■ 모집 인원 : 회차당 30명 ■ 신청 기간 : 2026년 12월 14일 오전 10시",
-   "url": "https://cafe.naver.com/ccmomedu/6556?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTU2LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NH0.U_Yg3T4YDcM-YLlop1ReM29ep5xVCviiSI9eZlh7f8M&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 예시) [충청맘] 논산 딸기축제 소식 공유 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만 지켜주시면... 천개의빛천명의캐럴 #청주무료공연 #청주크리스마스 #그림책정원1937 #충북도청 #어린이공연 #가족공연 #크리스마스캐럴 #청주축제 #청주문화행사 #청주아이",
-   "url": "https://cafe.naver.com/ccmomedu/6555?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTU1LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NH0.TehRDb7EoQrCRgwr9roIug-G9M6J8ymAfPSePkTb0rw&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 예시) [충청맘] 논산 딸기축제 소식 공유 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만 지켜주시면... 충남대학교 #생활과학교실 #핸즈온사이언스클래스 #용운도서관 #초등과학 #과학실험 #어린이과학교육 #대학연계교육 #대전교육정보 #대전어린이체험 #초등학생교",
-   "url": "https://cafe.naver.com/ccmomedu/6554?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTU0LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NH0.XjhZS690ces_zQ7PEi7uFK902BwB51bKBsQJRbX_EoU&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 예시) [충청맘] 논산 딸기축제 소식 공유 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만 지켜주시면... 14일 #충청맘 #대전맘 #대전동구맘 #2027겨울방학 #느린학습자 #동물매개치료 #초등학생교육 #대전무료교육 #대전교육정보 #경계선지능 #어린이교육지원",
-   "url": "https://cafe.naver.com/ccmomedu/6553?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTUzLCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NH0.2FpaIO1c1XhWgVn1V5a9DQqo5Hh36gjyzGcrY2HXrss&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만 지켜주시면 더 좋은 카페가 될 것 같아요... 13일 #충청맘 #청주맘 #오창맘 #충북맘 #오창호수도서관 #2026크리스마스 #청주크리스마스 #도서관축제 #어린이인형극 #도서관음악회 #크리스마스오르골 #트리만들기",
-   "url": "https://cafe.naver.com/ccmomedu/6549?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTQ5LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NH0.DMURM7n3Oy1Ebt9BkEb3GCrbZOnG_5HHkXgQgMykpxk&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "15 화학물질안전원-한국생명공학연구원, 연구실 화학안전 강화위해 손잡는다 ▷ 반도체 연구실 화학사고 예방을 위한 전문기관 간 협력체계 구축 ▷ 화학안전관리 강화로 안전한 연구환경 조성 기후에너지환경부 소속 화학물질안전원(원장 박봉균)은 한국생명공학연구원(원장 권석윤)과 12월 15일 한국생명공학연구원(대전 유성구 소재)에서 반도체 연구실의 화학안전 관리 강",
-   "url": "https://cafe.naver.com/jungamironware/22191?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imp1bmdhbWlyb253YXJlIiwiYXJ0aWNsZUlkIjoyMjE5MSwiaXNzdWVkQXQiOjE3OTczMjIzNzQzOTR9.hpgUg0YWAbfNJj9kUHX6Nt-mNI7fU74xAOMyeMUc47k&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "무심천 어린이 썰매장 ▪ 기간: 12. 18.(금) ~ 2027. 2. 12.(금) ▪ 장소: 모충동 청남교 인근 ▪ 보호자 동반 초등학생 이하 어린이 대상 ▪ 무료입장 및 현장 선착순 ⛄ **생명누리공원 눈썰매장... 테마 축제 ▪ 일시 : 12. 19.(토) ▪ 장소 : 오창호수도서관 ▪ 도서관음악회, 인형극, 미니트리·오르골·무드등 만들기 등 ※ 일부",
-   "url": "https://cafe.naver.com/cjjeil043/7014?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNqamVpbDA0MyIsImFydGljbGVJZCI6NzAxNCwiaXNzdWVkQXQiOjE3OTczMjIzNzQzOTR9.QrxWsNhfpnHnR71Fef6amWjOAK2VvbYNilZyepxYbFo&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "이후 티엘레-빙클러 가문이 제2차 세계대전이 끝날 때까지 거주했습니다. 모슈나 성의 가장 큰 특징은 한 가지 건축 양식으로... 매년 봄에는 꽃이 피는 시기에 맞춰 **아잘레아 개화 음악 축제(Azalea Blooming Festival)**가 열립니다. 개화 시기는 날씨에 따라 달라지므로... 온라인 예매: 모슈나 성 공식 티켓 페이지 공식 안내: 모슈나",
-   "url": "https://cafe.naver.com/archeagewer/28246?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFyY2hlYWdld2VyIiwiYXJ0aWNsZUlkIjoyODI0NiwiaXNzdWVkQXQiOjE3OTczMjIzNzQzOTR9.yYqRAOyoq467X6cDi4JKcuOhKHoNs_GML7sLp2RbCxk&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 예시) [충청맘] 논산 딸기축제 소식 공유 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만 지켜주시면 더... ※ 정보 확인일 : 2026년 12월 13일 #충청맘 #충주맘 #충북맘 #2026충주공연 #충주시립우륵국악단 #청소년우륵국악단 #장사익 #충주문화회관",
-   "url": "https://cafe.naver.com/ccmomedu/6532?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTMyLCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.DutANjjOUArPtsvSDBF9E021o2tTNS1jTUNLuQgQVZI&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 예시) [충청맘] 논산 딸기축제 소식 공유 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만... ※ 정보 확인일 : 2026년 12월 13일 #충청맘 #세종맘 #조치원맘 #2026세종공연 #세종클래식 #세종문화예술회관 #AWinterSymphony #겨울음악회",
-   "url": "https://cafe.naver.com/ccmomedu/6530?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTMwLCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.4GeUq19MxtHcOYs_Wf4YhjZG6agC2k5_jYC107qWd6c&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 예시) [충청맘] 논산 딸기축제 소식 공유 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만... ※ 정보 확인일 : 2026년 12월 13일 #충청맘 #천안맘 #아산맘 #충남맘 #2026크리스마스 #크리스마스칸타타 #천안크리스마스공연 #천안예술의전당 #천안연말",
-   "url": "https://cafe.naver.com/ccmomedu/6529?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTI5LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.zzdEX2gxGJXdMsCw9z8sNPXK63KuoRyBrnQXxWADgy4&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 예시) [충청맘] 논산 딸기축제 소식 공유 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만 지켜주시면 더... ※ 정보 확인일 : 2026년 12월 13일 #충청맘 #천안맘 #아산맘 #충남맘 #2026송년음악회 #천안시립교향악단 #천안시립합창단 #천안예술의전당",
-   "url": "https://cafe.naver.com/ccmomedu/6528?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTI4LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.lt4ke6A66IZis1VfMyhniJMf-IJf_xsHg5N1Mc82FwE&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 예시) [충청맘] 논산 딸기축제 소식 공유 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만 지켜주시면... 13일 #충청맘 #천안맘 #충남맘 #아산맘 #2026천안공연 #김동현바이올린 #바이올린음악회 #11시콘서트 #해설음악회 #천안예술의전당 #천안문화재단 #",
-   "url": "https://cafe.naver.com/ccmomedu/6527?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTI3LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.6Twk48DqhSO4z1MQjeL-MGCl8VQE77IStoT1zMwZHWw&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 예시) [충청맘] 논산 딸기축제 소식 공유 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만... 13일 #충청맘 #대전맘 #2026송년음악회 #대전시립교향악단 #베토벤합창 #베토벤교향곡 #대전예술의전당 #클래식음악회 #초등학생음악교육 #청소년음악교육 #어린이클",
-   "url": "https://cafe.naver.com/ccmomedu/6526?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTI2LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.nM0I_lWSG_cjcysOOBTZKunq6pmgvJxR33pjcJ3s8Uo&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 예시) [충청맘] 논산 딸기축제 소식 공유 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만... ※ 정보 확인일 : 2026년 12월 13일 #충청맘 #대전맘 #2026크리스마스 #스테이지M #크리스마스콘서트 #영화음악콘서트 #캐럴콘서트 #대전예술의전당 #어린",
-   "url": "https://cafe.naver.com/ccmomedu/6525?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTI1LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.DFsocnqxq9gXE21hfguc1V4deIdCXnG84_3uJIr9QOw&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "■ 공식 행사 안내 https://daejeon.go.kr/its/ItsdjNormalboardView.do?boardGubun=itsdj01&boardSeq=3999&menuSeq= ■ 문의 및 교통 안내 : 공식 행사 세부 공지 확인 필요 ※ 정보 확인일 : 2026년 12월 13일 #충청맘 #대전맘 #2026크리스마스 #메리한빛크리스마스 #대전한빛탑 ",
-   "url": "https://cafe.naver.com/ccmomedu/6524?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTI0LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.1eQu409uvNb54y3Ypdw3eURu8WIR4pAzGtOb6MzSKMo&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 예시) [충청맘] 논산 딸기축제 소식 공유 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만 지켜주시면... 13일 #충청맘 #대전맘 #꿈돌이스케이트장 #대전스케이트장 #엑스포시민광장 #2026겨울체험 #2027겨울방학 #어린이스케이트 #야외스케이트장 #눈썰매 ",
-   "url": "https://cafe.naver.com/ccmomedu/6523?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTIzLCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.er2CEDNfrJcbcy8-QyikrPSWYkzmPxu1IxDzesAomXY&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "어떤 업체가 대상일까 인증을 받은 곳은 전북·경기·경북·충남·대구·대전·경남 7개 시·도의 20개 업체예요. 이들이 씻는 다회용기는 어린이집 식판, 공공기관 컵, 지역축제 용기, 장례식장 용기, 경기장 용기, 배달·돌봄도시락 용기 등이에요. 어린이집, 음식점, 축제장에서 다회용기를 쓰는 곳이 늘면서 세척·소독 관리가 중요해졌다는 게 식약처 설명이에요. 2.",
-   "url": "https://cafe.naver.com/aljjacoupang/742?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsamphY291cGFuZyIsImFydGljbGVJZCI6NzQyLCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.cflfvtCEa3k1hKKL2jFjs6VdKTGxgFAGqKG6k0Llhao&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "2026-12-14(월) 마감 경품이벤트 108건!! ㆍ 오늘마감 게시글 공지사항은 현 게시물 하단 공지를 참고하시면 됩니다.! ㆍ 오늘마감 메뉴를 다양한 기능으로 사용하고 싶으면 여기를 클릭하세요! 홈페이지 페이스북 블로그 인스타 유튜브 14개 0개 0개 79개 15개 1. 홈페이지 진행 경품이벤트! ● [국립경국대학교] 퀴즈 풀고 아이패드 받자 이벤트!",
-   "url": "https://cafe.naver.com/koreagift/31877?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtvcmVhZ2lmdCIsImFydGljbGVJZCI6MzE4NzcsImlzc3VlZEF0IjoxNzk3MzIyMzc0Mzk1fQ.suwvjGtmkTZaijigUH9hfeJzMP3-nskUCo9BE59HlWk&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만 지켜주시면 더 좋은 카페가 될 것 같아요... 전시 안내 ■ 행사명 : 겨울, 마음 조각집 ■ 기간 : 2026년 11월 27일~2027년 1월 31일 ■ 장소 : 국립세종수목원 사계절전시온실 및 축제마당 ■ 관",
-   "url": "https://cafe.naver.com/ccmomedu/6511?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTExLCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.NU9D_38MasMYW2dM2m_MyYj2XLSQRCW3cJDk-aMrHiw&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인... 축제 안내 ■ 축제 기간 : 2026년 12월 18일~25일 ■ 개막식 및 점등식 : 12월 18일 ■ 폐막식 : 12월 25일 ■ 장소 : 천안 삼거리공원 선큰광장 ■ 관람 대상 : 어린이, 청소년, 가족 및 일",
-   "url": "https://cafe.naver.com/ccmomedu/6509?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTA5LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.w5euXAXi1uWO7xEBO23sRvKLTyjVvACmoBOI4Iivf9w&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "광복로에서도 겨울트리축제가 열립니다 예전엔 그때 그시절엔ㅋ? 이맘때쯤엔 캐롤이 흘러나오고 거리가 다 크리스마스... 중고거래 불가능지역 서울,인천,대구,대전,광주,수원,고양,용인,화성,성남,청주,부천,남양주, 천안,전주,안산,평택,안양,김해,파주,시흥,포항... 아동병원 어린이병원 산부인과 피부과 성형외과 정형외과 이비인후과 학원 - 태권도학원 영어학원 수",
-   "url": "https://cafe.naver.com/pusanmommy/1598237?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InB1c2FubW9tbXkiLCJhcnRpY2xlSWQiOjE1OTgyMzcsImlzc3VlZEF0IjoxNzk3MzIyMzc0Mzk1fQ.lx9cUW9j0e5b5wcURYpdWsGEKsvdVFFrgQM73qJ6Lss&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "▶ 대표 놀이시설 티익스프레스 더블락스핀 롤링엑스트레인 아마존익스프레스 썬더폴스 콜럼버스 대탐험 회전목마 어린이 놀이시설 ▶ 동물 및 체험시설 사파리월드 로스트밸리 판다월드 동물원 계절별 정원과 꽃축제 ▶ 공연 및 볼거리 캐릭터 퍼레이드 계절별 야간 공연 조명 및 멀티미디어쇼 겨울 시즌 이벤트 ▶ 장점 놀이공원, 동물원, 정원을 함께 이용 모든 연령층이 즐",
-   "url": "https://cafe.naver.com/jejusch/160247?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplanVzY2giLCJhcnRpY2xlSWQiOjE2MDI0NywiaXNzdWVkQXQiOjE3OTczMjIzNzQzOTV9.Uvb6bl9db-GQ7x2z3s1HTFAhDFvoGMUaA0rYVANSoKk&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "중고거래 불가능지역 서울,인천,대구,대전,광주,수원,고양,용인,화성,성남,청주,부천,남양주, 천안,전주,안산,평택,안양,김해,파주,시흥,포항,제주시,제주도,김포,의정부,구미,세종,원주 등 부산/경남 이외의... 아동병원 어린이병원 산부인과 피부과 성형외과 정형외과 이비인후과 학원 - 태권도학원 영어학원 수학학원,음악학원,논술학원 기타 - 미용실 네일 피부미",
-   "url": "https://cafe.naver.com/pusanmommy/1597888?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InB1c2FubW9tbXkiLCJhcnRpY2xlSWQiOjE1OTc4ODgsImlzc3VlZEF0IjoxNzk3MzIyMzc0Mzk1fQ.zurHqY5HDX1f4VR9GWOvlr8pMZ95RVxSBHhZsJPdUlA&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "신입회원 자동등업 = 게시글3개 + 댓글10개 + 좋아요10개 해운대 빛축제도 구경합니다 오늘 토요일이라 그런지 사람들이 엄청 많네요 날이... 중고거래 불가능지역 서울,인천,대구,대전,광주,수원,고양,용인,화성,성남,청주,부천,남양주, 천안,전주,안산,평택,안양,김해,파주,시흥... 아동병원 어린이병원 산부인과 피부과 성형외과 정형외과 이비인후과 학원 -",
-   "url": "https://cafe.naver.com/pusanmommy/1597826?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InB1c2FubW9tbXkiLCJhcnRpY2xlSWQiOjE1OTc4MjYsImlzc3VlZEF0IjoxNzk3MzIyMzc0Mzk1fQ.0UO2E3L5YYDb1j2tnWjLZAAVeD2oFWW99UahI9xf2vA&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "제2부: 체티녜 왕궁 피로연 (명예대공 니콜라 1세의 감격과 왕관령의 축제) 외조부 니콜라 1세의 눈물 어린 축복: 소피아 예식을 마친 신혼부부와 양국 왕실 일행은 1917년 조기 개통된 최신 철도와 증기선을 이용해 몬테네그로의 수도 체티녜로 이동합니다. 명예대공 니콜라 1세는 자신의 외손녀(욜란다 공주)가 미래의 이중제국 황후가 되어 고향 체티녜로 금의환",
-   "url": "https://cafe.naver.com/althistory/34?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsdGhpc3RvcnkiLCJhcnRpY2xlSWQiOjM0LCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.5Kh7LxGnk2vT-BdVGEW3UfNwqyZqGOdtcraX-SO0_Wk&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "3단계: 자연스러운 제국 공용어 습득으로의 징검다리 현지 어린이들이 어릴 때부터 키릴 문자(А, Б, В, Г, Д...)에 익숙해지면, 훗날 상급 학교에 진학해 불가리아어나 몬테네그로어(제타-라슈카 방언, 키릴 문자 병용)를 배울 때 문자 장벽이 전혀 없어집니다. 프랑스어나 영어를 새로 배우려면 낯선 로마자를 익혀야 하지만, 불가리아어는 이미 아는 글자(",
-   "url": "https://cafe.naver.com/althistory/33?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsdGhpc3RvcnkiLCJhcnRpY2xlSWQiOjMzLCJpc3N1ZWRBdCI6MTc5NzMyMjM3NDM5NX0.0cu5cf0nGeElPo_BRV8Upsa8akQtzYNihT854KySdfE&q=%eb%8c%80%ec%a0%84%20%ec%b6%95%ec%a0%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ec%9d%b8%ed%98%95%ea%b7%b9&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 축제 어린이 인형극",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "독일 루르 지방의 중심 도시 도르트문트는 과거 석탄과 철강 산업을 이끌던 공업 도시에서 문화와 예술, 축구가 살아 숨 쉬는 매력적인... 시립 박물관과 문화사 관련 전시 공간에서는 중세부터 현대에 이르기까지 도시가 걸어온 발자취를 차근차근 살펴볼 수 있다. 제2차 세계대전의 상흔과 평화의 의미를 되새기는 기념 공간도 마련되어 있어 여행의 의미를 한층 깊게 ",
-   "url": "https://cafe.naver.com/androidmycall/1051?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFuZHJvaWRteWNhbGwiLCJhcnRpY2xlSWQiOjEwNTEsImlzc3VlZEF0IjoxNzk3MzIyMzk2MjY5fQ.aAscJl8VeI6bk7taqX6UcnoXaNxAIADOc3-sgS-FV4M&q=%eb%8c%80%ec%a0%84%ec%8b%9c%eb%a6%bd%ec%98%88%ec%88%a0%eb%8b%a8%20%ed%99%94%eb%aa%a9%ed%95%9c%20%eb%ac%b8%ed%99%94%ec%82%b0%ec%b1%85&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전시립예술단 화목한 문화산책",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "9일 스레드 n.news.naver.com ---------------- 4천년 전 이집트로…유물 150점 한자리에 예술의 전당 4천년 전 이집트로…유물 150점 한자리에 4천년 전 이집트로…유물 150점 한자리에 죽음 이후에도 삶이... 인하대학교 국어교육과 문화기획부의 축하 댄스 공연과 개회식이 진행됩니다. 2부 (북토크). 이혜성 아나운서와 함께하는 ",
-   "url": "https://cafe.naver.com/dlxogns01/457327?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRseG9nbnMwMSIsImFydGljbGVJZCI6NDU3MzI3LCJpc3N1ZWRBdCI6MTc5NzMyMjM5NjI2OX0.BMtc0wS2ZXuUTKpIY-GfPukrGfWDl7sKk5zP1WBtmnc&q=%eb%8c%80%ec%a0%84%ec%8b%9c%eb%a6%bd%ec%98%88%ec%88%a0%eb%8b%a8%20%ed%99%94%eb%aa%a9%ed%95%9c%20%eb%ac%b8%ed%99%94%ec%82%b0%ec%b1%85&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전시립예술단 화목한 문화산책",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "국내 최저가 가격정찰제 어린이전문공연업체 마술쇼, 버블쇼, 엘이디공연, 샌드아트공연과 교육공연 섭외가 가능합니다. 반갑습니다. 싸다구매직입니다. 전주·완주에서 아이들... 샌드아트·인형극 외에 마술쇼나 엘이디공연도 섭외 가능합니다. 공연 정찰제는 15만 원부터이고 전국 추가 출장비 없이 찾아갑니다. 가격정찰제 15만 원부터, 구성별 15만~60만 원. 지역",
-   "url": "https://blog.naver.com/magicpang_/224511718980",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "국내 최저가 가격정찰제 어린이전문공연업체 마술쇼, 버블쇼, 엘이디공연, 샌드아트공연과 교육공연 섭외가 가능합니다. 천안·아산 선생님들, 안녕하세요. 싸다구매직입니다. 어린... https://www.sadagumagic.net 싸다구매직 공연 섭외 문의 www.sadagumagic.net 010-****-**** #천안인형극공연 #아산인형극공연 #천안샌드아",
-   "url": "https://blog.naver.com/magicpang_/224513731351",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "국내 최저가 가격정찰제 어린이전문공연업체 마술쇼, 버블쇼, 엘이디공연, 샌드아트공연과 교육공연 섭외가 가능합니다. 안녕하세요. 천안·아산 유치원과 어린이집 발표회에 어린이... 저희는 인형극공연과 샌드아트공연도 운영합니다. 가격정찰제 시작가는 15만 원이며, 천안·아산을 포함해 전국 출장에 지역 추가비는 붙지 않습니다. 가격정찰제 15만 원부터, 구성별..",
-   "url": "https://blog.naver.com/magicpang_/224511718114",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "사천바다케이블카 대방정류장, 고성 동외광장(성내리 공영주차장), 울산 HD아트센터 옆 명덕1주차장도 무료예요. 울산대공원은 정문 335대·동문 519대·남문 983대지만 유료(30분... 길 : 대전통영고속도로 거창IC에서 차로 10분 안팎 주차 : 거창군청 주차장 1·2, 농협은행 거창군지부 주차장 문의 : ***-***-**** ※ 남은 날짜의 무대는 ",
-   "url": "https://blog.naver.com/ohui1210/224514842692",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "마술쇼, 인형극, 솜사탕쇼, 버블쇼, 샌드아트, 오케스트라공연 등 다양한 행사를 도서관에서 비버컴퍼니가 직접 진행하고 있습니다. 특히 오늘 진행된 매직인형극은 영유아 아이들도 쉽게 이해하고 즐길 수 있어 유아 및 초등학생 대상 문화행사로 추천드립니다. 이번 대구 도서관 크리스마스 공연 역시 아이들의 밝은 표정과 웃음 덕분에 고연하는 저희도 무척 즐거운...",
-   "url": "https://blog.naver.com/eunji6043/224514722451",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "국내 최저가 가격정찰제 어린이전문공연업체 마술쇼, 버블쇼, 엘이디공연, 샌드아트공연과 교육공연 섭외가 가능합니다. 안녕하세요, 싸다구매직입니다. 수원·용인의 어린이집과... 성교육인형극 #샌드아트관람 #샌드아트체험 #모래그림공연 #유아문화공연 #찾아가는인형극 #찾아가는샌드아트 #원내책축제 #유치원공연섭외 #어린이집공연섭외 #경기어린이공연... 새 창 열림",
-   "url": "https://blog.naver.com/magicpang_/224511717833",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "인형극공연과 샌드아트공연 외에도 마술쇼, 버블쇼, 다양한 교육공연을 섭외하실 수 있어요. 아래에서 우리 반에 맞는 방식을 골라 보세요. 1. 열 가지가 넘는 인형극, 이번 달 주제부터 골라요 싸다구매직이 운영하는 인형극은 10종이 넘어요. 생활교육을 준비하는 달이라면 성교육, 환경, 장애이해 가운데 어떤 이야기가 이번 활동과 어울릴지 살펴보세요. 같은 환경",
-   "url": "https://blog.naver.com/magicpang_/224513708049",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "15만 원부터 공연 가능 마술쇼, 버블쇼, 샌드아트공연, 인형극공연과 다양한 교육공연도 섭외할 수 있어요. 전국 어디든 지역에 따른 추가 출장비는 없습니다. 1. 첫 공연을 만나는 아이에게도 좋은 버블쇼 어린이집 막내반에겐 긴 대사를 따라가야 하는 무대보다 눈앞에서 달라지는 모양이 더 쉬운 볼거리가 될 수 있어요. 작게 떠 있는 방울과 길게 늘어나는 비눗막",
-   "url": "https://blog.naver.com/magicpang_/224513708539",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "15만 원부터 공연 가능 | 구성별 15만~60만 원 마술쇼 · 버블쇼 · 샌드아트공연 · 인형극공연 · 다양한 교육공연 섭외 가능 전국 어디든 지역에 따른 추가 출장비는 없습니다. 1. 축하받는 아이도, 박수치는 친구도 주인공이에요 생일잔치에서 마술이 반가운 이유는 아이마다 즐기는 방법이 다르기 때문이에요. 앞에 나서고 싶은 아이에게는 마술사와 호흡을 맞",
-   "url": "https://blog.naver.com/magicpang_/224513706319",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "15만원부터 공연 가능 마술쇼, 버블쇼, 샌드아트공연, 인형극공연 다양한 교육공연 섭외 가능 전국 어디든 동일한 출장비용 공연 종류와 구성에 따라 최종 금액은 달라집니다. 1. 줄거리 대신 궁금증 하나 건네기 인형극을 고를 때는 작품 제목과 교훈만 보지 말고 등장인물이 무엇을 원하고 어디서 어려움을 겪는지 물어보세요. 동생 반에는 한 인물이 누구를 찾으러 ",
-   "url": "https://blog.naver.com/magicpang_/224511717220",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "· 기간 — 2026년 11월 28일(토) ~ 12월 25일(금) · 시간 — 매일 10:00~21:00 · 장소 — 제주시 중앙로 470, 제주성안교회 앞마당 · 입장 — 무료, 예약 없음 · 볼거리 — 조명 터널, 대형 트리, 포토존, 수공예 플리마켓 · 공연 — 매주 토요일 인형극, 뮤지컬, 재즈 · 12월 24일 19:30 — 성탄전야 공연 · 주차",
-   "url": "https://blog.naver.com/jjunipapapa/224513423927",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "15만원부터 공연 가능 마술쇼, 버블쇼, 샌드아트공연, 인형극공연 다양한 교육공연 섭외 가능 전국 어디든 동일한 출장비용 공연 종류와 구성에 따라 최종 금액은 달라집니다. 1. 행사 이름보다 먼저 정할 한 가지 생일잔치의 주인공을 축하하는 날과 여러 반이 처음 만나는 날은 같은 마술이라도 여는 방식이 달라집니다. 섭외 문의에 “즐거운 공연이요”라고만 쓰는.",
-   "url": "https://blog.naver.com/magicpang_/224511716963",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "15만원부터 공연 가능 마술쇼, 버블쇼, 샌드아트공연, 인형극공연 다양한 교육공연 섭외 가능 전국 어디든 동일한 출장비용 공연 종류와 구성에 따라 최종 금액은 달라집니다. 1.... 사진에 담을 때 지켜 줄 시야 촬영 담당자가 무대 바로 옆에 서면 아이들이 마술사의 손보다 익숙한 선생님의 휴대전화를 먼저 보기도 합니다. 촬영할 자리를 객석 바깥쪽에 하나 정",
-   "url": "https://blog.naver.com/magicpang_/224511716032",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "버블쇼처럼 다 같이 보는 공연과 아이가 도구를 직접 다루는 버블 체험은 준비가 달라요. 체험을 넣는다면 한 번에 몇 명씩... 샌드아트는 무대에서 그림이 바뀌는 과정을 보는 공연과 아이가 직접 모래로 그려 보는 체험이 별도 구성이에요. 체험을... 교훈이 담긴 손인형극을 본 뒤에는 ‘내가 저 친구였다면 어떤 말을 건넬까?’처럼 저학년도 자기 말로 답할 수 ",
-   "url": "https://blog.naver.com/1qpicnic/224511140206",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "15만원부터 공연 가능 마술쇼, 버블쇼, 샌드아트공연, 인형극공연 다양한 교육공연 섭외 가능 전국 어디든 동일한 출장비용 공연 종류와 구성에 따라 최종 금액은 달라집니다. 1.... net 010-****-**** #싸다구매직 #김포어린이집버블쇼 #김포버블쇼 #김포어린이집 #김포유아공연 #김포방문공연 #인천유치원공연 #인천유치원버블쇼 #인천버블공연 #인천어",
-   "url": "https://blog.naver.com/magicpang_/224511716684",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "싸다구매직은 가격정찰제로 15만원부터60만원까지 마술쇼,버블쇼,엘이디공연,샌드아트공연 인형극공연,교육공연등 맞춤형으로 가능합니다 전국 출장공연이 가능하오니 언제든지... 강원유치원공연 #대전어린이집마술공연 #세종유치원마술공연 #충북어린이마술공연 #충남마술사섭외 #부산유치원마술공연 #울산어린이집공연 #대구유치원마술공연... 새 창 열림",
-   "url": "https://blog.naver.com/magicpang_/224511383149",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "강원도 지역 공연업체가 여러분들에게 찾아가는 법인 어린이 전문회사 마술쇼,버블쇼,엘이디공연,샌드아트공연등 맞춤형으로 여러분들에게 찾아갑ㄴ디ㅏ 1. 교육 인형극은 이번 달... 양주유치원인형극 #포천어린이집마술공연 #경기북부어린이공연 #서울교육인형극 #인천유치원마술공연 #강원어린이집인형극 #대전어린이공연 #세종유치원인형극 #충북교육인형극... 새 창 열림",
-   "url": "https://blog.naver.com/namu_ent/224511372723",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "인천 유치원 다양한 교육 인형극공연 어린이집 찾아오는 마술공연 섭외 인천 지역 공연업체로 아이들상대로 전문적인 어린이공연 마술쇼,버블쇼,엘이디공연,샌드아트공연,인형극공연... 검단유치원인형극 #영종어린이공연 #부평어린이집마술공연 #서울유치원인형극 #경기어린이집마술공연 #강원어린이공연 #대전교육인형극 #세종유치원공연 #충북어린이집인형극... 새 창 열림",
-   "url": "https://blog.naver.com/choooooa/224511366978",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "버블쇼·LED 공연·샌드아트까지 가능해요 서울 유치원 어린이집 마술공연 초등학교 마술사섭외 아이들이 즐거웠던 순간 한 행사에서 여러 분위기를 즐기고 싶다면 마술과 다른 공연을... 강원초등학교마술공연 #대전유치원마술공연 #세종어린이집마술공연 #충북초등학교마술공연 #충남유치원마술공연 #부산어린이집마술공연 #울산유치원마술공연 #대구초등학교마술공연... 새 창 ",
-   "url": "https://blog.naver.com/biorich90/224511351480",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "부산 울산 유치원 마술공연 어린이집 인형극공연 찾아오는 공연 섭외 경남 부산 울산 지역 업체가 여러분들에게 찾아가서 마술공연,버블쇼,엘이디공연,샌드아트공연 등 다양한 교육공연으로 여러분들에게 찾아가서 잊지 못 할 추억을 만들어 드립니다 부산 울산 유치원 마술공연 어린이집 인형극공연 찾아오는 공연 섭외 1. 익숙한 우리 원이 공연장이 돼요 늘 자동차를... ",
-   "url": "https://blog.naver.com/moongk90/224511341974",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "플랫폼: PC 태그: 힐링, 초보자 추천, 시뮬레이션 마블 투혼: 파이팅 소울즈 아크 시스템 웍스가 애니메이션풍 아트 스타일을 마블 격투 게임에 적용했다. 개발사: 아크 시스템 웍스 늦여름에 출시된 마블 투혼: 파이팅 소울즈는 우리 가족의 경쟁심에 불을 붙였다. 선의의 라이벌 의식과 자랑거리, 그리고 한 판만 더 하자는 외침이 끊이지 않았다. 빠른 전개는 ",
-   "url": "https://blog.naver.com/lazygamer/224511059161",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "저희는 비버솜사탕쇼, 코믹클래식 처럼 저희가 개발한 특별한 공연부터 마술쇼, 버블쇼, 샌드아트, 인형극, 서커스 등 다양한 공연을 전문공연이들이 지행하고 있는데요 이번주 경북 경산에 위치한 하양초등학교에 다녀왔습니다! 하양초 친구들에게 평생 건강을 지키는 소중한 약속을 심어주기 위해 아주 특별한 흡연예방교육 비버솜사탕쇼를 준비했는데요 강당에 모인... 새 ",
-   "url": "https://blog.naver.com/eunji6043/224510121136",
-   "engine": "naver_blog",
-   "query": "대전 버블쇼 인형극 샌드아트",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "이용요금 어린이 : 5,000원 보호자 : 2,500원 12개월 미만 : 무료 한 회차당 2시간 이용할 수 있고 회차별 이용요금은 별도 현재 대전어린이회관 외관 공사가 진행 중이라 입장시간과... 대전어린이회관 어린이뮤지컬 잭과 콩나무 관람 후기 <2026년 대전어린이회관 뮤지컬 공연일정> 내가 대전어린이회관에 방문할 때마다 함께 예약하는 게 바로 어린이뮤",
-   "url": "https://blog.naver.com/miniqquni/224507241802",
-   "engine": "naver_all",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "대전 스노우버블쇼 예약 방법 이번 공연은 네이버 예약과 YES24에서 예매할 수 있어요. 네이버 예약 네이버에서 '대전 버블S 스노우버블쇼' 검색 2026년 12월 19~20일 대전 공연 선택... 평송청소년문화센터 공식 안내 기준으로, 둔산대공원 주차장은 최초 3시간까지 무료예요. 3시간을 초과하면 요금이 부과되니 참고해 주세요. 주차장 진입은 한밭수목원",
-   "url": "https://blog.naver.com/tjddusdl11/224490242129",
-   "engine": "naver_all",
-   "query": "대전 어린이 공연 무료 예약",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "찾다가 대전 예술의전당 아트홀에서 열린 '지브리 ＆ 디즈니 OST 콘서트 with 첼로댁' 공연을 관람하고 왔어요. 아이들과 함께 즐길 수 있는 공연을 찾는 가족, 데이트 코스를 고민하는 커플, 평소 클래식은 어렵게 느껴졌던 분들에게도 부담 없이 추천할 만한 공연이었어요. 요즘은 대전공연, 대전콘서트, 대전오케스트라콘서트, 대전문화생활을 찾는... 새 창 ",
-   "url": "https://blog.naver.com/oha9577/224337840152",
-   "engine": "naver_web",
-   "query": "대전예술의전당 OST 오케스트라 콘서트 가족",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "봉자봉두 인형 캐릭터 공연은 입장료 외에 굿즈 비용도 마음의 준비를 하고 가야겠어요. ㅋㅋㅋ 인싸가족 뮤지컬 후기와 좌석 시야 우송예술회관은 생각보다 규모가 꽤 컸어요. 저희는... 기차 타고 대전까지 다녀온 보람이 있었네요. ㅋ 아이들이 인싸가족을 좋아한다면 뮤지컬 공연도 한번 보러 가보는 건 어떠세요? 공연이 끝나고는 6살 둘째와 소제동 카페거리까지..",
-   "url": "https://blog.naver.com/wye06/224488297395",
-   "engine": "naver_web",
-   "query": "대전 캐릭터 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "무대 앞쪽에는 귀여운 공룡 캐릭터도 등장했어요. 교실이라는 공간에 공룡까지 더해지니 아이들의 호기심을 자극할 만한 무대 구성이더라고요. 책상마다 등장인물의 이름도 표시되어... #대전어린이뮤지컬 #대전뮤지컬 #대전아이와가볼만한곳 #대전서구문화원 #아빠와난초등1학년 #어린이뮤지컬 #체험형공연 #초등학교입학준비 #예비초등맘 #아이와문화생활... 새 창 열림",
-   "url": "https://blog.naver.com/enthia80/224515135512",
-   "engine": "naver_web",
-   "query": "대전 캐릭터 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "대전시립연정국악원이 대전 대표 캐릭터 꿈돌이를 주인공으로 한 가족뮤지컬 ‘꿈돌이: 사라진 바다왕국’을 10월 9일과 10일 국악원 큰마당에서 공연한다. 대전시가 9일 배포한 자료에 따르면 공연은 9일 오후 2시, 10일 오전 11시와 오후 2시 등 모두 세 차례다. 작품은 타임슬립 모새 창 열림",
-   "url": "https://www.ksw-news.com/news/articleView.html?idxno=3044916",
-   "engine": "naver_web",
-   "query": "대전 캐릭터 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "저는 공연 20분전에 입장이 가능해서 1시 40분에 입장 할 수 있었네요. 엄마도 빠져서 본 이유 대전 어린이 뮤지컬 보러 다녔었는데 지금까지 본 것 중 이게 저는 제일 괜찮았다 싶었어요. 내용을 잘 모르는 엄마도 빠져서 볼 수 있었던 이유가 캐릭터들의 말투나 상황이 몰입을 하게 되더라고요. 지금까지 본 뮤지컬들이 다 노래를 잘 하셨지만, 이번에 본 타키포",
-   "url": "https://blog.naver.com/byuli55/224505805296",
-   "engine": "naver_web",
-   "query": "대전 캐릭터 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "✔️공연 정보 공연명: 라이브 시트콤 뮤지컬 ‘인싸가족’ 장소: 대전 우송예술회관 관람일: 2026년 11월 22일 공연 시간: 오후 4시 30분 좌석: 1층 R석 #인싸가족 #인싸가족공연 #대전공연 #우송예술회관 #대전아이와가볼만한곳 #가족공연 #어린이공연 #공연관람후기 #봉자인형 #봉자봉두키링새 창 열림",
-   "url": "https://blog.naver.com/h5570/224487477820",
-   "engine": "naver_web",
-   "query": "대전 캐릭터 공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "세계적인 오케스트라 단원들의 연주를 한자리에서 감상할 수 있는 ‘2026 필하모닉스(PhilharmoniX) 내한공연’이 일주일 앞으로 다가왔다. 오는 12월 22일 예술의전당 콘서트홀에서 열리는 이번 공연은 클래식부터 재즈, 탱고, 팝까지 폭넓은... 가족, 연인과 함께하는 예술의전당 연말공연 꾸준히 연말 한국 관객과 만나온 필하모닉스는 올해도 크리스마스",
-   "url": "https://blog.naver.com/forbeskorea/224517226689",
-   "engine": "naver_blog",
-   "query": "대전예술의전당 OST 오케스트라 콘서트 가족",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "신촌역에서 걸어가세요. ━━━━━━━━━━━━━━━ 08. 예술의전당, 제야음악회와 자정 불꽃 12월 31일｜2026 예술의전당 제야음악회 서울 서초구 남부순환로 2406 예술의전당 콘서트홀·야외광장 2026년 12월 31일 ~ 2027년 1월 1일 ⏰ 22:00 공연 시작, 자정 야외광장 카운트다운 추운 거리 대신 따뜻한 공연장에새 창 열림",
-   "url": "https://blog.naver.com/yoonann_/224516852877",
-   "engine": "naver_blog",
-   "query": "대전예술의전당 OST 오케스트라 콘서트 가족",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "예술의 아름다운 힘이란 아마도 이런 것이리라. 그리고 이토록 아름다운 음악을 들을 수 있고, 온 마음으로 느낄 수... 19. #영혼에물주기 #공연관람기록 #예술의전당 #11시콘서트 #강남심포니오케스트라 #차이콥스키 #코른골트 #베토벤 #베토벤교향곡7번 #로미오와줄리엣 #로코코주제에의한변주곡 #빌라드샬롯 #VillaDeCharlotte #가족과함께 #클래식",
-   "url": "https://blog.naver.com/lunalee1023/224516811008",
-   "engine": "naver_blog",
-   "query": "대전예술의전당 OST 오케스트라 콘서트 가족",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "■ 대전시립연정국악단은 12월 18일 오후 7시 30분 제201회 정기공연 송년음악회 ‘겨울락(樂)콘서트’를 국악원 큰마당 무대에 올린다고 밝혔습니다. ■ 대전시립무용단은 어린이와 온 가족이 함께 즐길 수 있는 춤으로 그리는 동화 ‘꿈꾸는 이름, 콩쥐 팥쥐’를 12월 16일부터 19일까지 대전예술의전당 앙상블홀에서 선보인다고 밝혔습니다.... 새 창 열림",
-   "url": "https://blog.naver.com/11study_kr/224516536535",
-   "engine": "naver_blog",
-   "query": "대전예술의전당 OST 오케스트라 콘서트 가족",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "공식 보도자료와 포스터 출처 공연과 예매 안내 일시 2026년 12월 18일(금) 오후 7시 30분, 약 90분 장소 대전시립연정국악원 큰마당 · 대전 서구 둔산대로 181 관람 초등학생 이상 정가 R석 30,000원, S석 20,000원, A석 10,000원 문의 대전시립연정국악단 042-270-8585 공연장 안내는 일반 예매가 11월 12일 오전 10",
-   "url": "https://cafe.naver.com/sorimoimcafe/579?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNvcmltb2ltY2FmZSIsImFydGljbGVJZCI6NTc5LCJpc3N1ZWRBdCI6MTc5NzMyMjY4MDUzN30.JEuJloyjWmmbqQ6ipd_On5sBAf4oRub62f-u-Usswxc&q=%ec%97%b0%ec%a0%95%ea%b5%ad%ec%95%85%ec%9b%90%2012%ec%9b%94%20%ea%b8%b0%ed%9a%8d%ea%b3%b5%ec%97%b0&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "연정국악원 12월 기획공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "(이하 '교육원')은 12월 16일... KOREA.KR / 통일부2026.12.14 산림청, 재선충병 확산 차단 및 중요 소나무 숲 보호 기반 마련을 위한 회의 개최 산림청, 재선충병 확산 차단 및 중요 소나무 숲 보호 기반 마련을 위한 회의 개최- 국가방제벨트 및 보전 소나무 숲 공간정보 구축 용역 최종보고회 개최 - 산림청(청장 박은식)은 소나무재선충",
-   "url": "https://cafe.naver.com/jungamironware/22191?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imp1bmdhbWlyb253YXJlIiwiYXJ0aWNsZUlkIjoyMjE5MSwiaXNzdWVkQXQiOjE3OTczMjI2ODA1Mzd9.hFbL5MMkb3MpbE4XRGd11NKoNRbhQYzzQsVQlYRt3JQ&q=%ec%97%b0%ec%a0%95%ea%b5%ad%ec%95%85%ec%9b%90%2012%ec%9b%94%20%ea%b8%b0%ed%9a%8d%ea%b3%b5%ec%97%b0&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "연정국악원 12월 기획공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "연방일보 제21561호 · 2026년 12월 14일 월요일 · 정안 1년 12월 14일 정치 공정당, 연정협의체 재가동 요구… 로고진 내각에 '3대 조건' 제시 정책... 프로그램이 일방적인 공연 중계에 머무르지 않고 시청자들이 한 해의 음악을 함께 돌아보는 축제로 자리 잡을 수 있을지 관심이 모인다. 만주방송협회는 프로그램의 전체 기획과 출연진 구성 방향",
-   "url": "https://cafe.naver.com/manchustate/2413?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1hbmNodXN0YXRlIiwiYXJ0aWNsZUlkIjoyNDEzLCJpc3N1ZWRBdCI6MTc5NzMyMjY4MDUzN30.dbCwodiDVzddJ9EVkmenjQ8NhhZ8QIxMzqr-6MB7eak&q=%ec%97%b0%ec%a0%95%ea%b5%ad%ec%95%85%ec%9b%90%2012%ec%9b%94%20%ea%b8%b0%ed%9a%8d%ea%b3%b5%ec%97%b0&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "연정국악원 12월 기획공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "공연 안내 ■ 공연명 : 페인터즈 ■ 공연 날짜 : 12월 25일 금요일 ■ 공연 시간 : 오후 2시, 오후 5시 ■ 장소 : 대전시립연정국악원 큰마당 ■ 관람 대상 : 5세 이상(2022년생 및 이전 출생자) ■ 소요 시간 : 60분 ■ 관람료 : R석 30,000원 / S석 20,000원 ■ 일반 예매 시작 : 11월 27일 오전 10시 주요 공연 그림",
-   "url": "https://cafe.naver.com/ccmomedu/6508?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTA4LCJpc3N1ZWRBdCI6MTc5NzMyMjY4MDUzOH0.K-OHXDam1JMUls9la5hSgdIvFFogDrg50LFEGv9miz0&q=%ec%97%b0%ec%a0%95%ea%b5%ad%ec%95%85%ec%9b%90%2012%ec%9b%94%20%ea%b8%b0%ed%9a%8d%ea%b3%b5%ec%97%b0&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "연정국악원 12월 기획공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "대전시립연정국악단은 12월 18일 금요일 오후 7시 30분, 대전시립연정국악원 큰마당에서 제201회 정기공연 ‘겨울락(樂)콘서트’를 선보일 예정입니다. 최백호·웅산과 함께하는 무대 이번 공연에는 가수 최백호와 재즈가수 웅산이 협연합니다. 국악관현악과 서로 다른 음악의 색깔이 어우러지는 무대를 준비했다고 합니다. 평소 가요나 재즈를 즐겨 듣는 분들도 우리 악",
-   "url": "https://cafe.naver.com/sejongmegacity/39930?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlam9uZ21lZ2FjaXR5IiwiYXJ0aWNsZUlkIjozOTkzMCwiaXNzdWVkQXQiOjE3OTczMjI2ODA1Mzh9.MC7sbjI6SZevX406Miy4pv1LuNR_iQ_48gOyuumq9b8&q=%ec%97%b0%ec%a0%95%ea%b5%ad%ec%95%85%ec%9b%90%2012%ec%9b%94%20%ea%b8%b0%ed%9a%8d%ea%b3%b5%ec%97%b0&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "연정국악원 12월 기획공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "2026년 12월 12일 대전시립연정국악원 큰마당에서 자라는 자라 공연을 한대요. 공연은 오전 11시와 오후 2시에 진행돼요. 판소리로 들려주는 동화콘서트이고 공연 시간은 약 60분이라고 해요. 기본 관람료는 R석 2만원이고 S석 1만원으로 안내돼 있어요. 동화 이야기를 판소리로 들으면 아이가 어떤 반응일지 궁금하네요 ㅎㅎ 세종에서 가까운 곳으로 주말 나들",
-   "url": "https://cafe.naver.com/sejongmomarang/1461?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlam9uZ21vbWFyYW5nIiwiYXJ0aWNsZUlkIjoxNDYxLCJpc3N1ZWRBdCI6MTc5NzMyMjY4MDUzOH0.c5cSi0CZPUW-LxKVOiU7xGuwm1coWpE5DB7-u43PyG0&q=%ec%97%b0%ec%a0%95%ea%b5%ad%ec%95%85%ec%9b%90%2012%ec%9b%94%20%ea%b8%b0%ed%9a%8d%ea%b3%b5%ec%97%b0&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "연정국악원 12월 기획공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "연말에 좋은 플룻 공연으로 마무리하고 싶으신 분들포함 추천드립니다^^ 플루트가 들려주는 이야기 〈Fluty Tales〉 〈피가로의 결혼〉 서곡으로 첫 장을 열고, 〈헝가리 전원 환상곡〉과... 12월 19일(토) 오후 5시 대전시립연정국악원 큰마당 ️ 티켓 구매 방법 3가지 1️⃣ NOL 티켓에서 원하는 좌석을 직접 선택해 예매하기 https://nol.y",
-   "url": "https://cafe.naver.com/flutecenter/16823?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZsdXRlY2VudGVyIiwiYXJ0aWNsZUlkIjoxNjgyMywiaXNzdWVkQXQiOjE3OTczMjI2ODA1Mzh9.54kU2X8ogqRhDZRSv-bqp6juJdOJs4FDOxXMRafeGfo&q=%ec%97%b0%ec%a0%95%ea%b5%ad%ec%95%85%ec%9b%90%2012%ec%9b%94%20%ea%b8%b0%ed%9a%8d%ea%b3%b5%ec%97%b0&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "연정국악원 12월 기획공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "새마을호와 무궁화호 100분의 30, 통근열차 100분의 50, 수도권전철과 도시철도, 고궁, 능원, 국공립박물관, 국공립공원, 국공립미술관 100분의 100, 국공립국악원 100분의 50 이상, 국가와 지방자치단체 등이 설치하거나 운영을 위탁한 공연장 100분의 50은 시행령 별표 1이며, 이 별표는 2007년 12월 13일 개정분입니다. 철도와 도시철도",
-   "url": "https://cafe.naver.com/jalsaracafe/641?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImphbHNhcmFjYWZlIiwiYXJ0aWNsZUlkIjo2NDEsImlzc3VlZEF0IjoxNzk3MzIyNjgwNTM4fQ.mvaW30oEp5WZgCM0udXBuz-MfSUBkQMIyreuADh1d5s&q=%ec%97%b0%ec%a0%95%ea%b5%ad%ec%95%85%ec%9b%90%2012%ec%9b%94%20%ea%b8%b0%ed%9a%8d%ea%b3%b5%ec%97%b0&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "연정국악원 12월 기획공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "2026.12.8 ~ 2027.3.7. (3개월간) □ 점검결과 세부내역 ㅇ 총 괄 기관유형(56조1항) 기관총수 점검기관수 점검인원 적발기관 적발인원 조치결과 비고 총 계 1,149 1,149 5,617 0 0 5호 청소년 수련시설 4 4 76 0 0 공연시설(공연장,영화상영관,야외음악당 등) 7 7 175 0 0... 문화보급전수시설 (국악원, 지방 문",
-   "url": "https://cafe.naver.com/rjyloveapt/606829?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJqeWxvdmVhcHQiLCJhcnRpY2xlSWQiOjYwNjgyOSwiaXNzdWVkQXQiOjE3OTczMjI2ODA1Mzh9.-doPTFJqQOzibEpmxWKxPEDtpKqNwvtX3lY0tzAZqak&q=%ec%97%b0%ec%a0%95%ea%b5%ad%ec%95%85%ec%9b%90%2012%ec%9b%94%20%ea%b8%b0%ed%9a%8d%ea%b3%b5%ec%97%b0&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "연정국악원 12월 기획공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "이번 토요일(12월 12일), 대전시립연정국악원 큰마당에서 아이와 함께 볼 수 있는 판소리 동화콘서트 ‘자라는 자라’가 열립니다. 오전 11시와 오후 2시 중 한 회차를 고르면 되고, 공연은 약 60분입니다. 우리 아이도 볼 수 있나요? 국악원이 안내한 관람 기준은 2024년생까지입니다. 2024년에 태어난 아이도 관람할 수 있어요. 공연장은 대전 서구 만",
-   "url": "https://cafe.naver.com/daesechungblog/43117?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRhZXNlY2h1bmdibG9nIiwiYXJ0aWNsZUlkIjo0MzExNywiaXNzdWVkQXQiOjE3OTczMjI2ODA1Mzh9.DUdWUMFOAsRvhGDdUwOa-UjCowwk9jQeUVKpQPNUvMw&q=%ec%97%b0%ec%a0%95%ea%b5%ad%ec%95%85%ec%9b%90%2012%ec%9b%94%20%ea%b8%b0%ed%9a%8d%ea%b3%b5%ec%97%b0&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "연정국악원 12월 기획공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "- 경기대협 총회: 1월 31일 (2월 초 설날) - 대안교육연대 총회 : 2월 13일 ▶ 장한별도의원과 한운옥의원/오지훈의원(교육행정, 교육기획 도의원) 정담회가 예정되어 있습니다. - 일시 : 12월10일 14시 - 장소... - 학교 밖 청소년 지원체계 개선 및 명칭 변경 재검토를 위한 현 장‧전문가 토론회 일시: 11월 12일(목) 오후 2시(국회의",
-   "url": "https://cafe.naver.com/sujichildschool/16251?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InN1amljaGlsZHNjaG9vbCIsImFydGljbGVJZCI6MTYyNTEsImlzc3VlZEF0IjoxNzk3MzIyNjgwNTM4fQ.yleHQ4APOGFoW3lZZe6uitFM7yxU_5l42qH7H-eCYCI&q=%ec%97%b0%ec%a0%95%ea%b5%ad%ec%95%85%ec%9b%90%2012%ec%9b%94%20%ea%b8%b0%ed%9a%8d%ea%b3%b5%ec%97%b0&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "연정국악원 12월 기획공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "백양문화예술회관 · 당감서로94번길 8 소극장 공연과 기획전시가 열려요. 전시, 영화 상영, 문화예술 체험 일정도 홈페이지에서 확인할 수 있어요. 공연·전시 일정 서면·전포에서 전시와 체험 3. KT&G... 국악원 공연은 별도 일정을 확인해 주세요. 국악체험관 이용 안내 12월·1월에 볼 수 있는 행사 케플블록: 백양산타마을 · 백양문화예술회관 2026년",
-   "url": "https://cafe.naver.com/gayahillstate/25?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdheWFoaWxsc3RhdGUiLCJhcnRpY2xlSWQiOjI1LCJpc3N1ZWRBdCI6MTc5NzMyMjY4MDUzOH0.jZpTIyD7MaDZ1VdpNzHIsU0N62GNXUkaF2peKs3Llws&q=%ec%97%b0%ec%a0%95%ea%b5%ad%ec%95%85%ec%9b%90%2012%ec%9b%94%20%ea%b8%b0%ed%9a%8d%ea%b3%b5%ec%97%b0&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "연정국악원 12월 기획공연",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "전국투어 콘서트 ‘동행’을 통해 전주 팬들을 찾아옵니다. 대구와 성남, 대전에 이어 전주 공연 일정이 공개되면서 전국의 팬들에게 반가운 소식이 전해지고 있습니다. 2027년 2월 13일과 14일, 이틀간 한국소리문화의전당 모악당에서... 부모님과 함께 관람하거나 가족 단위로 예매할 경우 좌석 배치와 이동 편의성도 함께 고려하는 것이 좋습니다. 4. 티켓 오",
-   "url": "https://blog.naver.com/godqhr-59/224517264627",
-   "engine": "naver_blog",
-   "query": "대전예술의전당 가족 콘서트 2027",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "바쁜 분들을 위한 핵심 3줄 요약 • 롤링홀 32주년 기념공연인 나타샤 단독 콘서트 '신년회'가 2027년 1월 8일(금) 오후 8시... 관람 등급도 전체 관람가로 열려 있어 연인이나 친구는 물론 음악을 좋아하는 가족과 함께 가기에도 전혀 무리가... 60대 동반 연기 약속) • 국립합창단 제210회 정기연주회 헨델 메시아 15일 예술의전당 총정리 (fe",
-   "url": "https://blog.naver.com/oh19999/224516975757",
-   "engine": "naver_blog",
-   "query": "대전예술의전당 가족 콘서트 2027",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "시각 축제 프로그램 12.31 21:00 전주제야축제 축제 시작(~00:10) 12.31 21:30 간절곶 해맞이 송년 콘서트(~00:15) 12.31 22:40 카운트다운... 31.(목) 21:00 ~ 2027. 1. 1.(금) 00:10 장소 전주시청 앞 노송광장 요금 무료 내용 문화예술공연, 새해맞이 카운트다운, 미디어파사드, 불꽃놀이 임시주차장 한",
-   "url": "https://blog.naver.com/ny5094/224515881352",
-   "engine": "naver_blog",
-   "query": "대전예술의전당 가족 콘서트 2027",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "가는 가족 나들이를 찾는 분 지난 쇼팽 in 뉴욕이 궁금하다면?! 공연 정보 항목 내용 공연명 라흐마니노프 in 뉴욕 (RACHMANINOFF in New York) 일시 2027년 1월 17일(일) 오후 2시 장소... #라흐마니노프인뉴욕 #라흐마니노프콘서트 #예술의전당콘서트 #IBK챔버홀 #재즈클래식 #쇼팽인뉴욕 #1월공연추천 #2027공연 #클래식입문",
-   "url": "https://blog.naver.com/fretoe/224516775564",
-   "engine": "naver_blog",
-   "query": "대전예술의전당 가족 콘서트 2027",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "어젯밤 생방송의 치열했던 순위표와 문자 투표 역전 비하인드, 그리고 곧바로 이어지는 2027 서울 콘서트 및 전국투어 일정을... 인천문화예술회관 대공연장 용인 2027년 3월 13일(토) 용인포은아트홀 울산 2027년 4월 3일(토) KBS울산홀 전주 2027년 4월 10일(토) 한국소리문화의전당 모악당 춘천 2027년 4월 17일(토) 강원대학교 백령아",
-   "url": "https://blog.naver.com/taeripapa109/224516838687",
-   "engine": "naver_blog",
-   "query": "대전예술의전당 가족 콘서트 2027",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "KBS2 '개그콘서트'에서 성대모사로 웃음을 주는 코미디언 양기웅이 내년 1월 결혼해요. 예비신부는 한 살 연상의 패션 크리에이터 박채연이에요. 양기웅 결혼 날짜, 내년 1월 17일 두 사람은 2027년 1월 17일 서울 모처에서 결혼식을 올린다고 해요. 양가 가족과 가까운 지인만 초대해 비공개로 치른대요. 사회는 같은 팀 동료인 코미디언 김성원이 맡아요.",
-   "url": "https://blog.naver.com/insightnote2/224515974623",
-   "engine": "naver_blog",
-   "query": "대전예술의전당 가족 콘서트 2027",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "공원의 가치와 센텀의 미래를 잇는 곳 공원을 가진 새로운 센텀시티 공원 그 이상 부산에 없던 파크라이프 명장 공원 파크뷰, 수영강 리버뷰, 센텀 시티뷰 사계절 바뀌는 힐링 조망권 아파트 공원의 가치와 센텀의 미래를 잇는 곳 BRIDGE TO CENTUM 해운대에 없던 약 78만㎡(23만여 평) 예술 공원 속에 단 1,644세대 브랜드 아파트 단지와 맞닿은 ",
-   "url": "https://cafe.naver.com/map12345/627?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1hcDEyMzQ1IiwiYXJ0aWNsZUlkIjo2MjcsImlzc3VlZEF0IjoxNzk3MzIyNzc1NDUyfQ.1LB-L-wFeybkel2IKG01kU-kgRD4N4mUujYr7Xgay1c&q=%ed%8b%b0%ec%bc%93%eb%a7%81%ed%81%ac%20[%eb%8c%80%ec%a0%84]%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%eb%ae%a4%ec%a7%80%ec%bb%ac%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "티켓링크 [대전] 어린이 뮤지컬 티켓오픈",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "배우들의 생생한 연기를 가까이에서 감상할 수 있는 소극장 연극, 뮤지컬, 어린이 공연부터 맛집, 카페, 고궁, 서울 성곽... 풀어낸 뮤지컬입니다. ● 공연기간 : 2026년 12월 15일~2027년 3월 1일 ● 공연장 : 홍익대 대학로 아트센터 대극장 ● 관람시간 : 80분 ● 관람연령 : 14세 이상 ● 정상 티켓가격 OP석 : 120,000원 VIP",
-   "url": "https://cafe.naver.com/jejusch/160216?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplanVzY2giLCJhcnRpY2xlSWQiOjE2MDIxNiwiaXNzdWVkQXQiOjE3OTczMjI3NzU0NTJ9._6M1pqLuaarUixyOXK-gGTO9fVQZlKXe2AWlg1bPw5I&q=%ed%8b%b0%ec%bc%93%eb%a7%81%ed%81%ac%20[%eb%8c%80%ec%a0%84]%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%eb%ae%a4%ec%a7%80%ec%bb%ac%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "티켓링크 [대전] 어린이 뮤지컬 티켓오픈",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "서울대어린이병원 공연 이승기 “갑작스러워 놀라셨죠?”…‘20억 기부’ 병원 찾아 한 일 이승기 “갑작스러워 놀라셨죠?”…‘20억 기부’ 병원 찾아 한 일 가수 겸 배우 이승기가 자신이 4년 전 20억원을 기부했던 서울대어린이병원을 찾아 환아와 가족들 앞에서 깜짝 공연을 열었다. 10일 SNS를 중심으로 전날 서울대어린이병원을 방문한 이승기가 노래를 부르는 ",
-   "url": "https://cafe.naver.com/dlxogns01/457327?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRseG9nbnMwMSIsImFydGljbGVJZCI6NDU3MzI3LCJpc3N1ZWRBdCI6MTc5NzMyMjc3NTQ1Mn0.muRuMjvCCh2W9yvOlsxY_0xlZ5Z8TJkF1xP0GeFtQ2g&q=%ed%8b%b0%ec%bc%93%eb%a7%81%ed%81%ac%20[%eb%8c%80%ec%a0%84]%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%eb%ae%a4%ec%a7%80%ec%bb%ac%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "티켓링크 [대전] 어린이 뮤지컬 티켓오픈",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "공연장, 기간, 주요 캐스팅, 티켓 정보 순으로 정리했습니다. 뮤지컬 '스위니토드' 10주년 시즌은 4일 디큐브 링크아트센터에서... 연극 '오픈 더 도어'는 5일 대학로 예스24 아트원 3관에서 개막해 2027년 3월 7일까지 공연합니다. 3차 티켓은 9일 오전 11시 NOL 티켓과... 악뮤 '소문의 낙원' 투어는 대전 공연을 마쳤으며 19·20일 부산",
-   "url": "https://cafe.naver.com/mcmccompany/158?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1jbWNjb21wYW55IiwiYXJ0aWNsZUlkIjoxNTgsImlzc3VlZEF0IjoxNzk3MzIyNzc1NDUyfQ.QPOi8QtkRNg3k6mcyDwtG_oz2bc1K7PeIWpu8NmyP_I&q=%ed%8b%b0%ec%bc%93%eb%a7%81%ed%81%ac%20[%eb%8c%80%ec%a0%84]%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%eb%ae%a4%ec%a7%80%ec%bb%ac%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "티켓링크 [대전] 어린이 뮤지컬 티켓오픈",
-   "first_seen": "2026-12-15T17:07:58+09:00"
-  },
-  {
-   "title": "YES24 티켓 (3) [콘서트] [대구] 안성훈 & 진해성 콘서트 〈투맨쇼〉 / 14:00 [콘서트] [부산] 2027 손태진 전국투어 콘서트 ‘Bon Voyage’ / 14:00 [연극] 연극 〈오픈 더 도어〉 3차 / 11:00 ■ 티켓링크 (5) [콘서트] 2026 이솔로몬 연말 팬콘서트 < ONE LAST NIGHT > / 18:00 [뮤지컬] 뮤",
-   "url": "https://cafe.naver.com/ofad/3585876?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im9mYWQiLCJhcnRpY2xlSWQiOjM1ODU4NzYsImlzc3VlZEF0IjoxNzk3MzIyNzc1NDUyfQ.QF-adIbTvq0nJh10VkCC40QkVbMdFZAS_FILOpHk5xg&q=%ed%8b%b0%ec%bc%93%eb%a7%81%ed%81%ac%20[%eb%8c%80%ec%a0%84]%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%eb%ae%a4%ec%a7%80%ec%bb%ac%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "티켓링크 [대전] 어린이 뮤지컬 티켓오픈",
-   "first_seen": "2026-12-15T17:07:58+09:00"
   }
  ],
  "errors": [
-  "gnews '대전 어린이 공연 무료 예약': HTTP Error 429: Too Many Requests",
-  "gnews '대전 도서관 12월 어린이 공연 신청': HTTP Error 503: Service Unavailable",
-  "gnews '대전어린이회관 다음달 프로그램 예약': HTTP Error 503: Service Unavailable",
-  "gnews '송촌도서관 공연': HTTP Error 503: Service Unavailable",
-  "gnews '한밭대 아트홀 가족뮤지컬': HTTP Error 503: Service Unavailable",
-  "gnews '세종 어린이 뮤지컬': HTTP Error 503: Service Unavailable",
-  "gnews '대전시립예술단 화목한 문화산책': HTTP Error 503: Service Unavailable",
-  "gnews '대전 캐릭터 공연': HTTP Error 503: Service Unavailable",
   "gnews '대전 디즈니 지브리 콘서트 가족': HTTP Error 503: Service Unavailable",
-  "gnews '대전 동화 콘서트 가족': HTTP Error 503: Service Unavailable",
-  "gnews '대전 가족공연 추가회차 취소': HTTP Error 503: Service Unavailable",
-  "gnews '대전 가족 퍼포먼스 공연': HTTP Error 503: Service Unavailable",
-  "gnews '대전 애니메이션 OST 콘서트': HTTP Error 503: Service Unavailable",
-  "gnews '유성 어린이 뮤지컬 네이버예약': HTTP Error 503: Service Unavailable",
-  "gnews '연정국악원 12월 기획공연': HTTP Error 503: Service Unavailable",
-  "gnews '평송청소년문화센터 공연': HTTP Error 503: Service Unavailable",
-  "gnews '착한공연 만원의행복 대전 티켓오픈': HTTP Error 503: Service Unavailable",
-  "gnews '세종문화예술회관 어린이': HTTP Error 503: Service Unavailable",
-  "gnews '대전 축제 어린이 인형극': HTTP Error 503: Service Unavailable",
-  "gnews '관저문예회관 가족공연 예약': HTTP Error 503: Service Unavailable",
+  "gnews '환상극장 마술공연': HTTP Error 503: Service Unavailable",
   "gnews '평송청소년문화센터 소극장 12월': HTTP Error 503: Service Unavailable",
-  "gnews '대전예술의전당 가족': HTTP Error 429: Too Many Requests",
-  "gnews '대전 무료 공연 선착순 어린이': HTTP Error 503: Service Unavailable",
-  "gnews '대전 12월 어린이 공연 예매': HTTP Error 503: Service Unavailable",
-  "gnews '대전어린이회관 공연': HTTP Error 503: Service Unavailable",
-  "gnews '정심화홀 가족뮤지컬': HTTP Error 503: Service Unavailable",
-  "gnews '대전 발레 가족 공연 11월': HTTP Error 429: Too Many Requests",
+  "gnews '대전 어린이 매직 페인팅쇼 드로잉쇼': HTTP Error 503: Service Unavailable",
+  "gnews '대전시립예술단 무료 공연 어린이': HTTP Error 503: Service Unavailable",
+  "gnews '대전 어린이 공연 무료 예약': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족공연 추가회차 취소': HTTP Error 503: Service Unavailable",
+  "gnews '평송청소년문화센터 가족뮤지컬 11월': HTTP Error 503: Service Unavailable",
   "gnews '쁘띠벨 가족뮤지컬 대전': HTTP Error 503: Service Unavailable",
-  "gnews '대전예술의전당 OST 오케스트라 콘서트 가족': HTTP Error 503: Service Unavailable",
-  "gnews '오월드 가족뮤지컬 11월': HTTP Error 503: Service Unavailable"
+  "gnews '대전 착한공연 가족뮤지컬 티켓링크': HTTP Error 503: Service Unavailable",
+  "gnews '대전 어린이 뮤지컬': HTTP Error 503: Service Unavailable",
+  "gnews '대전 어린이 공연 문화센터 도서관': HTTP Error 503: Service Unavailable",
+  "gnews '대전시립예술단 화목한 문화산책': HTTP Error 503: Service Unavailable",
+  "gnews '조이마루아트홀': HTTP Error 503: Service Unavailable",
+  "gnews '연정국악원 12월 기획공연': HTTP Error 503: Service Unavailable",
+  "gnews '대전 발레 가족 공연 11월': HTTP Error 503: Service Unavailable",
+  "gnews '티켓링크 [대전] 어린이 뮤지컬 티켓오픈': HTTP Error 503: Service Unavailable",
+  "gnews '평송청소년문화센터 2027년 1월 공연': HTTP Error 429: Too Many Requests",
+  "gnews '대전 캐릭터 공연': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족 매직쇼 네이버예약': HTTP Error 503: Service Unavailable",
+  "gnews '발레 호두까기인형 대전예술의전당 예매': HTTP Error 503: Service Unavailable",
+  "gnews '오월드 가족뮤지컬 11월': HTTP Error 503: Service Unavailable",
+  "gnews '대전어린이회관 예약 오픈': HTTP Error 503: Service Unavailable",
+  "gnews '대전 인형극 예매': HTTP Error 503: Service Unavailable",
+  "gnews '대전 백화점 어린이 뮤지컬': HTTP Error 503: Service Unavailable",
+  "gnews '대전 도서관 12월 어린이 공연 신청': HTTP Error 503: Service Unavailable",
+  "gnews '유니버설발레단 호두까기인형 대전': HTTP Error 503: Service Unavailable",
+  "gnews '대전 어린이 공연 네이버 예약': HTTP Error 503: Service Unavailable",
+  "gnews '대전 어린이 참여공연 초등학생 가족 예매': HTTP Error 503: Service Unavailable",
+  "gnews '대전예술의전당 지브리 콘서트': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
