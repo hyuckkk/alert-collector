@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-15-rich-v1-monthly";
+const BUILD = "2026-12-15-rich-v1-fbauto";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -432,7 +432,7 @@ function summary(events, cat, state) {
 }
 
 // ---- 👍👎 모음 → 리포트 (2026-12-14 사용자) ----
-// 누를 때마다 state/feedback.json pending 에 쌓고, 매달 1~3일 첫 실행에 지난달까지 누른 것을 지원금 봇으로 소유자에게 모음 리포트.
+// 누를 때마다 state/feedback.json pending 에 쌓고, 상황에 따라(아래 fbMerge 설명) 지원금 봇으로 소유자에게 모음 리포트.
 // 사용자 말: 싫어요는 아이 나이가 안 맞거나 관심사가 아닌 것 → 알림을 고르는 작업(JOB 판정)이 reported 목록을 보고 비슷한 것을 뺀다(공통절차 4-2).
 const FB_CAT = { show: "공연", sale: "혜택", military: "군체험", fireworks: "불꽃", dam: "댐", invest: "재테크", leisure: "레저" };
 function fbNote(ctx, ev, eid, state, who) {
@@ -440,28 +440,42 @@ function fbNote(ctx, ev, eid, state, who) {
   (ctx.fb = ctx.fb || []).push({ at: nowIso(), event_id: eid, category: ev.category, title: ev.title || eid, date: ev.date || "",
     vote: state === "ACKNOWLEDGED" ? "up" : state === "MUTED" ? "down" : "undo", who });
 }
-// 12-15 사용자 "좋아요 싫어요한 거 모아서 한 달에 한 번씩" → 개수 기준 대신 매달 첫 실행(1~3일)에 지난달까지 누른 것을 보낸다.
+// 12-15 사용자 "모아서 한 달에 한 번씩" → 이어서 "딱 한 달로 정하기보다 오는 거 상황 봐 가면서, 한 달에 한 번도 안 온다 싶으면 한 번 눌렀을 때 오게".
+// 보내는 때(상황 따라):
+//  ① 드물 때: 최근 30일 누른 게 2개 이하이면(한 달 모아도 거의 빈 보고) 누를 때마다 바로 보냄.
+//  ② 보통: 매달 첫 실행(1~3일)에 지난달까지 누른 것. 단 3개 미만이면 다음 달로 넘김(60일 넘게 묵으면 그냥 보냄).
+//  ③ 많을 때: 아직 안 보낸 게 20개가 되면 한 달을 안 기다리고 바로 보냄(목록이 너무 길어지지 않게).
 const kstMonth = (ms) => new Date(ms + 9 * 3600 * 1000).toISOString().slice(0, 7);
+const FB_FEW = 2, FB_MIN = 3, FB_MANY = 20, DAY = 86400000;
 export function fbMerge(fb, notes, nowMs = Date.now()) {
   fb = fb && typeof fb === "object" ? fb : {}; fb.pending = fb.pending || []; fb.reported = fb.reported || [];
   const cur = kstMonth(nowMs);
-  if (!fb.report_month) fb.report_month = cur;          // 처음 생긴 달은 다음 달 1일에 보냄
+  if (!fb.report_month) fb.report_month = cur;
+  let pressed = false;
   for (const n of notes || []) {
     fb.pending = fb.pending.filter((x) => !(x.event_id === n.event_id && x.who === n.who));   // 같은 사람이 다시 누르면 마지막 것만
-    if (n.vote !== "undo") fb.pending.push(n);
+    if (n.vote !== "undo") { fb.pending.push(n); pressed = true; }
   }
-  if (fb.report_month >= cur) return { fb, report: null };
-  const old = fb.pending.filter((x) => kstMonth(Date.parse(x.at) || nowMs) < cur);
-  fb.report_month = cur;
-  if (!old.length) return { fb, report: null };
+  const t = (x) => Date.parse(x.at) || nowMs;
+  const recent = fb.pending.concat(fb.reported).filter((x) => nowMs - t(x) < 30 * DAY).length;
+  let pick = null, why = "";
+  if (pressed && recent <= FB_FEW) { pick = fb.pending.slice(); why = "few"; }
+  else if (fb.pending.length >= FB_MANY) { pick = fb.pending.slice(); why = "many"; }
+  else if (fb.report_month < cur) {
+    fb.report_month = cur;
+    const old = fb.pending.filter((x) => kstMonth(t(x)) < cur);
+    if (old.length >= FB_MIN || old.some((x) => nowMs - t(x) > 60 * DAY)) { pick = old; why = "month"; }
+  }
+  if (!pick || !pick.length) return { fb, report: null };
   const line = (x) => `• [${FB_CAT[x.category] || x.category}] ${String(x.title).replace(/\*\*/g, "").slice(0, 60)}${x.date ? ` (${String(x.date).slice(0, 16)})` : ""}${x.who === "owner" ? "" : ` — ${x.who}`}`;
-  const ups = old.filter((x) => x.vote === "up"), downs = old.filter((x) => x.vote === "down");
-  const months = [...new Set(old.map((x) => kstMonth(Date.parse(x.at) || nowMs)))].sort().map((m) => +m.slice(5) + "월").join("·");
-  const report = `${months} 좋아요·싫어요 모음 (${old.length}건)\n\n` +
-    `싫어요 ${downs.length}\n${downs.map(line).join("\n") || "(없음)"}\n\n좋아요 ${ups.length}\n${ups.map(line).join("\n") || "(없음)"}\n\n` +
-    `싫어요는 나이가 안 맞거나 관심 밖인 것으로 보고, 알림을 고르는 작업이 비슷한 것을 빼도록 넘겼습니다.`;
-  fb.reported = fb.reported.concat(old.map((x) => ({ ...x, reported_at: nowIso() }))).slice(-500);
-  fb.pending = fb.pending.filter((x) => !old.includes(x)); fb.last_report_at = nowIso();
+  const ups = pick.filter((x) => x.vote === "up"), downs = pick.filter((x) => x.vote === "down");
+  const months = [...new Set(pick.map((x) => kstMonth(t(x))))].sort().map((m) => +m.slice(5) + "월").join("·");
+  const tail = "싫어요는 나이가 안 맞거나 관심 밖인 것으로 보고, 알림을 고르는 작업이 비슷한 것을 빼도록 넘겼습니다.";
+  const report = why === "few"
+    ? `좋아요·싫어요 (요즘 누르신 게 드물어 바로 보냅니다)\n\n${pick.map((x) => (x.vote === "up" ? "좋아요 " : "싫어요 ") + line(x).slice(2)).join("\n")}` + (downs.length ? `\n\n${tail}` : "")
+    : `${months} 좋아요·싫어요 모음 (${pick.length}건)\n\n싫어요 ${downs.length}\n${downs.map(line).join("\n") || "(없음)"}\n\n좋아요 ${ups.length}\n${ups.map(line).join("\n") || "(없음)"}\n\n${tail}`;
+  fb.reported = fb.reported.concat(pick.map((x) => ({ ...x, reported_at: nowIso() }))).slice(-500);
+  fb.pending = fb.pending.filter((x) => !pick.includes(x)); fb.last_report_at = nowIso(); fb.last_report_why = why;
   return { fb, report };
 }
 

@@ -55,19 +55,33 @@ k = await press("ack:n00099:1", 1, { inline_keyboard: [[{ text: "✅ 확인", ca
   "🎭 대전 어린이 공연\n\n일시: 2026-12-20 11:00\n장소: 평송");
 const uu = new URL(k[0][1].url);
 if (uu.searchParams.get("text") !== "대전 어린이 공연" || uu.searchParams.get("dates") !== "20261220T020000Z/20261220T040000Z") fail("예전 알림 글에서 달력 링크", uu.href);
-// 모음 리포트: 한 달에 한 번(12-15)
+// 모음 리포트: 상황 따라(12-15)
 const D12 = Date.parse("2026-12-15T03:00:00Z"), J1 = Date.parse("2027-01-01T00:30:00Z");
+const v = (id, at, vote = "down", who = "owner", cat = "show") => ({ at, event_id: id, category: cat, title: "행사 " + id, date: "2026-12-21", vote, who });
 let fb = {}, r;
-({ fb, report: r } = W.fbMerge(fb, [{ at: "2026-12-15T12:00:00+09:00", event_id: "e1", category: "show", title: "유아 뮤지컬 1", date: "2026-12-21", vote: "down", who: "owner" }], D12));
-for (let i = 2; i <= 7; i++) ({ fb, report: r } = W.fbMerge(fb, [{ at: "2026-12-20T12:00:00+09:00", event_id: "e" + i, category: "show", title: "유아 뮤지컬 " + i, vote: "down", who: "owner" }], D12));
-if (r || fb.pending.length !== 7) fail("같은 달엔 몇 개가 모여도 안 보냄", fb);
-({ fb, report: r } = W.fbMerge(fb, [{ event_id: "e7", category: "show", title: "유아 뮤지컬 7", vote: "undo", who: "owner" }], D12));
-if (fb.pending.length !== 6) fail("취소하면 빠짐");
-({ fb, report: r } = W.fbMerge(fb, [{ at: "2026-12-28T12:00:00+09:00", event_id: "u1", category: "sale", title: "별별동지축제", date: "2026-12-19 14:00", vote: "up", who: "가족B" }], D12));
+// ① 드물 때: 30일 안에 2개 이하면 누를 때마다 바로
+({ fb, report: r } = W.fbMerge(fb, [v("a1", "2026-12-15T12:00:00+09:00")], D12));
+if (!r || !r.includes("바로 보냅니다") || !r.includes("싫어요 [공연] 행사 a1") || fb.pending.length) fail("드물면 바로", { r, fb });
+({ fb, report: r } = W.fbMerge(fb, [v("a2", "2026-12-15T12:10:00+09:00", "up")], D12));
+if (!r || !r.includes("좋아요 [공연] 행사 a2") || r.includes("빼도록")) fail("두 번째도 바로(좋아요만이면 끝 문장 X)", r);
+// ② 보통: 3번째부터는 모아 둠, 같은 달엔 안 보냄
+for (let i = 3; i <= 8; i++) ({ fb, report: r } = W.fbMerge(fb, [v("a" + i, "2026-12-20T12:00:00+09:00")], D12));
+if (r || fb.pending.length !== 6) fail("자주 누르면 모아 둠", fb);
+({ fb, report: r } = W.fbMerge(fb, [{ event_id: "a8", vote: "undo", who: "owner" }], D12));
+if (fb.pending.length !== 5) fail("취소하면 빠짐");
+({ fb, report: r } = W.fbMerge(fb, [v("w1", "2026-12-28T12:00:00+09:00", "up", "가족B", "sale")], D12));
 ({ fb, report: r } = W.fbMerge(fb, [], J1));
-if (!r || !r.startsWith("12월 좋아요·싫어요 모음 (7건)") || !r.includes("싫어요 6") || !r.includes("좋아요 1") || !r.includes("[혜택] 별별동지축제 (2026-12-19 14:00) — 가족B") || fb.pending.length || fb.reported.length !== 7) fail("1월 1일에 12월 모음", { r, fb });
+if (!r || !r.startsWith("12월 좋아요·싫어요 모음 (6건)") || !r.includes("싫어요 5") || !r.includes("[혜택] 행사 w1 (2026-12-21) — 가족B") || fb.pending.length) fail("1월 1일에 12월 모음", { r, fb });
 ({ fb, report: r } = W.fbMerge(fb, [], J1 + 3600000));
 if (r) fail("같은 달 두 번 안 보냄");
+// 월초인데 3개 미만이면 넘김
+let g = { report_month: "2026-12", pending: [v("b1", "2026-12-20T12:00:00+09:00"), v("b2", "2026-12-21T12:00:00+09:00")], reported: Array.from({ length: 5 }, (_, i) => v("old" + i, "2026-12-10T12:00:00+09:00")) };
+({ fb: g, report: r } = W.fbMerge(g, [], J1));
+if (r || g.pending.length !== 2 || g.report_month !== "2027-01") fail("3개 미만이면 다음 달로", g);
+// ③ 많을 때: 20개면 바로
+let hh = { report_month: "2026-12", pending: Array.from({ length: 19 }, (_, i) => v("c" + i, "2026-12-14T12:00:00+09:00")), reported: [] };
+({ fb: hh, report: r } = W.fbMerge(hh, [v("c19", "2026-12-15T12:00:00+09:00")], D12));
+if (!r || !r.includes("(20건)") || hh.pending.length) fail("20개면 바로", r);
 // 본문 그대로 글 안 버튼으로
 const txt = "**공주 겨울 축제**\n\n일시: 12.19(토) 14:00\n장소: [공주 문화원](https://a.b/c)\n\n우리 가족: 아이 셋 가능";
 const body = W.richBody(txt);
