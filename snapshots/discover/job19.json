@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-16T01:07:53+09:00",
+ "updated": "2026-12-16T02:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 50,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "겨울낚시 ‘얼음 두께’ 얼마면 안전할까…국내 ‘안전관리’ 공통 기준 없다 - 농민신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JNWxWQWFSNmFDcWNfR1ZkMUVncXRNU0xDTkFhN3cza09uS2EtRmhVWjJhMjFWNlFyMEs4UFJBOGVOZVNKcWlzV1JIa29IR0NTaFFVU1JnQ3J6Zw?oc=5",
+   "pub": "Mon, 14 Dec 2026 08:56:00 GMT",
+   "engine": "gnews",
+   "query": "화천 산천어축제 얼음낚시",
+   "first_seen": "2026-12-16T02:07:51+09:00"
+  },
   {
    "title": "산천어축제의 또 다른 즐거움…화천의 겨울, 미식으로 물든다 - 강원신문",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SenJHakVRYk1ScEhGTGJsLUJCZVZFY2lBazItOXl5S1FiT1N5MjhUME52Rkd1NjhraTdjMHBncjJmS0VXdUpsTVhTOWpCLWhtT001dXlSak1tajhOWHdIaW16YUp4U3Ri?oc=5",
@@ -21095,28 +21103,19 @@
    "engine": "naver_blog",
    "query": "안동 암산얼음축제",
    "first_seen": "2026-12-14T15:08:00+09:00"
-  },
-  {
-   "title": "ㄱㅊ았는데 안동에서 양산 오는길에 어떤 차 사고나서 차 개 막힘 2시간 이내면 도착인데 차를 4시간 반 타고 양산 옴 중간에 휴게소에서 소떡소떡 먹은 건 안비밀임 치팅데이날!!!!이라서 애들 다 삽량 축제 가는동안 우리는 탕화쿵푸가서... 없어서 얼음이라도 다 먹음 ㅋㅋㅋㅋㅋㅋㅋ 얼그레이 다신 안 먹어 규은이랑 공부도 조져주고 민주 규은 가언 모임 올만이뇨",
-   "url": "https://blog.naver.com/geoitoy/224513435447",
-   "engine": "naver_blog",
-   "query": "안동 암산얼음축제",
-   "first_seen": "2026-12-14T15:08:00+09:00"
   }
  ],
  "errors": [
-  "gnews '안동 암산얼음축제': HTTP Error 429: Too Many Requests",
-  "gnews '빙어축제 결빙 연기': HTTP Error 503: Service Unavailable",
   "gnews '강화 양오 빙어축제': HTTP Error 503: Service Unavailable",
-  "gnews '인제 빙어축제': HTTP Error 429: Too Many Requests",
-  "gnews '빙어 얼음낚시 개장': HTTP Error 503: Service Unavailable",
-  "gnews '빙어낚시 어린이 가족': HTTP Error 503: Service Unavailable",
-  "gnews '포천 동장군축제': HTTP Error 503: Service Unavailable",
-  "gnews '안성 동막골 빙어축제': HTTP Error 503: Service Unavailable",
   "gnews '얼음낚시 취소 얼음 두께': HTTP Error 503: Service Unavailable",
+  "gnews '인제 빙어축제': HTTP Error 503: Service Unavailable",
+  "gnews '빙어낚시 축제': HTTP Error 503: Service Unavailable",
+  "gnews '영양 꽁꽁 겨울축제': HTTP Error 503: Service Unavailable",
+  "gnews '청양 알프스마을 얼음분수축제': HTTP Error 503: Service Unavailable",
+  "gnews '평창 송어축제': HTTP Error 503: Service Unavailable",
   "gnews '빙어 얼음낚시 체험 마을': HTTP Error 503: Service Unavailable",
   "gnews '홍천강 꽁꽁축제': HTTP Error 503: Service Unavailable",
-  "gnews '평창 송어축제': HTTP Error 503: Service Unavailable"
+  "gnews '안성 동막골 빙어축제': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
