@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-15-rich-demo";
+const BUILD = "2026-12-15-rich-v1-monthly";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -273,6 +273,30 @@ function label(action, itemNo, multi) {
 // 본인 좋아요면 날짜 줄 옆에 [일정 추가]. ✓ 버튼을 다시 누르면 처음으로. 같은 메시지를 고쳐 새 메시지를 남기지 않는다.
 // 지금은 outbox 의 rich_demo:true(소유자만) 알림에만 쓴다(데모). 버튼 데이터는 예전과 같은 ack|mute|unack|unmute:<nid>:<n>.
 const hx = (t) => String(t == null ? "" : t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+// 12-15 사용자 "괜찮네" → 한 건짜리 알림 전부(소유자 쪽만 먼저): 본문(renderHtml)을 그대로 Rich Message로 옮기고,
+// 날짜가 처음 나오는 줄(제목 줄 제외) 끝에 일정 추가 자리 표시를 둔다. 본문은 kb 파일 body 에 적어 두고 누를 때 다시 그린다.
+const CAL_MARK = "\u2063CAL\u2063";
+const DATE_RE = /(\d{4}-\d{1,2}-\d{1,2}|\d{1,2}[./]\d{1,2}\s*\(|\d{1,2}월\s*\d{1,2}일|일시|날짜|기간|일정)/;
+export function richBody(text) {
+  const lines = renderHtml(text).split("\n");
+  let marked = false;
+  for (let i = 1; i < lines.length && !marked; i++) if (DATE_RE.test(lines[i].replace(/<[^>]+>/g, ""))) { lines[i] += CAL_MARK; marked = true; }
+  const paras = lines.join("\n").split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean);
+  let body = paras.map((x) => `<p>${x.replace(/\n/g, "<br>")}</p>`).join("");
+  if (!marked) body += `<p>${CAL_MARK}</p>`;   // 날짜 줄이 없으면 버튼 줄 바로 위
+  return body;
+}
+function richAct(nid, itemNo, state) {
+  const S = "\u3000", cb = (t, d) => `<tg-button type="callback_data" data="${d}:${nid}:${itemNo}">${hx(t)}</tg-button>`;
+  return state === "ACKNOWLEDGED" ? cb(" ✓ 좋아요" + S, "unack") + "  의견이 전달됐어요"
+    : state === "MUTED" ? cb(" ✓ 싫어요" + S, "unmute") + "  의견이 전달됐어요"
+    : cb(S + "좋아요" + S, "ack") + S + cb(S + "싫어요" + S, "mute");
+}
+export function richFull(nid, itemNo, it, body, state, owner) {
+  if (!body) return richHtml(nid, itemNo, it, state, owner);
+  const cal = owner && state === "ACKNOWLEDGED" ? `  <tg-button type="url" url="${hx(gcalUrl(it))}">일정 추가</tg-button>` : "";
+  return body.split(`<p>${CAL_MARK}</p>`).join(cal ? `<p>${cal.trim()}</p>` : "").split(CAL_MARK).join(cal) + `<p>${richAct(nid, itemNo, state)}</p>`;
+}
 export function richHtml(nid, itemNo, it, state, owner) {
   const S = "\u3000", cb = (t, d) => `<tg-button type="callback_data" data="${d}:${nid}:${itemNo}">${hx(t)}</tg-button>`;
   const title = String(it.title || "").replace(/\*\*/g, "");
@@ -408,30 +432,36 @@ function summary(events, cat, state) {
 }
 
 // ---- 👍👎 모음 → 리포트 (2026-12-14 사용자) ----
-// 누를 때마다 state/feedback.json pending 에 쌓고, 👎이 FB_DISLIKES 개 모이면(또는 둘 합쳐 FB_TOTAL 개) 지원금 봇으로 소유자에게 모음 리포트.
+// 누를 때마다 state/feedback.json pending 에 쌓고, 매달 1~3일 첫 실행에 지난달까지 누른 것을 지원금 봇으로 소유자에게 모음 리포트.
 // 사용자 말: 싫어요는 아이 나이가 안 맞거나 관심사가 아닌 것 → 알림을 고르는 작업(JOB 판정)이 reported 목록을 보고 비슷한 것을 뺀다(공통절차 4-2).
-const FB_DISLIKES = 5, FB_TOTAL = 10;
 const FB_CAT = { show: "공연", sale: "혜택", military: "군체험", fireworks: "불꽃", dam: "댐", invest: "재테크", leisure: "레저" };
 function fbNote(ctx, ev, eid, state, who) {
   if (!ev) return;
   (ctx.fb = ctx.fb || []).push({ at: nowIso(), event_id: eid, category: ev.category, title: ev.title || eid, date: ev.date || "",
     vote: state === "ACKNOWLEDGED" ? "up" : state === "MUTED" ? "down" : "undo", who });
 }
-export function fbMerge(fb, notes) {
+// 12-15 사용자 "좋아요 싫어요한 거 모아서 한 달에 한 번씩" → 개수 기준 대신 매달 첫 실행(1~3일)에 지난달까지 누른 것을 보낸다.
+const kstMonth = (ms) => new Date(ms + 9 * 3600 * 1000).toISOString().slice(0, 7);
+export function fbMerge(fb, notes, nowMs = Date.now()) {
   fb = fb && typeof fb === "object" ? fb : {}; fb.pending = fb.pending || []; fb.reported = fb.reported || [];
-  for (const n of notes) {
+  const cur = kstMonth(nowMs);
+  if (!fb.report_month) fb.report_month = cur;          // 처음 생긴 달은 다음 달 1일에 보냄
+  for (const n of notes || []) {
     fb.pending = fb.pending.filter((x) => !(x.event_id === n.event_id && x.who === n.who));   // 같은 사람이 다시 누르면 마지막 것만
     if (n.vote !== "undo") fb.pending.push(n);
   }
-  const down = fb.pending.filter((x) => x.vote === "down").length;
-  if (down < FB_DISLIKES && fb.pending.length < FB_TOTAL) return { fb, report: null };
+  if (fb.report_month >= cur) return { fb, report: null };
+  const old = fb.pending.filter((x) => kstMonth(Date.parse(x.at) || nowMs) < cur);
+  fb.report_month = cur;
+  if (!old.length) return { fb, report: null };
   const line = (x) => `• [${FB_CAT[x.category] || x.category}] ${String(x.title).replace(/\*\*/g, "").slice(0, 60)}${x.date ? ` (${String(x.date).slice(0, 16)})` : ""}${x.who === "owner" ? "" : ` — ${x.who}`}`;
-  const ups = fb.pending.filter((x) => x.vote === "up"), downs = fb.pending.filter((x) => x.vote === "down");
-  const report = `좋아요·싫어요 모음 (${(fb.last_report_at || "처음").slice(0, 10)} 뒤 ${fb.pending.length}건)\n\n` +
+  const ups = old.filter((x) => x.vote === "up"), downs = old.filter((x) => x.vote === "down");
+  const months = [...new Set(old.map((x) => kstMonth(Date.parse(x.at) || nowMs)))].sort().map((m) => +m.slice(5) + "월").join("·");
+  const report = `${months} 좋아요·싫어요 모음 (${old.length}건)\n\n` +
     `싫어요 ${downs.length}\n${downs.map(line).join("\n") || "(없음)"}\n\n좋아요 ${ups.length}\n${ups.map(line).join("\n") || "(없음)"}\n\n` +
     `싫어요는 나이가 안 맞거나 관심 밖인 것으로 보고, 알림을 고르는 작업이 비슷한 것을 빼도록 넘겼습니다.`;
-  fb.reported = fb.reported.concat(fb.pending.map((x) => ({ ...x, reported_at: nowIso() }))).slice(-500);
-  fb.pending = []; fb.last_report_at = nowIso();
+  fb.reported = fb.reported.concat(old.map((x) => ({ ...x, reported_at: nowIso() }))).slice(-500);
+  fb.pending = fb.pending.filter((x) => !old.includes(x)); fb.last_report_at = nowIso();
   return { fb, report };
 }
 
@@ -536,10 +566,13 @@ async function run(env) {
     files[f.path] = null;
   }
   let fbReport = null;
-  if (ctx.fb && ctx.fb.length) {
+  const kstDay = +new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(8, 10);
+  if ((ctx.fb && ctx.fb.length) || kstDay <= 3) {   // 월초엔 누른 게 없어도 읽어서 한 달 모음을 보낼 때인지 본다
     try {
-      const m = fbMerge(await repo.read("state/feedback.json", head, {}), ctx.fb);
-      files["state/feedback.json"] = dumpJson(m.fb); fbReport = m.report;
+      const fb0 = await repo.read("state/feedback.json", head, {}); const before = JSON.stringify(fb0);
+      const m = fbMerge(fb0, ctx.fb || []);
+      if (JSON.stringify(m.fb) !== before) files["state/feedback.json"] = dumpJson(m.fb);
+      fbReport = m.report;
     } catch (e) { status.feedback_error = String(e).slice(0, 120); }
   }
 
@@ -598,7 +631,7 @@ async function run(env) {
     // 버튼용 작은 파일: 묶음 이름 + 👍 뒤 [📅 일정 추가] 링크를 만들 제목·날짜·장소·출처(12-14부터 한 건짜리도)
     files[`state/kb/${nid}.json`] = dumpJson({ titles: items.map((it) => it.title || ""), cal: items.length > 1 ? calKind(items) : null,
       items: items.map((it) => ({ title: it.title || "", date: it.date || "", location: it.location || "", source_url: it.source_url || "" })),
-      rich: !!(data.rich_demo && data.owner_only && items.length === 1) });
+      rich: items.length === 1, body: items.length === 1 && !data.rich_demo ? richBody(text) : "" });
     plan.push({ oid, nid, data, category, text, items, textHash, kept: kept.map((k) => k[0]), dropped: dropped.map((d) => d[0]) });
     for (const k of kept) plannedEvents.add(items[k[0] - 1].event_id);
   }
@@ -620,7 +653,7 @@ async function run(env) {
   }
   for (const n of ctx.redraw) {
     if (SUB + 2 * plan.length + 8 >= SUB_LIMIT) break;
-    if (!n.message_id || n.message_id === -1) continue;
+    if (!n.message_id || n.message_id === -1 || n.rich) continue;   // 글 안 버튼 알림은 글자 답장으로 다시 그리지 않음(누르면 바뀜)
     const st = statesFor(events, n); const rows = [];
     if (n.kb === 2) {
       let mask = 0, like = 0; for (let i = 1; i <= (n.item_count || 1); i++) { if (st[String(i)] === "MUTED") mask += 2 ** (i - 1); if (st[String(i)] === "ACKNOWLEDGED") like += 2 ** (i - 1); }
@@ -646,9 +679,10 @@ async function run(env) {
       origin_id: p.data.origin_id || null, created_at: nowIso(), sent_at: null, message_id: null, ok: false, error: null, retracted: false, via: "worker" };
     if (multi) rec.kb = 2;
     let r;
-    if (p.data.rich_demo && p.data.owner_only && !multi && tok) {   // 12-15 글 안 버튼 데모(소유자만)
-      r = await tg(tok, "sendRichMessage", { chat_id: Number(env.CHAT_ID), rich_message: { html: richHtml(p.nid, 1, p.items[0], "NONE", true) } });
-      rec.rich = true;
+    if (!multi && tok && env.RICH_OFF !== "1") {   // 12-15 글 안 회색 버튼(소유자 쪽만 먼저). 실패하면 예전 방식으로 다시 보냄
+      const body = p.data.rich_demo ? "" : richBody(p.text);
+      r = await tg(tok, "sendRichMessage", { chat_id: Number(env.CHAT_ID), rich_message: { html: richFull(p.nid, 1, p.items[0], body, "NONE", true) } });
+      if (r.ok) rec.rich = true; else { rec.rich_error = String(r.description || "").slice(0, 200); r = await tg(tok, "sendMessage", { chat_id: env.CHAT_ID, ...payload }); }
     } else r = tok ? await tg(tok, "sendMessage", { chat_id: env.CHAT_ID, ...payload }) : { ok: false, description: "no token" };
     // 서식(굵게·링크)이 텔레그램에서 거절되면(can't parse entities) 꾸밈 없이 원문 글자로 한 번 더 보낸다(2026-12-10)
     if (!r.ok && /parse entities|can't parse/i.test(String(r.description || "")) && SUB + 8 < SUB_LIMIT) {
@@ -776,7 +810,7 @@ async function handleCallback(env, cat, cq) {
   const kb = ((msg.reply_markup || {}).inline_keyboard || []).map((r) => r.slice());
   if (msg.rich_message || !kb.length) {   // 글 안 버튼(Rich Message): 같은 메시지를 새 모양으로 고친다
     const info = await kbInfo(env, nid); const it = (info.items || [])[itemNo - 1];
-    if (it && msg.message_id) await tg(tok, "editMessageText", { chat_id: msg.chat.id, message_id: msg.message_id, rich_message: { html: richHtml(nid, itemNo, it, newState, owner) } });
+    if (it && msg.message_id) await tg(tok, "editMessageText", { chat_id: msg.chat.id, message_id: msg.message_id, rich_message: { html: richFull(nid, itemNo, it, info.body || "", newState, owner) } });
     const ok2 = await saveReaction(env, { kind: "callback", category: cat, action, user_state: newState, notification_id: nid, item_no: itemNo,
       message_id: msg.message_id || null, update_id: cq._update_id, from_id: from, at: nowIso() });
     if (ok2 !== true) await tg(tok, "sendMessage", { chat_id: msg.chat.id, text: `저장하지 못했습니다. 다시 눌러 주세요. (GitHub ${ok2.status})` });

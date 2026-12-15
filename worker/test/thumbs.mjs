@@ -55,14 +55,28 @@ k = await press("ack:n00099:1", 1, { inline_keyboard: [[{ text: "✅ 확인", ca
   "🎭 대전 어린이 공연\n\n일시: 2026-12-20 11:00\n장소: 평송");
 const uu = new URL(k[0][1].url);
 if (uu.searchParams.get("text") !== "대전 어린이 공연" || uu.searchParams.get("dates") !== "20261220T020000Z/20261220T040000Z") fail("예전 알림 글에서 달력 링크", uu.href);
-// 모음 리포트
+// 모음 리포트: 한 달에 한 번(12-15)
+const D12 = Date.parse("2026-12-15T03:00:00Z"), J1 = Date.parse("2027-01-01T00:30:00Z");
 let fb = {}, r;
-for (let i = 1; i <= 4; i++) { ({ fb, report: r } = W.fbMerge(fb, [{ at: "t", event_id: "e" + i, category: "show", title: "유아 뮤지컬 " + i, date: "2026-12-2" + i, vote: "down", who: "owner" }])); if (r) fail("4개에서 리포트 X"); }
-({ fb, report: r } = W.fbMerge(fb, [{ event_id: "e4", category: "show", title: "유아 뮤지컬 4", vote: "undo", who: "owner" }]));
-if (fb.pending.length !== 3 || r) fail("취소하면 빠짐", fb);
-({ fb, report: r } = W.fbMerge(fb, [{ event_id: "u1", category: "sale", title: "별별동지축제", date: "2026-12-19 14:00", vote: "up", who: "owner" },
-  { event_id: "e5", category: "show", title: "유아 뮤지컬 5", vote: "down", who: "가족B" }, { event_id: "e6", category: "leisure", title: "진안 축제", vote: "down", who: "owner" }]));
-if (!r || !r.includes("싫어요 5") || !r.includes("좋아요 1") || /[👍👎📊]/u.test(r) || !r.includes("[공연] 유아 뮤지컬 5 — 가족B") || !r.includes("[레저] 진안 축제") || fb.pending.length !== 0 || fb.reported.length !== 6) fail("5개면 리포트", { r, fb });
+({ fb, report: r } = W.fbMerge(fb, [{ at: "2026-12-15T12:00:00+09:00", event_id: "e1", category: "show", title: "유아 뮤지컬 1", date: "2026-12-21", vote: "down", who: "owner" }], D12));
+for (let i = 2; i <= 7; i++) ({ fb, report: r } = W.fbMerge(fb, [{ at: "2026-12-20T12:00:00+09:00", event_id: "e" + i, category: "show", title: "유아 뮤지컬 " + i, vote: "down", who: "owner" }], D12));
+if (r || fb.pending.length !== 7) fail("같은 달엔 몇 개가 모여도 안 보냄", fb);
+({ fb, report: r } = W.fbMerge(fb, [{ event_id: "e7", category: "show", title: "유아 뮤지컬 7", vote: "undo", who: "owner" }], D12));
+if (fb.pending.length !== 6) fail("취소하면 빠짐");
+({ fb, report: r } = W.fbMerge(fb, [{ at: "2026-12-28T12:00:00+09:00", event_id: "u1", category: "sale", title: "별별동지축제", date: "2026-12-19 14:00", vote: "up", who: "가족B" }], D12));
+({ fb, report: r } = W.fbMerge(fb, [], J1));
+if (!r || !r.startsWith("12월 좋아요·싫어요 모음 (7건)") || !r.includes("싫어요 6") || !r.includes("좋아요 1") || !r.includes("[혜택] 별별동지축제 (2026-12-19 14:00) — 가족B") || fb.pending.length || fb.reported.length !== 7) fail("1월 1일에 12월 모음", { r, fb });
+({ fb, report: r } = W.fbMerge(fb, [], J1 + 3600000));
+if (r) fail("같은 달 두 번 안 보냄");
+// 본문 그대로 글 안 버튼으로
+const txt = "**공주 겨울 축제**\n\n일시: 12.19(토) 14:00\n장소: [공주 문화원](https://a.b/c)\n\n우리 가족: 아이 셋 가능";
+const body = W.richBody(txt);
+let full = W.richFull("n00020", 1, { title: "공주 겨울 축제", date: "2026-12-19 14:00" }, body, "ACKNOWLEDGED", true);
+if (!/일시: 12\.19\(토\) 14:00  <tg-button type="url"[^>]*>일정 추가<\/tg-button><br>장소: <a href="https:\/\/a\.b\/c">/.test(full) || !full.includes("의견이 전달됐어요") || full.includes("⁣")) fail("본문 날짜 줄 옆 일정 추가", full);
+full = W.richFull("n00020", 1, { title: "x" }, body, "NONE", true);
+if (full.includes("일정 추가") || full.includes("⁣") || !full.includes('data="ack:n00020:1"')) fail("누르기 전엔 일정 추가 없음", full);
+full = W.richFull("n00020", 1, { title: "x", date: "2026-12-19" }, W.richBody("**제목만**\n\n설명 줄"), "ACKNOWLEDGED", true);
+if (!/<p><tg-button type="url"[^>]*>일정 추가<\/tg-button><\/p><p><tg-button type="callback_data"/.test(full)) fail("날짜 줄 없으면 버튼 줄 위", full);
 console.log("ok thumbs");
 // 12-15 글 안 버튼(Rich Message) 데모
 const it0 = { title: "별별동지축제", date: "2026-12-19 14:00~18:00", location: "유교전통의례관", source_url: "" };
