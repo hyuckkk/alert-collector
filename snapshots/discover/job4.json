@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-16T11:08:42+09:00",
+ "updated": "2026-12-16T12:07:48+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 4,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "소방학교에서 '휴대용 보조배터리 보관 파우치 화재 적응성 실험'을 진행한 가운데 보관용 파우치를 사용하지 않은 보조배터리에서 불꽃이 일어나고 있다./더팩트DB [더팩트ㅣ세종=박은평 기자] 보조배터리와 휴대전화 등 리튬배터리가 들어간 휴대기기의 과열·폭발...",
+   "url": "http://v.daum.net/v/20261216120209338",
+   "engine": "daum_news",
+   "query": "세종 불꽃",
+   "first_seen": "2026-12-16T12:07:48+09:00"
+  },
   {
    "title": "팬들의 취향을 제대로 저격했다. 심장을 간질이는 로맨스 장면부터 코믹한 액션신까지 완벽하게 소화한 지창욱은 '공주님 안기', '불꽃놀이 키스' 등 매화 명장면들을 탄생시킨 일등공신이었다. 특히 이마다 미오와 만들어낸 국경을 뛰어넘는 고당도 케미가 '딸기밭...",
    "url": "http://v.daum.net/v/20261214135433104",
@@ -20271,14 +20278,9 @@
   }
  ],
  "errors": [
-  "gnews '유성국화축제 개막 드론쇼': HTTP Error 429: Too Many Requests",
-  "gnews '세종 낙화놀이 예산': HTTP Error 503: Service Unavailable",
   "gnews '제야 불꽃 대전 근교 12월 31일': HTTP Error 503: Service Unavailable",
-  "gnews '동구동락 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '대전 빵축제 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews 'site:council.sejong.go.kr 불꽃': HTTP Error 503: Service Unavailable",
-  "gnews '딜라잇 엑스포 브릿지': HTTP Error 503: Service Unavailable",
-  "gnews '유성국화축제 드론쇼': HTTP Error 503: Service Unavailable"
+  "gnews '세종 낙화축제 내년 개최': HTTP Error 503: Service Unavailable",
+  "gnews '세종 낙화축제': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }

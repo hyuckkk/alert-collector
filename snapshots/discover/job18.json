@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:08:42+09:00",
+ "updated": "2026-12-16T12:07:48+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
  "new_this_run": 0,
  "hits": [
@@ -14933,17 +14933,8 @@
    "engine": "naver_blog",
    "query": "제부도 갯벌체험",
    "first_seen": "2026-12-09T13:07:51+09:00"
-  },
-  {
-   "title": "해상공원과 궁평리 해변을 연계하면 바다 위를 걷는 체험과 백사장, 갯벌, 낙조를 함께 즐길 수 있는 관광 동선도 마련될 전망이다...며 “안고렴섬까지 보행길을 연결하고 전곡항과 제부도를 잇는 서해안 해양관광 벨트를 완성하겠다”고 말했다. 이어 “관광...",
-   "url": "http://v.daum.net/v/20261209111638396",
-   "engine": "daum_news",
-   "query": "제부도 갯벌체험",
-   "first_seen": "2026-12-09T11:29:46+09:00"
   }
  ],
- "errors": [
-  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable"
- ],
+ "errors": [],
  "skipped_for_time": 0
 }

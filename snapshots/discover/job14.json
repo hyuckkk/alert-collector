@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T11:08:42+09:00",
+ "updated": "2026-12-16T12:07:48+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 4,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "유럽, 미주 등 주요 국제선이 대상이다. 공식 홈페이지와 모바일 앱에서 항공권을 예약할 때 할인코드 'DEC26'을 입력하면 노선과...쿠폰도 제공한다. 밀리의서재와 Wavve 제휴 혜택, 국립항공박물관 우대 요금, 기내 도서 서비스 '플라잉 라이브러리(Flying Library...",
@@ -19407,12 +19407,9 @@
   }
  ],
  "errors": [
-  "gnews '일본항공 미주 특가 인천': HTTP Error 429: Too Many Requests",
+  "gnews '아시아나 인기 노선 특가 탑승기간': HTTP Error 503: Service Unavailable",
   "gnews '델타항공 인천 출발 특가': HTTP Error 503: Service Unavailable",
-  "gnews 'site:aircanada.com/ko-kr 프로모션 약관': HTTP Error 503: Service Unavailable",
-  "gnews '미국행 항공권 특가 카드 할인': HTTP Error 503: Service Unavailable",
-  "gnews '에어프레미아 카드 제휴 할인쿠폰 미주': HTTP Error 503: Service Unavailable",
-  "gnews '대한항공 미주 프로모션 2027': HTTP Error 503: Service Unavailable"
+  "gnews '유나이티드항공 한국 출발 프로모션': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }

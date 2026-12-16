@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-16T11:08:42+09:00",
+ "updated": "2026-12-16T12:07:48+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 2,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "반딧불이 탐사부터 철새 여행까지…우수 생태관광 5선 첫 인증 - 데일리안",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPM25CNVZVcXBXcTVTbXZJc21ObHQzV3A1ZlpyRVBvSjdYaDV5ZGx0dkRlSV9IdjQzU3dFV2l1UF9VTDZsOTBRTkY2NWstb1hmWVdMWg?oc=5",
+   "pub": "Wed, 16 Dec 2026 03:00:00 GMT",
+   "engine": "gnews",
+   "query": "반딧불이 관찰 체험 예약",
+   "first_seen": "2026-12-16T12:07:48+09:00"
+  },
   {
    "title": "막차 걱정 없이 서울의 밤을 즐긴다! 새로 생긴 '반딧불이버스' 타봤어요 - 서울특별시",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQbTNidi02YVVvcnMzWHAwZUxoS2h4QVRzOHdYbVBsbEd3RWpTRlR2anlFR0t4MFB2VkdLLTFkcTF2QnFqS3owTVJXSEFBYTlCTGEzS1B2cVE?oc=5",
@@ -16,7 +24,7 @@
    "url": "http://v.daum.net/v/20261216104749334",
    "engine": "daum_news",
    "query": "화석 발굴 체험",
-   "first_seen": "2026-12-16T11:08:42+09:00"
+   "first_seen": "2026-12-16T10:50:01+09:00"
   },
   {
    "title": "강화군, 겨울 맞춤형 스파·노을 하루 여행 코스 제안 - 이트레블뉴스",
@@ -40,13 +48,6 @@
    "pub": "Sun, 13 Dec 2026 15:02:03 GMT",
    "engine": "gnews",
    "query": "열기구 축제",
-   "first_seen": "2026-12-16T10:50:01+09:00"
-  },
-  {
-   "title": "인근에서 발견된 국내 첫 뿔공룡 '코리아케라톱스'의 발견 이야기 등 우리 땅에 남겨진 공룡의 흔적을 살펴볼 수 있다. 화석 모형을 직접 발굴하거나 공룡의 골격과 외형을 맞추며 고생물학자의 연구 과정도 체험할 수 있다. 동작인식 기술과 생성형 인공지능(AI)을...",
-   "url": "http://v.daum.net/v/20261216104749334",
-   "engine": "daum_news",
-   "query": "화석 발굴 체험",
    "first_seen": "2026-12-16T10:50:01+09:00"
   },
   {
@@ -20009,9 +20010,7 @@
   }
  ],
  "errors": [
-  "gnews '공룡발자국 체험 행사': HTTP Error 503: Service Unavailable",
-  "gnews '자연사박물관 특별전 공룡': HTTP Error 503: Service Unavailable",
-  "gnews '화석 발굴 체험': HTTP Error 503: Service Unavailable"
+  "gnews '화석 발굴 체험': HTTP Error 429: Too Many Requests"
  ],
  "skipped_for_time": 0
 }
