@@ -78,6 +78,8 @@
 "#none",
 "javascript:jsGoodsDetail('100121585');",
 "javascript:jsGoodsDetail('100121585');",
+"javascript:onOrderRegister('100121585');",
+"javascript:onBasketRegister('100121585');",
 "#none",
 "javascript:jsGoodsDetail('100121586');",
 "javascript:jsGoodsDetail('100121586');",
@@ -396,7 +398,5 @@
 "javascript:jsGoodsDetail('100121626');",
 "javascript:onOrderRegister('100121626');",
 "javascript:onBasketRegister('100121626');",
-"#none",
-"javascript:jsGoodsDetail('100121625');",
-"javascript:jsGoodsDetail('100121625');"
+"#none"
 ]
