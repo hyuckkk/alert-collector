@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T18:07:51+09:00",
+ "updated": "2026-12-16T19:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 5,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "크리스마스 선물과 같은 다양하고 특별한 문화예술 행사를 풍성하게 펼친다. 이번 프로그램에는 진주시 문화시설사업소에서 운영하는...다양한 즐길 거리를 제공한다. △진주익룡발자국전시관 2026년 하반기 기획전으로 다양한 공룡의 종류와 특징을 소개하는 시리즈...",
@@ -21055,6 +21055,12 @@
    "first_seen": "2026-12-15T15:07:50+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '열기구 축제': HTTP Error 503: Service Unavailable",
+  "gnews '자연사박물관 특별전 공룡': HTTP Error 503: Service Unavailable",
+  "gnews '공룡발자국 체험 행사': HTTP Error 503: Service Unavailable",
+  "gnews '유성우 공개 관측회': HTTP Error 503: Service Unavailable",
+  "gnews '연날리기 대회 가족': HTTP Error 503: Service Unavailable"
+ ],
  "skipped_for_time": 0
 }

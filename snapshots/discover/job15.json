@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-16T18:07:51+09:00",
+ "updated": "2026-12-16T19:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 2,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "광명시, ‘제6회 주거복지대전’ 국무총리 표창 수상 - 뉴스미터",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VdE1PREIwSDJZVFBZd3ZWdlhJdGR5UmkzYjYzVGxYQ2NRNmZLdWlURlJBN1VYeHVMbndXS1U1WWE5b1FYVmNJYnhYQ3JUbGxj?oc=5",
+   "pub": "Wed, 16 Dec 2026 05:05:54 GMT",
+   "engine": "gnews",
+   "query": "대전 복지관 가족 봉사 프로그램",
+   "first_seen": "2026-12-16T19:07:51+09:00"
+  },
   {
    "title": "구미시, ‘구미시장애인종합복지관 체육관 2026년 감사 송년행사’ 개최 - 뉴스미터",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBELWlrSFlaV0dmcWRGMHlxRWpzZlFQeXFCRi03TTEwUTh2SWktSGtmNnVIUGZSeGVBUDhNRVVfb1hWaWg2TEhKMlozbXNxVUtt?oc=5",
@@ -21087,17 +21095,15 @@
    "engine": "naver_cafe",
    "query": "대전 자원봉사센터 가족 봉사",
    "first_seen": "2026-12-15T06:07:51+09:00"
-  },
-  {
-   "title": "불거진 여러 의혹들에도 법적인 문제는 없다는 점에서 정면 돌파 가능성에 무게가 실렸지만, 인사청문회를 50이상+ 14:22李대통령 \"자원봉사, 공동체 전진케 하는 위대한 연대…걸맞은 예우를\"(종합)... \" 말실수에 웃음꽃 이재명 대통령이 11일 오전 서울 종로구 청운효자동 주민센터를 찾아 전입신고를 마쳤다. 지난 6일 용산구 한남동 관저에서 종로구 청와대",
-   "url": "https://cafe.naver.com/greenb0k6k/203465?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMzQ2NSwiaXNzdWVkQXQiOjE3OTcyODQxNzQ1OTV9.sKKujsp0Akgvb7dDGGDciJOhqQ9jaanRUAGUGcIMmXk&q=%eb%8c%80%ec%a0%84%20%ec%9e%90%ec%9b%90%eb%b4%89%ec%82%ac%ec%84%bc%ed%84%b0%20%ea%b0%80%ec%a1%b1%20%eb%b4%89%ec%82%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 자원봉사센터 가족 봉사",
-   "first_seen": "2026-12-15T06:07:51+09:00"
   }
  ],
  "errors": [
-  "gnews '대전 플로깅 가족 참여': HTTP Error 429: Too Many Requests"
+  "gnews '대전 김장 나눔 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 플로깅 가족 참여': HTTP Error 503: Service Unavailable",
+  "gnews '대전 자원봉사센터 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 나무심기 시민 참여': HTTP Error 503: Service Unavailable",
+  "gnews '세종 가족봉사단 모집': HTTP Error 503: Service Unavailable",
+  "gnews '유등천 정화 활동 참여자 모집': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
