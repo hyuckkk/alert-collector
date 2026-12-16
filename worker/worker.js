@@ -786,7 +786,7 @@ async function run(env) {
   try {
     const picks = env.TOKEN_FRIEND ? results.filter((x) => x.rec.ok && friendPick(x.p.data, x.p.category)) : [];
     const fr = picks.length && SUB + 12 < SUB_LIMIT ? await repo.read("state/friend_recipients.json", head, null) : null;
-    const chats = (fr && Array.isArray(fr.chats)) ? fr.chats.filter((c) => c && c.chat_id) : [];
+    const chats = (fr && !fr.off && Array.isArray(fr.chats)) ? fr.chats.filter((c) => c && c.chat_id) : [];   // off:true면 친구 봇(김노리) 발송 멈춤(12-16 사용자 "한동안 안 씀")
     for (const { p, rec } of (chats.length ? picks : [])) {
       const out = {};
       let body = friendText(p.text);
