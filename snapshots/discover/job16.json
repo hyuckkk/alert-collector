@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-16T17:07:53+09:00",
+ "updated": "2026-12-16T18:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 669,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "스마일기업 유성기업 , 600 만 원 성금 기탁 - 대전광역시청",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSnhxemxmZ2EwM1VEdGNBVW9mMmhUNThGVnBOU19nbDZRR3hJeE1KNjQwMXljODNqMEpnNFFjTTIyWFhPdkhHVjlsUDNVa0xWVlE5WDk0aUVsYzY2bC1EN3RLMHNSaUpBYlVTanhsQkZEMkF6eGNSNDFjOFpPakk5dmE3aU8way1nTHR3U2hxbkVfSWNpN0ZVVnowX0o4dk1mOEN5VHROb056SG8teDZrU0VoZTVzNDQtcUdZSGpOZUZZQ0Z1R2Z2V2IwblFHdFk0TFFGUDA3bWduNDRGNU56SzE2UGl1VEZlZmxlZW9YNmlqYnlBaHhzQ3RPSFJ6STYyODRv?oc=5",
+   "pub": "Wed, 16 Dec 2026 01:33:52 GMT",
+   "engine": "gnews",
+   "query": "site:daejeon.go.kr 어린이 체험 모집",
+   "first_seen": "2026-12-16T18:07:51+09:00"
+  },
   {
    "title": "내년 대구마라톤 최종 접수 22일 진행…풀코스·10㎞ 등 잔여 정원 모집 - 뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kNlZMbFVfWUxfRjdoUm95U2lwa28tcDZaWWZCemNXb1FGdTNmYkNzbEQ4eG9iYXppVllfV2VzZWZaMGJuaHc3S24xOTR6a21BcjZHZ2Z2SlhnU0JIXzc0?oc=5",
@@ -21095,20 +21103,12 @@
    "engine": "naver_cafe",
    "query": "세종 마라톤 대회 10km",
    "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "이어 4km부터 10km까지는 4분 26초에서 4분 29초 사이의 안정적인 페이스 밴드를 유지하며 장거리 지구력을 다졌고, 11km(4:20/km)와 12km(4:20/km)를 기점으로 본격적인 네거티브 스플릿(후반 가속)의... 이 훈련을 하프마라톤이나 풀마라톤 등 특정 대회 대비용으로 진행하신 것인지, 아니면 평소 루틴 중 하나인지 알려주시면 그 목표에",
-   "url": "https://cafe.naver.com/runningmaniac/520242?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJ1bm5pbmdtYW5pYWMiLCJhcnRpY2xlSWQiOjUyMDI0MiwiaXNzdWVkQXQiOjE3OTc0MDA1Njk2NTJ9.9Lt5VgwulSX1eQCGKNXPB66dbWXVmruOtZuodKo6-WM&q=%ec%84%b8%ec%a2%85%20%eb%a7%88%eb%9d%bc%ed%86%a4%20%eb%8c%80%ed%9a%8c%2010km&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "세종 마라톤 대회 10km",
-   "first_seen": "2026-12-16T14:07:50+09:00"
   }
  ],
  "errors": [
-  "gnews '공주 백제 마라톤 10km': HTTP Error 429: Too Many Requests",
-  "gnews '대전 마라톤 대회 10km 접수': HTTP Error 429: Too Many Requests",
-  "gnews '충남 체육회 어린이 스키교실 모집': HTTP Error 429: Too Many Requests",
-  "naver_blog '계룡 논산 금산 옥천 실물체험 어린이 모집': HTTP Error 403: Forbidden"
+  "gnews '세종 교육청 겨울방학 스키캠프 모집': HTTP Error 429: Too Many Requests",
+  "gnews '세종 마라톤 대회 10km': HTTP Error 429: Too Many Requests",
+  "gnews '수영 대회 일정 대전 세종 공주 계룡 논산 옥천 금산 관람 공식': HTTP Error 429: Too Many Requests"
  ],
  "skipped_for_time": 0
 }
