@@ -1,46 +1,67 @@
-[visitkorea-travelmonth-local-all] rendered 32543 chars CHANGED
-[visitkorea-travelmonth-benefit] rendered 24627 chars CHANGED
-[hueandwork-busan-seogu-workation] rendered 9532 chars same
-[foresttrip-notice] rendered 141 chars same
-[foresttrip-main] rendered 7322 chars CHANGED
-[cwg-dmz-crane-notice] rendered 908 chars CHANGED
-[royalmint-lotr] rendered 5204 chars CHANGED
-[sejong-youth-prog-list] rendered 3196 chars CHANGED
-[ssg-fsale-coupon] rendered 2557 chars CHANGED
-[nol-product-26011246] rendered 2052 chars CHANGED
-[naver-booking-joyculture-daejeon] rendered 2679 chars CHANGED
-[namwon-missiontour] rendered 809 chars CHANGED
-[oworld-notice-list] rendered 996 chars CHANGED
-[donggu-yeyak-exprn-list] rendered 1342 chars CHANGED
-[djac-perf-5603] rendered 3278 chars CHANGED
-[djac-perf-5606] rendered 3497 chars CHANGED
-[djac-perf-5441] rendered 3466 chars CHANGED
-[nol-product-ghibli-love-daejeon-2027] rendered 3277 chars CHANGED
-[nol-product-ghibli-disney-daejeon-2027] rendered 3560 chars CHANGED
-[yuseong-youthcenter-event] rendered 772 chars CHANGED
-[yuseong-youthcenter-lecture] rendered 570 chars CHANGED
-[jangdae-youthhouse-program] rendered 829 chars CHANGED
-[dosol-youth-program] rendered 1797 chars same
-[galma-youth-program] RENDER ERROR rendered but too little text (76 chars)
-[mintarchive-komsco-shop-renewal-1214] rendered 2859 chars CHANGED
-[geumriver-dam] rendered 4513 chars CHANGED
-[mokwon-events] rendered 732 chars same
-[science-reservation] rendered 675 chars CHANGED
-[khs-notice] rendered 309 chars same
-[pyeongtaek-festival-alrimi] rendered 2211 chars CHANGED
-[pyeongtaek-gosi] rendered 1735 chars CHANGED
-[hanbat-library-culture] rendered 1903 chars CHANGED
-[chuncheon-festival-news-465019] rendered 7986 chars CHANGED
-[nol-product-dorothy-oz-sejong] rendered 2297 chars CHANGED
-[miraeasset-kids-economic-class] rendered 102 chars same
-[aircanada-kr-flights-from-korea] rendered 24952 chars CHANGED
-[sslib-sanseong-lecture] rendered 1888 chars CHANGED
-[daejeoni-parent-edu-list] rendered 3144 chars CHANGED
-[ktostay-special-disaster-stay] rendered 212 chars CHANGED
-[kspo-svoucher-notice] rendered 1910 chars CHANGED
-[oasis-fsale-coupon] rendered 6077 chars CHANGED
-[nol-product-christmas-film-carol-festa-daejeon] rendered 3796 chars CHANGED
-[nol-product-stagem-christmas-carol-daejeon] rendered 2359 chars CHANGED
-[nol-product-lab-concert-daejeon] rendered 5561 chars CHANGED
-[sejong-notice-yeondong-storyfest] rendered 2179 chars CHANGED
-[djkids-main] rendered 1453 chars CHANGED
+[djkids-program-notice] rendered 1213 chars CHANGED
+[kaist-orchestra-appassionato-booking] rendered 187 chars CHANGED
+[naver-blog-kaist-chorus-39th] rendered 10679 chars CHANGED
+[dmak-main] rendered 533 chars CHANGED
+[djac-performance-2026-12-p3] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/djac/performanceList.do?listCondition=&menuSeq=6709&pageIndex=3&type=image&yyyymm=202612", waiting until "domcontentloaded"
+
+[djac-perf-1196656259] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=1196656259", waiting until "domcontentloaded"
+
+[bac-perf-253033] rendered 1752 chars CHANGED
+[bac-perf-253035] rendered 1778 chars CHANGED
+[swissmint-25-franc-gold-coin] rendered 2965 chars CHANGED
+[swissmintshop-25-franc-proof] rendered 706 chars same
+[ulibrary-event-list] rendered 1560 chars CHANGED
+[swissmintshop-gold-coins] rendered 668 chars same
+[swissmint-latest-news] rendered 1420 chars CHANGED
+[vol-commonz042-notice] rendered 1220 chars CHANGED
+[leis-cbsports-notice] rendered 1051 chars CHANGED
+[djac-perf-5653] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5653&yyyymm=202612&type=image&listCondition=&pageIndex=2", waiting until "domcontentloaded"
+
+[leis-ski-kssa-notices] RENDER ERROR rendered but too little text (76 chars)
+[leis-ski-kssa-season-class-580] RENDER ERROR rendered but too little text (76 chars)
+[leis-runningon-justrun10-sejong-2027] rendered 3047 chars CHANGED
+[leis-run-runten-main] rendered 6268 chars CHANGED
+[leis-cbsports-notice-view-12315] rendered 1019 chars CHANGED
+[leis-run-runten-justrun10-sejong-2027] rendered 928 chars CHANGED
+[daedeok-ansanlib-learning-board] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?mnucd=MENU0400041", waiting until "domcontentloaded"
+
+[daedeok-ansanlib-winter-special-10605] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?bmode=detail&mnucd=MENU0400041&nttId=10605", waiting until "domcontentloaded"
+
+[woosongart-schedule] rendered 599 chars CHANGED
+[ticketlink-kids-cat-daejeon] rendered 205799 chars CHANGED
+[pyoungsong-event-nunkkot] rendered 454 chars same
+[pyoungsong-event-piglets] rendered 484 chars same
+[pyoungsong-event-sandmagic] rendered 498 chars same
+[pyoungsong-event-stonesoup] rendered 335 chars same
+[donghae-dhdmo-program] rendered 275 chars same
+[sejong-notice-imnansu-play] rendered 881 chars CHANGED
+[icheon-ricefestival-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.ricefestival.or.kr/program/program.php?sp=schedule", waiting until "domcontentloaded"
+
+[nol-product-kongsuni-daejeon] rendered 2519 chars CHANGED
+[andong-halftour] rendered 2560 chars CHANGED
+[kfe-main] rendered 6475 chars CHANGED
+[blog-tjrudska82-224434527430] rendered 4635 chars CHANGED
+[blog-dooglami-224434696671] rendered 4861 chars CHANGED
+[dsecc-programs-p2] rendered 2110 chars CHANGED
+[dsecc-programs-p3] rendered 2110 chars CHANGED
+[mommom-place-6a868bff] rendered 95 chars CHANGED
+[mommom-place-6a2b946b] rendered 95 chars CHANGED
+[mommom-place-6a2b94f5] rendered 95 chars CHANGED
+[mommom-place-6a2b9455] rendered 95 chars CHANGED
+[nol-product-phantom-40th] rendered 5941 chars CHANGED
+[daejeontour-bread-festival] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://daejeontour.co.kr/festival_djt/46", waiting until "domcontentloaded"
+
