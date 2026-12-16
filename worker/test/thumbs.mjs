@@ -47,7 +47,7 @@ if (k.length !== 1 || k[0][0].text !== "✓ 좋아요" || k[0][1].text !== "일�
 k = await press("unack:n00010:1", 1, { inline_keyboard: k });
 if (k[0][0].text !== "좋아요" || k[0][1].text !== "싫어요") fail("👍 취소하면 처음으로(📅 사라짐)", k);
 k = await press("ack:n00010:1", 2, one());
-if (k[0].length !== 1 || k[0][0].text !== "✓ 좋아요") fail("아내 쪽 👍엔 📅 없음", k);
+if (k[0].length !== 2 || k[0][0].text !== "✓ 좋아요" || k[0][1].text !== "일정 추가") fail("12-16부터 아내 쪽 좋아요에도 일정 추가", k);
 k = await press("mute:n00010:1", 1, one());
 if (k[0].length !== 1 || k[0][0].text !== "✓ 싫어요") fail("👎", k);
 // 12-14 전 알림(kb 파일 없음): 메시지 글에서 제목·날짜

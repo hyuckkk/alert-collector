@@ -770,7 +770,7 @@ async function run(env) {
         // 12-15 사용자 "마누라 쪽도 같이": 한 건짜리는 추가 구독자도 글 안 버튼(일정 추가 없음). 실패하면 예전 방식
         let rr = null;
         if (rec.rich) {
-          rr = await tg(tok, "sendRichMessage", { chat_id: Number(x.chat_id), rich_message: { html: richFor(false) } });
+          rr = await tg(tok, "sendRichMessage", { chat_id: Number(x.chat_id), rich_message: { html: richFor(true) } });
           if (!rr.ok) rr = null;
         }
         if (!rr) rr = await tg(tok, "sendMessage", { chat_id: x.chat_id, ...payload, reply_markup: await markupFor(x.chat_id) });
@@ -865,7 +865,7 @@ async function handleCallback(env, cat, cq) {
   if (parts.length !== 3) { await tg(tok, "answerCallbackQuery", { callback_query_id: cq.id }); return; }
   let [action, nid, itemStr] = parts; const itemNo = parseInt(itemStr, 10);
   const msg0 = cq.message || {}; const kb0 = ((msg0.reply_markup || {}).inline_keyboard || []).map((r) => r.slice());
-  const owner = isOwner(env, from);
+  const owner = true;   // 12-16 사용자 "ㄱ": 일정 추가를 아내 등 추가 구독자에게도(누른 사람 자기 구글 달력에 저장, 소유자 달력과 무관). 이 값은 일정 추가에만 씀
   if (action === "open" || action === "close") {
     let mk;
     if (action === "open") {
