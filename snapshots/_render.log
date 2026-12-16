@@ -4,68 +4,52 @@ Call log:
 [daedeok-ansanlib-winter-special-10605] RENDER ERROR Error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?bmode=detail&mnucd=MENU0400041&nttId=10605
 Call log:
   - navigating to "https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?bmode=d
-[chuncheon-festival-news-464131] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view", waiting until "domcontentloaded"
-
-[pyeongtaek-news-board] rendered 3098 chars CHANGED
-[woorisb-tok7-product] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://m.woorisavingsbank.com/product/deposite/view.do?prdSn=325", waiting until "domcontentloaded"
-
-[kmusic-calendar-2026-11] rendered 1571 chars CHANGED
-[kmusic-calendar-2026-12] rendered 1329 chars CHANGED
-[kmusic-calendar-year] rendered 6377 chars CHANGED
-[nol-product-26001112] rendered 3998 chars CHANGED
-[blog-daedeokgu-224432911721] rendered 2669 chars CHANGED
-[blog-namuac21-224424725714] rendered 4596 chars CHANGED
-[blog-youneed4613-224436099074] rendered 4617 chars CHANGED
-[nol-product-26008375] rendered 2078 chars CHANGED
-[englishegg-eggshow] rendered 3260 chars CHANGED
-[pyoungsong-tribe-events-api-p2] rendered 140482 chars same
-[kopis-pf297232] rendered 7859 chars same
-[dgdr-festival] rendered 203 chars CHANGED
-[blog-gotaekmusicfesta-224426168539] rendered 2685 chars CHANGED
-[ysfesta-main] rendered 133 chars CHANGED
-[khs-main] rendered 1709 chars CHANGED
-[khs-eventinfo] rendered 1144 chars CHANGED
-[kopis-pf302030] rendered 7840 chars same
-[blog-gotaekmusicfesta-224428285877] rendered 2925 chars CHANGED
-[blog-gotaekmusicfesta-224426135103] rendered 3651 chars CHANGED
-[vol-djv1365-main] rendered 779 chars CHANGED
-[leis-cycling-kcf] rendered 2168 chars CHANGED
-[sje-life-events] rendered 52048 chars CHANGED
-[nol-nutcracker-daejeon] rendered 7826 chars CHANGED
-[clipservice-dad-and-me-daejeon] RENDER ERROR rendered but too little text (0 chars)
-[mara1080-goldrun-geumsan] rendered 4301 chars CHANGED
-[runningon-schedule-open] rendered 10220 chars CHANGED
-[leis-ski-snowon] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.snowon.or.kr/", waiting until "domcontentloaded"
-
-[leis-ski-snowon-notices] RENDER ERROR Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://www.snowon.or.kr/bbs/board.php?tbl=bbs41
-Call log:
-  - navigating to "https://www.snowon.or.kr/bbs/board.php?tbl=bbs41", waiting until "domcontentloaded"
-
-[leis-ski-snowon-youth] RENDER ERROR Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://www.snowon.or.kr/program/list.php?ca_id=20
-Call log:
-  - navigating to "https://www.snowon.or.kr/program/list.php?ca_id=20", waiting until "domcontentloaded"
-
-[leis-ski-muju-school] rendered 1394 chars CHANGED
-[leis-ski-skiland-lessons] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://skiland.kr/lessons", waiting until "domcontentloaded"
-
-[leis-ski-mentor-lessons] rendered 4746 chars CHANGED
-[leis-ski-jb-sports] rendered 1262 chars CHANGED
-[leis-ski-sejong-sports] rendered 783 chars CHANGED
-[leis-ski-snowon-lifestyle] RENDER ERROR Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://www.snowon.or.kr/program/list.php?ca_id=10
-Call log:
-  - navigating to "https://www.snowon.or.kr/program/list.php?ca_id=10", waiting until "domcontentloaded"
-
-[cwg-dmz-crane-notice] rendered 908 chars CHANGED
-[donggu-yeyak-exprn-list] rendered 1003 chars CHANGED
-[djac-performance-2026-12-p3] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.daejeon.go.kr/djac/performanceList.do?listCondition=&menuSeq=6709&pageIndex=3&type=image&yyyymm=202612", waiting until "domcontentloaded"
-
+[chuncheon-festival-news-464131] rendered 7822 chars CHANGED
+[leis-ski-snowon] rendered 4152 chars CHANGED
+[leis-ski-snowon-notices] rendered 1022 chars CHANGED
+[leis-ski-snowon-youth] rendered 766 chars CHANGED
+[leis-ski-skiland-lessons] rendered 599 chars CHANGED
+[leis-ski-snowon-lifestyle] rendered 913 chars CHANGED
+[djac-performance-2026-12-p3] rendered 4619 chars CHANGED
+[djac-perf-1196656259] rendered 3699 chars CHANGED
+[bac-perf-253033] rendered 1752 chars CHANGED
+[bac-perf-253035] rendered 1778 chars CHANGED
+[swissmint-25-franc-gold-coin] rendered 2965 chars CHANGED
+[kopis-daejeon-kids] rendered 30420 chars CHANGED
+[kwater-realtime-multidam] rendered 315 chars CHANGED
+[navy-visit-notice] RENDER ERROR rendered but too little text (34 chars)
+[katc-schedule] rendered 750 chars CHANGED
+[mommom-sandmagic-a] rendered 95 chars CHANGED
+[mommom-sandmagic-b] rendered 95 chars CHANGED
+[leis-spectator-archery] rendered 3992 chars CHANGED
+[leis-spectator-archery-current] rendered 8340 chars CHANGED
+[visitkorea-travelmonth-local-all] rendered 32613 chars CHANGED
+[visitkorea-travelmonth-benefit] rendered 32440 chars CHANGED
+[hueandwork-busan-seogu-workation] rendered 9532 chars same
+[foresttrip-notice] rendered 141 chars same
+[foresttrip-main] rendered 7322 chars CHANGED
+[royalmint-lotr] rendered 5204 chars CHANGED
+[sejong-youth-prog-list] rendered 3108 chars CHANGED
+[ssg-fsale-coupon] rendered 2557 chars CHANGED
+[nol-product-26011246] rendered 2052 chars CHANGED
+[naver-booking-joyculture-daejeon] rendered 2679 chars CHANGED
+[namwon-missiontour] rendered 809 chars CHANGED
+[oworld-notice-list] rendered 996 chars CHANGED
+[djac-perf-5603] rendered 3278 chars CHANGED
+[djac-perf-5606] rendered 3497 chars CHANGED
+[djac-perf-5441] rendered 3466 chars CHANGED
+[nol-product-ghibli-love-daejeon-2027] rendered 3277 chars CHANGED
+[nol-product-ghibli-disney-daejeon-2027] rendered 3560 chars CHANGED
+[swissmintshop-25-franc-proof] rendered 706 chars same
+[ulibrary-event-list] rendered 1560 chars CHANGED
+[swissmintshop-gold-coins] rendered 668 chars same
+[swissmint-latest-news] rendered 1420 chars CHANGED
+[vol-commonz042-notice] rendered 1219 chars CHANGED
+[leis-cbsports-notice] rendered 1051 chars CHANGED
+[djac-perf-5653] rendered 3526 chars CHANGED
+[leis-ski-kssa-notices] RENDER ERROR rendered but too little text (76 chars)
+[leis-ski-kssa-season-class-580] RENDER ERROR rendered but too little text (76 chars)
+[leis-runningon-justrun10-sejong-2027] rendered 3052 chars CHANGED
+[leis-run-runten-main] rendered 6268 chars CHANGED
+[leis-cbsports-notice-view-12315] rendered 1019 chars CHANGED
+[leis-run-runten-justrun10-sejong-2027] rendered 928 chars CHANGED
