@@ -1,54 +1,59 @@
-[yes24-perf-60278] rendered 199 chars CHANGED
-[chuncheon-notice-announcement] rendered 10272 chars CHANGED
-[chuncheon-notice-announcement-76219] rendered 8897 chars CHANGED
-[chuncheon-municipal-news] rendered 8531 chars CHANGED
-[mokwon-general-notice] rendered 732 chars same
-[templestay-main] rendered 2630 chars CHANGED
-[hwadong-main] rendered 8986 chars CHANGED
-[mokpo-harborfestival-main] rendered 8982 chars CHANGED
-[nol-product-26012487] rendered 1586 chars CHANGED
-[hanbat-library-media-friend] rendered 506 chars CHANGED
-[kopis-place-pyoungsong-small] rendered 9921 chars same
-[tnc-korea-notices] rendered 8384 chars CHANGED
-[naver-booking-1771764] rendered 3169 chars CHANGED
-[perthmint-live-aid-2oz-pt] rendered 6150 chars CHANGED
-[ticketlink-facility-product-67360] rendered 222174 chars CHANGED
-[sejong-math-list] rendered 5855 chars CHANGED
-[wegive-event-775-goesan] rendered 5065 chars CHANGED
-[dctf] rendered 1457 chars same
-[nol-family] rendered 4122 chars CHANGED
-[yes24-notice] rendered 196 chars CHANGED
-[oworld-notice] rendered 1701 chars CHANGED
-[baekje-schedule] rendered 1512 chars CHANGED
-[pyeongtaek-main] rendered 20208 chars CHANGED
-[pyoungsong-performance] RENDER ERROR rendered but too little text (19 chars)
-[dsecc-programs] rendered 2110 chars CHANGED
-[seogu-exprn-list] rendered 799 chars CHANGED
-[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[blog-candleyh-224501729472] rendered 6360 chars CHANGED
+[blog-cnos-224498272322] rendered 1301 chars CHANGED
+[blog-five95-ak-sejong-fireworks] rendered 5358 chars CHANGED
+[blog-ymillall-wyd-concert-the-way] rendered 5390 chars CHANGED
+[oworld-performance] rendered 426 chars CHANGED
+[naver-booking-jt-science-magic] rendered 11375 chars CHANGED
+[leis-xcworks-race-view-20] rendered 7207 chars CHANGED
+[leis-xcworks-race-list] rendered 1081 chars CHANGED
+[blog-oh_sis-224503798348] rendered 4412 chars CHANGED
+[blog-leeseojae1-224497311286] rendered 6023 chars CHANGED
+[blog-gh_o_1230-224503954894] rendered 4761 chars CHANGED
+[sejong-upcycle-allprogram] rendered 1163 chars CHANGED
+[nol-product-26003896] rendered 2166 chars CHANGED
+[sejong-council-minutes-latest] rendered 1408 chars CHANGED
+[blog-lse900-hanbat-100th-concert] rendered 1834 chars CHANGED
+[daejeon-cardnews-gallery] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
+  - navigating to "https://www.daejeon.go.kr/drh/administration/board/boardGalleryList.do?boardId=gallery_0019&menuSeq=4637", waiting until "domcontentloaded"
 
-[dmzforest-main] rendered 6274 chars CHANGED
-[sejong-notice-dance-free] rendered 1723 chars CHANGED
-[sejong-notice-family-magic-play] rendered 1928 chars CHANGED
-[melon-christmas-carol-212575] RENDER ERROR Error: Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://ticket.melon.com/performance/index.htm?prodId=212575
+[sj1388-program-board] rendered 2131 chars same
+[safekorea-sms-259060] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://ticket.melon.com/performance/index.htm?prodId=212575", waiting until "domcontentloaded"
+  - navigating to "https://www.safekorea.go.kr/safekorea-kor/ctim/cmsg/calamitySmsView.do?menuSn=34&smsTrsmSn=259060", waiting until "domcontentloaded"
 
-[bok-press-list] rendered 720 chars CHANGED
-[blog-seogu-artfest-fringe-cvovz] rendered 5364 chars CHANGED
-[blog-seogu-artfest-blu2sky7] rendered 8296 chars CHANGED
-[kwater-realtime-sumun] rendered 315 chars CHANGED
-[cnu-jsh-schedule-178-2026-11] rendered 2384 chars CHANGED
-[cnu-jsh-schedule-178-2026-12] rendered 2425 chars CHANGED
-[dcinside-illit-schedule] rendered 2989 chars CHANGED
-[thekpop-itzy-schedule] rendered 21206 chars CHANGED
-[thekpop-a2olite-schedule] rendered 20927 chars CHANGED
-[foresttrip-notice-280206] rendered 8198 chars CHANGED
-[yes24-perf-61277] rendered 199 chars CHANGED
-[nol-product-26010436] rendered 1870 chars CHANGED
-[kfruit-main] rendered 9857 chars CHANGED
-[chungju-halftour] rendered 3429 chars CHANGED
-[jbto-swiper2] rendered 7059 chars CHANGED
-[ticketlink-facility-product-67083] rendered 202187 chars CHANGED
-[blog-nanviolet-info-224501555398] rendered 4895 chars CHANGED
+[newstnt-donggu-gao-xmas-732665] rendered 2986 chars CHANGED
+[nol-product-26017385] rendered 3216 chars CHANGED
+[ncrc-gap-care-guide] rendered 1115 chars CHANGED
+[ncrc-gap-care-center-list] rendered 2228 chars CHANGED
+[leis-spectator-rowing-schedule] rendered 1729 chars CHANGED
+[pyeongtaek-news-board] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.pyeongtaek.go.kr/pyeongtaek/board/post/list.do?mid=0401010000&bcIdx=41", waiting until "domcontentloaded"
+
+[woorisb-tok7-product] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://m.woorisavingsbank.com/product/deposite/view.do?prdSn=325", waiting until "domcontentloaded"
+
+[kmusic-calendar-2026-11] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/kmusic/kmsPublicPerformanceCalendarMList.do?menuSeq=5308&searchYearMonth=2026-11", waiting until "domcontentloaded"
+
+[kmusic-calendar-2026-12] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/kmusic/kmsPublicPerformanceCalendarMList.do?menuSeq=5308&searchYearMonth=2026-12", waiting until "domcontentloaded"
+
+[kmusic-calendar-year] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/kmusic/kmsPublicPerformanceCalendarYList.do?menuSeq=5309", waiting until "domcontentloaded"
+
+[nol-product-26001112] rendered 3998 chars CHANGED
+[blog-daedeokgu-224432911721] rendered 2668 chars CHANGED
+[blog-namuac21-224424725714] rendered 4596 chars CHANGED
+[blog-youneed4613-224436099074] rendered 4599 chars CHANGED
+[nol-product-26008375] rendered 1911 chars CHANGED
+[englishegg-eggshow] rendered 3260 chars CHANGED
+[pyoungsong-tribe-events-api-p2] rendered 140482 chars same
+[kopis-pf297232] rendered 7859 chars same
+[dgdr-festival] rendered 203 chars CHANGED
+[blog-gotaekmusicfesta-224426168539] rendered 2684 chars CHANGED
