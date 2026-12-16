@@ -19,7 +19,7 @@
 const CATS = ["show", "sale", "military", "fireworks", "dam", "invest", "leisure"];
 const BOT_LABEL = { show: "Show", sale: "Sale", military: "Military experience", fireworks: "Fireworks", dam: "Dam", invest: "Invest", leisure: "Leisure" };
 let lastOrigin = null; // learned from incoming requests; the address is not kept in the public code
-const BUILD = "2026-12-15-rich-v3-multi";
+const BUILD = "2026-12-16-multi-kb-back";
 // Free plan: 50 subrequests per invocation. Every GitHub/Telegram call is counted; optional work stops
 // early so that the claim commit (4) and the result commit (8 per attempt) always fit.
 let SUB = 0;
@@ -752,7 +752,9 @@ async function run(env) {
     // 12-15 묶음도 글 안 버튼(행사별 상태 0…0으로 시작)
     const richFor = (owner) => multi ? richMulti(p.nid, p.items, richBodyMulti(p.text, p.items), "0".repeat(p.items.length), owner)
       : richFull(p.nid, 1, p.items[0], p.data.rich_demo ? "" : richBody(p.text), "NONE", owner);
-    if (tok && env.RICH_OFF !== "1") {   // 12-15 글 안 회색 버튼. 실패하면 예전 방식으로 다시 보냄
+    // 12-16 사용자 "여러 개 있는 건 좋아요·싫어요가 바로 보여 복잡하다, 밑에 네모 누르면 펼쳐지는 예전 방식으로":
+    // 묶음(2건+)은 예전 네모 키보드([행사 고르기] → 행사별 좋아요·싫어요). 다시 글 안 버튼으로 하려면 RICH_MULTI=1
+    if (tok && env.RICH_OFF !== "1" && (!multi || env.RICH_MULTI === "1")) {   // 12-15 글 안 회색 버튼. 실패하면 예전 방식으로 다시 보냄
       r = await tg(tok, "sendRichMessage", { chat_id: Number(env.CHAT_ID), rich_message: { html: richFor(true) } });
       if (r.ok) rec.rich = true; else { rec.rich_error = String(r.description || "").slice(0, 200); r = await tg(tok, "sendMessage", { chat_id: env.CHAT_ID, ...payload }); }
     } else r = tok ? await tg(tok, "sendMessage", { chat_id: env.CHAT_ID, ...payload }) : { ok: false, description: "no token" };
