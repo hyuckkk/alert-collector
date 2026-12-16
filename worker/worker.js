@@ -475,7 +475,7 @@ function applyState(events, notif, itemNo, newState, via) {
     user_state: newState, previous: prev, via });
   const title = ev.title || eid;
   if (newState === "ACKNOWLEDGED") return `좋아요: ${title}\n같은 내용은 다시 알리지 않고, 접수 시작·취소·일정 변경 같은 중요한 변화만 알립니다.`;
-  if (newState === "MUTED") return `싫어요: ${title}\n이 행사의 후속 알림만 막습니다. 비슷한 것을 줄일지는 모음 보고를 보시고 정해 주시면 됩니다. 되돌리려면 /unmute`;
+  if (newState === "MUTED") return `싫어요: ${title}\n이 행사 알림을 더 이상 받지 않습니다. 비슷한 행사 알림은 그대로입니다. 되돌리려면 /unmute`;
   return `↩️ 차단 해제: ${title}`;
 }
 function statesFor(events, notif) {
@@ -526,14 +526,22 @@ export function fbMerge(fb, notes, nowMs = Date.now()) {
     if (old.length >= FB_MIN || old.some((x) => nowMs - t(x) > 60 * DAY)) { pick = old; why = "month"; }
   }
   if (!pick || !pick.length) return { fb, report: null };
-  const where = (x) => [x.date && String(x.date).slice(0, 16), x.location && String(x.location).split(/[\/(]/)[0].trim().slice(0, 20)].filter(Boolean).join(", ");
-  const line = (x) => `• [${FB_CAT[x.category] || x.category}] ${String(x.title).replace(/\*\*/g, "").slice(0, 60)}${where(x) ? ` (${where(x)})` : ""}${x.who === "owner" ? "" : ` — ${x.who}`}`;
+  // 12-16 GPT 자문 1안: 받는 사람·누른 사람·바뀌는 범위·더 줄이는 곳을 글에 밝힌다. 짧은 행사명 — 누른 사람, 분류·연도·시각 생략.
+  const OWNER = "진혁";
+  const who = (x) => (x.who === "owner" ? OWNER : String(x.who).split(/\s+/)[0]);
+  const short = (x) => String(x.title).replace(/\*\*/g, "").replace(/^\s*[\[［(<〈][^\]］)>〉]*[\]］)>〉]\s*/, "").replace(/\b20\d\d\s*/g, "")
+    .replace(/\s*[(（][^)）]*[)）]\s*$/, "").replace(/\s*(티켓\s*오픈|일정 및 예매).*$/, "").trim().slice(0, 30);
+  const line = (x) => `${short(x)} — ${who(x)}`;
   const ups = pick.filter((x) => x.vote === "up"), downs = pick.filter((x) => x.vote === "down");
   const months = [...new Set(pick.map((x) => kstMonth(t(x))))].sort().map((m) => +m.slice(5) + "월").join("·");
-  const tail = "싫어요 누른 행사는 앞으로 알리지 않습니다.\n비슷한 행사를 줄이고 싶으면 말씀해 주세요.";
+  const toWhom = `이 보고는 ${OWNER} 님만 받습니다.`;
+  const downWho = [...new Set(downs.map(who))];
+  const howTo = downs.length ? "\n\n" + (downWho.length === 1 ? `${downWho[0]} 님만 ${downs.length === 1 ? "이 행사" : "이 행사들"} 알림을 더 이상 받지 않습니다.` : "싫어요를 누른 분만 그 행사 알림을 더 이상 받지 않습니다.")
+    + `\n비슷한 행사 알림은 그대로입니다.\n\n더 줄이려면 Claude 대화창에\n“${short(downs[0]).split(/\s+/).slice(-1)[0]} 같은 알림 줄여”라고 입력하세요.\n이 봇에 답장해도 반영되지 않습니다.` : "";
   const report = why === "few"
-    ? `좋아요·싫어요 (요즘 누르신 게 드물어 바로 보냅니다)\n\n${pick.map((x) => (x.vote === "up" ? "좋아요 " : "싫어요 ") + line(x).slice(2)).join("\n")}` + (downs.length ? `\n\n${tail}` : "")
-    : `${months} 좋아요·싫어요 모음 (${pick.length}건)\n\n싫어요 ${downs.length}\n${downs.map(line).join("\n") || "(없음)"}\n\n좋아요 ${ups.length}\n${ups.map(line).join("\n") || "(없음)"}\n\n${tail}`;
+    ? `${pick.map((x) => `${x.vote === "up" ? "좋아요" : "싫어요"} · ${line(x)}`).join("\n")}\n${toWhom}${howTo}`
+    : `${months} 좋아요·싫어요 ${pick.length}건\n${toWhom}` + (downs.length ? `\n\n싫어요 ${downs.length}건\n${downs.map(line).join("\n")}` : "")
+      + (ups.length ? `\n\n좋아요 ${ups.length}건\n${ups.map(line).join("\n")}` : "") + howTo;
   fb.reported = fb.reported.concat(pick.map((x) => ({ ...x, reported_at: nowIso() }))).slice(-500);
   fb.pending = fb.pending.filter((x) => !pick.includes(x)); fb.last_report_at = nowIso(); fb.last_report_why = why;
   return { fb, report };

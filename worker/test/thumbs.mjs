@@ -61,9 +61,9 @@ const v = (id, at, vote = "down", who = "owner", cat = "show") => ({ at, event_i
 let fb = {}, r;
 // ① 드물 때: 30일 안에 2개 이하면 누를 때마다 바로
 ({ fb, report: r } = W.fbMerge(fb, [v("a1", "2026-12-15T12:00:00+09:00")], D12));
-if (!r || !r.includes("바로 보냅니다") || !r.includes("싫어요 [공연] 행사 a1") || fb.pending.length) fail("드물면 바로", { r, fb });
+if (!r || !r.startsWith("싫어요 · 행사 a1 — 진혁\n이 보고는 진혁 님만 받습니다.") || !r.includes("진혁 님만 이 행사 알림을 더 이상 받지 않습니다.") || !r.includes("Claude 대화창") || fb.pending.length) fail("드물면 바로", { r, fb });
 ({ fb, report: r } = W.fbMerge(fb, [v("a2", "2026-12-15T12:10:00+09:00", "up")], D12));
-if (!r || !r.includes("좋아요 [공연] 행사 a2") || r.includes("줄이고 싶으면")) fail("두 번째도 바로(좋아요만이면 끝 문장 X)", r);
+if (!r || r !== "좋아요 · 행사 a2 — 진혁\n이 보고는 진혁 님만 받습니다.") fail("두 번째도 바로(좋아요만이면 끝 문장 X)", r);
 // ② 보통: 3번째부터는 모아 둠, 같은 달엔 안 보냄
 for (let i = 3; i <= 8; i++) ({ fb, report: r } = W.fbMerge(fb, [v("a" + i, "2026-12-20T12:00:00+09:00")], D12));
 if (r || fb.pending.length !== 6) fail("자주 누르면 모아 둠", fb);
@@ -71,7 +71,7 @@ if (r || fb.pending.length !== 6) fail("자주 누르면 모아 둠", fb);
 if (fb.pending.length !== 5) fail("취소하면 빠짐");
 ({ fb, report: r } = W.fbMerge(fb, [v("w1", "2026-12-28T12:00:00+09:00", "up", "가족B", "sale")], D12));
 ({ fb, report: r } = W.fbMerge(fb, [], J1));
-if (!r || !r.startsWith("12월 좋아요·싫어요 모음 (6건)") || !r.includes("싫어요 5") || !r.includes("[혜택] 행사 w1 (2026-12-21) — 가족B") || fb.pending.length) fail("1월 1일에 12월 모음", { r, fb });
+if (!r || !r.startsWith("12월 좋아요·싫어요 6건\n이 보고는 진혁 님만 받습니다.\n\n싫어요 5건\n행사 a3 — 진혁") || !r.includes("좋아요 1건\n행사 w1 — 가족B") || fb.pending.length) fail("1월 1일에 12월 모음", { r, fb });
 ({ fb, report: r } = W.fbMerge(fb, [], J1 + 3600000));
 if (r) fail("같은 달 두 번 안 보냄");
 // 월초인데 3개 미만이면 넘김
@@ -81,7 +81,7 @@ if (r || g.pending.length !== 2 || g.report_month !== "2027-01") fail("3개 미�
 // ③ 많을 때: 20개면 바로
 let hh = { report_month: "2026-12", pending: Array.from({ length: 19 }, (_, i) => v("c" + i, "2026-12-14T12:00:00+09:00")), reported: [] };
 ({ fb: hh, report: r } = W.fbMerge(hh, [v("c19", "2026-12-15T12:00:00+09:00")], D12));
-if (!r || !r.includes("(20건)") || hh.pending.length) fail("20개면 바로", r);
+if (!r || !r.includes("좋아요·싫어요 20건") || hh.pending.length) fail("20개면 바로", r);
 // 본문 그대로 글 안 버튼으로
 const txt = "**공주 겨울 축제**\n\n일시: 12.19(토) 14:00\n장소: [공주 문화원](https://a.b/c)\n\n우리 가족: 아이 셋 가능";
 const body = W.richBody(txt);
@@ -112,5 +112,9 @@ console.log("ok rich demo");
 { const loc = { ...v("c1", "2026-12-15T12:00:00+09:00"), location: "세종 이응다리(금강보행교) 남측광장 / 조치원역 광장" };
   const tst = { ...v("thumbs-test-1", "2026-12-15T12:00:00+09:00", "up"), event_id: "sale:2026:thumbs-test-1" };
   let h, rr; ({ fb: h, report: rr } = W.fbMerge({}, [tst, loc], D12));
-  if (!rr || rr.includes("thumbs") || rr.includes("나이가") || !rr.includes("(2026-12-21, 세종 이응다리)") || !rr.includes("줄이고 싶으면")) fail("12-16 보고 모양", rr); }
+  if (!rr || rr.includes("thumbs") || rr.includes("나이가") || !rr.startsWith("싫어요 · 행사 c1 — 진혁")) fail("12-16 보고 모양", rr); }
+// 실제 제목 줄이기 + 아내가 누른 것
+{ let h, rr; ({ fb: h, report: rr } = W.fbMerge({}, [{ ...v("s1", "2026-12-15T12:00:00+09:00"), category: "sale", title: "2026 세종 성탄트리 점등식 및 성탄절 시민문화축제 (이응다리·조치원역)", who: "진희 윤" }], D12));
+  if (!rr.startsWith("싫어요 · 세종 성탄트리 점등식 및 성탄절 시민문화축제 — 진희\n") || !rr.includes("진희 님만 이 행사 알림")) fail("실제 제목·아내", rr);
+  console.log(rr); }
 console.log("thumbs OK");
