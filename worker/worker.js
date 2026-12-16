@@ -530,7 +530,7 @@ export function fbMerge(fb, notes, nowMs = Date.now()) {
   const line = (x) => `• [${FB_CAT[x.category] || x.category}] ${String(x.title).replace(/\*\*/g, "").slice(0, 60)}${where(x) ? ` (${where(x)})` : ""}${x.who === "owner" ? "" : ` — ${x.who}`}`;
   const ups = pick.filter((x) => x.vote === "up"), downs = pick.filter((x) => x.vote === "down");
   const months = [...new Set(pick.map((x) => kstMonth(t(x))))].sort().map((m) => +m.slice(5) + "월").join("·");
-  const tail = "지금은 싫어요 누른 그 행사의 후속 알림만 막혀 있고, 비슷한 것은 빼지 않았습니다. 줄일 종류를 말씀해 주시면 그것만 뺍니다.";
+  const tail = "싫어요 누른 행사는 앞으로 알리지 않습니다.\n비슷한 행사를 줄이고 싶으면 말씀해 주세요.";
   const report = why === "few"
     ? `좋아요·싫어요 (요즘 누르신 게 드물어 바로 보냅니다)\n\n${pick.map((x) => (x.vote === "up" ? "좋아요 " : "싫어요 ") + line(x).slice(2)).join("\n")}` + (downs.length ? `\n\n${tail}` : "")
     : `${months} 좋아요·싫어요 모음 (${pick.length}건)\n\n싫어요 ${downs.length}\n${downs.map(line).join("\n") || "(없음)"}\n\n좋아요 ${ups.length}\n${ups.map(line).join("\n") || "(없음)"}\n\n${tail}`;

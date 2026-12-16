@@ -63,7 +63,7 @@ let fb = {}, r;
 ({ fb, report: r } = W.fbMerge(fb, [v("a1", "2026-12-15T12:00:00+09:00")], D12));
 if (!r || !r.includes("바로 보냅니다") || !r.includes("싫어요 [공연] 행사 a1") || fb.pending.length) fail("드물면 바로", { r, fb });
 ({ fb, report: r } = W.fbMerge(fb, [v("a2", "2026-12-15T12:10:00+09:00", "up")], D12));
-if (!r || !r.includes("좋아요 [공연] 행사 a2") || r.includes("줄일 종류")) fail("두 번째도 바로(좋아요만이면 끝 문장 X)", r);
+if (!r || !r.includes("좋아요 [공연] 행사 a2") || r.includes("줄이고 싶으면")) fail("두 번째도 바로(좋아요만이면 끝 문장 X)", r);
 // ② 보통: 3번째부터는 모아 둠, 같은 달엔 안 보냄
 for (let i = 3; i <= 8; i++) ({ fb, report: r } = W.fbMerge(fb, [v("a" + i, "2026-12-20T12:00:00+09:00")], D12));
 if (r || fb.pending.length !== 6) fail("자주 누르면 모아 둠", fb);
@@ -112,5 +112,5 @@ console.log("ok rich demo");
 { const loc = { ...v("c1", "2026-12-15T12:00:00+09:00"), location: "세종 이응다리(금강보행교) 남측광장 / 조치원역 광장" };
   const tst = { ...v("thumbs-test-1", "2026-12-15T12:00:00+09:00", "up"), event_id: "sale:2026:thumbs-test-1" };
   let h, rr; ({ fb: h, report: rr } = W.fbMerge({}, [tst, loc], D12));
-  if (!rr || rr.includes("thumbs") || rr.includes("나이가") || !rr.includes("(2026-12-21, 세종 이응다리)") || !rr.includes("줄일 종류")) fail("12-16 보고 모양", rr); }
+  if (!rr || rr.includes("thumbs") || rr.includes("나이가") || !rr.includes("(2026-12-21, 세종 이응다리)") || !rr.includes("줄이고 싶으면")) fail("12-16 보고 모양", rr); }
 console.log("thumbs OK");
