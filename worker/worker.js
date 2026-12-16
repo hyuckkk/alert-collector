@@ -475,7 +475,7 @@ function applyState(events, notif, itemNo, newState, via) {
     user_state: newState, previous: prev, via });
   const title = ev.title || eid;
   if (newState === "ACKNOWLEDGED") return `좋아요: ${title}\n같은 내용은 다시 알리지 않고, 접수 시작·취소·일정 변경 같은 중요한 변화만 알립니다.`;
-  if (newState === "MUTED") return `싫어요: ${title}\n이 행사의 후속 알림을 모두 막고, 비슷한 알림을 줄이는 데 씁니다. 되돌리려면 /unmute`;
+  if (newState === "MUTED") return `싫어요: ${title}\n이 행사의 후속 알림만 막습니다. 비슷한 것을 줄일지는 모음 보고를 보시고 정해 주시면 됩니다. 되돌리려면 /unmute`;
   return `↩️ 차단 해제: ${title}`;
 }
 function statesFor(events, notif) {
@@ -489,11 +489,12 @@ function summary(events, cat, state) {
 
 // ---- 👍👎 모음 → 리포트 (2026-12-14 사용자) ----
 // 누를 때마다 state/feedback.json pending 에 쌓고, 상황에 따라(아래 fbMerge 설명) 지원금 봇으로 소유자에게 모음 리포트.
-// 사용자 말: 싫어요는 아이 나이가 안 맞거나 관심사가 아닌 것 → 알림을 고르는 작업(JOB 판정)이 reported 목록을 보고 비슷한 것을 뺀다(공통절차 4-2).
+// 12-16 사용자 "내용을 모아서 나한테 보고하라고. 그러면 내가 어떤 거는 줄이라고 시킬 테니까" → 싫어요 이유를 짐작해 알아서 빼지 않는다.
+// 보고에는 제목·날짜·장소를 모아 보여 주고, 줄일 종류는 사용자가 정한다(공통절차 2장). 버튼 시험용 항목(event_id에 test)은 모으지 않는다.
 const FB_CAT = { show: "공연", sale: "혜택", military: "군체험", fireworks: "불꽃", dam: "댐", invest: "재테크", leisure: "레저" };
 function fbNote(ctx, ev, eid, state, who) {
-  if (!ev) return;
-  (ctx.fb = ctx.fb || []).push({ at: nowIso(), event_id: eid, category: ev.category, title: ev.title || eid, date: ev.date || "",
+  if (!ev || /test/i.test(String(eid))) return;
+  (ctx.fb = ctx.fb || []).push({ at: nowIso(), event_id: eid, category: ev.category, title: ev.title || eid, date: ev.date || "", location: ev.location || "",
     vote: state === "ACKNOWLEDGED" ? "up" : state === "MUTED" ? "down" : "undo", who });
 }
 // 12-15 사용자 "모아서 한 달에 한 번씩" → 이어서 "딱 한 달로 정하기보다 오는 거 상황 봐 가면서, 한 달에 한 번도 안 온다 싶으면 한 번 눌렀을 때 오게".
@@ -505,10 +506,12 @@ const kstMonth = (ms) => new Date(ms + 9 * 3600 * 1000).toISOString().slice(0, 7
 const FB_FEW = 2, FB_MIN = 3, FB_MANY = 20, DAY = 86400000;
 export function fbMerge(fb, notes, nowMs = Date.now()) {
   fb = fb && typeof fb === "object" ? fb : {}; fb.pending = fb.pending || []; fb.reported = fb.reported || [];
+  fb.pending = fb.pending.filter((x) => !/test/i.test(String(x.event_id)));   // 버튼 시험 항목은 보고에 넣지 않음
   const cur = kstMonth(nowMs);
   if (!fb.report_month) fb.report_month = cur;
   let pressed = false;
   for (const n of notes || []) {
+    if (/test/i.test(String(n.event_id))) continue;
     fb.pending = fb.pending.filter((x) => !(x.event_id === n.event_id && x.who === n.who));   // 같은 사람이 다시 누르면 마지막 것만
     if (n.vote !== "undo") { fb.pending.push(n); pressed = true; }
   }
@@ -523,10 +526,11 @@ export function fbMerge(fb, notes, nowMs = Date.now()) {
     if (old.length >= FB_MIN || old.some((x) => nowMs - t(x) > 60 * DAY)) { pick = old; why = "month"; }
   }
   if (!pick || !pick.length) return { fb, report: null };
-  const line = (x) => `• [${FB_CAT[x.category] || x.category}] ${String(x.title).replace(/\*\*/g, "").slice(0, 60)}${x.date ? ` (${String(x.date).slice(0, 16)})` : ""}${x.who === "owner" ? "" : ` — ${x.who}`}`;
+  const where = (x) => [x.date && String(x.date).slice(0, 16), x.location && String(x.location).split(/[\/(]/)[0].trim().slice(0, 20)].filter(Boolean).join(", ");
+  const line = (x) => `• [${FB_CAT[x.category] || x.category}] ${String(x.title).replace(/\*\*/g, "").slice(0, 60)}${where(x) ? ` (${where(x)})` : ""}${x.who === "owner" ? "" : ` — ${x.who}`}`;
   const ups = pick.filter((x) => x.vote === "up"), downs = pick.filter((x) => x.vote === "down");
   const months = [...new Set(pick.map((x) => kstMonth(t(x))))].sort().map((m) => +m.slice(5) + "월").join("·");
-  const tail = "싫어요는 나이가 안 맞거나 관심 밖인 것으로 보고, 알림을 고르는 작업이 비슷한 것을 빼도록 넘겼습니다.";
+  const tail = "지금은 싫어요 누른 그 행사의 후속 알림만 막혀 있고, 비슷한 것은 빼지 않았습니다. 줄일 종류를 말씀해 주시면 그것만 뺍니다.";
   const report = why === "few"
     ? `좋아요·싫어요 (요즘 누르신 게 드물어 바로 보냅니다)\n\n${pick.map((x) => (x.vote === "up" ? "좋아요 " : "싫어요 ") + line(x).slice(2)).join("\n")}` + (downs.length ? `\n\n${tail}` : "")
     : `${months} 좋아요·싫어요 모음 (${pick.length}건)\n\n싫어요 ${downs.length}\n${downs.map(line).join("\n") || "(없음)"}\n\n좋아요 ${ups.length}\n${ups.map(line).join("\n") || "(없음)"}\n\n${tail}`;
