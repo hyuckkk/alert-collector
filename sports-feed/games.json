@@ -1,6 +1,6 @@
 {
  "schema": "kr-sports-feed/1",
- "updated": "2026-12-17T06:41+09:00",
+ "updated": "2026-12-18T06:26+09:00",
  "range": [
   "2026-12-01",
   "2027-07-01"
@@ -86,7 +86,7 @@
    "source": "ksoc",
    "ok": true,
    "count": 0,
-   "note": "연간 일정 POST searchYear 2026:전체840, 2027:전체49 (https://g1.sports.or.kr/m/schedule/year.do)",
+   "note": "연간 일정 POST searchYear 2026:전체841, 2027:전체49 (https://g1.sports.or.kr/m/schedule/year.do)",
    "name": "ksoc"
   },
   {
@@ -112,9 +112,9 @@
   },
   {
    "source": "ssireum",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "note": "HTTPError: HTTP Error 404: Not Found",
+   "note": "2026년 일정 8건 중 대전·계룡 (http://kpso.co.kr/ksa/Schedule/YearSchedule, 연도 선택은 화면 기본값=최신 연도)",
    "name": "ssireum"
   },
   {
