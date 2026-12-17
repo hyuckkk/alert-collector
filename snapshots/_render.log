@@ -1,71 +1,55 @@
-[djac-perf-5487] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[taean-halftour-apply] rendered 3911 chars CHANGED
+[seocheon-halftour-apply] rendered 1414 chars CHANGED
+[komsco-shop-cate2284] rendered 245 chars CHANGED
+[mcst-culture-71983] rendered 1098 chars CHANGED
+[cheongju-ticket-exprn-key10-svc02] rendered 2277 chars CHANGED
+[cheongju-ticket-exprn-key9-svc01] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=9&searchSvcTyCd=EXPSVC01
 Call log:
-  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5487&yyyymm=202612&type=image&listCondition=&pageIndex=1", waiting until "domcontentloaded"
+  - navigating to "https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=9&searchSvcTyCd=EXPSVC01", waiting until "domcontentloaded"
 
-[nol-product-26015783] rendered 119 chars CHANGED
-[nol-product-26016080] rendered 119 chars CHANGED
-[leis-cycling-cbsports-list] rendered 1013 chars same
-[epost-fsale-coupon] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[ticketlink-facility-product-67375] rendered 224092 chars CHANGED
+[djsiseol-sajeong-inline-kids-class] rendered 1568 chars same
+[emart-event-progress-list] rendered 2632 chars CHANGED
+[blog-nanviolet-info-224496243765] rendered 4971 chars CHANGED
+[leis-ski-areumdree-notices] RENDER ERROR rendered but too little text (79 chars)
+[dmcc-main] rendered 448 chars CHANGED
+[dmcc-notice] rendered 555 chars CHANGED
+[wegive-event-800-daejeon-seogu] rendered 5516 chars CHANGED
+[wegive-event-801-daejeon-seogu] rendered 5516 chars CHANGED
+[jangdae-youthhouse-notice-advent-calendar] rendered 927 chars CHANGED
+[jangdae-youthhouse-notice-yearend-party] rendered 759 chars CHANGED
+[jangdae-youthhouse-schedule] rendered 548 chars CHANGED
+[leis-spectator-gymnastics-domestic] rendered 1356 chars CHANGED
+[leis-spectator-archery-schedule] rendered 33047 chars CHANGED
+[djto-notice] rendered 2087 chars CHANGED
+[djto-press] rendered 1555 chars CHANGED
+[djto-expo-notice] rendered 1757 chars CHANGED
+[dcaf-board-374] rendered 1077 chars CHANGED
+[nol-family] rendered 4093 chars CHANGED
+[yes24-notice] rendered 196 chars CHANGED
+[oworld-notice] rendered 1701 chars CHANGED
+[baekje-schedule] rendered 1512 chars CHANGED
+[pyeongtaek-main] rendered 19762 chars CHANGED
+[pyoungsong-performance] rendered 1379 chars CHANGED
+[dsecc-programs] rendered 2110 chars CHANGED
+[seogu-exprn-list] rendered 799 chars CHANGED
+[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://mall.epost.go.kr/fo/display/plnbefDspyNewView.do?plnbefId=10027894", waiting until "domcontentloaded"
+  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
 
-[sejong-notice-gogohak-festa] rendered 1268 chars CHANGED
-[sejong-notice-gogohak-festa-alt] rendered 1268 chars CHANGED
-[kopis-perf-kids-circus-daejeon-2027] rendered 7787 chars same
-[kaist-orchestra-booking-vercel] rendered 4559 chars CHANGED
-[ticketlink-product-64605] RENDER ERROR Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
-[sslib-sanseong-notice] rendered 1398 chars CHANGED
-[sslib-sanseong-lect-list] rendered 2113 chars CHANGED
-[belift-illit-schedule] rendered 8797 chars CHANGED
-[thekpop-illit-schedule] rendered 21240 chars CHANGED
-[thekpop-yena-schedule] rendered 21468 chars CHANGED
-[daumcafe-yena-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[pyeongtaek-news-board] rendered 3102 chars CHANGED
+[dmzforest-main] rendered 6274 chars CHANGED
+[sejong-notice-dance-free] rendered 1723 chars CHANGED
+[sejong-notice-family-magic-play] rendered 1928 chars CHANGED
+[melon-christmas-carol-212575] rendered 1905 chars CHANGED
+[woorisb-tok7-product] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://m.cafe.daum.net/CHOIYENA/ZTyx?boardType=Q", waiting until "domcontentloaded"
+  - navigating to "https://m.woorisavingsbank.com/product/deposite/view.do?prdSn=325", waiting until "domcontentloaded"
 
-[ticketlink-facility-notice] RENDER ERROR Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
-[bac-perf-253034] rendered 1770 chars CHANGED
-[cheongju-ticket-exprn-key62] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=62&pageIndex=1&pageUnit=8&searchCnd=all&viewMode=list", waiting until "domcontentloaded"
-
-[dctf] RENDER ERROR rendered but too little text (15 chars)
-[komsco-shop-medal] rendered 245 chars CHANGED
-[komsco-shop-coin] rendered 244 chars CHANGED
-[komsco-shop-bar] rendered 245 chars CHANGED
-[komsco-shop-card] rendered 244 chars CHANGED
-[komsco-shop-currency-set] rendered 244 chars CHANGED
-[cnu-jsh-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://jsh.cnu.ac.kr/segio/jsh/html/event_month_schedule.php?shell=%2Findex.shell%3A313&htype=J", waiting until "domcontentloaded"
-
-[bok-commemorative-coin-news] rendered 634 chars CHANGED
-[daejeon-cafe-100papa-40250] rendered 5606 chars CHANGED
-[sejong-notice-hangeulday-book] rendered 1182 chars CHANGED
-[nol-notice-10111] rendered 119 chars CHANGED
-[naver-entertain-018-0006379428] rendered 45293 chars CHANGED
-[melon-artist-songsohee] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://ticket.melon.com/artist/index.htm?artistId=672059", waiting until "domcontentloaded"
-
-[interpark-artist-leejuck] rendered 119 chars CHANGED
-[yctf-show] rendered 377 chars CHANGED
-[sejong-notice-science-concert] rendered 1029 chars CHANGED
-[sejong-notice-science-jiphyeonjeon] rendered 1184 chars CHANGED
-[sejong-notice-hangeul-firefly] rendered 1506 chars CHANGED
-[yangyang-cafe-balloon-15331-m] rendered 31707 chars CHANGED
-[hanbat-gongdong-science-form] rendered 711 chars CHANGED
-[daejeon-cafe-dodam-2801968] rendered 9468 chars CHANGED
-[cnu-jsh-schedule-178] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://jsh.cnu.ac.kr/segio/jsh/html/event_month_schedule.php?shell=/index.shell:178", waiting until "domcontentloaded"
-
-[pyoungsong-event-snowwhite] rendered 432 chars same
-[blog-namuac21-224427113169] RENDER ERROR TargetClosedError: Page.goto: Target page, context or browser has been closed
-Call log:
-  - navigating to "https://blog.naver.com/PostView.naver?blogId=namuac21&logNo=224427113169", waiting until "domcontentloaded"
-
-[royal-khs-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?schBcid=notice01", waiting until "domcontentloaded"
-
+[aircanada-korea] rendered 23045 chars CHANGED
+[aircanada-kr-so-hub] rendered 2868 chars CHANGED
+[aircanada-kr-kbcard] rendered 27381 chars CHANGED
+[aircanada-kr-moretotravel] rendered 3403 chars CHANGED
+[nol-product-magickids-daejeon] rendered 2479 chars CHANGED
+[nol-product-bubblemagic-daejeon] rendered 2005 chars CHANGED
+[ticketlink-product-65585] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/product/65585']' timed out after 75 seconds
