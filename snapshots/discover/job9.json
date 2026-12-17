@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T09:07:50+09:00",
+ "updated": "2026-12-17T10:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 11,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "저: 용담댐은 금강 상류이고, 대청댐(대청호)은 금강줄기에 속해 있습니다. 곧, 용담댐에서 방류한 물이 대청호로 유입된다는거죠. 아래 사진은 용담댐과 대청댐 정보 입니다. ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ 아래 사진은 금강 정보 입니다. ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ 용담댐부터 금강휴게소까지의 경로중 군데군데를 설정하여... 새 창 열림",
@@ -3190,27 +3190,12 @@
    "engine": "naver_web",
    "query": "대청댐 여수로 방류 예정 변경 취소",
    "first_seen": "2026-12-10T14:07:51+09:00"
-  },
-  {
-   "title": "저: 용담댐은 금강 상류이고, 대청댐(대청호)은 금강줄기에 속해 있습니다. 곧, 용담댐에서 방류한 물이 대청호로 유입된다는거죠. 아래 사진은 용담댐과 대청댐 정보 입니다. ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ 아래 사진은 금강 정보 입니다. ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ 용담댐부터 금강휴게소까지의 경로중 군데군데를 설정하여... 새 창 열림",
-   "url": "https://cafe.naver.com/qotmtkfkd/142188?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InFvdG10a2ZrZCIsImFydGljbGVJZCI6MTQyMTg4LCJpc3N1ZWRBdCI6MTc5Njg2MTQ0MTY0N30.be4FutsQDGeTIHrSIbpevyfxffIInMapDkolWWFA8o0",
-   "engine": "naver_all",
-   "query": "대청댐 방류",
-   "first_seen": "2026-12-10T09:07:51+09:00"
-  },
-  {
-   "title": "한눈에 보는 오늘 : 사회 - 뉴스 : 9일 오후 대청댐이 수문을 개방하고 있다. (대전=뉴스1) 김기태 기자 (대전ㆍ충남=뉴스1) 박찬수 기자 = 한국수자원공사가 10일 대청댐과 보령댐 수위 조절을 위해 방류량을 늘린다. 수자원공사에 따르면 대청댐은 인근 지역에 많은 비가 내리면서 이날새 창 열림",
-   "url": "https://m.news.nate.com/view/20240710n01854",
-   "engine": "naver_all",
-   "query": "대청댐 방류",
-   "first_seen": "2026-12-10T09:07:51+09:00"
   }
  ],
  "errors": [
-  "gnews '대청댐 홍수방류 재난문자': HTTP Error 503: Service Unavailable",
-  "gnews 'site:kwater.or.kr 대청댐 수문 개방': HTTP Error 503: Service Unavailable",
-  "gnews 'site:geumriver.go.kr 대청댐 방류 승인': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 수문': HTTP Error 503: Service Unavailable"
+  "gnews '대청댐 홍수방류 재난문자': HTTP Error 429: Too Many Requests",
+  "gnews '대청댐 수문': HTTP Error 429: Too Many Requests",
+  "gnews 'site:kwater.or.kr 대청댐 수문 개방': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 5
 }
