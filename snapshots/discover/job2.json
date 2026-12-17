@@ -1,8 +1,862 @@
 {
- "updated": "2026-12-17T15:07:50+09:00",
+ "updated": "2026-12-17T16:07:50+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 7,
+ "new_this_run": 121,
  "hits": [
+  {
+   "title": "대전플루트콰이어, 19일 '정기연주회'…37명 목원대 동문 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZUEc4RVhNTVNtTFRWaW9fMEx3UFpLQ0dNQTd6aHYtUjZPRlJHUUlVNkF2amhja2VRdWJjUkN3RzUtTzM4eGY3TWNORVZWM0paU1RSdVhtWGpRVzFUVWh5NTZ2OGZFcEpBS1hfelU4LTNNcDJFRGZJbdIBeEFVX3lxTFBZUEc4RVhNTVNtTFRWaW9fMEx3UFpLQ0dNQTd6aHYtUjZPRlJHUUlVNkF2amhja2VRdWJjUkN3RzUtTzM4eGY3TWNORVZWM0paU1RSdVhtWGpRVzFUVWh5NTZ2OGZFcEpBS1hfelU4LTNNcDJFRGZJbQ?oc=5",
+   "pub": "Thu, 17 Dec 2026 02:15:29 GMT",
+   "engine": "gnews",
+   "query": "목원대 연주회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "목원대 관현악학부, 성탄절 앞두고 보육원·요양원 공연 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYdVdIVHZNWHMxQ1lqVDNrTElmbENzUUhLbDRQSmNZTlAzUUtsZXZrR3BCTW1nRjFPNjV0VXpfaFZSNEJrSFRIeG42bE9lVHVkaU84THQtbmNaR3hoazJwbtIBeEFVX3lxTE9nUC03YU1YYzdjS3RQdGo0RmlMRWgycDBpbFdRRTBHS19pNXJ3TzF2Y1dIRnpEdUFSWG9xV3BONERuTF9Zd1R4SHp3QTNtam5EOS1jVHNLVERublRzRUNJLXJiQ29tYjNXcnFqbXl0SkhOaEtLQm1LWg?oc=5",
+   "pub": "Tue, 15 Dec 2026 01:54:35 GMT",
+   "engine": "gnews",
+   "query": "목원대 연주회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "모차르트부터 퀸까지 플루트로… 대전플루트콰이어 19일 공연 - 타임뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90R2V3aUFvcXRmYzMxVVZrb1JLc3p0TExSMVZZcUFxand1QlZydk9KSXhPMlRuU0J3T3ppUThiQWtjcWZXV1hELW4xQV9uczVZSHduMg?oc=5",
+   "pub": "Thu, 17 Dec 2026 06:44:48 GMT",
+   "engine": "gnews",
+   "query": "목원대 정기공연",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "국립한밭대 산업디자인학과, 지역 데이터 담은 인포그래픽 전시 개최 - 경충일보",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSVjFkRUF6dmJsWXdEOHRZXzVQWGo0UlctbDBDaHcyOFJGY2twbzdIRTFmTzhVUDZlemhWa0kwQjdscTF3Mm1SVXFJcUZwdTdocnloc1NJVkc?oc=5",
+   "pub": "Tue, 15 Dec 2026 19:53:17 GMT",
+   "engine": "gnews",
+   "query": "한밭대 공연",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "세종충남대병원 로비에서 청소년시향 공연 - 세종의소리",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xT1V4WU53YTdqeklDRk9MNDBFcFQwWWtacExaSVRPYjlzVG92Q24xNnBTeVlyUVY4dFUtdUdCSmpoY3dIN0pINHJKVlgyS1BWSTRoQjR4N0dLanhFVnVNS1E5cU9mMTg?oc=5",
+   "pub": "Thu, 17 Dec 2026 05:15:33 GMT",
+   "engine": "gnews",
+   "query": "충남대 공연",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "세종충남대병원 로비에 울려 퍼진 감미로운 클래식 향연 - 백제뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UT0dwYjNOdDE2NV9TWVdfVHVBVFl0cWdDTUkxZHp5b1EwV0s0ZkpRa2h5bFhHUGE2T2c3ZXBOclpieGlmRmRhdHlneU1ZcVRKdjRKQmdLTUFsWDhkMjlRR1dQR0FxS2hGSnpIeA?oc=5",
+   "pub": "Thu, 17 Dec 2026 04:33:24 GMT",
+   "engine": "gnews",
+   "query": "충남대 공연",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "쓰레기 주우면 동네 가게서 할인…대전 청년들의 이색 제안 - 투데이충남",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBeE14anBIdUs3X1F3UlNwQWpqVzdHekxyOTUyQ0NieTFWS3BaazRjTlcyUm4tMVZFdDloWWloQ2g1X1FORXpXYUxKcklLXzBXNjc2S282QTRmbnVtd3h3Q3NwRmN3cmNVZFBlclhtclVHUQ?oc=5",
+   "pub": "Wed, 16 Dec 2026 02:00:21 GMT",
+   "engine": "gnews",
+   "query": "충남대 공연",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "공연 기본 정보 한눈에 보기 항목 대전 공연 공연명 2026-27 박서진 전국투어 콘서트 〈MY NAME IS SEOJIN:갓〉 대전 예매처 티켓링크 단독 판매 오픈 예정 2026년 12월 17일(목) 19:00 공연 일시 2027년 2월 20일(토) 17:00 2027년 2월 21일(일) 15:00 공연장 충남대학교 정심화홀 좌석 가격 VIP 165,00",
+   "url": "https://blog.naver.com/ju-writing/224519533836",
+   "engine": "naver_web",
+   "query": "충남대 공연",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "대구경북과학기술원, 디지스트, DGIST 일정 : 2026년 09월 18일(금) : 달빛제 2026 달빛제 아티스트 라인업은 2026.09.07. 월요일 12:00PM, 공식 공개되니까요... 10 / 28(수) ~ 10/29(목) : 2026학년도 목원대학교 대동제 ✨10월 28일 (수)✨ - 키드밀리 - 다영 - 올데이프로젝트 ✨10월 29일 (목)✨ ",
+   "url": "https://blog.naver.com/money1950/224388794492",
+   "engine": "naver_all",
+   "query": "목원대 대동제 2026 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "이번 행사는 (사)통일미디어가 주최하고 국민통일방송이 주관한다. 기획전은 '新 이산가족, 탈북민 이야기'를 부제로... '하나코리아'는 외부인의 시선으로 탈북민의 삶을 조명한다. 상영은 16일 오후 5시 '하나코리아', 오후 7시 '엄마에게... 17일 오후 3시에는 토크라운지에서 관객과의 대화가 마련된다. 관람은 사전 신청을 통해 무료로 참여할 수 있다.",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3720771",
+   "engine": "naver_web",
+   "query": "충남대 방송제 외부인 관람",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "단체 관람(CGV 영등포 타임스퀘어 4층 8관) ④17:00 김민석 당대표·한병도 원내대표, 전국지역위원장-국회의원 연석회의(국회도서관 대강당) ⑤18:30 김민석 당대표·한병도 원내대표, 제1회 「12.3 국민주권의 날 기념식」 참석(국회 중앙잔디광장) ■국민의힘 ①10:00 장동혁 당대표·정점식 원내대표, 충남 현장 최고위원회의(충남북부상공회의소 10층",
+   "url": "https://blog.naver.com/cutie_twins/224502177696",
+   "engine": "naver_web",
+   "query": "충남대 방송제 외부인 관람",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "경복궁 경복과 근정의 참뜻을 새기면서 경복궁과 자금성/자리앉음새 / 창건과정/경복궁의 뜻 / 근정전/근정전의 뜻/월대의 석견/박석/강화도 박석광산 ● 한국인의 이중적 문화의식 한국인의 문화의식에는 이중적인 면이 많다. 유구한 역사와 찬란한 문화유산을 갖고 있다고 말할 정도로 민족적 · 애국적 자부심이 강한가 하면, 한편으로는 이집트 · 그리스 · 중국의..",
+   "url": "https://blog.naver.com/oak1111/224037789018",
+   "engine": "naver_web",
+   "query": "충남대 방송제 외부인 관람",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "같은 성수 뚝섬 쪽이라 공연 뒤에 뚝섬한강공원 자벌레까지 묶어 가기 좋아요. 전세대 희망나눔 축제, 동작구청 신청사 무료 실내 축제 12월 19일 토요일 하루, 동작구청 신청사에서 2026 전세대 희망나눔 축제가 열려요. 입장료 대신... 2부는 오후 5시부터 4층 대강당에서 하는 콘서트예요. 객석은 포스터 QR과 예약 버튼으로 신청을 받는데, 꼭 신청해야",
+   "url": "https://blog.naver.com/spica07/224518458176",
+   "engine": "naver_blog",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "참여방식 : 선착순 운영 일반적인 전시 관람에 미션 수행을 더한 프로그램으로, 자녀가 직접 참여하면서 과학에 대한 흥미를 높일 수 있습니다. 세부 참여 조건과 전시관 입장료는 공식 홈페이지를 확인하시기 바랍니다. ━━━━━━━━━━━━━━━━ 4. 전라권 – 전북특별자치도교육청과학교육원 전북 익산에는 무료로 과학 전시와 체험을 즐길 수... 새 창 열림",
+   "url": "https://blog.naver.com/the-uzi/224512555990",
+   "engine": "naver_blog",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "1층 대강당에서는 13시에 과학마술 공연이, 15시에는 북극 변화를 주제로 한 전문가 강연이 있어요. 체험은 '해저 지층 탐구 만들기'와 '나만의 북극 만들기' 두 가지로 10시부터... 이것도 무료에 선착순 입장이에요. 4. 송도 아트포레에서는 12월 12일부터 산타마을이 문을 열어요. 19일까지 이어지고요. 송도·연수구 연말 무료 전시와 트리 송도는 이",
+   "url": "https://blog.naver.com/daily_pick02/224512350690",
+   "engine": "naver_blog",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "19일까지, 공연이 있는 날은 오후 1시에 1층 대강당에서 40분짜리 어린이 인형극이 무료로 열립니다. 300석 규모 강당이에요. 12/13(일)과 12/17(목)·12/18(금)은 공연이 없고, 12/12... 회당 60명 정원이고 개인은 2층 어린이박물관 안내데스크에서 현장 선착순으로 접수합니다. 어린이 4명당 성인 보호자 1명 이상이 함께해야 하고, ",
+   "url": "https://blog.naver.com/goodhyunny/224511816661",
+   "engine": "naver_blog",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "1층 대강당에서 무료 과학마술을 한다. 현장 선착순 150석이다. 오후 1시는 공연 시작. 접수 시작 시간은 공지에 없으니, 마술이 목적이면 여유 있게 도착해서 현장 안내부터... 국립인천해양박물관 인천 제물포구 월미로 294 ✅10:00~18:00 (입장 마감 17:30) · 상설전시 무료 주차: 30분 안에 출차 무료. 초과 시 기본 600원(30분),",
+   "url": "https://blog.naver.com/woohau-/224512026667",
+   "engine": "naver_blog",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "강서아트리움 공연 안내 ⑬ 12/19(토) 17:00 · 2026 서대문구 송년음악회 - 장소: 이화여자대학교 대강당 (서대문구 이화여대길 52) - 입장: 무료 · 사전 신청 선착순 마감 - 내용: 함신익과 심포니 송, 베토벤 교향곡 9번 '합창'과 오페라 아리아 (소프라노 오미선, 메조 방신제, 테너 김동원, 베이스 김대영) - 신청·안내: 서대문구청 ",
+   "url": "https://lwmm.tistory.com/185",
+   "engine": "naver_blog",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "왕국 공연일시 2026. 12. 29.(화) 19:00 관람대상 만 4세 이상 울진군민 모집인원 총 300석 공연장소 한울에너지팜 대강당... 22.(화) 발표방법 당첨자 개별 문자 발송 네이버 신청폼 https://form.naver.com/response/FMD3MbFQbQr 선착순이 아닌 추첨 방식이니... 7시 공연 입장 시 티켓을 잘라 응모함에 넣",
+   "url": "https://blog.naver.com/nanviolet-info/224511635505",
+   "engine": "naver_blog",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "1층 대강당 참여인원 150명 참여방법 당일 현장 선착순 접수 별도의 사전예약 없이 현장에서 신청할 수 있어요. 준비된 좌석이 모두 차면 접수가 마감되니 공연을 보고 싶다면 조금 일찍 방문하는 것을 추천해요. 2. 직접 만들며 배우는 무료... 국립인천해양박물관 관람 및 주차 정보 주소 인천광역시 제물포구 월미로 294 관람시간 오전 10시~오후 6시 입장",
+   "url": "https://blog.naver.com/yull_velymom/224511529968",
+   "engine": "naver_blog",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "동안 무료로 즐길 수 있는 행사가 유난히 많습니다. 서면에서는 게임 축제가, 광복로에서는 인공눈이 내리는 거리 공연이, 을숙도에서는 대형 기획전이 같은 주말에 겹쳐 열립니다. 입장료 부담 없이 가족·연인·친구와 다녀올 수 있는... 참가비는 무료이고 선착순 100명이라, 관심 있다면 오전 일찍 가시는 편이 좋습니다. - 교통: 도시철도 1호선 서면역... ",
+   "url": "https://blog.naver.com/jiji120708/224511303188",
+   "engine": "naver_blog",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "무료 어린이 인형극 2편 일정과 예약 방법 1층 대강당(300석 규모)에서는 기간별로 서로 다른 두 편의 어린이 인형극이 약 40분간 무료로 진행됩니다. ① 크리스마스의 기적, 장화 신은 고양이 • 기간: 2026년 12월 8일(화) ~ 12월 19일(토) • 시간: 오후 13:00 (1일 1회, 12:30 현장접수 및 입장 시작) • 공연 제외일: 매주 ",
+   "url": "https://blog.naver.com/picturebook119/224511226170",
+   "engine": "naver_blog",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "행사일 2026년 12월 12일(토) 운영시간 오전 10시~오후 5시 장소 국립인천해양박물관 행사장 1층 대강당 및 2층 로비 참여 대상 누구나 참가비 무료 문의 032-468-5432 이번 행사는 별도의 입장료 없이 참여할 수 있으며, 공연과 체험 프로그램은 각각 정해진 방식으로 접수해야 합니다. 특히 인기 프로그램은 선착순으로 마감될 수 있으니 방문 시",
+   "url": "https://blog.naver.com/nks3299/224510859316",
+   "engine": "naver_blog",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "3.(일) 박물관 정규 관람: 화~일 10:00~18:00 (입장 마감 17:30, 매주 월요일·1/1·설·추석 당일 휴관) ️ 입장료 전 프로그램 및 관람 무료 - 전문가 강연: 온라인 사전 접수 및 현장 접수 (150명) - 과학마술 공연·체험 2종: 현장 선착순 접수... 특별한 발견!』은 1층 대강당과 2층 로비에서 진행돼요. 솔직히 행사 당일 현장",
+   "url": "https://blog.naver.com/shffjrkwkwnakfdp/224509868645",
+   "engine": "naver_blog",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "배재대학교 대동제! 대학 축제하면 역시 맛있는 푸드트럭 냄새, 시끌벅적한 야시장, 그리고 밤하늘을 수놓는 함성과 뜨거운 열기가 묘미잖아요. 올해 배재대 축제 '가장 빛나는 순간... 키스오브라이프, 헤이즈, 체리필터 등 역대급 라인업이 예고되어 있어 진짜 눈과 귀가 즐거운 시간이 될 것 같아요. 아티스트 공연 때는 사람들이 엄청 몰리니 최소 1시간 전에는 ",
+   "url": "https://blog.naver.com/khj47000/224423748591",
+   "engine": "naver_web",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "공연기간 : 2023.05.12(금) ~ 2023.05.12(금), 공연장소 : 한국과학기술원 대강당, 공연시간 : 금요일(19:30), 관람연령 : 만 7세 이상, 티켓가격 : 전석무료, 출연진 : 해당정보 없음, 제작진 : 해당정보 없음, 주최·주관 : 한국과학기술원(주최·주관), 기획·제작 : 해당정보 없음새 창 열림",
+   "url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20Id=PF217772",
+   "engine": "naver_all",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "KAIST) 본원 대강당 콘서트홀 (E15) ▪ 주최 : 대전광역시 ▪ 주관 : (사)한국음악협회 대전광역시지회, 대전전국합창경연대회 추진위원회 ▪ 후원 : 문화체육관광부, (사)한국음악협회, (재)대전문화재단 ▪ 입장료 : 전석 무료 (선착순 입장)... “며, “공연장을 찾아주시는 관객들은 물론 안방에서 유튜브 라이브로 함께하시는 전국의 모든 분들께서 ",
+   "url": "https://blog.naver.com/gongjeon21/224437464468",
+   "engine": "naver_all",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "클래식 공연을 만나는 자리로, 사전 접수 없이 무료로 참여할 수 있습니다. 다만 전시 입장료는 별도라고 미술관은... 12월 23일 수요일 오후 2시부터 4시 30분까지는 미술관 대강당에서 지역미술조명사업Ⅲ ‘선과 색, 지역의 기억’ 연계 세미나가 예정돼... 세미나는 연구자·관련 분야 종사자와 일반 성인 등 150명 내외를 대상으로 하며, 미술관 홈페이지",
+   "url": "https://cafe.naver.com/sejongmegacity/40319?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlam9uZ21lZ2FjaXR5IiwiYXJ0aWNsZUlkIjo0MDMxOSwiaXNzdWVkQXQiOjE3OTc0OTIyMzc3OTJ9.JzijHejakOtOB-LP0Y1FlrMtgt5ax74Bm2xZjgadZRI&q=KAIST%20%eb%8c%80%ea%b0%95%eb%8b%b9%20%eb%ac%b4%eb%a3%8c%20%ea%b3%b5%ec%97%b0%20%ec%84%a0%ec%b0%a9%ec%88%9c%20%ec%9e%85%ec%9e%a5&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "화요일 ▪ 공연시간: 오후 1시 30분 ▪ 장소: 국립세계문자박물관 대강당 ▪ 관람료: 무료 ▪ 참여 방법: 별도 예약 없이 현장 입장 ▪ 문의: 032-290-2046, 032-290-2048 스칼라오페라오케스트라의... 107분 입장 방법: 오후 1시 50분부터 현장 선착순 20명 꿈과 일상의 행복을 생각해 볼 수 있는 애니메이션 영화입니다. 겨울방학을",
+   "url": "https://cafe.naver.com/allthatsongdo/231680?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbHRoYXRzb25nZG8iLCJhcnRpY2xlSWQiOjIzMTY4MCwiaXNzdWVkQXQiOjE3OTc0OTIyMzc3OTJ9.VSYyQR5Hg0iuiX-xXaRuOGBIS87zDD8pD-oRB8Zv-Qc&q=KAIST%20%eb%8c%80%ea%b0%95%eb%8b%b9%20%eb%ac%b4%eb%a3%8c%20%ea%b3%b5%ec%97%b0%20%ec%84%a0%ec%b0%a9%ec%88%9c%20%ec%9e%85%ec%9e%a5&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "화요일 ▪ 공연시간: 오후 1시 30분 ▪ 장소: 국립세계문자박물관 대강당 ▪ 관람료: 무료 ▪ 참여 방법: 별도 예약 없이 현장 입장 ▪ 문의: 032-290-2046 오케스트라의 크리스마스 캐럴 연주와 문화나눔... 107분 ▪ 입장 방법: 오후 1시 50분부터 현장 선착순 20명 삶의 소중함과 행복의 의미를 생각해 볼 수 있는 애니메이션 영화입니다. ",
+   "url": "https://cafe.naver.com/allthatsongdo/231632?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbHRoYXRzb25nZG8iLCJhcnRpY2xlSWQiOjIzMTYzMiwiaXNzdWVkQXQiOjE3OTc0OTIyMzc3OTJ9.2d-24xR-TDNjvVa6lYnM8R_gdHSODKGqvnoW0lDDK0U&q=KAIST%20%eb%8c%80%ea%b0%95%eb%8b%b9%20%eb%ac%b4%eb%a3%8c%20%ea%b3%b5%ec%97%b0%20%ec%84%a0%ec%b0%a9%ec%88%9c%20%ec%9e%85%ec%9e%a5&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "KAIST 대강당 무료 공연 선착순 입장",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "목원대가 자칫 딱딱할 수 있는 대학·지역 상생 사업을 학생 눈높이에 맞춘 놀이형 축제로 풀어내며 캠퍼스를 열기로 물들였다.목원대 앵커사업단이 주최한 '2026 목원 PLAY 앵커'가 18일 목원대 학생회관 광장에서 열려 행사를 찾은 수많은 재학생들의 높은 관심 속에 성황을 이뤘다.행사명 'PLAY 앵커'에는 즐겁게 참여하고...새 창 열림",
+   "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2240538",
+   "engine": "naver_web",
+   "query": "목원대 앵커 행사",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "대학 축제 초청 공연 2025년 가을에는 한 대학의 개교 기념 대동제 초청 무대에, 2026년 봄에는 다른 대학의 대동제 라인업에 이름을 올렸습니다. 대학 축제 초청 무대는 아이돌, 밴드, 싱어송라이터를 섞어 하루 라인업을 짜는 경우가 많아서, 이무진은 그 가운데 싱어송라이터 자리를 채울 후보로 검토됩니다. 이무진 대학축제 섭외를 문의하실 때는 같은 날 무",
+   "url": "https://blog.naver.com/madeinheaven707/224519507458",
+   "engine": "naver_blog",
+   "query": "목원대 대동제 2026 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "한 잔만 더 해요｜2026 미니앨범 《Woody.zip》의 타이틀곡으로 싱어송라이터로서의 음악적 색채를 보여줍니다. 익숙한... 대학축제·대동제｜함께 부르는 감성 라이브 댄스 가수나 힙합 아티스트의 역동적인 무대 사이에 친숙한 보컬 공연을 배치하는 구성입니다. 학생들이 평소 즐겨 듣는 대표곡을 중심으로 축제 라인업에 음악적 다양성을 더할 수 있습니다....",
+   "url": "https://blog.naver.com/gnoeyeadeel00/224520122393",
+   "engine": "naver_blog",
+   "query": "목원대 대동제 2026 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "2026 명지대학교 자연캠퍼스 대동제 9/21 - 9/22 [출처] 제53대 명지대학교 자연캠퍼스 총학생회 PIER 인스타그램 두근두근 기다리던 순간! 명지대학교 자연캠퍼스 대동제를 빛내준... 아티스트 공연 [1일차] [2일차] [출처] 제53대 명지대학교 자연캠퍼스 총학생회 PIER 인스타그램 이번 축제 라인업, 정말 심상치 않았습니다! ✨ 다양한 아티",
+   "url": "https://blog.naver.com/innobay7/224520150094",
+   "engine": "naver_blog",
+   "query": "목원대 대동제 2026 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "대전합창페스티벌과 대전전국합창경연대회 본선은 별도의 예매나 초대권 없이 누구나 선착순 무료로 관람할 수 있으며 본선 전 과정은 공식 유튜브 채널을 통해 고화질로 생중계돼 현장을 찾지 못하는 관객들도 전국 18개 합창단의 무대를 함께 만나볼 수 있다. 합창의 완성은 어느 한 사람의 목소리가 돋보이는 데 있지 않다. 서로 다른 소리를 듣고 자신의 호흡을... ",
+   "url": "https://blog.naver.com/gato2010/224473047766",
+   "engine": "naver_web",
+   "query": "대전합창페스티벌",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/021/0002837984?sid=102",
+   "engine": "naver_web",
+   "query": "대전합창페스티벌",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "서울 강북구는 강북문화재단 소속 강북구립여성합창단이 지난달 28일 한국과학기술원(KAIST) 본원 대강당 콘서트홀에서 열린 ‘제28회 대전전국합창경연... 합창단은 지역사회에서 다양한 공연과 외부 대회 참가 등 활발한 음악 활동을 이어가고 있다. 특히 올해 9월 ‘제4회 남도전국합창공연 페스티벌’... 새 창 열림",
+   "url": "https://www.munhwa.com/article/11636610?ref=naver",
+   "engine": "naver_web",
+   "query": "대전합창페스티벌",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/003/0014364621?sid=102",
+   "engine": "naver_web",
+   "query": "대전합창페스티벌",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "강북구립여성합창단, 제28회 대전전국합창경연대회 대상 수상새 창 열림",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2027080",
+   "engine": "naver_web",
+   "query": "대전합창페스티벌",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "전국무대 휩쓴 강북구립여성합창단, 전국합창경연 대상새 창 열림",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772463",
+   "engine": "naver_web",
+   "query": "대전합창페스티벌",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "국립한밭대학교와 대덕대학교가 지역 지자체 및 유관 기관과 협력해 시민과 탐방객이 함께 즐기는 가을철 지역상생 문화축제의 막을 올렸다.한밭대와 대덕대는 ‘2026 제8회 수통골 문화축제(한수제)’ 개막식을 갖고 오는 31일까지 가을 문화축제를 운영한다고 밝혔다.한수제는 대학과 지자체, 국립공원, 지역 상인회가 협력해 수통골 일대...새 창 열림",
+   "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=416108",
+   "engine": "naver_web",
+   "query": "한밭대 축제",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "국립한밭대학교는 오는 9월 29일부터 10월 1일까지 3일간 교내 종합운동장 일원에서 '2025년 가을행사 : 유성야화'를 개최한다고 밝혔다. 제40대 ALWAYS 총동아리연합회가 주관하는 이번 행사는 '유성야화(밤하늘 아래 꽃피는 우리)'라는 주제 아래 학생과 지역 주민이 함께 어우러지는 소통과 교류의 장을 마련한다. 이번 행사는 낮부터 밤까지 다채로운 ",
+   "url": "http://www.pickmoa.net/news/articleView.html?idxno=11031",
+   "engine": "naver_web",
+   "query": "한밭대 축제",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "용기주는 이야기 \"The greatest glory in living lies not in never falling, but in rising every time we fall.\" (※ 넬슨 만델라가 즐겨 인용한 문장으로도 유명합니다) 삶의 가장 큰 영광은 한 번도 넘어지지 않는 데 있는 것이 아니라, 넘어질 때마다 다시 일어서는 데 있습니다 랄프 왈도 에",
+   "url": "https://blog.naver.com/morningstar_power365/224515979258",
+   "engine": "naver_blog",
+   "query": "대전 대학 합창단 디즈니 애니메이션 공연",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "· 공제율: 신용카드 15% / 체크·직불·선불카드·현금영수증 30% / 전통시장 40% / 대중교통 40% / 문화체육(도서·신문... 900만원(대학원 제외, 2026년부터 자녀 소득요건 폐지), 교복(중·고) 50만원, 현장체험학습 30만원. 2026년부터 9세 미만·초등 2학년 이하 자녀의 예능(음악·미술·무용) 학원·체육시설 수강료도 추가되었습니다",
+   "url": "https://blog.naver.com/pjsoffice74/224520404865",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "패트릭 헨리 고등학교(Patrick Henry High School) 재학 시절부터 전문 배우로 활동을 시작했기 때문에 대학에는 진학하지 않았으나, 10대 시절 연기와 성악을 개인 교습으로 배웠습니다. 또한 UCLA를 통해 영화 음악 작곡, 오케스트레이션, 지휘를 공부했다고 밝혔습니다. 《래그타임》 이전에는 브라이언 미첼(Brian... 새 창 열림",
+   "url": "https://blog.naver.com/chicscene/224520288560",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "온 김에 시집도 보는데 서점에 원하는 게 없어서 도서관으로 다시 이동함 ㄹㅈㄷ 비효율 빌렸으니까 됐지 근데 다 못 읽고 반납함 시집 한 권 다 읽어본 적이 없어 어케함? 벚꽃 이딴 빵 만든 사람 나와봐라 연세대면 다냐? 이게뭔데 뭘 어떻게 찍은 건지 감도 안 옴 대전 갈 일이 있어서 성심당 들렀는데 부활절 시즌이라 토끼가 가득했음 이거 독일어시간에 노래도.",
+   "url": "https://blog.naver.com/sther0917/224520373470",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "그레고리안 대학교, 런던대학교 등 1\\. 성공회 가정에서 태어나 가톨릭 예수회 사제가 되기까지 코플스턴은 영국 성공회 전통을 가진 가정에서 태어났다. 그의 집안에는 성공회... 그 후 옥스퍼드대학교 세인트존스 칼리지에서 고전학과 철학을 공부했고, 1930년 예수회에 입회했다. 예수회 수련 과정을 거쳐 1937년 사제로 서품되었다. 여기서 주목할 점이... ",
+   "url": "https://blog.naver.com/lovephyto663629/224520348473",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "뒷날 로체스터 공과대학교(RIT, Rochester Institute of Technology)에서 차프의 뒤를 이어 가르친 해는 1989년으로 기록되기도 하고... 대통령 도서관 우표는 하워드 E. 페인(Howard E. Paine)이 디자인하고 줄리언이 같은 일을 맡았습니다. 위키백과에는 이 밖에 미국 우정청(USPS)의 러브 봉투와 미국 음악 전설(L",
+   "url": "https://blog.naver.com/gl_gom/224520343896",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "단순히 음악만 틀고 춤추다 끝나는 행사는 학생들의 기억에 오래 남지 않고, 그렇다고 무거운 강연 위주로 구성하면 시작 10분 만에 집중력이 흐트러지기 쉽습니다.... 선정 ⚪2025 대전한밭도서관 토요문화극장 초청 ⚪2024 시립구로청소년센터 청소년 IT-SUE <THREE GO SHOW>초청 ⚪2024 춘천시립도서관 청소년의 날 책 축제 초청 공연 ⚪20",
+   "url": "https://blog.naver.com/ninetyartcompany/224520309371",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "음악이 시대를 바꾸던 순간 영화 공식 홍보 포스터 | 출처: 씨네큐브. 포스터의 권리는 해당 권리자에게 있습니다. [1] 읽기... 기반 음악·전기 드라마 관람 등급: 한국 15세 이상 관람가 [1–3] 02. 영화 이야기 스타가 되고 싶은 가수, 스타를 만들려는 매니저 엘비스의 음악과 무대는 젊은 관객에게 새로운 경험이었지만, 모든 사람이 그 변화를 반긴",
+   "url": "https://blog.naver.com/muzzinjh/224520300109",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "■ 대전시립미술관은 연말을 맞아 체험과 음악회, 전시 연계 세미나 등 시민이 참여할 수 있는 12월 문화행사를 운영하고 있다고 밝혔습니다. ■ 울산도서관은 2026년 12월 16일부터 2027년 2월 5일까지 오전 10시부터 오후 6시까지 울산도서관 1층 전시실에서 하반기 기획전시 ‘오늘을 읽다, 내일을 보다 전(展)’을 개최한다고 밝혔습니다. 더 많은 소",
+   "url": "https://blog.naver.com/11study_kr/224520299646",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "조영수는 1996년 MBC 대학가요제 대상으로 음악을 시작해 발라드·댄스·트로트를 오가며 곡을 써 왔고, 송가인·임영웅·양지은이 부른 우승 특전곡 작업에도 참여했습니다. 2026년... • 2006년 · 서울가요대상 작곡가상, SBS 가요대전 작곡가상 • 2007년 · 제9회 MKMF 작곡상 • 2010년 · 싸이월드 디지털 뮤직 어워드 작곡가상 • 201",
+   "url": "https://blog.naver.com/scgy12/224520287888",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "학생증을 발급받아 중앙도서관 등 교내 시설도 이용할 수 있죠. 학위 취득부터 진학까지! 일반학사는 전공 수업과 학점으로 인정되는 자격증 취득 등을 병행하여 학위에 필요한... 일반학사는 일부 전공을 제외하고 숭실대학교 총장 명의의 학사학위를 받을 수 있으며 음악학사는 4년 과정으로 운영되고 있죠. 학사학위를 취득하면 4년제 대학 졸업과 동등한 학력을... ",
+   "url": "https://blog.naver.com/ssugfi0508/224520285317",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "자세한 내용은 여기를 클릭하세요 >> [2026년 12월 15일 오후 12시 09분] 【“시카우 III” 세계 신기록 경신, 국내 심해 코어 시추 장비 개발에 새로운 돌파구 마련】12월 15일 뉴스: 후난 과학기술대학교는 국가 핵심 연구 개발 프로그램 “심해 및 극지방 핵심 기술 및 장비”의 지원을 받아 중톈 기술 해저 케이블 유한회사, 중국 조선그룹 70",
+   "url": "https://blog.naver.com/takechanceandfortune/224520270809",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "가 들어가야 되는데 교수님께서 교재 전체 편집이랑 같이 저 동화 쓰기를 맡겨주셔서 도서관 가서 오랜만에 챕터북도... 언니랑 대전도 갔다 네일 자랑 근데 좀 밤티다 빵생네컷 어떤디 ㅋ 간장게장 푸파했어요 라쿤짤 스토리를 알게 됐는데... 대학생이니까 미팅도 해봤는데요 음 그만 알아보자 하 맛있었다 정말로 난 이자카야가 너무 좋아 그리고 시험기간 직전에...",
+   "url": "https://blog.naver.com/longkongcong/224520218579",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "도전한 음악 임고생(나보다 어리셨지만 애 둘 키우시는 분이라 그런지 어른스러움), 또 한 분은 결혼하고 교육대학원 통해... 연말 분위기 냥냥 별마당도서관 별마당도서관 꾸며놓은 트리 분위기 보고 싶어서 갔는데 사람에 치여 죽을뻔 ㅋㅋㅋ... 미치겠다 ㅋㅋㅋ 다른 댕댕이들처럼 겨울 니트 좀 이쁘게 입고 다니자구 ㅠㅠ 틈틈이 지도서 보면서 내용 숙지하구 ~~ ",
+   "url": "https://blog.naver.com/mjtrz/224520199988",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "음악회를 준비하고 성가대에서는 평소보다 많은 곡을 연습하게 된다. 그만큼 성탄절을 위해 만들어진 아름다운 음악... 특히 영국 케임브리지대학교 킹스 칼리지에서는 매년 성탄 전야 예배를 이 찬송가로 시작하는데, 100년이 넘도록... 미국 의회도서관의 공연 해설 자료에는 알렉산더가 자신이 대모를 맡았던 아이들이 교리문답 공부를 지루해하는 것을 듣고... 새 ",
+   "url": "https://blog.naver.com/solist2000/224520194143",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "지역 대학·산업과 연계 정주 기반 확충 2027년 민간 건물을 빌려서라도 선도 이전 옮기는 직원에게는 이주수당(2년간... 국민이 직접 찾아가는 국립중앙도서관, 경찰병원 등은 빠졌어요. 아직 거론 단계인 기관 언론에서는 산업은행... 세종: 국세청, 교육부, 보건복지부, 고용노동부, 국토교통부, 행정안전부, 재정경제부 등 대전: 병무청, 관세청, 조달청..",
+   "url": "https://blog.naver.com/parapp83/224520173140",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "꼬옥 음악과 함께 봐주기 ㅎㅎ 여러분 나 졸업해요!! 코로나 학번인 22학번으로 입학해서 본가에서 전공 공부 했을 때 재히가 같이 해준 첫 학교 탐방 영문 체육대회 22 처음 사귄 동기랑 데이트, 첫 학교 빵집, 첫 학식 내 인생 첫 한강,, 대학에서... 내 도서관&하교길 메이트들 누가 텀블러를 주머니에 넣고 다니니~ 너무 잘 놀러다닌 사람들 가원과 나~",
+   "url": "https://blog.naver.com/dlwltn5452/224520117380",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "피트니스·골프연습장·작은도서관·독서실 초·중학교 신설(예정) / 트램(예정) ️ 도안대로·유성IC / 갑천생태호수공원·진잠천 ┈┈┈ 더원의 약속 ┈┈┈ 직접... 목원대학교 629 m 케이한마음의원 784 m 노브랜드 대전용계점 942 m GS더프레시 대전도안점 1,057 m ※ 매물 위치에서의 직선거리이며, 실제 보행 거리와 다를 수 있습니다. 위치 및.",
+   "url": "https://blog.naver.com/budongsanmatjip/224520089137",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "문화누리카드는 경제적인 이유로 문화생활을 즐기기 어려운 국민에게 도서 구입, 영화 관람, 국내여행, 체육활동 등에 필요한 비용을 지원하는 복지제도입니다. 2026년 12월 17일 현재 2027년 자동재충전 변경 기준은 발표됐지만 신규 발급 일정과 개인별 지원금액은 공식 발표를 기다려야 합니다. 2027년 문화누리카드 주요 일정 구분 일정 자동재충전 조건..",
+   "url": "https://blog.naver.com/yss8524/224520043583",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "이밍 류 사업총괄 \"여수 생산 전문성과 글로벌 공급망을 결합해 제약 지원을 강화\" https://www.basf.com/kr/en/media/news-releases/asia-pacific/2026/12/apac-26-142 ■ 여수음악제 10주년 송년음악회, 26일 예울마루… 백건우·조너선 노트·KBS교향악단 (여수음악재단 17일) - 26일 오후 4시 ",
+   "url": "https://blog.naver.com/julesostin17/224520037753",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "아침이 되면 대개는 잊었고, 끝내 잊히지 않은 것만 도서관에 가져갔다. 지금의 사람들은 궁금한 것이 생기면, 손안의 화면에 대고 답이 나올 때까지 묻는다. 07:41 — 승인 2029년 3월의... 맞은편 여자는 에이전트에게 오늘 회의 자료를 읽어 달라고 했고, 옆자리 대학생은 에이전트와 리포트 개요를 다투고 있었다. 객차 전체가 수백 개의 작은 속삭임으로",
+   "url": "https://blog.naver.com/hyundk/224520032196",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "유밍 연대기 제7부 – 시대는 변해도 여왕은 노래한다 (2010~2026년) 마츠토야 유미의 음악 세계 50년, K-POP의 세계화와... 2016년, 62세의 여왕이 다시 오리콘 정상에 오르다 2016년 11월 2일, 유밍은 38번째 정규앨범 《宇宙図書館(우주도서관)... 2008년 월드투어 서울 공연을 비롯해 한국 팬들과 만나온 JAM Project. ",
+   "url": "https://blog.naver.com/movieholic76/224519999300",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "음악, 미술, 무용 등을 가르치는 예능학원과 법령상 요건을 충족하는 체육시설이 해당합니다. ③ 수강 조건 일주일에 1회 이상 수업 월 단위로 운영되는 교습과정 실제로 지출한... 원 대학생 자녀 900만 원 135만 원 근로자 본인 한도 없음 공제 대상 교육비의 15% 사례 1. 매월 피아노 학원비 20만 원을 낸다면? 초등학교 2학년 자녀가 피아노 학원에",
+   "url": "https://blog.naver.com/literacy-nie/224519976850",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "물빛광장 음악분수와 야경이 아름다운 대표 명소랍니다. 대전 엑스포 과학공원 한빛탑은 월요일에 쉬니까 방문 날짜를 꼭 확인하세요. 바람이 많이 불면 전망대가 꽤 춥게 느껴질 수... 참고 자료 - 대전 아이와 실내 가볼 만한 곳, 동대전도서관 어린이공작실과 실감체험실 - 대전 아이와 실내 가볼만한곳 6곳｜두 아이 엄마가 직접 다녀온 가성비 좋은 곳 모음 - ",
+   "url": "https://blog.naver.com/sbungs42/224519974538",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "내 반쪽을 소개할게요 3 2 1 그럼 그렇지 엄마딸이 내 친구고 언니고 동거인이고 등등 언니랑 대전가요~~ 성심당은 말해봤자 입 아프고 농민뜨끈이 처음으로 뼈구이 먹어봤는데 여기... ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 대전근현대사전시관 원잇투메종탄방 여기 산도 과일 진짜 맛있고 크림도 안 물리고 음음 그냥 대전 가면 꼭 가세요 아 여기 사진도 맛집임요 한 입 먹고",
+   "url": "https://blog.naver.com/susanmulzang/224519925240",
+   "engine": "naver_blog",
+   "query": "대전 대학 도서관 음악회",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "공연: 동틀무렵(KAIST학생 밴드 동아리) 일시: 10월9일(금) 저녁 8시 장소: 대전시민천문대 앞마당 무대 참여대상: 누구나 참여가능 (무료, 예약 없음) 인원제한은 없으나 의자 개수가 한정되어 있습니다. ※주의 및 안내사항※ - 공연장 내 안전사고 예방을 위해 반려동물의 입장을 제한합니다. (단, 이동장을 이용하시는 경우에는 입장 가능하지만 이동장 ",
+   "url": "https://www.djstar.kr/bbs/board.php?bo_table=web_notice&wr_id=160",
+   "engine": "naver_web",
+   "query": "카이스트 공연 동아리",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "목원대학교(총장 이희학) RISE(앵커) 사업단(단장 정철호)은 최근 대전광역시교육청(교육감 오석진)과 협력해 초·중·고등학교 교원과 시민을 대...새 창 열림",
+   "url": "http://www.cbiz.kr/news/articleView.html?idxno=31260",
+   "engine": "naver_all",
+   "query": "목원대 앵커 행사",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "목원대학교 앵커사업단은 지역인재 양성 사업 참여기업과 산학협력 성과를 공유하고 향후 협력 방안을 모색하기 위한 ‘2026학년도 지역인재양성 참여기업과 함께하는 산학 네트워킹’을 진행했다고 9일 밝혔다.이번 행사는 대학의 교육 역량과 지역기업의 현장 수요를 연새 창 열림",
+   "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=457438",
+   "engine": "naver_all",
+   "query": "목원대 앵커 행사",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "목원대학교 RISE(앵커)사업단이 대전일자리경제진흥원 인쇄소공인특화센터와 함께 대전 동구 정동 인쇄특화거리 일원에서 굿즈마켓을 진행했다.올해로 2회째를 맞은 행사는 오랜 역사를 지닌 대전의 인쇄 집적지에 청년 창작자들의 아이디어를 접목해 지역 인쇄산업의 새로운 성장 가능성을 모색하기 위해 마련됐다. 전통적인 인쇄·제작 기술을...새 창 열림",
+   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=916849",
+   "engine": "naver_all",
+   "query": "목원대 앵커 행사",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "목원대 RISE(앵커)사업단은 대전일자리경제진흥원 인쇄소공인특화센터(센터장 배광철)와 함께 대전 동구 정동 인쇄특화거리 일원에서 ‘2026 대전인쇄거리 굿즈마켓’을 진행했다고 26일 밝혔다.행사에는 목원대 RISE(앵커)사업단을 비롯해 우송정보대학 앵커사업단, 대전세종충남인쇄정보산업협동조합, 지역 인쇄 소공인, 청년... 새 창 열림",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1418285",
+   "engine": "naver_all",
+   "query": "목원대 앵커 행사",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "축가 및 공연 준비하기 결혼식 축가나 학교 공연, 동아리 무대 등 특별한 일정을 앞두고 있다면 실제로 부를 곡을 가지고 레슨을 받을 수 있습니다. 내 목소리에는 어떤 문제가... 상봉역 카이스트/경희대/국민대/동덕여대/과기대/서울여대/세종대/연세대/중앙대/방통대/한예종/한양대/건국대/고려대/덕성여대/상명대/교육대/디지털대학교/성신여대/숙명여대/총신대... ",
+   "url": "https://blog.naver.com/vocalounge/224520008174",
+   "engine": "naver_blog",
+   "query": "카이스트 공연 동아리",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "regSn=1816856 경남 창원 마산고운초 방과후 뮤지컬 (재공고) 원문 확인 2027학년도 12/21(월) 10:00 https://www.gne.... mi=18388&bbsId=5552&nttSn=1049293 경남 함안 예곡초 방과후 현악오케스트라 지휘자 / 돌봄 방학 놀이 원문 확인... mi=18388&bbsId=5552&nttSn=10494",
+   "url": "https://cafe.naver.com/chobangssam/209?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNob2Jhbmdzc2FtIiwiYXJ0aWNsZUlkIjoyMDksImlzc3VlZEF0IjoxNzk3NDk0MDE3MDE4fQ.FsPumTJo9gzSxNZtRs7k2lEHbDzdHHDkG4_PLJEvE6g&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "Flying ] / 20:00 [뮤지컬] <슬립노모어 서울> 연장 / 14:00 [연극] 수상한 PT샵 - 제주 / 14:00 [클래식] 이반 피셔 & 부다페스트 페스티벌 오케스트라 / 14:00 [아동/가족] 2027년 어린이 뮤지컬 누가 내 머리에 똥쌌어? - 원주 / 10:00 [아동/가족] <아기상어 쿵짝쿵짝 뮤지컬 in 영등포> 2차 / 15:00",
+   "url": "https://cafe.naver.com/ofad/3589671?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im9mYWQiLCJhcnRpY2xlSWQiOjM1ODk2NzEsImlzc3VlZEF0IjoxNzk3NDk0MDE3MDE4fQ.qmTKh1lNxMwLjVeLJM49D1jI1gXmdXHVnue9bKKZQe0&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38028&menuNo=200320 ============= 라이프&컬처채널 컬처블룸 문화채널, 인플루언서, 체험단, 리뷰단, 맛집, 여행, 뷰티, 푸드, 육아, 교육, 공연, 전시, 영화, 도서, 책,",
+   "url": "https://cafe.naver.com/culturebloom/3471502?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImN1bHR1cmVibG9vbSIsImFydGljbGVJZCI6MzQ3MTUwMiwiaXNzdWVkQXQiOjE3OTc0OTQwMTcwMTh9.o0mKIgFTofvuIzfXzIjXT8OlzRuPa_Q45Gmh0zh6dTg&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "(토) 뮤지컬 내 이름은 투이 띠엔입니다 장유문화센터 14:00 7세 이상 10,000~20,000원 12/26(토) 어린이 마술 콘서트 김해문화원... (수) 연극 서촌 꽃밭 이야기 함안문화예술회관 10:30 3세 이상 무료 12/24(목) 호두까기인형 양산문화예술회관 17:00 전체 관람가... - 창원시립예술단 송년음악회는 5천 원 이하로 오케스트라와",
+   "url": "https://cafe.naver.com/shieldgunz2/11350?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNoaWVsZGd1bnoyIiwiYXJ0aWNsZUlkIjoxMTM1MCwiaXNzdWVkQXQiOjE3OTc0OTQwMTcwMTh9.3Wmtj7RN_zSK4vZK5TQFMpXlgu1AWfztCW_WeGifcLo&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "[뮤지컬] 뮤지컬 〈캣츠〉 내한공연 - 세종 (Musical CATS) / 14:00 · 일반예매 [뮤지컬] 뮤지컬 〈사춘기〉 / 15:00 · 일반예매 [연극] 바닷마을 다이어리 / 13:00 · 일반예매 [연극] 연극 〈정의의 사람들〉 / 14:00 · 일반예매 [연극] 두 사람의 인터내셔널 / 15:00 · 일반예매 [클래식] 성 토마스 합창단 ＆ 라",
+   "url": "https://cafe.naver.com/ofad/3589146?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im9mYWQiLCJhcnRpY2xlSWQiOjM1ODkxNDYsImlzc3VlZEF0IjoxNzk3NDk0MDE3MDE4fQ.cSSb7_pit6qzK6eqBSjx-4GqJSsT-eVlXvwvV_ZJAjA&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "창작뮤지컬 《목포發》은 2026년 12월 10일 목포 삼학도크루즈 선상에서 공연됐다. 이번 작품은 2026 목포 문화항구 창·제작 지원사업을 통해 제작됐으며 소리나무예술단이 주관했다. 목포항과 지역 사람들의 삶을 소재로 삼아 배우의 노래와 연기, 오케스트라 연주, 무용을 하나의... 목포항과 지역의 정서를 소재로 삼고, 지역 예술가들의 역량을 연극적 서사와",
+   "url": "https://cafe.naver.com/jeonnamzine/1413?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Implb25uYW16aW5lIiwiYXJ0aWNsZUlkIjoxNDEzLCJpc3N1ZWRBdCI6MTc5NzQ5NDAxNzAxOH0.QuU9xMKOwTIKdSY8KCaV9EhxAlCMXqS4IUakdcSigoI&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "mi=10502&pbancSn=68614 남양주 평내초 수익자 영어·요리교실·독서논술·축구·방송댄스·생명과학·주산암산·클레이&토탈공예·컴퓨터·한자속독, 초1~2 맞춤형 연극놀... mi=10502&pbancSn=68682 시흥 시흥은행초 맞춤형 창의과학·창의미술·책놀이&연극, 수익자 디지털드로잉&웹툰·한자, 돌봄 보드게임·기운찬체조·창의미술·전래놀이...",
+   "url": "https://cafe.naver.com/chobangssam/185?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNob2Jhbmdzc2FtIiwiYXJ0aWNsZUlkIjoxODUsImlzc3VlZEF0IjoxNzk3NDk0MDE3MDE4fQ.RAYJM9H3tioSiqwyPa_3bxMH9SsvcnFAadqTNSRgM6E&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "— 2026 국립정동극장 '아리랑' 전형적인 대극장 뮤지컬의 치밀한 인과율과 그에 따른 서사의 기승전결로 마무리되는 공연을 기대하며 객석에 앉은 관객이라면, 어쩌면 이 작품의 첫인상 앞에서 잠시 숨을... 온기와 연극적 생동감을 불어넣습니다. 이 가상 열차가 마침내 궤도를 박차고 출발하는 '열차 아리랑'의 대목에서, 작품은 자신이 어떤 언어로 관객을 설득할",
+   "url": "https://cafe.naver.com/dohak27/2594851?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRvaGFrMjciLCJhcnRpY2xlSWQiOjI1OTQ4NTEsImlzc3VlZEF0IjoxNzk3NDk0MDE3MDE4fQ.eNA_tFN2pahhlpV2VRvxG_O9tFDCpShuEWQCfXj6bak&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "국립국악관현악단뿐 아니라 오케스트라도 함께 연주를 해서인지 좌석이 무대를 꽉 채웠어요.. 기존 무대보다 앞으로 많이 더 나온것 같아요~ ------------------------------------------------- 일상,문화생활,초대권,문화생활리뷰,전시회,서울전시회,경기전시회,무료전시회,무료전시,전시회추천,무료전시추천,무료전시회추천,서울전시회추천",
+   "url": "https://cafe.naver.com/gongjeonjoa/205419?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdvbmdqZW9uam9hIiwiYXJ0aWNsZUlkIjoyMDU0MTksImlzc3VlZEF0IjoxNzk3NDk0MDE3MDE4fQ.spIUtfb_HWSdKW2syiAa_Q4DYJqNUhg4-R-LR3kjVzs&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "하지만 이렇게 국악관현악단과 오케스트라가 함께 하는 공연은 처음이었어요 80여명이나 되는 단원들이 무대를 꽉 채운만큼 그 소리 또한 얼마나 웅장하던지... 120분이 진짜 12분같았어요..^^ ============= 라이프&컬처채널 컬처블룸 문화채널, 공연정보, 뮤지컬정보, 연극정보, 콘서트정보, 전시회정보, 영화정보, 도서정보, 서평단, 리뷰단, 체험단",
+   "url": "https://cafe.naver.com/culturebloom/3466806?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImN1bHR1cmVibG9vbSIsImFydGljbGVJZCI6MzQ2NjgwNiwiaXNzdWVkQXQiOjE3OTc0OTQwMTcwMTh9.c-VrR60e-LTzqa_-SZjLPT56UkfWRGYQpYt0RXmDP7U&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "한국인 여행자들에게는 다소 낯설 수 있는 도시이지만, 미국 내에서는 로큰롤의 발상지이자 세계적인 수준의 오케스트라와 미술관을 보유한 알짜배기 여행지로 손꼽힌다. 19세기 말 스탠다드 오일을 설립한... 화려한 뮤지컬이나 연극을 관람하며 하루를 마무리할 수 있다. 도시의 콘크리트 빌딩 숲에서 벗어나 대자연의 숨결을 느끼고 싶다면 클리블랜드 외곽으로 조금만 벗",
+   "url": "https://cafe.naver.com/androidmycall/1092?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFuZHJvaWRteWNhbGwiLCJhcnRpY2xlSWQiOjEwOTIsImlzc3VlZEF0IjoxNzk3NDk0MDE3MDE4fQ.lIHFH_jLQ48lbXjV-7SvDwCx1UZmxZOLdThtLhbxiWQ&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "라이브 오케스트라가 있는걸 알았어요 보이시죠? 배우들 뒤에 2층에 있는 오케스트라요^^ 꽁꽁 숨어서 연주해 주시다가 커튼콜에 짜짠 짜짠 나타나시네요 어쩐지 선율이 너무 너무 좋더라구요 배우들이... 일상,문화생활,초대권,문화생활리뷰,전시회,서울전시회,경기전시회,무료전시회,무료전시,전시회추천,무료전시추천,무료전시회추천,서울전시회추천,뮤지컬,뮤지컬추천,대학로연",
+   "url": "https://cafe.naver.com/gongjeonjoa/205362?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdvbmdqZW9uam9hIiwiYXJ0aWNsZUlkIjoyMDUzNjIsImlzc3VlZEF0IjoxNzk3NDk0MDE3MDE4fQ.47Sr_AEB8zv2tWicNSKaZ4NS8JjKUz1OQgmCXEW1iBQ&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "동수원초 오케스트라 강사 모집 공고 동수원초등학교 · 경기 수원시 마감 12.12(토) | 모집 8명 동수원초등학교에서 2027학년도 오케스트라를 운영할 강사를 모집합니다. 바이올린, 첼로, 플룻, 타악기... 공고 자세히 보기 → ━━━━━━━━━━━━━━━━━━━━━━━━━ D-3 손곡초등학교 문화예술(교육연극) 지도강사 채용 공고 손곡초등학교 · 용인",
+   "url": "https://cafe.naver.com/muiz/705?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im11aXoiLCJhcnRpY2xlSWQiOjcwNSwiaXNzdWVkQXQiOjE3OTc0OTQwMTcwMTh9.Zt1QijNRUVdQdpQ-l6mBdZnJhykIfAajoROqOtksn5g&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "로맨틱파티-서울 / 20:00 [뮤지컬] 뮤지컬 〈두 도시 이야기〉 4차 / 14:00 [연극] 연극 〈멜로에 차질〉 1월 / 14:00 [연극] 연극 〈히든퍼즐〉 1월 / 14:00 [클래식] 스탠딩에그 & 브로콜리너마저 그리고 오케스트라 춘천 공연 / 오케스트라너머 시리즈 / 16:00 ■ 29CM 티켓 (1) [전시] 티보 에렘: 어느 마법 같은 하루",
+   "url": "https://cafe.naver.com/ofad/3587080?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im9mYWQiLCJhcnRpY2xlSWQiOjM1ODcwODAsImlzc3VlZEF0IjoxNzk3NDk0MDE3MDE4fQ.RGaMgBQU07uy-F6gpLk0MgxzxRZkylG1QCh-rjVnpVc&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "2026 MBC 가요대제전 라인업 37팀 총정리, 12월 31일 밤 8시 50분 방송·MC 3명·자정 카운트다운까지 한 해의 마지막 밤, TV 앞에서 연말 무대 보며 새해 맞는 분들 많으시죠? '2026 MBC... SBS 가요대전, KBS 가요대축제, 그리고 12월 31일 MBC 가요대제전 해가 바뀌면 1월 초 골든디스크가 이어져요. ❓ 방청: 아직 공개",
+   "url": "https://blog.naver.com/tailnote_/224519760016",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "가요대축제 이후에도 APAN 스타 어워즈, SBS 가요대전, 지상파 3사의 연예대상과 연기대상 등 다양한 연말 행사가 이어질 예정입니다. 드라마와 K-POP을 좋아하시는 분들에게는... 자료 및 사진 출처 : KBS 공식 홈페이지, KBS미디어, 제이와이드컴퍼니, 스타뉴스 등 #2026KBS가요대축제 #KBS가요대축제 #2026가요대축제 #KBS가요대축제라",
+   "url": "https://blog.naver.com/kimch0419/224520441638",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "대구교육대학교 총장, 박승호 계명문화대학교 총장, 박지은 대구과학대 학교 총장 등 ■ 주요식순 : 참석자등록및입장... 지역축제 #기공식 #기공식행사 #기공식업체 #착공식 #착공식행사 #착공식업체 #준공식 #준공식행사 #준공식업체 #개통식... 서울이벤트회사 #대전이벤트사 #대전이벤트업체 #대전이벤트회사 #부산이벤트사 #부산이벤트업체 #부산이벤트회사... ",
+   "url": "https://blog.naver.com/code-event/224520435631",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "핵심 요약 : 2027년 공휴일은 대체공휴일을 포함해 24일이고, 그중 대체공휴일이 7일이에요. 2026년부터 관공서 공휴일이 된 노동절(5월 1일)과 제헌절(7월 17일)은 2027년에 처음으로 대체공휴일까지 생겨요. 주 5일제 기관 기준 3일 이상 연휴는 10번이고, 가장 긴 건 2월 6일~9일 나흘짜리 설 연휴예요. 9월 13일과 17일 이틀만 연차를",
+   "url": "https://blog.naver.com/lesserpanda_7/224520435497",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "사람 진짜 진짜 ,, 많음 식물원 김밥 사서 반포 한강 공원 나들이 ㅎㅋ 한강공원에 무슨 축제하더랏.... 돈멜은 사랑이야.... ㅎㅋㅎㅋㅎㅋ 언짢은 일 있었나봄 아빠같은 남편이지만 사실 나보다 6개월이나 늦게 태어남ㅋㅋㅋㅋㅋ 대학생때 이후로... 2차는 우리집으로 ㅋㅋㅋ 새벽까지 놀았다 대단한 우리덜 대전, 공주 맛집 탐방. 해물왕 최봉석 ,, 겨울에 꼭",
+   "url": "https://blog.naver.com/olivia__world/224520432958",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "안유진은 올해로 5년 연속 가요대전 MC를 맡고, 지수는 연말 가요축제 진행이 이번이 처음입니다. 개인적으로는 지수 쪽이 더 궁금해요. 무대만 서다가 진행을 맡으면 어떤... · 놀면 뭐하니 95 서울가요제, 이소라 무대 7.0% 터졌다 (링크는 발행 후 직접) [이미지 출처] SBS 2026 가요대전 30th 공식 사이트(gayo.sbs.co.kr) 포스",
+   "url": "https://blog.naver.com/b495612/224520169335",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "브랜드 체험과 공연을 함께 묶는 행사를 매년 기획하신다면, 브랜드 행사 라인업 후보로 우즈를 함께 살펴보실 수 있어요. 대학 축제 2025년 9월에는 가을 대학 축제 무대에도 섰어요. 학생회나 축제 준비위원회에서 해마다 가을 축제를 맡으신다면, 2026년 정규 앨범까지 이어진 최근 곡이 있는 가수라는 점을 기준으로 검토해 보시면 돼요. 지역 축제, 기업..",
+   "url": "https://blog.naver.com/madeinheaven707/224519508118",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "세계대전의 국가적 위기 속에서도 학교를 안정적으로 이끌어 중대서양 지역 최고의 명문 사립 보딩스쿨로 성장시켰다. 이후 제임스 켈리 (James R. Kelley, 1976 ~ 1989 재임) 교장... 시험 중심의 AP 학습이 학생들의 순수한 학술적 호기심과 다각적 탐구 깊이를 방해한다는 판단 아래 설계된 이 상급 과정들은 대학 학부생 수준의 세미나식 수업",
+   "url": "https://blog.naver.com/uhakme/224520426643",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "대전 더랜치브루잉 대전양조장이 안열어서 대신 간건데도 진짜 맛있었음! 이제 주구장창 등장할 러프Ruf 등장이다. UF... 라인업도 정말 자주 바뀐다. 그리고 찐들은 안주도 필요없다!(안주 안팜) 간단한 안주 반입 가능 아무튼 우리 맥주 인생은... 맥주 축제 끽비어 화수 원주 오산맥주축제의 마지막은 크로우에서⬛ 이 날은 저의 생일 전 주말이었읍죠^^ 양갈",
+   "url": "https://blog.naver.com/baechic/224520412450",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "가요대축제를 켜 두시면 돼요 지상파 3사 연말 가요제 순서도 궁금하실 텐데요 KBS 가요대축제(12/18) → SBS 가요대전(12/24~25, 일산 킨텍스·44팀) → MBC 가요대제전(12/31) 순서로... 바탕으로 정리했고 방송 일정과 출연진은 방송사 사정에 따라 바뀔 수 있습니다 #2026KBS가요대축제 #가요대축제라인업 #KBS가요대축제 #김재중",
+   "url": "https://blog.naver.com/issuepick_today/224520411775",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "2026 SBS 가요대전은 12월 24일 목요일과 25일 금요일 이틀 동안 일산 킨텍스에서 총 44팀의 출연진과 함께 열려요. 첫날인 24일에는 보아와 NCT 127, 아이브 등 21팀 내외가 무대에 오르고... 마치며 이브부터 크리스마스까지 꼬박 이틀을 꽉 채우는 라인업을 보고 있으니 벌써 연말 가요계 축제가 코앞으로 다가온 기분이 들어요. 오랜만에 만나",
+   "url": "https://blog.naver.com/gonggam119/224520404536",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "SBS 가요대전 실시간 시청 및 다시보기 방법 현장에 직접 방문하지 못하더라도 집에서 연말 축제를 즐길 수 있습니다. 실시간 시청 방법 SBS 공식 홈페이지에 접속합니다. 온에어... #2026SBS가요대전 #SBS가요대전 #가요대전라인업 #2026가요대전 #SBS가요대전라인업 #가요대전방송시간 #가요대전출연진 #가요대전MC #가요대전30주년 #가요대전지수",
+   "url": "https://blog.naver.com/infor-nara/224519491554",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "함평 겨울빛축제 초대가수 라인업 이번 축제에서 개인적으로 가장 눈길을 끌었던 부분은 바로 초대가수 라인업이었어요. 공연 날짜 초대가수 공연 시간 12월 18일(금) 이승기 오후... 전남 12월 가볼만한곳 함평 겨울빛축제 함평 하면 봄에는 나비축제, 가을에는 국향대전이 가장 먼저 떠올랐는데 이제는 겨울에도 찾아갈 이유가 하나 더 생겼네요. 대형... 새 창",
+   "url": "https://blog.naver.com/besttutor/224520398074",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "가요대전 MC 자리에 올랐고, 블랙핑크 지수는 YTN 보도(2026년 12월 11일) 기준 연말 가요축제 MC를 처음 맡게 됐습니다. 연말 음악 시상식과 가요제 라인업을 함께 챙기는 분이라면 아래 글도 참고해 볼 만합니다. 마마 2026 라인업, 빅뱅·아이브는 첫날 아닌 둘째 날 21일 3. SBS가요대전라인업 44팀, 날짜별 출연진은? SBS가 2026년",
+   "url": "https://blog.naver.com/kimsunggyo1/224520200648",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "가요대축제 28팀 명단에도, SBS 가요대전 44팀 명단에도 이 6팀은 없었어요. 이 팀들 팬이라면 31일 본방이 기회예요 KBS나 SBS에도 나오는 팀 또 나오는 곳 팀 KBS 올데이... MBC 라인업 기사 보기 SBS 가요대전 명단 보기 31일에 제일 기다리는 팀은 누구예요? ^^ MBC(12월 14일)·SBS(11월 9일) 기사와 KBS 2차 라인업",
+   "url": "https://blog.naver.com/dhsmfanjqhwl/224520365294",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "행사명 날짜 주요 특징 KBS 가요대축제 12월 18일 출연진 28팀 SBS 가요대전 12월 24~25일 30주년 기념 공연 MBC 가요대제전 12월 31일 한 해를 마무리하는 음악축제 크리스마스에는 SBS 가요대전을, 한 해의 마지막 날에는 MBC 가요대제전을 즐길 수 있습니다. 가수별 합동무대와 특별 공연, 실제 선곡은 방송사에서 공개하는 내용을 확인하",
+   "url": "https://blog.naver.com/sjs8_/224519797164",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "하계세계대학경기대회의 성공적인 개최를 위해 대전·세종·충남·충북 등 충청권 4개 시·도의 긴밀한 협력을 강조했다. 구 의장은 17일 열린 ‘2027 충청권 하계세계대학경기대회... 한편 충청광역연합은 대회 분위기 확산과 지역 간 교류 활성화를 위해 충청권 생활문화축제와 광역투어패스 등 대회 연계사업을 추진할 예정이다.새 창 열림",
+   "url": "https://blog.naver.com/jesus53-/224520383999",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "구미 롯데하이마트 지산점 12월 모바일 대전: 하이마트 5G 요금제 특가 완벽 분석 및 통신비 절감 가이드... 직장인, 대학생분들이 가계부에서 가장 먼저 점검하고 줄이려 하는 항목이 바로 매월 청구되는 스마트폰 통신비입니다.... 데이터 사용량에 따라 고르는 하이마트 5G 요금제 전체 라인업 완벽 비교 기본형 5GB 외에도 출퇴근길 유튜브·넷플릭스... ",
+   "url": "https://blog.naver.com/iddidseok/224520382571",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "더 먹고싶다 할 수만 있다면 농대 축제.. 긍데… 먹어도되능고 맞죠..? 대학생 때 산 실험복 대학원생까쥐 ~ 출장을 갔슨.. 갔다와도 일을 했슨.. 이거 진짜 마싯어요 하 보들보들... 찾으러 대전 원정 떠난 날 나 대전 살았을 때도 동구는 잘 안갓슨.. ㅋㅋㅋㅋ 아빠 폰 찾고 고기 머금 작작해진짜 우리 건물에 음료수 블랜더..? 라고해야할까요 쨋든 그거",
+   "url": "https://blog.naver.com/abeautifulforest/224520373235",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "힙합 페스티벌은 여러 래퍼가 차례로 오르는 구성이라, 피처링으로 다른 래퍼와 곡을 함께 작업해 온 이력이 많은 아티스트가 라인업을 짜는 쪽에서 편하게 검토됩니다. 대학 축제, 브랜드 행사, VIP 행사처럼 위 기록에 없는 자리는 가능 여부와 조건을 출연진 측과 확인해 안내드립니다. 우원재 출연료와 섭외 비용이 정해지는 기준 ▍ 우원재 출연료와 섭외... 새",
+   "url": "https://blog.naver.com/madeinheaven-/224520368201",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "관련 대학 교수 및 기관·단체장 여러분 ■ 1. 공동사업 제안의 취지 존경하는 대통령님과 관계기관 및 학계·전문가 여러분! 대한민국이 반도체·자동차·조선 등 제조산업에서... • 국립세종수목원 : 사계절 식물과 정원 전시, 정원 교육 및 국제교류 • 중앙공원과 호수공원 : 수변 산책, 생태정원, 꽃축제, 시민 휴식 • 중앙공원 2단계 : 생태 보전형 세계 ",
+   "url": "https://blog.naver.com/hsd5800/224520355626",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "총 45팀의 화려한 라인업! 그중 무려 10팀, 15명의 데프 출신 아티스트가 출연한다는 소식! 여러분은 몇 명이나 찾으셨나요? 찾은 팀과 멤버 이름을 댓글로 남겨주세요! ❤️ 한 해를 마무리하는 K-POP 축제! 올해도 데프 출신 아티스트들이 가요대전 무대를 가득 채웁니다! ❤️ 아이돌을 가르치는 것과 아이돌을 배출하는 것은 다릅니다.... 새 창 열림",
+   "url": "https://blog.naver.com/defydp/224520351779",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "리브는 대학 축제 무대에서 큰 희열을 느꼈다고 밝히기도 했습니다. 관객과 직접 호흡하는 무대에서 어떤 모습을 보여줄지 더욱 기대되는 멤버입니다. 리브의 매력을 알아가는... 대전, 광주, 부산에서도 추가 공연이 예정되어 있습니다. 지역별 공연장과 세부 예매 일정은 추후 공개될 예정이니 공식 공지를 확인해 두시면 좋겠습니다. ■ 향기처럼 오래 기억되는... ",
+   "url": "https://blog.naver.com/miniboss67/224520333703",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "2026 KBS 가요대축제 글로벌 페스티벌은 12월 18일 금요일 저녁 7시 KBS 2TV에서 생방송되며, 장소는 서울 강서구 KBS아레나, MC는 추영우·방지민입니다. 28팀 전체 라인업은 물론 무료 실시간 중계 보는 법, KBS아레나 대중교통·주차 팁, 본방 전 체크리스트까지 한 번에 정리했습니다. 1. 12월 18일 금요일 오후 7시, KBS 2TV ",
+   "url": "https://blog.naver.com/donggri_next/224519840528",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "\"내가 좋아하는 가수는 며칠에 나와?\" 궁금한 분들을 위해 날짜별 라인업부터 관전 포인트까지 정리했어요. 기본 정보 한눈에 §IM 항목 내용 행사 2026 SBS 가요대전 30th 일정... 연말 가요 축제 일정, 같이 보면 좋아요 날짜 무대 비고 12월 18일(금) KBS 가요대축제 KBS아레나, 저녁 7시 생방송 보도 12월 24일(목) SBS 가요대전",
+   "url": "https://blog.naver.com/nobody_2/224519910807",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "둔산의 빌딩 숲과 유성의 온천·대학가, 빠르게 커가는 도안신도시, 그리고 늘 붐비는 대전역 까지 굵직한 생활권이 동서남북으로 넓게 퍼져 있죠. 지하철이 1호선 하나뿐이다 보니... 신뢰가 생명인 대전·충남 공공기관과 지자체: 행정과 교통의 허브답게 대전시는 물론 인근 충남권 지자체와 공공기관들도 정책 안내나 지역 축제, 공익 캠페인을 버스에 싣습니다. 공공",
+   "url": "https://blog.naver.com/new-ad/224520316502",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "참고: MBC 가요대제전 공식 페이지, SBS 뉴스·SBS 가요대전 방청 안내, K가요대축제 #2026가요대축제 #KBS가요대축제 #가요대축제방송시간 #가요대축제라인업 #SBS가요대전 #가요대전라인업 #MBC가요대제전 #가요대제전방송시간 #가요대제전라인업 #연말가요제 #연말가요제일정 #새해카운트다운 #크리스마스방송 #연말방송일정 #BS 가요대축제 관련 보도",
+   "url": "https://blog.naver.com/0hlifepick365/224520176223",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "올 한 해 시청자들에게 웃음을 선사했던 예능인들의 연예대상부터 인기 K-POP 가수들이 총출동하는 가요대축제, 가요대전, 가요대제전까지 다양한 연말 특집 방송이 예정되어... 2026년 12월 17일 기준으로 확인 가능한 지상파 3사의 연말 방송 일정과 방송 시간, MC 라인업을 정리해 보겠습니다. 1. 2026 연예대상 방송 일정 2026 KBS 연예대상",
+   "url": "https://blog.naver.com/dugongtee/224520313745",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "방송 정보 날짜: 12월 26일 시간: 오후 9시 20분 채널: KBS 2TV MC: 신동엽·성시경·나연 축하 공연 라인업 인순이와 신인 개그맨들의 합창을 비롯해 박서진, 성리, 손태진, 신승태... 6.2026 연말 시상식 전체 일정 날짜 시상식 12월 18일 KBS 가요대축제 12월 24~25일 SBS 가요대전 12월 26일 KBS 연예대상 12월 29",
+   "url": "https://blog.naver.com/dkmoong-/224520304021",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "전체 라인업의 장르와 공연 순서를 고려해 엔믹스의 무대가 돋보일 수 있도록 구성하는 것이 좋습니다. 출처: 엔믹스 인스타그램 엔믹스 섭외 전 확인해야 할 사항 엔믹스 처럼... 메이드인헤븐은 대학축제와 지역축제, 기업행사 등 다양한 행사에 필요한 아티스트 섭외와 축제 기획을 진행하고 있습니다. 엔믹스 섭외를 준비하고 계신다면 행사 일정과 장소... 새 창 ",
+   "url": "https://blog.naver.com/mhapsm2/224520261031",
+   "engine": "naver_blog",
+   "query": "대전 대학축제 라인업",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "한국연기예술학회새 창 열림",
+   "url": "https://www.kosas.or.kr/",
+   "engine": "naver_web",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "강양은(상임/청운대), 최종한(세명대), 신현주(중원대), 안경희(극동대), 최정인(중앙대), 김윤식(동서울대), 이선미(경복대), 박상규(이화여대), 한가영(신한대)새 창 열림",
+   "url": "http://www.kosas.or.kr/sub/executives.html",
+   "engine": "naver_web",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "및 초청연주 - 2026 목원대학교 작곡과 정기연주회 현) 목원대학교 피아노학부 교육 전공 3학년 재학 중 목원대학교 작곡 전공 3학년 재학 중 최서윤 - SIMF 제15회 피아노음악콩쿠르 금상 수상 - 제18회 사)센트로필하모닉오케스트라 협주곡의 밤 연주 현) 영남대학교 1학년 재학 중 문화가 모이는 곳 \"대전공연전시\" http://www.gongjeon",
+   "url": "https://blog.naver.com/gongjeon21/224451741023",
+   "engine": "naver_web",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
+  {
+   "title": "유벨톤심포니오케스트라 공연문의 : 010-****-**** 대한독립만세! 교향극 ‘독립선언문’은 교향극이라는 새로운 장르, 즉 교향악과 오페라의 레치타티보(낭창)과 아리아(영창) 그리고 연극적 요소, 연기가 결합된 유형입니다.... 현) 목원대학교 성악,뮤지컬학부 외래교수, 전문 연주자로 활동 유관순_메조소프라노 이호정 목원대학교 음악대학... 새 창 열림",
+   "url": "https://blog.naver.com/proyoung2/223862941678",
+   "engine": "naver_web",
+   "query": "목원대 오케스트라 연극 뮤지컬",
+   "first_seen": "2026-12-17T16:07:50+09:00"
+  },
   {
    "title": "목원대, 플루트 앙상블 정기연주회 개최 - 충청뉴스",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSZFp2eTVGUFNNTE9Na3I0Ukx3cGFEOUhFZFhCOVhZSmtseWVZVGpjSzBBSWVKVjl0Z08weGh5WUN3NFhpaFRkYVNkNWdKMnB6emg0SzNKR1p5MThSWXJ6NXJyVi1iZWh3YU1V?oc=5",
@@ -20248,886 +21102,21 @@
    "engine": "naver_cafe",
    "query": "대전 대학 방송국 방송제 관람",
    "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "<사회> • 조희대 대법원장 탄핵 심판이 진행되는 가운데 대리인으로 이종석 전 헌재소장이 선임되었으며, 탄핵 찬반을 둘러싼 대학가와 전국 곳곳에서의 집회 및 갈등이 격화되고 있습니다. • 수능 부정행위 의혹과 관련된 AI 수법 시연 및 만점자의 고백이 화제가 되었으며, 대학 입학 시험지 확보 등 관련 이슈가 주목받고 있습니다. • 이상민의 계엄 내란죄 유죄",
-   "url": "https://cafe.naver.com/learningone1/1665?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxlYXJuaW5nb25lMSIsImFydGljbGVJZCI6MTY2NSwiaXNzdWVkQXQiOjE3OTc0MDA2Mjk0ODZ9.no5VHBAJyW10M6tlVxPKr5FUbzwIbYDP3GZZhuIxVSg&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "3억원 법무부 대전지방교정청 대전교도소 2027년 대전교도소 전자경비시스템 유지관리용역 12/22(화) 10:00 제한경쟁 정보통신공사업(0036) + 소프트웨어사업자(1468) 적격심사 [공고보기] 13 9,090만원 행정안전부 국립과학수사연구원 [변경공고] 2027년 디지털인증서비스 시스템 유지관리 용역 12/14(월) 16:00 수의계약 공고서 참조 ",
-   "url": "https://cafe.naver.com/itpro/39015?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Iml0cHJvIiwiYXJ0aWNsZUlkIjozOTAxNSwiaXNzdWVkQXQiOjE3OTc0MDA2Mjk0ODZ9.IA9Ha4J0A7uu1wALQ7tOrGuWZnpTHtud0VBNDlazKOs&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "방송국! 바쁘다바빠! 6. 대학 와서 꼭 해보고 싶은 것, 혹은 대학 생활 로망이 있다면? 제 로망은 밴드엿는데여 ㅎㅎ 기타 노베엿는데도 어케어케 햇어요 자랑스러워요! 7. 이 글을 보게 될 다른 학우들에게 한마디 해주세요 :) 성신여대에 진짜맛잇는마라샹궈집잇는데여 저랑친해지면 데려가드릴게요!! 그리고 제가좋아하는 분위기좋은막걸리집도가요! 어서옵쇼 어서옵쇼",
-   "url": "https://cafe.naver.com/kumediacollege27/20?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imt1bWVkaWFjb2xsZWdlMjciLCJhcnRpY2xlSWQiOjIwLCJpc3N1ZWRBdCI6MTc5NzQwMDYyOTQ4Nn0.Xck_GuzjTNNvaMH7zCB6oHdp5fhpclH68DJVqsP9OCs&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "전장을 누빈 왕자에서 통일 군주로 - 문무왕 (文武王, 626~681 /55세) 경주시 통일전에 봉안된 문무대왕의 표준영정(가운데) 문무왕(文武王, 626~681 /55세)은 신라의 제30대 국왕(재위: 661~681)이다. 성은 김(金), 이름은 법민(法敏)이며, 태종무열왕(김춘추)과 문명왕후의 맏아들이자 김유신의 생질(甥姪, 누이 아들)이다. 태자 시절",
-   "url": "https://cafe.naver.com/songsanalpineclub/3316?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNvbmdzYW5hbHBpbmVjbHViIiwiYXJ0aWNsZUlkIjozMzE2LCJpc3N1ZWRBdCI6MTc5NzQwMDYyOTQ4Nn0.as3TmztebglGTL7LFfUPTJM8wzVz9mr_uGxEv3nGFPM&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "학습기각과 국면전환 ④ 『언덕 위의 구름』, 일본은 승리에서 무엇을 잘못 배웠는가 1. 30여 년 만에 다시 쓰는 독후감 증권회사에 다니던 시절, 나는 소설 한 편을 읽으러 설악산에 간 적이 있다. 내 기억으로는 1993년(아니면 1992년)이었다. 당시 나는 한화그룹 계열의 제일증권(현 한화증권)에 근무하고 있었다. 어느 날 회사에서 연수 통보를 받았다.",
-   "url": "https://cafe.naver.com/economicsandstudy/805?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImVjb25vbWljc2FuZHN0dWR5IiwiYXJ0aWNsZUlkIjo4MDUsImlzc3VlZEF0IjoxNzk3NDAwNjI5NDg2fQ.uAaoRugMGyWwZ22dYN4jT2p-GrgM80OZgrZeq2H0U6c&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "한국방송통신대 총장, 이경희 대교협 사무총장, 장성연 준비위원장(숭실대 입학처장), 서문범 운영위원장(남서울대 입학홍보처 팀장)... 최근 관람객 추이 (대교협 집계) 2023년: 1만 7,098명 2024년: 1만 8,204명 2025년: 1만 8,366명 (최근 3년간 해마다 꾸준히 증가) #정시박람회 #대학입학정보박람회 #정시모집 #대학입시 #코엑스 ",
-   "url": "https://cafe.naver.com/1visionnote/6983?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjF2aXNpb25ub3RlIiwiYXJ0aWNsZUlkIjo2OTgzLCJpc3N1ZWRBdCI6MTc5NzQwMDYyOTQ4Nn0.cwRytae9mtkluUR4FdGgDT6-RgV6NTrOSx6h3KpJsNk&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "6만명 조회수 시간 전 김태형 백자의 ㅆㄷㄱ ▶️ 자발적 관람료(국내) : 우리은행 **** *** ****** 백재길 (계좌) ▶️ 자발적 관람료(해외) : https://paypal.me/baekja (페이팔) ▶️ 채널 멤버십(회원가입)... AI 박상후TV 구독자 4.74천명 조회수 시간 전 4.2천 하이프 포인트 이번 방송에서는 새롭게 선출된 가디",
-   "url": "https://cafe.naver.com/sisa33/39976?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNpc2EzMyIsImFydGljbGVJZCI6Mzk5NzYsImlzc3VlZEF0IjoxNzk3NDAwNjI5NDg2fQ.T8TDMQ6e8XhGSUuAM9sgP3NcLStnyMARdIHnVHOFth4&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "청와대 대변인실은 9일 이 대통령이 이날 오전 손정은 아나운서의 진행으로 녹화를 마쳤으며 방송은 유튜브 13:53李대통령, 임신중지약 허가에 \"주장·고집만으로 다다르기 어려운 지점\" 이재명 대통령은 9일 먹는 임신중지 의약품 '미프지미소정'이 국내에서 정식 허가된 것과 관련해 \"대화와 타협 없이 주장과 고집만으로는 다다르기 어려운 지점일 것\"이라고 밝혔다.",
-   "url": "https://cafe.naver.com/greenb0k6k/203465?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMzQ2NSwiaXNzdWVkQXQiOjE3OTc0MDA2Mjk0ODZ9.xvrA7yehw3AY9vHYjiQ_dyaDtEUb_Aw3StUqRrU0dVI&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "한 줄의 옛 신문 기사에서 시작된 한국 첫 영화의 추적기 1946년, 무대로 돌아온 20여 명의 명변사들 뭔 욕심보가 붙었었는지 2025년에는 모니터에 파노라마를 펼치보겠다는 욕심에 넓은 모니터를 찾았다가 정작 돈이 부족해서 38.5인치 QHD 커브드 게이밍 모니터를 설치 했다. 때문에 글을 쓸 때면. 화면을 수도 없이 겹쳐서 열어 젖히고 좌로 우로 위로 ",
-   "url": "https://cafe.naver.com/ufofloat/197547?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVmb2Zsb2F0IiwiYXJ0aWNsZUlkIjoxOTc1NDcsImlzc3VlZEF0IjoxNzk3NDAwNjI5NDg2fQ.QWrtYkyuJklDm80n5YBM4rQgC47UrYJ3lMCEOJ_h6fE&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "제롬 파월 연준 의장은 방송 인터뷰를 통해 숨겨진 진실을 직설적으로 밝혔습니다. 그는 '60분' 프로그램에서 미국의 재정 정책은 지속 불가능하며, 미국이 미래 세대로부터 빚을 지고 있다고 말했습니다. 제이미 다이먼 전 재무장관은 주주들에게 보낸 연례 서한에서 재정 적자, 양적 긴축, 그리고 지정학적 요인들이 복합적으로 작용하여 현재 상황이 수십 년 만에 가",
-   "url": "https://cafe.naver.com/animal06/64156?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFuaW1hbDA2IiwiYXJ0aWNsZUlkIjo2NDE1NiwiaXNzdWVkQXQiOjE3OTc0MDA2Mjk0ODZ9.HIIlwK1MBde3fTpzj16rN9b63IaslbFAlQnoBbRAfsM&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "게이츠는 현지시간 11일 방영된 미 경제방송 CNBC와의 인터뷰에서 30이상+ 12월 11일 20:32네타냐후 퇴출되자 유가 급락‥'국제 왕따' 이스라엘, 이란 전쟁 출구 찾나 ◀ 앵커 ▶ 네타냐후 이스라엘 총리가 마침내 퇴출됐습니다. 동시에 이란 전쟁도 정리 수순을 밟을 것으로 보입니다. 새 총리는 '국제 왕따' 이스라엘의 이미지 쇄신을 약속했는데요. 네",
-   "url": "https://cafe.naver.com/greenb0k6k/203395?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMzM5NSwiaXNzdWVkQXQiOjE3OTc0MDA2Mjk0ODZ9.WKZ0GaMFh5K5N0w7Z6FraY6C9juEhQ4ppecZGtUkHhw&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "https://drive.google.com/file/d/1yn890Khc59HFuu4pn7Uwkndq-h5hX1Y7/view?usp=drivesdk (영어논설문029) 결정의 순간, 증거의 목소리 — 다섯 분야를 가로지르는 영어 듣기와 논증 English Argumentative Essay — Sunday Listening & Precision Writi",
-   "url": "https://cafe.naver.com/gbenglish/9650?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdiZW5nbGlzaCIsImFydGljbGVJZCI6OTY1MCwiaXNzdWVkQXQiOjE3OTc0MDA2Mjk0ODZ9.yKPnMuQ-GZqzQIsYSpuZV-MxvQ0HQ255B4dLzip_DD8&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "교회의 재발견 3장 꼭 모여야 할 필요가 있는가? 세상 여기저기서 정치적 시위에 관한 소식들이 갈수록 더 많이 들려 온다. 하나의 정치적인 목적하에 무리 지어 행진하는 수천 명의 사람들은 큰 관심을 끈다. 기자들이 몰려들어 카메라를 들이대고, 정치인들은 인터뷰를 한다. 사람들은 집에서 스마트폰을 들여다보며 이런 저런 기사들을 끊임없이 클릭한다. 그러고 나서",
-   "url": "https://cafe.naver.com/cowalkingchurch/3143?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvd2Fsa2luZ2NodXJjaCIsImFydGljbGVJZCI6MzE0MywiaXNzdWVkQXQiOjE3OTc0MDA2Mjk0ODZ9.dH2_wqHDMD5HeR16dbUWMOe8oDR_fNzPzQHZsDybZoc&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "25일에 방송된 ＜한국기행 - 밀가루가 좋아서 4부 굴 빠지면 섭하지＞의 일부입니다. 겨울이면 온 동네가 ‘굴’로 살아가는 천북... 그 옛날, 섬에선 귀했던 감귤 나무는 자식들 교육을 책임지는 ‘대학 나무’라고 불리기도 했는데....부부는 척박한 산밭을 일구어... 전해드립니다] 대전의 한 좁은 골목 교차로. 차량 여러 대가 뒤엉켜 통행에 어려움을 겪고 ",
-   "url": "https://cafe.naver.com/jmsong0829/77834?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imptc29uZzA4MjkiLCJhcnRpY2xlSWQiOjc3ODM0LCJpc3N1ZWRBdCI6MTc5NzQwMDYyOTQ4Nn0.DIjNyGJ1eiOiWLOtyQri87fQZWm3sGOMpEznh9Yu_k4&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "세종시민·중·고·대학생·예술인은 12,000원으로 안내돼 있습니다. 현장에도 같은 할인이 붙는지는 공연 안내와 예매처에서 확인하세요.... 관람은 09:00~17:00인데 입장 마감이 16:00입니다. 4시를 넘겨 도착하면 문 앞에서 발길을 돌려야 합니다. 사계절전시온실 후문 광장에서는 11:00~17:00 세종·대전 빵집 19곳이 빵과 디저트를 팝니다. ",
-   "url": "https://cafe.naver.com/sejongsari/91?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlam9uZ3NhcmkiLCJhcnRpY2xlSWQiOjkxLCJpc3N1ZWRBdCI6MTc5NzQwMDYyOTQ4Nn0.qvNtSHS6wMGBjczB3jYUlCHwmvjlHEnDtkyQYunkCu8&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "1996.07~12월 1996 로또 수금 ㅡ7개국 > 깔끔하게 큰걸로 두번씩만 먹자 결론 2314.5만파운드 한 국 또또 07월 세후 3.9억 스페인 로또 466.57만파운드 = 8.46억페 > 428.68만파 + 2등 9443만페세타 > 37.89만파 08월 25(일) 엘 05 18 21 36 38 44 (보번06) 16.92억페세타 1명 110.9억 >",
-   "url": "https://cafe.naver.com/dnwjd777/4475?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRud2pkNzc3IiwiYXJ0aWNsZUlkIjo0NDc1LCJpc3N1ZWRBdCI6MTc5NzQwMDYyOTQ4Nn0.ndzRkbAgpFLHNq6OpgIVuSNq67nM6e68rtBSDNzErfc&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "▶ 2026 SBS 가요대전 30th 본방송 - 녹화 예정 시간 : 2026년 12월 24일(목) 4:30 PM (KST) - 인원 체크 장소 : 일산 KINTEX 1 전시장 (상세 장소는 당일 당첨자 대상 공지를 통해 안내 예정입니다.) - 인원 체크 시간... 이러한 효과에 민감한 관객께서는 공연 관람 시 각별히 유의하시기 바랍니다. 해당 무대 특수효과",
-   "url": "https://cafe.naver.com/txt2019/1327?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InR4dDIwMTkiLCJhcnRpY2xlSWQiOjEzMjcsImlzc3VlZEF0IjoxNzk3NDAwNjI5NDg2fQ.fjePFC9iP1_SRufe1ByxzjEKEOs-pIm3b4sZ4qpTVic&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "이 대통령은 이날 오전 청와대에서 국무회의를 주재하고 \"어떻 15:38李 대통령, 만찬 통해 '석청 대전' 중재…갈등의 불씨는 여전 이재명 대통령이 7일 더불어민주당 중진들과의 청와대 만찬을 통해... 청와대 관저 입주에 따른 시민들의 교통 불편 해소에 의미를 부여하 200이상+ 17:19여권 달래는 李대통령식 '선문답'…총선 임박땐 사생결단 불가피 '명청",
-   "url": "https://cafe.naver.com/greenb0k6k/203229?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMzIyOSwiaXNzdWVkQXQiOjE3OTc0MDA2Mjk0ODZ9.rvkP2svZjuZ_q1vEFPQcKlp4oC5ANH-ilUD1Yo9-EyA&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "탄핵안이 국회 문턱을 넘으면 조 대법원장 200이상+ 17:17한동훈·혁신당 ‘대법원장 탄핵’ 공개토론한다 한동훈 무소속 의원이 9일 조희대 대법원장 탄핵을 놓고 생방송 공개토론을 하자는 김형연 조국혁신당 의원의 제안에 응했다. 한 의원은 “(토론을) TV방송에서 하자”고 제안했고, 김 의원은 곧바로 “가능한 한 빨리 하 50이상+ 15:32與곽상언 “曺탄",
-   "url": "https://cafe.naver.com/greenb0k6k/203227?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVuYjBrNmsiLCJhcnRpY2xlSWQiOjIwMzIyNywiaXNzdWVkQXQiOjE3OTc0MDA2Mjk0ODZ9.4O1Aofq_YtlfTCPqORtqmqm2akoScxp2mkkAOD3YZW4&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "<이전> <이후> [채용공고] [프라임보험계리법인] 2026년 하반기 신입 및 경력직 추가 모집(~12/11) [☜ 지원하기] [강의안내] 보험회사취업을 위한 생명/손해 DB 생성 강의 [☜ 신청하기] ※ '좋아요'와 '댓글'은 보험뉴스를 작성하는데 많은 도움과 힘이 됩니다. 감사합니다. 한국은행 지표 오늘의 날씨 광고문의(********@hanmail.n",
-   "url": "https://cafe.naver.com/coactuary/2425?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvYWN0dWFyeSIsImFydGljbGVJZCI6MjQyNSwiaXNzdWVkQXQiOjE3OTc0MDA2Mjk0ODZ9.v3nEuAdJvcGgXUQVBKqdfwGhgaoS9uMnp_XlLIrgCm0&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "6억원 문화체육관광부 한국정책방송원 [재공고] 2027~2028년 한국정책방송원 정보시스템 통합 유지운영 12/22(화) 10:00 제한경쟁 소프트웨어사업자(1468) 협상 [공고보기] 5 12억원... 경찰대학 2027년도 경찰대학 치안대학원 학사정보시스템 유지관리 용역(수의시담) 12/11(금) 12:00 수의계약 소프트웨어사업자(1468) 수의시담 [",
-   "url": "https://cafe.naver.com/itpro/38992?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Iml0cHJvIiwiYXJ0aWNsZUlkIjozODk5MiwiaXNzdWVkQXQiOjE3OTc0MDA2Mjk0ODZ9.3gvvpNXqKEpPa39UFAbRcaNq89-jGN6-tOKRXucij-Y&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "미니넥타이,대학생백팩,예쁜볼펜,코웨이공기청정기,라이풀,귤젤리비타민,연계백과,해조칼슘,마당을나온암탉,점보의자,팬톤페인트,아디다스트레이닝복,아마존직구,청자켓타탄레깅스,소니5100... 아스거스,대학생노트북추천,캘러웨이apex,캐논eosm10,헤어스타일,김남주오일,모바일문화상품권,대나무에코유아식기세트,아이디어스터디,여성구두,침대스프레드,ptc,루체아,맘드레스,1",
-   "url": "https://cafe.naver.com/09tellecom/1359013?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjA5dGVsbGVjb20iLCJhcnRpY2xlSWQiOjEzNTkwMTMsImlzc3VlZEF0IjoxNzk3NDAwNjI5NDg2fQ.veEDwvHYo81iH2o4rw_47U-6k0YmzltPQW6Xby_AD-Y&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "- 방송국 사정에 따라 녹화 시간 및 입장 인원은 현장 상황에 따라 달라질 수 있으니 이 점 참고하시어 신청 부탁드립니다. - 명단 리스트업 후 불참 시 추후 연말에 진행되는 공개방송에 참여할 수 없습니다. ▶ 2026년 12월 24일 (목) SBS <2026 가요대전> 생방송 참여 안내... 이러한 효과에 민감한 관객께서는 공연 관람 시 각별히 유의하시기",
-   "url": "https://cafe.naver.com/re5cene/144979?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJlNWNlbmUiLCJhcnRpY2xlSWQiOjE0NDk3OSwiaXNzdWVkQXQiOjE3OTc0MDA2Mjk0ODZ9.kmhdH5_nD9VKLRSkgfBkrTrtjUEvc8dTVWKCB1pL_qo&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%b0%a9%ec%86%a1%ea%b5%ad%20%eb%b0%a9%ec%86%a1%ec%a0%9c%20%ea%b4%80%eb%9e%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 방송국 방송제 관람",
-   "first_seen": "2026-12-16T14:07:50+09:00"
-  },
-  {
-   "title": "(토) 뮤지컬 내 이름은 투이 띠엔입니다 장유문화센터 14:00 7세 이상 10,000~20,000원 12/26(토) 어린이 마술 콘서트 김해문화원... (수) 연극 서촌 꽃밭 이야기 함안문화예술회관 10:30 3세 이상 무료 12/24(목) 호두까기인형 양산문화예술회관 17:00 전체 관람가... - 창원시립예술단 송년음악회는 5천 원 이하로 오케스트라와",
-   "url": "https://cafe.naver.com/shieldgunz2/11350?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNoaWVsZGd1bnoyIiwiYXJ0aWNsZUlkIjoxMTM1MCwiaXNzdWVkQXQiOjE3OTczOTQxMzY4Nzd9.4VSuawpMSlU34BcA-_Zs5DSCalLu44qr2eIdSx1S0UA&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "[뮤지컬] 뮤지컬 〈캣츠〉 내한공연 - 세종 (Musical CATS) / 14:00 · 일반예매 [뮤지컬] 뮤지컬 〈사춘기〉 / 15:00 · 일반예매 [연극] 바닷마을 다이어리 / 13:00 · 일반예매 [연극] 연극 〈정의의 사람들〉 / 14:00 · 일반예매 [연극] 두 사람의 인터내셔널 / 15:00 · 일반예매 [클래식] 성 토마스 합창단 ＆ 라",
-   "url": "https://cafe.naver.com/ofad/3589146?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im9mYWQiLCJhcnRpY2xlSWQiOjM1ODkxNDYsImlzc3VlZEF0IjoxNzk3Mzk0MTM2ODc3fQ.Ti1yoStqs6UuvB8TZBIq-EtkTU1Mi51BGsJgghMi2wA&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "창작뮤지컬 《목포發》은 2026년 12월 10일 목포 삼학도크루즈 선상에서 공연됐다. 이번 작품은 2026 목포 문화항구 창·제작 지원사업을 통해 제작됐으며 소리나무예술단이 주관했다. 목포항과 지역 사람들의 삶을 소재로 삼아 배우의 노래와 연기, 오케스트라 연주, 무용을 하나의... 목포항과 지역의 정서를 소재로 삼고, 지역 예술가들의 역량을 연극적 서사와",
-   "url": "https://cafe.naver.com/jeonnamzine/1413?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Implb25uYW16aW5lIiwiYXJ0aWNsZUlkIjoxNDEzLCJpc3N1ZWRBdCI6MTc5NzM5NDEzNjg3N30.vmQ90aqZ6xgUXY2sYyA--ySZzzqOrC4T9tqICsF5_VU&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "mi=10502&pbancSn=68614 남양주 평내초 수익자 영어·요리교실·독서논술·축구·방송댄스·생명과학·주산암산·클레이&토탈공예·컴퓨터·한자속독, 초1~2 맞춤형 연극놀... mi=10502&pbancSn=68682 시흥 시흥은행초 맞춤형 창의과학·창의미술·책놀이&연극, 수익자 디지털드로잉&웹툰·한자, 돌봄 보드게임·기운찬체조·창의미술·전래놀이...",
-   "url": "https://cafe.naver.com/chobangssam/185?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNob2Jhbmdzc2FtIiwiYXJ0aWNsZUlkIjoxODUsImlzc3VlZEF0IjoxNzk3Mzk0MTM2ODc3fQ.65VBUlzsD0W9S1dWK2HbtlsYdHVKv6If_1rL7lS3gTY&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "— 2026 국립정동극장 '아리랑' 전형적인 대극장 뮤지컬의 치밀한 인과율과 그에 따른 서사의 기승전결로 마무리되는 공연을 기대하며 객석에 앉은 관객이라면, 어쩌면 이 작품의 첫인상 앞에서 잠시 숨을... 온기와 연극적 생동감을 불어넣습니다. 이 가상 열차가 마침내 궤도를 박차고 출발하는 '열차 아리랑'의 대목에서, 작품은 자신이 어떤 언어로 관객을 설득할",
-   "url": "https://cafe.naver.com/dohak27/2594851?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRvaGFrMjciLCJhcnRpY2xlSWQiOjI1OTQ4NTEsImlzc3VlZEF0IjoxNzk3Mzk0MTM2ODc3fQ.ZXPesYbVOLeg8cKO0aAKIvL2oVSALtg143mhifwzrhw&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "국립국악관현악단뿐 아니라 오케스트라도 함께 연주를 해서인지 좌석이 무대를 꽉 채웠어요.. 기존 무대보다 앞으로 많이 더 나온것 같아요~ ------------------------------------------------- 일상,문화생활,초대권,문화생활리뷰,전시회,서울전시회,경기전시회,무료전시회,무료전시,전시회추천,무료전시추천,무료전시회추천,서울전시회추천",
-   "url": "https://cafe.naver.com/gongjeonjoa/205419?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdvbmdqZW9uam9hIiwiYXJ0aWNsZUlkIjoyMDU0MTksImlzc3VlZEF0IjoxNzk3Mzk0MTM2ODc4fQ.IZpJTgN5ejFhIDRqun4CFJT18J5EVkStKhCvg_Uimpc&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "하지만 이렇게 국악관현악단과 오케스트라가 함께 하는 공연은 처음이었어요 80여명이나 되는 단원들이 무대를 꽉 채운만큼 그 소리 또한 얼마나 웅장하던지... 120분이 진짜 12분같았어요..^^ ============= 라이프&컬처채널 컬처블룸 문화채널, 공연정보, 뮤지컬정보, 연극정보, 콘서트정보, 전시회정보, 영화정보, 도서정보, 서평단, 리뷰단, 체험단",
-   "url": "https://cafe.naver.com/culturebloom/3466806?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImN1bHR1cmVibG9vbSIsImFydGljbGVJZCI6MzQ2NjgwNiwiaXNzdWVkQXQiOjE3OTczOTQxMzY4Nzh9.q-tDrcPncZ6vcl6wCbfzvLWcDQ2UTRWV1c9MGPCA1dc&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "한국인 여행자들에게는 다소 낯설 수 있는 도시이지만, 미국 내에서는 로큰롤의 발상지이자 세계적인 수준의 오케스트라와 미술관을 보유한 알짜배기 여행지로 손꼽힌다. 19세기 말 스탠다드 오일을 설립한... 화려한 뮤지컬이나 연극을 관람하며 하루를 마무리할 수 있다. 도시의 콘크리트 빌딩 숲에서 벗어나 대자연의 숨결을 느끼고 싶다면 클리블랜드 외곽으로 조금만 벗",
-   "url": "https://cafe.naver.com/androidmycall/1092?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFuZHJvaWRteWNhbGwiLCJhcnRpY2xlSWQiOjEwOTIsImlzc3VlZEF0IjoxNzk3Mzk0MTM2ODc4fQ.wN47Ffnt52-ax85r_mvLmnnVLgeGM2y92h12QMHukRY&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "라이브 오케스트라가 있는걸 알았어요 보이시죠? 배우들 뒤에 2층에 있는 오케스트라요^^ 꽁꽁 숨어서 연주해 주시다가 커튼콜에 짜짠 짜짠 나타나시네요 어쩐지 선율이 너무 너무 좋더라구요 배우들이... 일상,문화생활,초대권,문화생활리뷰,전시회,서울전시회,경기전시회,무료전시회,무료전시,전시회추천,무료전시추천,무료전시회추천,서울전시회추천,뮤지컬,뮤지컬추천,대학로연",
-   "url": "https://cafe.naver.com/gongjeonjoa/205362?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdvbmdqZW9uam9hIiwiYXJ0aWNsZUlkIjoyMDUzNjIsImlzc3VlZEF0IjoxNzk3Mzk0MTM2ODc4fQ.i3YBHOFSp4HWgkPUCd8r-a3vLyY0fygId8tUR1EbDFw&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "동수원초 오케스트라 강사 모집 공고 동수원초등학교 · 경기 수원시 마감 12.12(토) | 모집 8명 동수원초등학교에서 2027학년도 오케스트라를 운영할 강사를 모집합니다. 바이올린, 첼로, 플룻, 타악기... 공고 자세히 보기 → ━━━━━━━━━━━━━━━━━━━━━━━━━ D-3 손곡초등학교 문화예술(교육연극) 지도강사 채용 공고 손곡초등학교 · 용인",
-   "url": "https://cafe.naver.com/muiz/705?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im11aXoiLCJhcnRpY2xlSWQiOjcwNSwiaXNzdWVkQXQiOjE3OTczOTQxMzY4Nzh9.m8x0LWKAhobUFINqJzE5B3bchrEhVC1BauCnGBAoTbo&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "로맨틱파티-서울 / 20:00 [뮤지컬] 뮤지컬 〈두 도시 이야기〉 4차 / 14:00 [연극] 연극 〈멜로에 차질〉 1월 / 14:00 [연극] 연극 〈히든퍼즐〉 1월 / 14:00 [클래식] 스탠딩에그 & 브로콜리너마저 그리고 오케스트라 춘천 공연 / 오케스트라너머 시리즈 / 16:00 ■ 29CM 티켓 (1) [전시] 티보 에렘: 어느 마법 같은 하루",
-   "url": "https://cafe.naver.com/ofad/3587080?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im9mYWQiLCJhcnRpY2xlSWQiOjM1ODcwODAsImlzc3VlZEF0IjoxNzk3Mzk0MTM2ODc4fQ.ZAr_UWJrzMdHGag_XWXpH6WbC00Gn4NbXyZPRrXegJQ&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "전교생이 다같이 강천산 등반도 하고 뮤지컬도 관람하고 읍내에 나가 연극도 보고 옹기체험장에 가서 그릇도 만들고 영화관에 가서 영화도 보고 얼마전엔 전북월드컵경기장 스타디움 견학도 다녀왔어요.... 축구, 야구, 테니스 연극을 하고 싶다? 연극단 승마를 하고 싶다? 승마지원사업 전통악기를 배우고 싶다? 국악오케스트라 영어를 배우고 싶다? 화상영어 지원사업 등",
-   "url": "https://cafe.naver.com/contryschool/14425?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvbnRyeXNjaG9vbCIsImFydGljbGVJZCI6MTQ0MjUsImlzc3VlZEF0IjoxNzk3Mzk0MTM2ODc4fQ.iWaWzremW1jpqlJ7Zah0R_peAeVPZ_K4w01gQyD4p2M&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "공연하는 뮤지컬이 아닌 발레이고, 친구들 모임이 늦게 결정되는 바람에 좌석도 제일 싼 곳을 그나마 겨우선택할 수밖에 없었다. 그래도, 그나마 좌석이 남아 있어서 다행이라 여기고 즐겁게 관람해야지.... 참고로 찾아본 세종문화회관은 유니버설발레단이 매년 연말 대표 레퍼토리인 《호두까기인형》 정기공연을 올리는 대표적인 대형 무대이고, 연말 정기공연은 3,000",
-   "url": "https://cafe.naver.com/pcjks7/64?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBjamtzNyIsImFydGljbGVJZCI6NjQsImlzc3VlZEF0IjoxNzk3Mzk0MTM2ODc4fQ.bPh2WgGI536vbCAwNXVSf4UP0-AiUcRNXPf4O_us1iY&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "[뮤지컬] 뮤지컬 〈여신님이 보고 계셔〉 / 15:00 · 일반예매 [연극] 연극 〈오픈 더 도어〉 / 11:00 · 일반예매 [연극] 연극 〈노인의 꿈〉 / 14:00 · 일반예매 [클래식] 지브리 OST 콘서트 : 디 오케스트라 - 대구 / 14:00 · 일반예매 ■ YES24 티켓 (3) [콘서트] [대구] 안성훈 & 진해성 콘서트 〈투맨쇼〉 / 14",
-   "url": "https://cafe.naver.com/ofad/3585876?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im9mYWQiLCJhcnRpY2xlSWQiOjM1ODU4NzYsImlzc3VlZEF0IjoxNzk3Mzk0MTM2ODc4fQ.J7eQtlB2GsHgKSxsr6zlfraZuXyGgUUKx0mNBE3rKTM&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "Invitation from Gensokyo 2027 ~ Flowering Requiem 클래식 일정 및 예매 | NOL(야놀자) ============= 라이프&컬처채널 컬처블룸 문화채널, 인플루언서, 체험단, 리뷰단, 맛집, 여행, 뷰티, 푸드, 육아, 교육, 공연, 전시, 영화, 도서, 책, 공연정보, 뮤지컬정보, 연극정보, 콘서트정보, 전시회정보, ",
-   "url": "https://cafe.naver.com/culturebloom/3463153?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImN1bHR1cmVibG9vbSIsImFydGljbGVJZCI6MzQ2MzE1MywiaXNzdWVkQXQiOjE3OTczOTQxMzY4Nzh9.GLVNAKquiysziVDgeHa2L5eeAmBE1tKpC-0A2wRfNMA&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%ec%98%a4%ec%bc%80%ec%8a%a4%ed%8a%b8%eb%9d%bc%20%ec%97%b0%ea%b7%b9%20%eb%ae%a4%ec%a7%80%ec%bb%ac&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "■ 2월 20~21일, 충남대 정심화홀 박서진 전국투어 콘서트 'MY NAME IS SEOJIN:갓' 대전 공연이 2027년 2월 20일과 21일에 열립니다. 토요일은 오후 5시, 일요일은 오후 3시에 시작하고 공연 시간은 120분입니다. 장소는 대전 충남대학교 정심화홀입니다. 8세 이상 볼 수 있고, 미취학 아동은 들어갈 수... 새 창 열림",
-   "url": "https://blog.naver.com/ksu4718/224516614609",
-   "engine": "naver_all",
-   "query": "충남대 공연",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "공연장 입장 공연시작 1시간 전부터 진행될 예정입니다. 지정된 좌석 이외의 다른 좌석으로 이동하실 수 없습니다. 오시는 길 주소 대전 유성구 대학로 99 충남대학교 정심화홀 공연당일 공연장 주변 교통혼잡이 예상되어 대중교통 이용을 권장드리며, 공연장에 여유있게 도착해 주시기 바랍니다. 출처새 창 열림",
-   "url": "https://blog.naver.com/skwhzhql23/224511143155",
-   "engine": "naver_all",
-   "query": "충남대 공연",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "백마홀공연 #충남대공연 #충남대학교공연 #대전유성구데이트 #유성구공연 #유성구놀거리 #유성구데이트코스 #대전실내데이트 #대전실내놀거리 #겨울데이트 #겨울데이트추천 #겨울실내데이트 #연말데이트 #연말공연추천 #12월공연 #대전12월공연 #대전12월데이트 #크리스마스이브 #크리스마스당일 #크리스마스이브데이트 #크리스마스당일데이트 #대전크리스마스공연... 새 창",
-   "url": "https://blog.naver.com/jy4iu6758/224506353884",
-   "engine": "naver_all",
-   "query": "충남대 공연",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "그리고 마침 카이스트 경영대학원에도 밴드 동아리ㅋㅋㅋ가 있다는 걸 알게 되고 운때가 잘 맞아서 하반기에 뜬금없이 보컬이 되어 버림. 9월 19일 공연을 앞두고 8월부터 1.5개월 간 팀원들과 합주를 했다. 첫날의 충격은 잊히지가 않는다. 아직도 발성이 엉망인 데다 원래 목소리가 크지도 않은데, 노래방 반주를 깔고 마이크 들고 노래할 때와 기타/드럼 반주를 ",
-   "url": "https://blog.naver.com/lazyapis/224445691449",
-   "engine": "naver_web",
-   "query": "카이스트 공연 동아리",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "일 듯합니다 카이스트 음악동아리 버스킹의 주인공입니다 (속된 말로 범생이처럼 곱상한 공부만 하는 줄 아는지라 깜짝 놀랐습니다) 카이스트는 공부만 열심히 하는 줄로 알고 있는 제 자신이 조금은 아니 아주 많이 창피하다는 생각이 저절로 들어서 저 스스로의 얼굴이 남이 보지 않은데도 화끈거림을 느꼈는데요 편향된 나의 짧은 생각을 다시 한번 정리하는 시간과 함께.",
-   "url": "https://blog.naver.com/ilovemanna/224399018363",
-   "engine": "naver_web",
-   "query": "카이스트 공연 동아리",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "카이스트 삼남매맘입니다. 지난 금요일, 아이들의 동아리 공연이 있어 KAIST에 다녀왔습니다. 저희 집 삼남매는 모두 같은 동아리에서 활동하고 있습니다. 첫째와 둘째는 그동안 여러 차례 공연 경험이 있었지만, 막내는 이번이 첫 공연이라 오랜만에 아이들 얼굴도 볼 겸 공연장을 찾게 되었습니다. 공연장에 도착해 팸플릿을 펼쳐보는데 깜짝 놀랐습니다. 막내가...",
-   "url": "https://blog.naver.com/gh5616gh/224304386738",
-   "engine": "naver_web",
-   "query": "카이스트 공연 동아리",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "과학·문화 교류의 장으로 펼쳐진 이날 행사에서는 △연구소 전시 관람 △카이스트 재학생 진로·입시 멘토링 △카이스트 동아리 과학캠프 △교원 토크콘서트 △마술 공연 및 경품 추첨 등 세대와 관심사를 아우르는 다채로운 프로그램을 운영했다. 먼저, 진로·입시 멘토링에서는 카이스트 재학생들이 학생과... 새 창 열림",
-   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1111003",
-   "engine": "naver_web",
-   "query": "카이스트 공연 동아리",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "\"KAIST 연구소 보며 꿈 키운다\"…충남도·카이스트, 모빌리티AX연구소 첫...새 창 열림",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5083561",
-   "engine": "naver_web",
-   "query": "카이스트 공연 동아리",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "충남도·카이스트, '모빌리티AX연구소' 개방 행사 개최새 창 열림",
-   "url": "http://www.cctimes.kr/news/articleView.html?idxno=937134",
-   "engine": "naver_web",
-   "query": "카이스트 공연 동아리",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "과학·문화 교류의 장으로 펼쳐진 이날 행사에서는 △연구소 전시 관람 △카이스트 재학생 진로·입시 멘토링 △카이스트 동아리 과학캠프 △교원 토크콘서트 △마술 공연 및 경품 추첨 등 세대와 관심사를 아우르는 다채로운 프로그램을 운영했다. 먼저, 진로·입시 멘토링에서는 카이스트 재학생들이 학생과... 새 창 열림",
-   "url": "https://www.kukinews.com/article/view/kuk202611140036",
-   "engine": "naver_web",
-   "query": "카이스트 공연 동아리",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "네이버뉴스새 창 열림",
-   "url": "https://n.news.naver.com/mnews/article/079/0004094370?sid=102",
-   "engine": "naver_web",
-   "query": "카이스트 공연 동아리",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "[충남방송=대전] 책을 펼치던 도서관 로비에 현악기의 선율이 흘렀다. 조용한 열람 공간으로 익숙했던 충남대학교 도서관이 대학 구성원과 지역주민이 함께 음악을 즐기는 문화공간으로 모습을 바꿨다.충남대 도서관은 13일 중앙도서관 지하 1층 로비에서 제26회 대전국제음악제 ‘충남대 도서관과 함께하는 시티콘서트’를 열었다.이번 공연은 ‘울림과 정화’를 주제로...",
-   "url": "http://www.cnbtv.co.kr/news/articleView.html?idxno=35198",
-   "engine": "naver_web",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "대전 공공도서관에서 울린 봄의 선율… 월평도서관에서 시작된 봄 음악회 행사 정보 한눈에 보기 ✔ 행사명 2026 대전광역시 서구도서관 음악회 ‘봄의 소리’ 시리즈 1회차 : ‘봄을 펴다, 음악을 읽다’ ✔ 일시 2026년 3월 7일 토요일 14:00 ~ 15:00 ✔ 장소 월평도서관 3층 시청각실 ✔ 출연 앙상블 파르벤 뮤직 ✔ 공연 특징 클래식·OST·가",
-   "url": "https://blog.naver.com/royrudapapa_jaesung/224209177810",
-   "engine": "naver_web",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "대전 둔산도서관 음악회 후기 유벨톤 현악5중주·반도네온 기악부 출신이 느낀 합주의 감각 3월 21일(토) 14시, 둔산도서관에서 열린 ‘봄의 소리’ 음악회는 익숙한 공간이 전혀 다른... 현악기의 섬세한 울림 위에 반도네온의 깊은 음색이 더해지며 도서관은 더 이상 책만 읽는 공간이 아니라, 음악이 머무는 공간이 되었다. 나는 고등학교 시절 기악부에서 3년간",
-   "url": "https://blog.naver.com/royrudapapa_jaesung/224225462649",
-   "engine": "naver_web",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "[대전 뉴스밴드 = 이준희 기자]대학 구성원은 물론 지역민을 위한 복합문화공간으로 거듭나고 있는 충남대학교 도서관이 클래식 선율이 울려 퍼지는 음악회장으로 변신했다.충남대 도서관은 8월 13일, 중앙도서관 지하 1층 로비에서 제26회 대전국제음악제 ‘충남대 도서관과 함께하는 시티콘서트’를 개최했다.이번 공연은 제26회 대전국제음악제와 충남대 도서관 ‘...",
-   "url": "http://www.newsband.kr/news/articleView.html?idxno=567788",
-   "engine": "naver_web",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "충남대학교 도서관이 클래식 공연을 통해 대학 구성원과 지역민이 함께 문화예술을 즐기는 복합문화공간으로 자리매김하고 있다. 충남대 도서관은 13일 중앙도서관 지하 1층 로비에서 제26회 대전국제음악제 ‘충남대 도서관과 함께하는 시티콘서트’를 개최했다. 이번 공연은 제26회 대전국제음악제새 창 열림",
-   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1093927",
-   "engine": "naver_web",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "지역대학들이 학내 공연시설을 이용해 지역 주민들과 함께 하는 `틈새공연'을 다채롭게 펼쳐 큰 호응을 얻고 있다. 10일 대전지역 대학들에 따르면... 충남대는 교내 중앙도서관에서 학생들은 물론 지역주민들을 초청한 가운데 `정오의 도서관 음악회'를 열어 `대전시립연정국악연주단', `독일 가곡과... 새 창 열림",
-   "url": "https://n.news.naver.com/mnews/article/001/0001491972",
-   "engine": "naver_web",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "연합교양대학 개강도 2주 뒤인 3월 17일로 연기했다. 또한 전국 최초의 공공형 학력인정 대전시립중고등학교 입학식도 3월 초에서 2주 연기했다. 이 밖에도 진흥원 1층 작은 도서관 및 7층 음악실 등 모든 강의실 이용을 중지했다.시는 산하 시립예술단의 각종 공연도 취소했다. '어린이 음악회' 공연도... 새 창 열림",
-   "url": "http://www.jbnews.com/news/articleView.html?idxno=1279325",
-   "engine": "naver_web",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "공무원 동호회 친선대회와 시립예술단 교류ㆍ초청 음악회를 개최했고 중국여행사를 초청하는 등 관광마케팅도 함께 추진했다. 2단계 수돗물 공급, 대전인재개발원 교육에 세종시 공무원 참여와 평생교육시설(도서관) 공동 활용 등의 사업도 이미 완료한 상태다. 추진 중인 사업은 주로 굵직한 사업들이다.... 새 창 열림",
-   "url": "http://www.joongdo.co.kr/jsp/article/article_view.jsp?pq=201511050299",
-   "engine": "naver_web",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "[대전 뉴스밴드 = 이준희 기자]대학 구성원은 물론 지역민을 위한 복합문화공간으로 거듭나고 있는 충남대학교 도서관이 가을의 정취를 담은 클래식 선율이 울려 퍼지는 음악회장으로 변신했다.충남대 도서관은 10월 7일, 중앙도서관 지하 1층 강당에서 ‘선율이 머무는 도서관 음악회’를 개최했다. 이번 음악회는 국립대학육성사업과 충남대 도서관 ‘플-라이브러리데...",
-   "url": "http://www.newsband.kr/news/articleView.html?idxno=573673",
-   "engine": "naver_web",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "충남대학교 도서관이 대학 구성원과 지역 주민이 함께 문화를 향유할 수 있는 열린 공간으로 변화를 이어가고 있다.충남대 도서관은 8월 13일 중앙도서관 지하 1층 로비에서 제26회 대전국제음악제와 연계한 ‘충남대 도서관과 함께하는 시티콘서트’를 열고 관객들에게 클래식 음악과 크로스오버 공연을 선보였다.이번 행사는 대전국제음악...새 창 열림",
-   "url": "https://www.lecturernews.com/news/articleView.html?idxno=208648",
-   "engine": "naver_web",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "대학 구성원은 물론 지역민을 위한 복합문화공간으로 거듭나고 있는 충남대학교 도서관이 가을의 정취를 담은 클래식 선율이 울려 퍼지는 음악회장으로 변신했다.충남대 도서관은 7일, 중앙도서관 지하 1층 강당에서 ‘선율이 머무는 도서관 음악회’를 개최했다. 이번 음악회는 국립대학육성사업과 충새 창 열림",
-   "url": "https://www.djenews.co.kr/news/articleView.html?idxno=278778",
-   "engine": "naver_web",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "충남대학교는 대학 구성원과 지역민을 위한 클래식 음악회를 도서관에서 개최한다고 29일 밝혔다.충남대 도서관은 6월 4일 오전 11시 중앙도서관 지하 1층 강당에서 제25회 대전국제음악제 ‘충남대 도서관과 함께하는 시티콘서트’를 연다.이번 공연은 ‘조화와 영감’을 주제로 대전 대표 실내새 창 열림",
-   "url": "http://www.dhinsight.co.kr/news/articleView.html?idxno=13843",
-   "engine": "naver_web",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "기본 정보 시설명 LG아트센터 서울 LG SIGNATURE홀 위치 마곡나루역 총 좌석 수 총 1,355석 LG아트센터 서울 SIGNATURE홀 오페라 뮤지컬 발레 연극 콘서트까지 올라오는 다목적 공연장으로 뮤지컬 극장 중 대극장 규모에 속해요. 총 좌석수 1355석이며 1층 724석, 2층 315석 , 3층 278석으로 구성되어 있습니다. OP석 ( 오케스",
-   "url": "https://blog.naver.com/playingsimple/224518741583",
-   "engine": "naver_blog",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "모악당은 대규모 공연을 소화할 수 있는 대극장 역할을 하는데, 오케스트라 연주나 창극, 뮤지컬처럼 무대 규모와 관객석이 큰 공연들이 주로 이곳에서 열립니다. 반면 연지홀은 상대적으로 아담한 규모로, 실내악이나 소규모 콘서트, 연극처럼 관객과의 거리가 가까운 공연에 어울리는 공간으로 활용됩니다. 두 공간의 성격이 뚜렷하게 나뉘다 보니 같은 날에도 서로 다른.",
-   "url": "https://blog.naver.com/uch2126/224518484346",
-   "engine": "naver_blog",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "이탈리아어 오페라, 독일어 연극, 궁정의 축제 음악, 교회 음악이 같은 도시에서 교차했습니다. 작곡가는 음악을 잘 쓰는 것만으로는 충분하지 않았습니다. 성악가의 음역과 장점... 이 질문은 오늘날 뮤지컬 제작 현장에도 살아 있습니다. 04 악보 위의 대결: 웃음과 비극의 설계도 두 사람의 희극을 비교해 봅니다. 모차르트의 〈피가로의 결혼〉과 살리에리의...",
-   "url": "https://blog.naver.com/sibelnam/224517941451",
-   "engine": "naver_blog",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "[연극][여수] 쉬어매드니스 2026.12.15.~2026.12.20. [뮤지컬][성남] 어린이뮤지컬 뚝딱하니 어흥 2026.12.10.~2026.12.16. [콘서트][대구] 유키 구라모토 콘서트... [음악][대구] 명연주시리즈: 김봄소리＆ BBC 필하모닉 오케스트라 2026.12.16.~2026.12.16. [음악]앙상블 비유니크 제2회 정기연주회 2",
-   "url": "https://blog.naver.com/jungam-ironware/224518450796",
-   "engine": "naver_blog",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "발레뿐만 아니라 뮤지컬, 연극, 오케스트라 등 다양한 공연도 기회가 된다면 함께 관람해 보고 싶습니다. 아이들에게 새로운 경험을 만들어주는 것도 좋지만, 아빠 역시 함께 즐길 수 있다는 점이 참 좋았습니다. 제주아트센터 공연 일정 확인하기 제주아트센터에서는 다양한 장르의 문화예술 공연이 진행됩니다. 아이들과 함께 공연을 관람할 계획이라면 다음 내용을... ",
-   "url": "https://blog.naver.com/wooriairline/224515991549",
-   "engine": "naver_blog",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "순위 사용처 카테고리 권장 가격대 잔액 소진 전략 1 대형 블록버스터 뮤지컬 10만 원 ~ 15만 원 VIP/R석 1매 결제하여 한번에 대량 소진 2 연말 오케스트라 / 클래식 5만 원 ~ 8만 원 중소형 잔액 남았을 때 2회 나누어 관람 3 대학로 연극 및 소극장 공연 2만 원 ~ 4만 원 자연스러운 소액 잔액 정리 및 동반 예매 4 미술관 특별 기획전 ",
-   "url": "https://blog.naver.com/narafan777/224515151557",
-   "engine": "naver_blog",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "옛날에는 연극이나 뮤지컬 무대 바로 아래 연주자들이 앉아 있었다고 한다. 무대 뒤에서 아무리 떨려서 막이 오르면 배우는 관객과 오케스트라 연주(the music)를 정면으로 마주해야(face) 했다. 준비가 덜 되었거나 실수할까 봐 두려워도 피할 수가 없는 실전 무대였다. 즉 긴장되고 냉정한 현실에 마주해야 했던 거다.... 새 창 열림",
-   "url": "https://blog.naver.com/quietgreyday/224518217592",
-   "engine": "naver_blog",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "그런데 연극이나 뮤지컬 공연을 볼 때도 비슷한 모습을 발견할 수 있습니다. 무대와 관객석 사이, 혹은 무대 아래쪽에 연주자들이 자리한 공간이 있습니다. 바로 오케스트라 피트(Orchestra Pit)입니다. 문득 궁금해집니다. 오케스트라(Orchestra)는 원래 악단이라는 뜻이었을까요? 그렇다면 오페라(Opera)는 오케스트라에 성악가가 더해진 공연을 의",
-   "url": "https://blog.naver.com/smartony1/224507084510",
-   "engine": "naver_blog",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "이런 행사에 추천합니다 * 어린이 오케스트라 정기연주회 * 어린이 합창단 공연 * 예술의전당 공연자 대기실 식사 * 피아노·바이올린 발표회 * 음악학원 정기연주회 * 어린이 뮤지컬 및 연극 공연 * 학교 예술제 및 단체행사 * 콩쿠르 참가자 단체도시락 아이들이 열심히 준비한 공연인 만큼 식사도 즐거운 기억으로 남았으면 좋겠습니다. 5. 어린이 단체도시락 주",
-   "url": "https://blog.naver.com/alzipsand/224515977767",
-   "engine": "naver_blog",
-   "query": "목원대 오케스트라 연극 뮤지컬",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "만세일계(萬世一系)란 \"만 세대에 이르도록 하나의 계통이 이어진다\"는 뜻으로, 일본 황실의 혈통이 신화 시대부터 현대까지 단 한 번도 끊기지 않고 이어져 왔다는 사상을 말합니다. 이는 일본 국가 정체성의 핵심이자, 다른 나라의 왕조 교체(역성혁명)와 차별화되는 가장 큰 특징으로 강조됩니다. 시조: 일본 신화의 태양신인 아마테라스 오미카미의 자손이 지상으로.",
-   "url": "https://blog.naver.com/rockstar88/223855168670",
-   "engine": "naver_web",
-   "query": "충남대 방송제 외부인 관람",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "- 사진 : - 이름 : 이찬민 - 생년월일 : 2006.08.17 26학번 중 몇 안되는 06년생 스물 한살 입니다. 유독 26에 07 현역입학한 아가들이 많아서 늙크크처럼 보이지만! 그렇게 늙지 않았다는 점 알아주시면 감사하겠습니다 두 살 차이까지는 사실 비슷비슷(?) 하잖아요~ 07들의반박안받습니다08아가들은반박해도괜찮아상처안받을게… 아무쪼록 너무 어",
-   "url": "https://cafe.naver.com/heedwelcome27/8?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhlZWR3ZWxjb21lMjciLCJhcnRpY2xlSWQiOjgsImlzc3VlZEF0IjoxNzk3Mzk0Njk1NTk5fQ.cY4JaBmy613pLtntA6FDNQrGktxP7yPGevZgqJqOTsI&q=%eb%aa%a9%ec%9b%90%eb%8c%80%20%eb%8c%80%eb%8f%99%ec%a0%9c%202026%20%eb%9d%bc%ec%9d%b8%ec%97%85&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "목원대 대동제 2026 라인업",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "노태우 당선(득표율 36.6%) 대한민국사 연표 공정 선거 감시단 소속 대학생 1천여 명, 서울 구로구청 앞에서 부재자 투표함 1개 싣고 나가던 트럭 적발하고 부정 선거라 항의하며... 소속 대학생 1천여 명, 서울 구로구청 앞에서 부재자 투표함 1개 싣고 나가던 트럭 적발하고 부정 선거라 항의하며 구로구청 청사 봉쇄 농성 ☯ 1987년 제13대 대통령 선",
-   "url": "https://blog.naver.com/dlpan_i/224518455174",
-   "engine": "naver_blog",
-   "query": "대전 대학 합창단 디즈니 애니메이션 공연",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "10(목) 목요일(19:30) 김정옥 교수 영산 그랜드홀 개관 기념 콘서트 서울특별시 광진구 건국대학교 새천년관 (영산 그랜드홀(구. 대공연장)) 26.12.10(목) 목요일(16:30) 구체... 11(금) 금요일(11:00) 김동희 리사이틀 대전 대전광역시 유성구 음악정원홀 (음악정원홀 ) 26.12.11(금) 금요일(19:30) 파리나무십자가 소년합창",
-   "url": "https://blog.naver.com/dokdokplace/224509710849",
-   "engine": "naver_blog",
-   "query": "대전 대학 합창단 디즈니 애니메이션 공연",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "봄밤 캠퍼스의 별빛 같은 무대, METEOR라는 이름답게 잘 보내고 오세요~ P.S. 여러분의 공감과 이웃추가는 저에게 큰 힘이 된답니다:) 읽어주셔서 감사합니다♡ 2026 한밭대 축제 라인업 외부인 입장 METEOR 백련제 타임테이블 총정리 #한밭대축제 #2026한밭대축제 #METEOR라인업 #한밭대백련제 #한밭대외부인입장 #국립한밭대학교새 창 열림",
-   "url": "https://blog.naver.com/babydreamer5/224289824529",
-   "engine": "naver_web",
-   "query": "한밭대 백련제",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "올해 국립국립한밭대, 라인업 진짜 역대급입니다 안녕하세요, 로그인더한밭 이현준입니다. 다음 주 월요일부터 수요일까지 3일간 2026 국립한밭대학교 백련제:METEOR가 열리는데요 이번 축제는 공개 직후부터 “라인업 미쳤다”, “진짜 학교 축제 맞냐”는 반응이 나올 정도로 화려한 아티스트들이 대거 참여하면서 학우들의 기대감을 끌어올리고 있는데요 저... 새 ",
-   "url": "https://blog.naver.com/hanbat_national_univ/224286403906",
-   "engine": "naver_web",
-   "query": "한밭대 백련제",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "국립한밭대학교 대학일자리본부 2026 상반기 청년고용정책 페스티벌 한편 학내 인재들의 사회 진출을 견인하기 위한 취업 전초기지인 대학일자리본부 역시 고용노동부 대학일자리플러스센터 사업의 일환으로 교내 대동제인 '백련제' 기간을 전후해 '2026 청년고용정책 페스티벌'을 개최하며 시너지를 냈다.... 새 창 열림",
-   "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=409977",
-   "engine": "naver_web",
-   "query": "한밭대 백련제",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "국립한밭대학교(총장 오용준) 대학일자리본부는 지난 18일부터 20일까지 3일간 교내 혜윰광장에서 재학생 및 지역 청년들을 대상으로 '2026년도 상반기 청년고용정책 Festival' 부스를 운영했다고 밝혔다. 이번 행사는 고용노동부 주관 대학일자리플러스센터 사업의 일환으로, 대학 축제인 백련제 기간을 활용해... 새 창 열림",
-   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1370093",
-   "engine": "naver_web",
-   "query": "한밭대 백련제",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "외부 차량 주차 가능 여부와 야간 안전 수칙을 미리 숙지하고 방문해야 불편을 줄일 수 있습니다. [참고사항] 2026 한밭대 가을 백련제는 공식 홈페이지와 총학생회 SNS를 통해 변동 사항이 실시간으로 공지되니 방문 당일 오전 공지를 한 번 더 살펴보는 것이 좋습니다. #2026한밭대축제 #한밭대백련제 #가을대학축제 #한밭대학교축제일정 #대전대학축제 함께 ",
-   "url": "https://blog.naver.com/affable26/224425677054",
-   "engine": "naver_web",
-   "query": "한밭대 백련제",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "08일 (목) 장소 : 한밭대학교 대운동장 일대 https://blog.naver.com/money1950/223677809766 2026 국립한밭대학교 가을 백련제 : 낭만, 젊음, 사랑 일시 : 2026. 10. 6(화) - 10. 8. (목)... 대학교, 대학 총학생회, 가을축제, 9.10월 대학대동제, 브랜딩, 라인업,대학축제일정 ( 가야대 ~ 남",
-   "url": "https://blog.naver.com/money1950/224413480716",
-   "engine": "naver_web",
-   "query": "한밭대 백련제",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "2026 한밭대학교 축제 낭만, 젊음, 그리고 사랑이 가득 채워질 2026 국립한밭대학교 가을 백련제가 드디어 화려한 막을 올립니다. 이번 축제는 초대가수 라인업부터 야외 영화 상영, 다채로운 학과 부스, 그리고 밤하늘을 수놓을 불꽃놀이까지 알차게 준비되어 있어 많은 이들의 기대를 모으고 있습니다. [목차] 행사 기본 정보 외부인 및 일반인 관람 참고 사항",
-   "url": "https://blog.naver.com/dlqms-h/224430983077",
-   "engine": "naver_web",
-   "query": "한밭대 백련제",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "특히 최예나 일정에도 삼육대학교 천보 축전 출연이 등록돼 있어 관심이 높은 편입니다. 한밭대 가을 백련제 국립 한밭대학교는 10월 6일부터 8일까지 가을 백련제를 엽니다. 현재 축제 관련 채널에서는 라인업을 순차 공개하는 방식으로 운영되고 있으며, 온라인에서는 청하와 래원 등이 출연진으로 거론되고 있습니다. 현재 확인되는 축제 정보 사이트에서는... 새 창",
-   "url": "https://blog.naver.com/wooaon_j/224429573176",
-   "engine": "naver_web",
-   "query": "한밭대 백련제",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "2026 국립한밭대학교 백련제:METEOR 일시 : 2026. 05. 18.(월) - 05. 20. (수) 장소 : 국립한밭대학교 유성덕명캠퍼스 축제에 대한 자세한 내용은 순차적으로 업로드될 예정입니다. ☄️DAY 1 일시: 2026.05.18.(월) - Cheerleaders - QWER - NOWIMYOUNG - HAON - Sik-K ☄️DAY 2 일",
-   "url": "https://blog.naver.com/money1950/224274883436",
-   "engine": "naver_web",
-   "query": "한밭대 백련제",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "2026 한밭대학교 대동제 백련제 METEOR 2026.5.18(월)~5.20(수) 대착 캠퍼스의 낭만을 즐기는 축제의 계절, 오늘은 대전의 국립한밭대학교의 2026 대동제 'METEOR' 소식을 들고 왔는데요.... 어우러져 한밭대의 첫날밤을 유성처럼 뜨겁게 달굽니다! DAY 2 권은비, 프로미스나인 둘째 날은 독보적인 퍼포먼스를 뽐내는 워터밤의 여신 권",
-   "url": "https://blog.naver.com/khj47000/224284538641",
-   "engine": "naver_web",
-   "query": "한밭대 백련제",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "오늘은 대전광역시에 위치한 국립한밭대학교 2026년 축제 백련제 METEOR에 대해 알아보겠습니다. 한밭대학교 유성덕명캠퍼스에서 진행됩니다. 그래서 축제 이름도 유성인... 변화의 궤도에 빛을 더하다 축제 일정 및 타임테이블 2026년 국립한밭대 축제는 5월 18일 월요일부터 5월 20일 수요일까지 3일간 진행됩니다. 아직 타임테이블이 안 떳어요 ㅠㅠ 그래",
-   "url": "https://blog.naver.com/hellohello456/224285831551",
-   "engine": "naver_web",
-   "query": "한밭대 백련제",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "(수) 장소 : 국립한밭대학교 유성덕명캠퍼스 이번 3일간 오픈되는 축제는 백련제라는 타이틀로 큰 행사를 앞두고 있어요. 놀이기구부터 부스, 플리마켓등 다양하게 준비된 이번 축제에서 기대되는 라인업까지 한번 알아볼께요~ 국립한밭대학교 축제 라인업 이번 아티스트는 총 8팀이 참가해요. 일자별로 알아보아요~ 5.18.(월) 한밭대 축제 라인업 - QWER - 나",
-   "url": "https://blog.naver.com/kwoohyun761/224279419342",
-   "engine": "naver_web",
-   "query": "한밭대 백련제",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "이번 행사는 목원대 RISE앵커 사업의 특성화 융합전공인 ‘빅데이터 기반 영상문화 콘텐츠 MD’ 주관학과인 마케팅빅데이터학과를 중심으로 광고홍보커뮤니케이션학부와 시각디자인학과가 공동 참여했다. 산업체 및 유관기관 관계자, 교수, 학생 등 약 150명이 참석했다. 『AI 대전환(AX) 시대, 데이터, 콘텐츠 및 미디어 마케팅의 변화』를 주제로 열린 이번 행사",
-   "url": "https://blog.naver.com/mar_big/224479332283",
-   "engine": "naver_all",
-   "query": "목원대 앵커 행사",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "상인협동조합과 협력해 특산주 ‘태평이주’ 안주 개발 [충청투데이 정현태 기자] 목원대 앵커사업단은 외식조리·제과제빵학과 구성원들이... 떡갈비 야끼의 시범 판매를 진행했다.동시에 시장 고객쉼터 앞에서는 삼겹살김치말이와 불고기부추샐러드 시식 행사가 열렸다.정현태 기자 tt6646@cctoday.co.kr새 창 열림",
-   "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242052",
-   "engine": "naver_all",
-   "query": "목원대 앵커 행사",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "이번 행사는 서구 청년창업지원센터, 목원대 창업진흥센터, 앵커사업단 등 창업 지원기관 간 연계⸱협력 기반을 넓히고 중소벤처기업부 주관 '모두의 창업' 프로젝트 및 입주기업의 우수 성과를 공유하기 위해 마련됐다. 행사는 △창업 특강 △주요 스타트업 사업 성과 발표와 '모두의 창업' 우수 사례... 새 창 열림",
-   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432862",
-   "engine": "naver_all",
-   "query": "목원대 앵커 행사",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "목원대학교학생들의 창의적인 디자인과 대전 인쇄 소공인들의 기술력이 만나 새로운 상품으로 탄생했다.목원대 RISE(앵커)사업단은 대전일자리경제진흥원 인쇄소공인특화센터와 함께 대전 동구 정동 인쇄특화거리 일원에서 ‘2026 대전인쇄거리 굿즈마켓’을 진행했다고 26일 밝혔다. 올해로 2회째새 창 열림",
-   "url": "https://www.djenews.co.kr/news/articleView.html?idxno=281836",
-   "engine": "naver_all",
-   "query": "목원대 앵커 행사",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "한눈에 보는 오늘 : 사회 - 뉴스 : [대전=데일리한국 송민숙 기자]목원대학교(총장 이희학) 앵커사업단은 지역인재 양성 사업의 성과를 나누고 향후 협력 방안을 모색하기 위해 '2026학년도 지역인재양성 참여기업과 함께하는 산학 네트워킹'을 진행했다고 9일 밝혔다.이번 행사에는 지역기업 2새 창 열림",
-   "url": "https://m.news.nate.com/view/20261210n03614",
-   "engine": "naver_all",
-   "query": "목원대 앵커 행사",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "1986년 백중에 노동자대잔치를 열었고, 1987년에는 노인대학을 세웠습니다. ㅤ 이 시기 석왕사는 부천 민주화 운동의 집회 장소였습니다. 절 연혁은 1987년 3월 박종철 49재와 고문치사 진상규명 규탄 법회를 열었고, 같은 해 12월 절 안에서 민주쟁취부천국민운동본부가 결성되었다고 적습니다. 문화대전 '불교운동' 항목도 1987년 민주헌법쟁취 부천국민운",
-   "url": "https://cafe.naver.com/buddhaworld/254?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJ1ZGRoYXdvcmxkIiwiYXJ0aWNsZUlkIjoyNTQsImlzc3VlZEF0IjoxNzk3Mzk1MDY2Mjk2fQ.mJi3R4JgzIFYcfUZYTx3jRU2e0sgZhfqAEGykgeUOPE&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "일반 대학 입시와 별도로 신입생을 모집하기 때문에 타 대학 수시 합격 여부와 관계없이 지원할 수 있는데요. 내신과 수능 성적을 반영하지 않고 일반학사는 100% 면접으로, 음악학사는 면접과 실기를... 관계없이 정시 및 추가모집에 지원할 수 없어요. Q. 숭실대학교 도서관도 이용할 수 있나요? A. 네! 글미원 학생들은 학생증을 발급받아 숭실대학교 도서관을",
-   "url": "https://cafe.naver.com/angelofdevill/10470?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFuZ2Vsb2ZkZXZpbGwiLCJhcnRpY2xlSWQiOjEwNDcwLCJpc3N1ZWRBdCI6MTc5NzM5NTA2NjI5Nn0.VtIirLFEx4dxnXzHdqgEDq67Cmdf54Hndt9Cx4n_c9I&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "그 때는 1939년, 제2차 세계 대전이 시작되던 해였습니다. 돌을 다루는 일을 하다 보니 유명한 조각가가 되고 싶어졌습니다. 나는 또한 결코 죽지 않기를 원하였습니다. 이 두 가지 바람은 결코 이루어질 수... 심지어 예수회 대학교에서 강의를 듣기도 하였으며, 한번은 주교가 가르치는 사흘간의 세미나에 참석하기도 하였습니다. 이 세미나가 진행되는 동안 우리",
-   "url": "https://cafe.naver.com/toholyfather/1458?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRvaG9seWZhdGhlciIsImFydGljbGVJZCI6MTQ1OCwiaXNzdWVkQXQiOjE3OTczOTUwNjYyOTZ9.WIMehwg1hEp1eO5VmdGooya2Xc4LX4H5R0kR3vjdPFk&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "06.(수) 14:00~16:00 ◦(장 소) 대전광역시의회 소통실(3층) ◦(주 최) 대전광역시의회 ◦(주 관) 입법정책담당관, 공감 사회적협동조합 2026년 12월 15일(화), 국립암센터 성과공유회 공감 사회적협동조합, 단비누리 협동조합, 문 협동조합, (주)Ne.T, 자연과이음, 온나/안녕의방식 토요별 음악회| 소리향기 바이올린&첼로 앙상블 - Yo",
-   "url": "https://cafe.naver.com/gonggamvillage/31290?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdvbmdnYW12aWxsYWdlIiwiYXJ0aWNsZUlkIjozMTI5MCwiaXNzdWVkQXQiOjE3OTczOTUwNjYyOTZ9.a1anT95V8lTKik2-mHSzeDQtJaT_Fe600uzPTU2enqw&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "캠퍼스에는 실내 · 실외 스포츠 필드, 멀티미디어 클래스룸, 음악실 · 미술실 · 사이언스 랩 · 도서관이 있습니다. 학교 안에서 여는 대학 박람회 매년 9월~2월 캐나다 대부분 대학의 입학처 담당자가 직접 방문하고, 9월에는 20개 이상 대학이 부스를 여는 TAIE 대학 박람회가 열립니다. 성적과 활동 기록 관리 클럽 · 봉사 · 경시대회와 U of T ",
-   "url": "https://cafe.naver.com/schooluhak/30235?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNjaG9vbHVoYWsiLCJhcnRpY2xlSWQiOjMwMjM1LCJpc3N1ZWRBdCI6MTc5NzM5NTA2NjI5Nn0.08NrZ80dWFPjy0rLH6S8npCbv_bW7t1RiEMbHxj3P3g&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "어린 시절부터 남다르게 글쓰기와 시 창작에 대한 관심과 탁월한 재능을 보인 그는, 지난 2006년 대한민국 수도 서울에서도 역사와 전통을 자랑하며 최고의 명문으로 손꼽히는 그곳, 한국 대학(韓國大學) 불문과를 지원하여 수석으로 입학했던 수재였다. 그는 한국대학에서 석사과정을 마치고 졸업한 이후, 곧바로 프랑스의 파리 디드로 대학교(프랑스어: Universi",
-   "url": "https://cafe.naver.com/seeikwangjang/7?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlZWlrd2FuZ2phbmciLCJhcnRpY2xlSWQiOjcsImlzc3VlZEF0IjoxNzk3Mzk1MDY2Mjk2fQ.zxFGnuQ51oJRMQYyKOXIGGni1H6yU2yrZqZS7KYOjto&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "① 한국교육학술정보원, 오픈액세스 서비스 우수 대학도서관 6곳 시상 아주대학교 중앙도서관이 오픈액세스 대학도서관 홈페이지 콘텐츠 개발 공모전에서 최우수상을... ddaily | 2026.12.15 11:42 | 관련 1건 ▶ 원문보기: https://n.news.naver.com/mnews/article/138/0002252132?sid=105 ──────",
-   "url": "https://cafe.naver.com/pinkbrgd1/14994?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBpbmticmdkMSIsImFydGljbGVJZCI6MTQ5OTQsImlzc3VlZEF0IjoxNzk3Mzk1MDY2Mjk2fQ.rQSPEuviYcOzK4u3t6nkQEErq7jBJwwJd4GOl8T1nec&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "곁주 1 · 칸토르 (Kantor) 루터교 교회·학교의 음악 총책임자. 예배 음악 작곡과 합창단 훈련, 소년 학생들의 음악 교육까지 맡았다. 라이프치히 토마스 학교 칸토르직(1723–50)이 바흐 후반기의 핵심 보직이었고, 그가 죽은 뒤에도 토마스 칸토르 자리는 도덕적·예술적 권위가 큰 자리로 이어졌다 — 돌레스(1755–89), 쉬히트(1810–23) 등",
-   "url": "https://cafe.naver.com/gosnc/192346?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvc25jIiwiYXJ0aWNsZUlkIjoxOTIzNDYsImlzc3VlZEF0IjoxNzk3Mzk1MDY2Mjk2fQ.LsfCy5bkBqK0rVTiRu0O49D6WJEnEaEgpokuj-xOJJ0&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "산중턱 콘크리트 요새의 정체는 '동네 도서관' [요즘 여행] 은평구 구립도서관·구산동도서관마을·내를건너숲으로도서관 정보부대? 미사일기지? 산중턱 콘크리트 요새의 정체는 '동네 도서관' [요즘... 야간 고등학교 졸업장이 전부였지만 상담을 제대로 하고 싶어 마흔둘에 방송통신대학교를, 쉰에 석사 과정을 마쳤다. 상담은 앞서 이끄는 것이 아니라 반보 뒤에서 따라",
-   "url": "https://cafe.naver.com/dlxogns01/458822?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRseG9nbnMwMSIsImFydGljbGVJZCI6NDU4ODIyLCJpc3N1ZWRBdCI6MTc5NzM5NTA2NjI5Nn0.gRehA_35GZnpcEfajrmBRgsYkBYeY-Y0iuWO8vqIXAA&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "[요약] 항목 내용 전체 247건 공고 상태 등록공고 157건 · 재공고 68건 · 변경공고 6건 · 취소공고 16건 사업금액(배정예산, 없으면 추정가격) 10억 원 이상 23건 · 5억 ~ 10억 원 20건 · 1억 ~ 5억 원 67건 · 1억 원 미만 136건 · 비공개 1건 수요기관 종류 중앙행정기관 26 · 공공기관 65 · 지방자치단체 111 · ",
-   "url": "https://cafe.naver.com/itpro/39022?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Iml0cHJvIiwiYXJ0aWNsZUlkIjozOTAyMiwiaXNzdWVkQXQiOjE3OTczOTUwNjYyOTZ9.OKuPXNy7i3EW-7ZoulxmtvZqGhNlmqtkLS_fH7Okcv0&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "/ 만약 늦는 사람이 셋 이상이면(이 + 면) 회의를 늦추자 * ㄴ다 / -어라 / -자 와 결합 X (형은 *대학생인다 / *대학생이어라 / *대학생이자) + 부정문 만들 때는 부정부사 안/못 X -> 아니다 구문 사용 (형은 *안 대학생이다 / 대학생이 아니다) 보조사 – 부사, 격 조사, 연결 어미, 불규칙 어근 등에 결합되어 특수한 뜻을 더해주는 조",
-   "url": "https://cafe.naver.com/kimoble/214739?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtpbW9ibGUiLCJhcnRpY2xlSWQiOjIxNDczOSwiaXNzdWVkQXQiOjE3OTczOTUwNjYyOTZ9.KNAWUjI2NAO2d6UikM4Bgs2a_N_1oXEhrmSBVaXNPrw&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "『책부원구(冊府元龜)』 권260은 「저궁부(儲宮部)」의 다섯 번째 권으로, 태자·왕자의 교육과 사우(師友) 예우, 국학 출입 및 경전 강론을 네 문목으로 나누어 수록하였다. 문목 내용 초점 주요 수록 인물·사례 존사부(尊師傅) 스승과 태부·태보·시강에 대한 예우, 문병·제례·좌석·절차 한 명제와 환영·환욱, 위 문제와 하괴·양무, 오 태자 화와 감택·설종·",
-   "url": "https://cafe.naver.com/nakmin733212/14385?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTQzODUsImlzc3VlZEF0IjoxNzk3Mzk1MDY2Mjk2fQ.4FK0d1Ik0LBpnVibeCYMCp4U4KEaYNSV93eWJr4feww&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "고려대학교 신문방송학과를 졸업했으며, '이화여대 출신'이 주를 이루던 두산가 며느리들 사이에서 드문 타 대학 출신 며느리로 재계에 알려졌습니다. [1, 2] 차남 박중원 (1968년생): 뉴욕대학교 MBA를 졸업하고 두산산업개발 상무, 성지건설 부사장 등을 지냈습니다. 배우자(둘째 며느리): 언론에 공식적인 신상이나 혼맥이 공개되지 않았습니다. 박중원 씨는",
-   "url": "https://cafe.naver.com/black9atlm/954?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJsYWNrOWF0bG0iLCJhcnRpY2xlSWQiOjk1NCwiaXNzdWVkQXQiOjE3OTczOTUwNjYyOTZ9.aXb6eWive2ayyPvb_zNGte-3NSXhBQCrdvsOsHrjQ7o&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "com/qazwsx242/31612 - 수성문화재단 | 고산도서관 기간제근로자 | 기간제 | 마감 12/16(수) 12:00 https://cafe.naver.com/qazwsx242/31072 - 충북대학교병원 | 약사·간호사·방사선사 등 | 비정규직 | 마감 12/16(수) 12:00 https://cafe.naver.com/qazwsx242/31242",
-   "url": "https://cafe.naver.com/qazwsx242/31623?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InFhendzeDI0MiIsImFydGljbGVJZCI6MzE2MjMsImlzc3VlZEF0IjoxNzk3Mzk1MDY2Mjk2fQ.z46Uo_zR_Z7thW2oo7PmnPFRiPULVte_z1kpTeh8CxQ&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "지원 연령이 만 34세까지 확대되면서 대학생뿐만 아니라 취업준비생과 사회초년생, 직장인도 지원받을 수 있게 됩니다. 2027년... 공연 음악 콘서트 및 페스티벌 미술관 및 전시회 관람 영화관 영화 관람 도서 구매 체육활동 관련 서비스 헬스장, 수영장, 스포츠강좌... 청년문화패스 예상 신청 순서 청년문화패스 공식 홈페이지 접속 회원가입 및 로그인 휴대전화",
-   "url": "https://cafe.naver.com/trainbusschedule/1650?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRyYWluYnVzc2NoZWR1bGUiLCJhcnRpY2xlSWQiOjE2NTAsImlzc3VlZEF0IjoxNzk3Mzk1MDY2Mjk2fQ.5Fa96lGyOpFss2lelo9gkn7pNyQ-tLAB9e5Le20hZ-k&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "2026-12-16(수) 마감 경품이벤트 139건!! ㆍ 오늘마감 게시글 공지사항은 현 게시물 하단 공지를 참고하시면 됩니다.! ㆍ 오늘마감 메뉴를 다양한 기능으로 사용하고 싶으면 여기를 클릭하세요! 홈페이지 페이스북 블로그 인스타 유튜브 13개 0개 4개 108개 13개 1. 홈페이지 진행 경품이벤트! ● [EBS AI이솦] AI이솦 퀴즈 풀고 편의점 상",
-   "url": "https://cafe.naver.com/koreagift/31891?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtvcmVhZ2lmdCIsImFydGljbGVJZCI6MzE4OTEsImlzc3VlZEF0IjoxNzk3Mzk1MDY2Mjk2fQ.xg9_SBsN2BNODgUVgIA5-cZw7dibCqB7Uinr6hzyxfQ&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "건양대 대전·4년제 작업치료학과 일상생활 훈련 지원 전에는 대학별 모집요강과 학과 안내에서 모집 여부와 실기 반영 비율, 수업 연한과 첫 현장실습 시기를 확인하세요. 운동을 잘해야 수업을 따라갈 수... 학기중에는 \"광운대 학생증\"을 발급받아 중앙도서관과 학생식당, 체육시설 등 교내 편의시설을 이용할 수 있어요. 오티·엠티, 동아리 활동과 축제에도 참여할 ",
-   "url": "https://cafe.naver.com/iitkw/19495?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImlpdGt3IiwiYXJ0aWNsZUlkIjoxOTQ5NSwiaXNzdWVkQXQiOjE3OTczOTUwNjYyOTZ9.2JyfS8PwyQkPn9-82L8zVmMW7msSjn-zK2vLa6Ia_Ys&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "(예: 대전 / 세종 / 청주 / 천안 등) 처음 오신 분들도 헷갈리지 않도록 간단히 안내드립니다. 함께 만들어가는 공간인 만큼, 기본적인 부분만 지켜주시면 더 좋은 카페가 될 것 같아요... 13일 #충청맘 #청주맘 #오창맘 #충북맘 #오창호수도서관 #2026크리스마스 #청주크리스마스 #도서관축제 #어린이인형극 #도서관음악회 #크리스마스오르골 #트리만들기",
-   "url": "https://cafe.naver.com/ccmomedu/6549?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNjbW9tZWR1IiwiYXJ0aWNsZUlkIjo2NTQ5LCJpc3N1ZWRBdCI6MTc5NzM5NTA2NjI5Nn0.WKKfS5XJpcZCLZTGHSS8DPDbEd6WM-kRoduIqznlm28&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "개관·운영 자문위원회에서는 영어교육과 도서관 분야 전문가, 학부모 대표가 어린이 눈높이에 맞춘 서비스와 운영 방향을 논의했다. 열두 번째 후보는 2026학년도 하남 지역 학생들의 대학 진학 성과다. 서울 주요 대학과 의약학계열 합격자는 387명으로 집계돼 전년도 287명보다 100명 늘었다. 4년 전 128명과 비교하면 약 3배에 이른다. 카이스트를 포함한",
-   "url": "https://cafe.naver.com/ggzine/1438?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdnemluZSIsImFydGljbGVJZCI6MTQzOCwiaXNzdWVkQXQiOjE3OTczOTUwNjYyOTZ9.yPZxQTVX0cL_tl6JPzWlySuk2wK1YVrLBbsu5hIq1CA&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "공론화위원회, 대학 미래발전방안 공론화… 뉴스경남 이번 주 마감 ~12/18 2027년 고향의봄도서관 어린이독서회 신규회원 모집 ~12/18 성과공유회 서예 체험 사전 모집 ~12/21 제3회... 한별 가족 음악회를 열다 이번 주 공연·전시 12/20 하모니 나눔 콘서트 체육시설 접수·휴관 2027 겨울 방학특강 사격아카데미 모집 리콜·안전 주의 피부 미",
-   "url": "https://cafe.naver.com/masanmam/7580993?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1hc2FubWFtIiwiYXJ0aWNsZUlkIjo3NTgwOTkzLCJpc3N1ZWRBdCI6MTc5NzM5NTA2NjI5Nn0.L8sCzDoFiORsW_3-eLpfd-qR6arTSVqaDqB7VLwBVa4&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "서울대학교를 수석으로 졸업하고도 길은 쉽게 열리지 않았지만, 오랜 세월 홀로 번역하며 공부를 이어 갔다. 그러던 어느 날 무명이던 그녀에게 괴테 자서전의 절반을 번역할 기회가 찾아왔고, 3년에 걸친 그 작업은 '큰 인물 하나를 만난' 인생의 전환점이 됐다. 그 곁에는 학교 문턱도 못 넘었지만 호롱불 아래 책을 베껴 쓰고, 글을 모르는 동네 아주머니들에게 읽",
-   "url": "https://cafe.naver.com/dlxogns01/458528?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRseG9nbnMwMSIsImFydGljbGVJZCI6NDU4NTI4LCJpc3N1ZWRBdCI6MTc5NzM5NTA2NjI5Nn0.w0zOC_dghAgsIW_gJIn1jtngmw2GskYDFi-yqYUxLG0&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "3억원 법무부 대전지방교정청 대전교도소 2027년 대전교도소 전자경비시스템 유지관리용역 12/22(화) 10:00 제한경쟁 정보통신공사업(0036) + 소프트웨어사업자(1468) 적격심사 [공고보기] 13 9,090만원 행정안전부 국립과학수사연구원 [변경공고] 2027년 디지털인증서비스 시스템 유지관리 용역 12/14(월) 16:00 수의계약 공고서 참조 ",
-   "url": "https://cafe.naver.com/itpro/39015?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Iml0cHJvIiwiYXJ0aWNsZUlkIjozOTAxNSwiaXNzdWVkQXQiOjE3OTczOTUwNjYyOTd9.p8ChfBj9LmdsefSRReYhQb9L1JrhV6Wt45wR3qn82n4&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "계명문화대학 평생교육원 <한국전통다도예절지도사과정> 기획 운영 2015년 5월 대구경북차인한마당 신년교례회 찻자리 운영 2015년 5월 명원다도예절문화원 대구 11지부, 밀양 도자기투어 기획 운영 2015년 11월 명원문화재단, <청소년 차 문화대전> 출전 2015년~2018년 11월 명원문화재단, <청소년 차 문화대전> 심사위원 위촉 2015년 청송군 주",
-   "url": "https://cafe.naver.com/ktca7/16?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imt0Y2E3IiwiYXJ0aWNsZUlkIjoxNiwiaXNzdWVkQXQiOjE3OTczOTUwNjYyOTd9.RJ3I5nalyOJWIUQHCGi5ZbaxZGzSEXpqWwHPNHxftvI&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "뛰쳐나온 대학생들 … 대자보 붙이고 거리집회도 예고 헌재, 탄핵심판 본격 돌입 … 曺, 대리인에 전 헌재소장 선임 A6면 한미... 작은 도서관 무신사뷰티, 올영 겨냥한 고객 유치전 \"아파트 택배, 이젠 무인로봇이 배송\" 美 공략나선 K카페 … 한국식 메뉴로 도전 쑥쑥... 필요\" 음악서 맺은 인맥, 부서 칸막이 허물어주죠 매경춘추 도움받는 연습 A33면 ",
-   "url": "https://cafe.naver.com/medigood1/4058?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1lZGlnb29kMSIsImFydGljbGVJZCI6NDA1OCwiaXNzdWVkQXQiOjE3OTczOTUwNjYyOTd9.nljI8dzBROE-bh7yemzHrs_x55W9tDWzI4hIGX8hP80&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "제대로 대학 다니고 있어요 대학 보내준 부모님한테 감사하고 있어요 그니까 학력은 제대로 됐다구요. 확실히 문장력이 없는 건 인정할게요, 그림도 잘 못그려요. 팔척귀신은 아니라고 생각해요. 보보보보보 이런 소리 안 했어요 평범하게 웃고있는 느낌이었고, 이제 아무래도 됐어요. 분탕쳐서 죄송했습니다 18: 本当にあった怖い名無し 2008/09/22(月) 21:57",
-   "url": "https://cafe.naver.com/sumalco/24789?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InN1bWFsY28iLCJhcnRpY2xlSWQiOjI0Nzg5LCJpc3N1ZWRBdCI6MTc5NzM5NTA2NjI5N30.-c8vevfqzZIK6wql72ZIZF0xeZZIbXdW5jUZqvA5yKk&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "《책부원구》 권50 유술 제이(崇儒術第二) 당 고조 무덕 2년에 조서를 내리기를 \"성스러운 덕은 반드시 제사 지냄이 의리가 방책에 남아 있고, 달인이 세상에 명을 받아 경사를 후손에 흘려보낸다. 나라를 세우고 군림하여 풍교를 넓히고 가르침을 밝히며 현자를 숭상하고 선행을 드러냄은 이보다 나은 것이 없다. 팔괘가 처음으로 펼쳐지고 구주가 차례를 잡은 뒤로부터",
-   "url": "https://cafe.naver.com/nakmin733212/14170?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTQxNzAsImlzc3VlZEF0IjoxNzk3Mzk1MDY2Mjk3fQ.AXKMKTQ7_TiaTY6TH8CaJL3kOff8dZXz5ty5bClsBdQ&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "학습기각과 국면전환 ④ 『언덕 위의 구름』, 일본은 승리에서 무엇을 잘못 배웠는가 1. 30여 년 만에 다시 쓰는 독후감 증권회사에 다니던 시절, 나는 소설 한 편을 읽으러 설악산에 간 적이 있다. 내 기억으로는 1993년(아니면 1992년)이었다. 당시 나는 한화그룹 계열의 제일증권(현 한화증권)에 근무하고 있었다. 어느 날 회사에서 연수 통보를 받았다.",
-   "url": "https://cafe.naver.com/economicsandstudy/805?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImVjb25vbWljc2FuZHN0dWR5IiwiYXJ0aWNsZUlkIjo4MDUsImlzc3VlZEF0IjoxNzk3Mzk1MDY2Mjk3fQ.AaZIFqxMHTZPPvSqTVKR_M4Irb4G0vC2sXmK0jngN7E&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "미호동 햇빛소득의 길 에너지 자립에서 주민 소득으로 대전 대덕구 미호동이 민간 주도의 에너지 자립 경험을 토대로 햇빛소득마을... 공판장 1층에는 마을 생산물을 판매하는 공간과 도서관이 마련됐다. 건물 옥상에는 태양광 설비 두 기가 설치돼 에너지 전환이라는 공간의... 극단 배우와 함께 몸짓으로 자신을 소개하고, 작가와 마을 이야기를 글로 정리했으며, 음악",
-   "url": "https://cafe.naver.com/daejeonzine/1350?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRhZWplb256aW5lIiwiYXJ0aWNsZUlkIjoxMzUwLCJpc3N1ZWRBdCI6MTc5NzM5NTA2NjI5N30.pLTGTsiL-PuojbFA8wP36-ChFI0l865wXBycJDngMuI&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "《책부원구》 권14 송(宋) 왕흠약(王欽若) 등 편찬 제왕부(帝王部) 도읍 제2(都邑第二) 당 고조 무덕 원년(618) 5월에 수나라의 선양을 받으시고 장안에 도읍하셨다. 수나라의 대흥전을 고쳐 태극전으로 삼으시고 소양문을 순천문으로 삼으셨으며 이궁·별관·유휴처는 아울러 폐지하셨다. 10월에 무공의 옛집으로써 무공궁을 삼으셨다. 4년(621) 12월에 행대",
-   "url": "https://cafe.naver.com/nakmin733212/14133?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5ha21pbjczMzIxMiIsImFydGljbGVJZCI6MTQxMzMsImlzc3VlZEF0IjoxNzk3Mzk1MDY2Mjk3fQ.YkLYMTqVwfxQoI0AWoXrDls9_MjbZIMDKLz9S_JlkYU&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
-  },
-  {
-   "title": "그녀는 1997년 난징 대학살을 다룬 베스트셀러 『난징 대학살』과 2003년 출간된 『미국 속 중국인: 서술적 역사』로 가장 잘 알려져 있습니다 2026년 12월 13일 출처: Guancha.cn 난징대학살의 기록자, 아이리스 장(Iris Chang)의 죽음 12월 13일은 난징 대학살 희생자들을 기리는 국가 추모일입니다. 89년이라는 세월이 흘렀지만, 역",
-   "url": "https://cafe.naver.com/animal06/64165?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFuaW1hbDA2IiwiYXJ0aWNsZUlkIjo2NDE2NSwiaXNzdWVkQXQiOjE3OTczOTUwNjYyOTd9.q8LfD0uWMndgWwiSlzGfwPkxg2uueZDovVAN7XzOlog&q=%eb%8c%80%ec%a0%84%20%eb%8c%80%ed%95%99%20%eb%8f%84%ec%84%9c%ea%b4%80%20%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대전 대학 도서관 음악회",
-   "first_seen": "2026-12-16T13:07:49+09:00"
   }
  ],
  "errors": [
-  "gnews 'KAIST LUNATIC 정기공연': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST 오케스트라 정기연주회': HTTP Error 503: Service Unavailable",
-  "gnews '충남대 공연': HTTP Error 503: Service Unavailable",
-  "gnews '충남대 정심화홀 정기연주회': HTTP Error 503: Service Unavailable",
-  "gnews '충남대학교 합창단 정기연주회': HTTP Error 503: Service Unavailable",
-  "gnews '목원대학교 음악대학 합창 정기연주회': HTTP Error 429: Too Many Requests",
-  "gnews '대전음악협회 11월 공연 무료': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 축제 외부인': HTTP Error 429: Too Many Requests",
+  "gnews 'KAIST LUNATIC 정기공연': HTTP Error 429: Too Many Requests",
+  "gnews '카이스트 공연 동아리': HTTP Error 429: Too Many Requests",
+  "gnews '목원 PLAY 앵커': HTTP Error 503: Service Unavailable",
   "gnews '충남대 방송제 외부인 관람': HTTP Error 503: Service Unavailable",
-  "gnews '한밭대 100주년 송년음악회': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학 합창단 영화음악 뮤지컬 공연': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST 태울석림제': HTTP Error 503: Service Unavailable",
-  "gnews '충남대 11월 정기공연': HTTP Error 503: Service Unavailable",
-  "gnews '카이스트 루나틱 힙합 공연': HTTP Error 503: Service Unavailable",
-  "gnews '카이스트 합창단 정기연주회 공연': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학 도서관 음악회': HTTP Error 503: Service Unavailable",
   "gnews '한밭대 축제': HTTP Error 503: Service Unavailable",
-  "gnews '카이스트 합창단 제39회 정기연주회': HTTP Error 503: Service Unavailable",
-  "gnews '한밭대 HNUBS 방송제': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST CHORUS 정기연주회 합창단': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학축제 라인업': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST 루나틱': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학 방송국 방송제 관람': HTTP Error 503: Service Unavailable",
-  "gnews '목원대 대동제 시절인연': HTTP Error 503: Service Unavailable",
+  "gnews '카이스트 루나틱 힙합 공연': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 축제': HTTP Error 503: Service Unavailable",
   "gnews '대전 합창 축제 무료 입장 누구나': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST 동아리 합창 아카펠라 공연': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST 합창단 INTO THE UNKNOWN': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST 대강당 무료 공연 선착순 입장': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학 합창단 디즈니 애니메이션 공연': HTTP Error 429: Too Many Requests",
-  "gnews '한밭대 응원단 댄스 밴드 공연': HTTP Error 503: Service Unavailable",
-  "gnews '목원대 정기공연': HTTP Error 503: Service Unavailable"
+  "gnews '대전 대학 합창단 영화음악 뮤지컬 공연': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 공연': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 축제 외부인': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 0
+ "skipped_for_time": 31
 }
