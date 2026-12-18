@@ -17886,7 +17886,7 @@
    "listed": 115,
    "name": "콘테스트코리아",
    "ok": true,
-   "secs": 50,
+   "secs": 45,
    "source": "contestkorea"
   },
   {
@@ -17899,7 +17899,7 @@
   },
   {
    "count": 4,
-   "listed": 297,
+   "listed": 296,
    "name": "국악신문 경연 공고",
    "ok": true,
    "secs": 9,
@@ -17918,7 +17918,7 @@
    "listed": 35,
    "name": "세종시청 공지",
    "ok": true,
-   "secs": 19,
+   "secs": 17,
    "source": "sejong_notice"
   },
   {
@@ -17926,7 +17926,7 @@
    "listed": 5,
    "name": "세종소방본부 공지",
    "ok": true,
-   "secs": 4,
+   "secs": 3,
    "source": "sejong_fire"
   },
   {
@@ -17934,7 +17934,7 @@
    "listed": 14,
    "name": "유성구청 공지",
    "ok": true,
-   "secs": 19,
+   "secs": 17,
    "source": "yuseong"
   },
   {
@@ -17948,10 +17948,11 @@
   },
   {
    "count": 0,
-   "listed": 0,
+   "listed": 1,
    "name": "중구청 공지",
-   "note": "목록을 못 읽음: HTTPSConnectionPool(host='www.djjunggu.go.kr', port=443): Read timed out. (read ",
-   "ok": false,
+   "note": "목록은 읽었지만 대전·세종 대회 없음",
+   "ok": true,
+   "secs": 10,
    "source": "junggu"
   },
   {
@@ -17992,12 +17993,12 @@
    "name": "대전시 보도자료",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 14,
+   "secs": 16,
    "source": "dj_press"
   },
   {
    "count": 2,
-   "listed": 0,
+   "listed": 5,
    "name": "대전예총 공지",
    "ok": true,
    "secs": 1,
@@ -18114,7 +18115,7 @@
    "listed": 8,
    "name": "대전시립연정국악원 공연 달력",
    "ok": true,
-   "secs": 18,
+   "secs": 19,
    "source": "kmusic"
   },
   {
@@ -18138,7 +18139,7 @@
    "listed": 15,
    "name": "중구·동구·대덕 문화원 행사 달력",
    "ok": true,
-   "secs": 41,
+   "secs": 103,
    "source": "cc_centers"
   },
   {
@@ -18178,7 +18179,7 @@
    "listed": 10,
    "name": "대전시립미술관 소식",
    "ok": true,
-   "secs": 3,
+   "secs": 4,
    "source": "dma"
   },
   {
@@ -18186,7 +18187,7 @@
    "listed": 4,
    "name": "이응노미술관",
    "ok": true,
-   "secs": 2,
+   "secs": 3,
    "source": "leeungno"
   },
   {
@@ -18194,7 +18195,7 @@
    "listed": 18,
    "name": "문화원 공지(중구·동구·대덕·서구·유성)",
    "ok": true,
-   "secs": 9,
+   "secs": 7,
    "source": "cc_notices"
   },
   {
@@ -18245,8 +18246,9 @@
    "count": 0,
    "listed": 0,
    "name": "중구 고시공고",
-   "note": "목록을 못 읽음: HTTPSConnectionPool(host='www.djjunggu.go.kr', port=443): Read timed out. (read ",
-   "ok": false,
+   "note": "목록 0건(비시즌이거나 주소 바뀜 — 확인 필요)",
+   "ok": true,
+   "secs": 3,
    "source": "junggu_gosi"
   },
   {
@@ -18271,7 +18273,7 @@
    "listed": 11,
    "name": "세종시 보도자료",
    "ok": true,
-   "secs": 6,
+   "secs": 5,
    "source": "sejong_press"
   },
   {
@@ -18280,12 +18282,12 @@
    "name": "대전시 시정소식",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 4,
+   "secs": 5,
    "source": "dj_news"
   },
   {
    "count": 0,
-   "listed": 6,
+   "listed": 8,
    "name": "위비티(어린이)",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
@@ -18309,5 +18311,5 @@
    "source": "ggilbo"
   }
  ],
- "updated": "2026-12-18T17:47:02+09:00"
+ "updated": "2026-12-19T05:47:04+09:00"
 }
