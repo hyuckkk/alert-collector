@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T23:07:56+09:00",
+ "updated": "2026-12-18T23:57:12+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 18,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "국립한밭대 산업디자인학과, 지역 데이터 담은 인포그래픽 전시 개최 - 경충일보",
@@ -21090,8 +21090,9 @@
   }
  ],
  "errors": [
-  "gnews 'KAIST 동아리 합창 아카펠라 공연': HTTP Error 429: Too Many Requests",
-  "naver_news '목원대 축제 외부인': HTTP Error 403: Forbidden"
+  "gnews '목원대 대동제 2026 라인업': HTTP Error 429: Too Many Requests",
+  "gnews '목원대 대동제 10월 28일': HTTP Error 429: Too Many Requests",
+  "gnews 'KAIST 루나틱': HTTP Error 429: Too Many Requests"
  ],
  "skipped_for_time": 0
 }
