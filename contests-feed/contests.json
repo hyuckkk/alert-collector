@@ -17878,7 +17878,7 @@
    "listed": 575,
    "name": "콘테스트(contest.co.kr)",
    "ok": true,
-   "secs": 13,
+   "secs": 14,
    "source": "contest_co"
   },
   {
@@ -17886,20 +17886,20 @@
    "listed": 115,
    "name": "콘테스트코리아",
    "ok": true,
-   "secs": 49,
+   "secs": 50,
    "source": "contestkorea"
   },
   {
    "count": 7,
-   "listed": 1131,
+   "listed": 1134,
    "name": "이상댄스 무용콩쿨달력",
    "ok": true,
-   "secs": 22,
+   "secs": 21,
    "source": "esang"
   },
   {
    "count": 4,
-   "listed": 296,
+   "listed": 297,
    "name": "국악신문 경연 공고",
    "ok": true,
    "secs": 9,
@@ -17918,7 +17918,7 @@
    "listed": 35,
    "name": "세종시청 공지",
    "ok": true,
-   "secs": 18,
+   "secs": 19,
    "source": "sejong_notice"
   },
   {
@@ -17934,7 +17934,7 @@
    "listed": 14,
    "name": "유성구청 공지",
    "ok": true,
-   "secs": 18,
+   "secs": 19,
    "source": "yuseong"
   },
   {
@@ -17948,11 +17948,10 @@
   },
   {
    "count": 0,
-   "listed": 1,
+   "listed": 0,
    "name": "중구청 공지",
-   "note": "목록은 읽었지만 대전·세종 대회 없음",
-   "ok": true,
-   "secs": 10,
+   "note": "목록을 못 읽음: HTTPSConnectionPool(host='www.djjunggu.go.kr', port=443): Read timed out. (read ",
+   "ok": false,
    "source": "junggu"
   },
   {
@@ -17960,7 +17959,7 @@
    "listed": 11,
    "name": "대전교육청 보도자료",
    "ok": true,
-   "secs": 16,
+   "secs": 17,
    "source": "dje_press"
   },
   {
@@ -17968,7 +17967,7 @@
    "listed": 4,
    "name": "대전예술고 공지",
    "ok": true,
-   "secs": 2,
+   "secs": 3,
    "source": "djarts_hs"
   },
   {
@@ -17976,7 +17975,7 @@
    "listed": 5,
    "name": "동명중 공지(대전 초등 음악 콩쿠르)",
    "ok": true,
-   "secs": 2,
+   "secs": 1,
    "source": "dongmyung"
   },
   {
@@ -17998,7 +17997,7 @@
   },
   {
    "count": 2,
-   "listed": 5,
+   "listed": 0,
    "name": "대전예총 공지",
    "ok": true,
    "secs": 1,
@@ -18099,7 +18098,7 @@
    "listed": 54,
    "name": "대전서구문화원 공연장 달력",
    "ok": true,
-   "secs": 17,
+   "secs": 16,
    "source": "sgcc"
   },
   {
@@ -18139,7 +18138,7 @@
    "listed": 15,
    "name": "중구·동구·대덕 문화원 행사 달력",
    "ok": true,
-   "secs": 38,
+   "secs": 41,
    "source": "cc_centers"
   },
   {
@@ -18155,7 +18154,7 @@
    "listed": 4,
    "name": "세종시 행사 달력",
    "ok": true,
-   "secs": 17,
+   "secs": 18,
    "source": "sejong_cal"
   },
   {
@@ -18163,7 +18162,7 @@
    "listed": 4,
    "name": "세종시문화관광재단 문화행사",
    "ok": true,
-   "secs": 3,
+   "secs": 4,
    "source": "sjcf_event"
   },
   {
@@ -18171,7 +18170,7 @@
    "listed": 2,
    "name": "충남대 정심화홀 일정",
    "ok": true,
-   "secs": 32,
+   "secs": 33,
    "source": "cnu_hall"
   },
   {
@@ -18184,10 +18183,10 @@
   },
   {
    "count": 1,
-   "listed": 7,
+   "listed": 4,
    "name": "이응노미술관",
    "ok": true,
-   "secs": 3,
+   "secs": 2,
    "source": "leeungno"
   },
   {
@@ -18195,7 +18194,7 @@
    "listed": 18,
    "name": "문화원 공지(중구·동구·대덕·서구·유성)",
    "ok": true,
-   "secs": 8,
+   "secs": 9,
    "source": "cc_notices"
   },
   {
@@ -18246,9 +18245,8 @@
    "count": 0,
    "listed": 0,
    "name": "중구 고시공고",
-   "note": "목록 0건(비시즌이거나 주소 바뀜 — 확인 필요)",
-   "ok": true,
-   "secs": 3,
+   "note": "목록을 못 읽음: HTTPSConnectionPool(host='www.djjunggu.go.kr', port=443): Read timed out. (read ",
+   "ok": false,
    "source": "junggu_gosi"
   },
   {
@@ -18256,7 +18254,7 @@
    "listed": 38,
    "name": "대전 초등학교 게시판(표본 2곳)",
    "ok": true,
-   "secs": 11,
+   "secs": 10,
    "source": "schools"
   },
   {
@@ -18311,5 +18309,5 @@
    "source": "ggilbo"
   }
  ],
- "updated": "2026-12-18T05:47:00+09:00"
+ "updated": "2026-12-18T17:47:02+09:00"
 }
