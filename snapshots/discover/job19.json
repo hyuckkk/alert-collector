@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T17:04:06+09:00",
+ "updated": "2026-12-18T17:55:00+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 167,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "안성 동막골 빙어낚시 축제 3주 앞당겨 졌네요 정확한 날짜는 아닐것 같은데 우선 2026 12/25일 주최 예정 이라니 출조 겸, 답사차 다녀 오겠습니다 (눈팅하는 사람들도 있으니, 많은 분들이 오고 가실듯 한데 이분분도 체크 하시면 될듯 합니다 두메낚시터 가는길 좌측이 글램핑 인데 여기서 진행하는 거 같네요. ★ 성숙한 낚시문화 함께 만들어 가요~ ★ ★",
@@ -21098,11 +21098,10 @@
   }
  ],
  "errors": [
-  "gnews '청양 알프스마을 얼음분수축제': HTTP Error 503: Service Unavailable",
-  "gnews '빙어낚시 축제': HTTP Error 503: Service Unavailable",
+  "gnews '화천 산천어축제 얼음낚시': HTTP Error 429: Too Many Requests",
   "gnews '안성 동막골 빙어축제': HTTP Error 503: Service Unavailable",
   "gnews '안동 암산얼음축제': HTTP Error 503: Service Unavailable",
   "gnews '인제 빙어축제': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 11
+ "skipped_for_time": 0
 }
