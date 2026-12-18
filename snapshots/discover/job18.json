@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T13:07:49+09:00",
+ "updated": "2026-12-18T14:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 8,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "이곳의 즐길거리는 썰물 때 바지락 잡기 체험을 할 수 있으며, 왜목마을 해돋이로 유명한 노적봉이 있는 끝자락에서 갯바위 낚시를 즐길 수 있다. 이곳에서는 실치가 많이 나고 있으며 매년 4월에는 실치축제가 열리고 있다. 항구에서 배로 20~30분 정도 나가면 우럭, 노래미, 광어 등의 손맛을 볼 수 있으며, 운 좋은 날에는 3시간 동안 20~30수를 잡을 수",
@@ -15409,11 +15409,8 @@
   }
  ],
  "errors": [
-  "gnews '꼬막 체험 벌교': HTTP Error 503: Service Unavailable",
-  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable",
   "gnews '갯벌 체험 어촌계 개장': HTTP Error 503: Service Unavailable",
-  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 503: Service Unavailable",
-  "gnews '고창 하전 갯벌체험': HTTP Error 503: Service Unavailable"
+  "gnews '바지락 캐기 체험 마을': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }

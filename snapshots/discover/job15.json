@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T13:07:49+09:00",
+ "updated": "2026-12-18T14:07:51+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 62,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "천안반다비체육센터, 장애인과 가족 대상 ‘2026 반다비 워터파크’ 운영 - 한국장애인신문",
@@ -21099,15 +21099,10 @@
   }
  ],
  "errors": [
-  "gnews '1365 대전 가족 봉사': HTTP Error 429: Too Many Requests",
-  "gnews '대전 복지관 가족 봉사 프로그램': HTTP Error 503: Service Unavailable",
+  "gnews '갑천 정화활동 가족 봉사': HTTP Error 503: Service Unavailable",
   "gnews '대전 플로깅 가족 참여': HTTP Error 503: Service Unavailable",
-  "gnews '대전 가족센터 가족봉사단 모집': HTTP Error 503: Service Unavailable",
-  "gnews '세종 가족봉사단 모집': HTTP Error 503: Service Unavailable",
-  "gnews '유등천 정화 활동 참여자 모집': HTTP Error 503: Service Unavailable",
-  "gnews '유성구 가족 자원봉사 모집': HTTP Error 503: Service Unavailable",
-  "gnews '대전 유기동물보호소 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 나눔 꾸러미 만들기 봉사': HTTP Error 503: Service Unavailable"
+  "gnews '대전 자원봉사센터 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족센터 가족봉사단 모집': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
