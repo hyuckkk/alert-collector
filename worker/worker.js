@@ -2481,7 +2481,8 @@ async function frBox(env,value,read=false) {
 function frStorage(env){
   async function call(file,method='GET',body=null,raw=false){
     const url='https://api.github.com/repos/'+env.GH_REPO+'/contents/frame/'+file+(method==='GET'?'?ref='+frBranch:'');
-    const r=await fetch(url,{method,redirect:'error',
+    // This Worker's compatibility date supports manual mode. Never follow redirects with credentials.
+    const r=await fetch(url,{method,redirect:'manual',
       headers:{Authorization:'Bearer '+env.GH_TOKEN,'User-Agent':'practice-relay',
         Accept:raw?'application/vnd.github.raw+json':'application/vnd.github+json','Content-Type':'application/json'},
       ...(body?{body:JSON.stringify(body)}:{})});
@@ -2524,7 +2525,8 @@ async function frStart(env,db,cfg,body,origin){
   // A create-only reservation survives a Worker restart and an ambiguous response.
   const box=await frBox(env,s);
   const sha=await db.write({phase:'reserved',box});
-  const r=await fetch('https://api.telegram.org/bot'+env.TOKEN_DAM+'/sendPhoto',{method:'POST',body:fd,redirect:'error'});
+  const r=await fetch('https://api.telegram.org/bot'+env.TOKEN_DAM+'/sendPhoto',{method:'POST',body:fd,redirect:'manual'});
+  if(!r.ok)frError(502);
   const t=await r.json(), m=t.result;
   if(!r.ok || !t.ok || !m?.photo?.length || m.chat?.type!=='private' || String(m.chat.id)!==String(env.CHAT_ID)
      || !(m.message_id>0) || m.reply_markup?.inline_keyboard?.[0]?.[0]?.web_app?.url!==origin+'/frame')frError(502);
@@ -2556,9 +2558,11 @@ async function frameRoute(request,env,url){
            !Number.isInteger(probe.pos)||probe.pos<1||probe.pos>cfg.count)frError(403);
         const pack=await db.pack(Math.floor((probe.pos-1)/6));
         const digest=frHex(await crypto.subtle.digest('SHA-256',await pack.arrayBuffer()));
-        const bot=await (await fetch('https://api.telegram.org/bot'+env.TOKEN_DAM+'/getMe',
-            {method:'POST',redirect:'error'})).json();
-        if(!bot.ok||!bot.result?.is_bot)frError(503);
+        const profile=await fetch('https://api.telegram.org/bot'+env.TOKEN_DAM+'/getMe',
+            {method:'POST',redirect:'manual'});
+        if(!profile.ok)frError(502);
+        const bot=await profile.json();
+        if(!bot.ok||!bot.result?.is_bot)frError(502);
         return frResponse({ok:true,digest});
       }
       if(path==='/frame/start')return await frStart(env,db,cfg,await request.json(),url.origin);
