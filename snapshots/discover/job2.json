@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-19T21:25:56+09:00",
+ "updated": "2026-12-19T22:07:55+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 23,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "KAIST \"위암 조직에 헬리코박터균 남으면 면역항암제 효과 떨어져\" - 뉴스웍스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16My1MXzhLcEhlVUp4Tm1FMzZxUEY1a0RyT2lDZXFoY2Y2czhYRWd6RXdGTVR1b1UwaTZ1ZXI2bTU2ZFk5WUszQVhIYmdiTmZNNk5IMVBEdjNvSk1ER00wZ3lQY3JGZGhGM1prZ1lXZ9IBc0FVX3lxTFBOYXE1Qjl3ZXZtOE1peVdwSzhNUlJlcF90V0ExVWdCZ05rZ1FXWm5CNmxUNkRUanAzd29aX2I1dGJ2ZTZBUHAxeUcxSEVoM3pHNjdjVHZvMExDVWliRXBsc2JHR3RxRG5SUXV4eDFfcEM4N1k?oc=5",
+   "pub": "Sun, 13 Dec 2026 03:00:00 GMT",
+   "engine": "gnews",
+   "query": "KAIST 축제",
+   "first_seen": "2026-12-19T22:07:55+09:00"
+  },
   {
    "title": "논산 양촌곶감축제, 13만 5000명 찾았다 - 금강일보",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0TmxqRGxIQ2ZFSURTQjVRT21HcUlpUGhJTTZpbEQwZ3QtWjdtWFdLNF9KVGlPc0dRMWVUODdNNXp0c0poWTd5NG5kc2JfQk9XbVhFMThMMERTVjhxNWE5WjZFUTdJWm5meVE?oc=5",
@@ -21075,46 +21083,8 @@
    "engine": "naver_blog",
    "query": "대전 합창 축제 무료 입장 누구나",
    "first_seen": "2026-12-18T21:07:53+09:00"
-  },
-  {
-   "title": "오후 5시부터는 도립서귀포합창단 특별공연(17:00~17:30), 성산 어울림 동아리 경연(17:30~18:30), 성산 해오름 노래자랑... 오전 8시~8시 15분 '2027 새해 해오름 길트기'에 이어, 오전 8시~9시 30분에는 관람객 누구나 무료로 먹는 '희망 떡국... 축제 입장료가 있나요? A. 무료입니다. 전야제 공연, 불꽃놀이, 떡국·차 나눔",
-   "url": "https://blog.naver.com/insightdata/224521352682",
-   "engine": "naver_blog",
-   "query": "대전 합창 축제 무료 입장 누구나",
-   "first_seen": "2026-12-18T21:07:53+09:00"
   }
  ],
- "errors": [
-  "gnews '목원 PLAY 앵커': HTTP Error 503: Service Unavailable",
-  "gnews '한밭대 공연': HTTP Error 503: Service Unavailable",
-  "gnews '충남대 축제 외부인': HTTP Error 503: Service Unavailable",
-  "gnews '카이스트 루나틱 힙합 공연': HTTP Error 503: Service Unavailable",
-  "gnews '충남대 공연': HTTP Error 503: Service Unavailable",
-  "gnews '목원대 연주회': HTTP Error 503: Service Unavailable",
-  "gnews '충남대학교 합창단 정기연주회': HTTP Error 503: Service Unavailable",
-  "gnews '대전음악협회 11월 공연 무료': HTTP Error 503: Service Unavailable",
-  "gnews '백마대동제': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST 태울석림제': HTTP Error 503: Service Unavailable",
-  "gnews '목원대 대동제 2026 라인업': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학 오케스트라 정기연주회 무료': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST 루나틱': HTTP Error 503: Service Unavailable",
-  "gnews '대전 합창 축제 무료 입장 누구나': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST 오케스트라 정기연주회': HTTP Error 503: Service Unavailable",
-  "gnews '충남대 정심화홀 정기연주회': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학 합창단 영화음악 뮤지컬 공연': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학축제 라인업': HTTP Error 429: Too Many Requests",
-  "gnews '목원대 정기공연': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학 도서관 음악회': HTTP Error 503: Service Unavailable",
-  "gnews 'KAIST 동아리 합창 아카펠라 공연': HTTP Error 503: Service Unavailable",
-  "gnews '충남대 동아리 정기공연 외부인': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학 합창단 디즈니 애니메이션 공연': HTTP Error 503: Service Unavailable",
-  "gnews '충남대 백마홀 공연 11월': HTTP Error 503: Service Unavailable",
-  "gnews '목원대 오케스트라 연극 뮤지컬': HTTP Error 503: Service Unavailable",
-  "gnews '한밭대 백련제': HTTP Error 503: Service Unavailable",
-  "gnews '목원대 앵커 행사': HTTP Error 503: Service Unavailable",
-  "gnews '대전 대학 방송국 방송제 관람': HTTP Error 503: Service Unavailable",
-  "gnews '한밭대 축제': HTTP Error 503: Service Unavailable",
-  "gnews '목원대 총학생회 이음 대동제': HTTP Error 503: Service Unavailable"
- ],
+ "errors": [],
  "skipped_for_time": 0
 }
