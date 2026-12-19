@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T15:39:51+09:00",
+ "updated": "2026-12-19T16:27:10+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 7,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "보는 곳 · 한강홍수통제소: 북한강·소양강·홍천강 수위, 댐 방류, 홍수특보 · 국가교통정보센터: 춘천·홍천을 지나는 고속도로·국도 CCTV · 안전디딤돌 앱: 재난문자·대피소 ↓ 하천 대교 실시간 CCTV 및 교통상황 파악하기 ↓ ▼ 실시간 현재 하천상황 빠른 확인 ▼ 실시간 확인하기 ※ 다리 아래 길은 물이 빠진 뒤에도 정리될 때까지 막혀 있을 수 있어",
@@ -3260,6 +3260,8 @@
    "first_seen": "2026-12-12T17:07:50+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '대청댐 홍수조절': HTTP Error 503: Service Unavailable"
+ ],
  "skipped_for_time": 0
 }
