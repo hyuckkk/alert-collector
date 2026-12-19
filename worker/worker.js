@@ -2376,6 +2376,7 @@ export default {
   },
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (url.pathname === "/frame" || url.pathname.startsWith("/frame/")) return frameRoute(request, env, url);
     lastOrigin = url.origin;
     if (url.pathname === "/health") {
       const full = env.HOOK_SECRET && url.searchParams.get("key") === env.HOOK_SECRET;
@@ -2415,3 +2416,179 @@ export default {
     return new Response("not found", { status: 404 });
   },
 };
+
+// Each action records the actual photo shown. Position is never inferred from arrival order.
+function frStep(s,op) {
+  if(!op || !/^[0-9a-f]{24}$/.test(op.id) || op.n!==s.pos || !Number.isInteger(op.n))return false;
+  const i=s.pos-1, v=s.votes[i], last=s.votes.length;
+  if(['y','n','m'].includes(op.k)){
+    s.votes[i]=op.k;
+    if(s.pos<last)s.pos++;
+    else if(s.votes.includes('-'))s.pos=1+s.votes.indexOf('-');
+  }else if(op.k==='cancel' && v!=='-')s.votes[i]='-';
+  else if(op.k==='prev' && s.pos>1)s.pos--;
+  else if(op.k==='next' && v!=='-' && s.pos<last)s.pos++;
+  else return false;
+  s.ops.push({id:op.id,n:op.n,k:op.k});
+  return true;
+}
+// Owner-only public-practice mini app. This isolated route never handles other notifications.
+const frBranch = 'frame-public-practice-v1';
+const frPage = "<!doctype html>\n<html lang=\"ko\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n<title>스마트 액자 · 사진 평가</title>\n<script src=\"https://telegram.org/js/telegram-web-app.js?65\"></script>\n<style>\n*{box-sizing:border-box}\n:root{font-family:-apple-system,BlinkMacSystemFont,\"Apple SD Gothic Neo\",\"Noto Sans KR\",sans-serif;color:#f8faf9;background:#101313;color-scheme:dark}\nbody{margin:0}\nmain{padding: max(12px,env(safe-area-inset-top)) 14px max(12px,env(safe-area-inset-bottom));margin:auto;height:100vh;height:100dvh;max-width:720px;display:flex;flex-direction:column;gap:12px}\nheader,footer,.sub,.nav,.ratings{display:flex;align-items:center;gap:8px}\nheader{justify-content:space-between;font-size:14px;font-weight:650;padding:3px 2px 0}\n.brand{display:flex;align-items:center;gap:7px;color:#d9ede5}\nsvg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}\n#count{font-variant-numeric:tabular-nums;font-weight:500}\n.track{height:4px;background:#333837;border-radius:4px}\n#bar{background:#86e5bb;border-radius:4px;height:100%;width:0}\n#stage{flex:1;min-height:100px;position:relative;display:grid;place-items:center;overflow:hidden;isolation:isolate;border-radius:14px;background:#080a0a}\n#stage img{width:100%;height:100%;object-fit:contain;position:absolute}\n#info{line-height:1.6;color:#bebfbe;text-align:center;font-size:15px;padding:0 15px}\n[hidden]{display:none!important}\n.sub{justify-content:space-between;flex-wrap:wrap}\nh1{font-size:18px;margin:0;font-weight:650;letter-spacing:-.5px}\n#progress,#sync{font-size:13px;color:#b8c6c2;font-variant-numeric:tabular-nums}\nbutton{border:0;border-radius:14px;color:inherit;background:#272c2c;font:inherit;font-weight:600;white-space:nowrap;touch-action:manipulation;cursor:pointer;-webkit-tap-highlight-color:transparent}\nbutton:active:not(:disabled){transform:scale(.97)}\nbutton:disabled{opacity:.36;cursor:default}\n.ratings button{flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;min-height:76px;font-size:clamp(13px,3.8vw,16px);letter-spacing:-.5px}\n#y{background:#9cebc9;color:#0a3426}\n#n svg{color:#ffa69d}\n.ratings button[aria-pressed=true]{outline:2px solid #fff;outline-offset:-4px}\n.nav button{background:#202424;flex:1;font-size:14px;height:42px}\n#cancel{flex:1.35}\nfooter{justify-content:center;min-height:20px;text-align:center}\n#retry{padding:8px 12px;font-size:13px}\n#sync.warn{color:#ffd296}\n@media(max-height:620px){main{gap:7px;padding:8px 12px}.ratings button{min-height:54px;flex-direction:row;font-size:13px;gap:3px}.ratings svg{width:16px}.nav button{height:36px}h1{font-size:16px}}\n@media(orientation:landscape) and (max-height:520px){main{display:grid;grid-template-columns:1fr minmax(290px,40%);grid-template-rows:auto auto 1fr auto auto auto;max-width:1050px}#stage{grid-column:1;grid-row:1/7}header,.track,.sub,.ratings,.nav,footer{grid-column:2}.sub{align-self:end}}\n</style>\n</head><body>\n<main>\n<header><span class=\"brand\"><svg viewBox=\"0 0 24 24\"><rect x=\"2.5\" y=\"4\" width=\"19\" height=\"16\" rx=\"3\"/><circle cx=\"8\" cy=\"10\" r=\"1.5\"/><path d=\"m4 18 5-4 3 2 4-5 5 6\"/></svg>스마트 액자</span><span id=\"count\"></span></header>\n<div class=\"track\"><div id=\"bar\"></div></div>\n<div id=\"stage\"><div id=\"info\">평가 기록을 불러오는 중입니다.</div></div>\n<div class=\"sub\"><h1 id=\"title\">액자에 넣을까요?</h1><span id=\"progress\"></span></div>\n<div class=\"ratings\">\n<button id=\"y\" disabled><svg viewBox=\"0 0 24 24\"><path d=\"M20.5 5.8a5.4 5.4 0 0 0-7.6 0l-.9.9-.9-.9a5.4 5.4 0 0 0-7.6 7.6L12 21l8.5-7.6a5.4 5.4 0 0 0 0-7.6Z\"/></svg>좋아요</button>\n<button id=\"n\" disabled><svg viewBox=\"0 0 24 24\"><path d=\"m5 5 14 14M19 5 5 19\"/></svg>별로예요</button>\n<button id=\"m\" disabled><svg viewBox=\"0 0 24 24\"><path d=\"M4 12h16\"/></svg>상관없어요</button>\n</div>\n<div class=\"nav\"><button id=\"prev\" disabled>‹ 이전</button><button id=\"cancel\" disabled>평가 취소</button><button id=\"next\" disabled>다음 ›</button></div>\n<footer><span id=\"sync\" role=\"status\"></span><button id=\"retry\" hidden>다시 시도</button></footer>\n</main>\n<script>\n// Each action records the actual photo shown. Position is never inferred from arrival order.\nfunction frStep(s,op) {\n  if(!op || !/^[0-9a-f]{24}$/.test(op.id) || op.n!==s.pos || !Number.isInteger(op.n))return false;\n  const i=s.pos-1, v=s.votes[i], last=s.votes.length;\n  if(['y','n','m'].includes(op.k)){\n    s.votes[i]=op.k;\n    if(s.pos<last)s.pos++;\n    else if(s.votes.includes('-'))s.pos=1+s.votes.indexOf('-');\n  }else if(op.k==='cancel' && v!=='-')s.votes[i]='-';\n  else if(op.k==='prev' && s.pos>1)s.pos--;\n  else if(op.k==='next' && v!=='-' && s.pos<last)s.pos++;\n  else return false;\n  s.ops.push({id:op.id,n:op.n,k:op.k});\n  return true;\n}\n\n'use strict';\nconst el=id=>document.getElementById(id), mini=window.Telegram?.WebApp;\nconst auth=mini?.initData||new URLSearchParams(location.hash.slice(1)).get('tgWebAppData');\nconst actions=['y','n','m','prev','cancel','next'], ratings=actions.slice(0,3);\nlet live=null,base=0,pending=[],storageKey='',image=null,blocked=false,sending=false,wait=0,timer,lastTap=-1000;\nconst images=new Map(),packs=new Map();\nfunction status(t,w=false){el('sync').textContent=t;el('sync').classList.toggle('warn',w);el('retry').hidden=!w}\nfunction fail(t){blocked=true;actions.forEach(k=>el(k).disabled=true);status(t,true)}\nasync function api(name,data={}){\n  const ctl=new AbortController(),timeout=setTimeout(()=>ctl.abort(),18000);\n  try{\n    const body=JSON.stringify(data);\n    const r=await fetch('/frame/'+name,{method:'POST',headers:{'x-frame-init':auth,'Content-Type':'application/json'},body,signal:ctl.signal,cache:'no-store',keepalive:name==='save'&&body.length<60000});\n    if(!r.ok)throw Object.assign(Error('request'),{code:r.status});\n    return await r.json();\n  }finally{clearTimeout(timeout)}\n}\nfunction pack(k){\n  if(packs.has(k))return packs.get(k);\n  const p=api('pack/'+k).then(list=>{\n    const tasks=list.map((b,j)=>{\n      const n=6*k+j+1, img=new Image();\n      img.alt='평가 사진 '+n;\n      img.src='data:image/webp;base64,'+b;\n      images.set(n,img);\n      return img.decode().then(()=>{if(live.pos===n)show()});\n    });\n    return Promise.all(tasks);\n  }).catch(e=>{\n    packs.delete(k);\n    if(Math.floor((live.pos-1)/6)===k && !image){\n      el('info').textContent='사진을 불러오지 못했습니다.';\n      status(e.code===403?'댐봇에서 다시 열어 주세요.':'연결을 확인해 주세요.',true);\n    }\n  });\n  packs.set(k,p);return p;\n}\nfunction show(){\n  const n=live.pos, total=live.votes.length, vote=live.votes[n-1], done=live.votes.filter(v=>v!=='-').length;\n  el('count').textContent='사진 '+n+' / '+total;\n  el('bar').style.width=100*done/total+'%';\n  el('progress').textContent=done+'장 평가 완료';\n  el('title').textContent=total===done?'모두 평가했습니다':vote==='-'?'액자에 넣을까요?':'평가를 바꿀까요?';\n  const ready=images.get(n);\n  if(image!==ready){image?.remove();image=null}\n  if(ready?.complete && ready.naturalWidth){\n    if(image!==ready){image=ready;el('stage').append(image)}\n    el('info').hidden=true;\n  }else{\n    el('info').hidden=false;\n    el('info').textContent='사진을 준비하고 있습니다.';\n  }\n  for(const k of ratings){el(k).disabled=blocked||!image;el(k).setAttribute('aria-pressed',vote===k?'true':'false')}\n  el('prev').disabled=blocked||n===1;\n  el('next').disabled=blocked||n===total||vote==='-';\n  el('cancel').disabled=blocked||!image||vote==='-';\n  const current=Math.floor((n-1)/6);\n  pack(current);\n  if(6*(current+1)<total)pack(current+1);\n  if(n>1 && n%6===1 && image)pack(current-1);\n}\nfunction persist(offset,queue){\n  if(queue.length)localStorage.setItem(storageKey,JSON.stringify({offset,queue}));\n  else localStorage.removeItem(storageKey);\n}\nfunction queueSave(ms){\n  clearTimeout(timer);\n  if(pending.length&&!sending&&!blocked)timer=setTimeout(flush,ms);\n}\nasync function flush(){\n  if(sending||!pending.length||blocked)return;\n  sending=true;\n  const batch=pending.slice(),offset=base;\n  try{\n    const a=await api('save',{offset,ops:batch});\n    if(a.offset!==offset+batch.length)throw Object.assign(Error(),{code:409});\n    base=a.offset;pending.splice(0,batch.length);persist(base,pending);wait=0;\n    status(pending.length?'휴대폰에 저장됨 · 동기화 중':'저장 완료');\n  }catch(e){\n    if([409,422].includes(e.code))fail('다른 화면에서 변경되었습니다. 다시 확인해 주세요.');\n    else if(e.code===403)fail('댐봇에서 다시 열면 저장을 이어갑니다.');\n    else {wait=Math.min(30000,wait?wait*2:1500);status('휴대폰에 저장됨 · 연결 대기',true)}\n  }finally{sending=false;queueSave(wait||100)}\n}\nfunction act(k){\n  const now=performance.now();\n  if(!live||blocked||el(k).disabled||now-lastTap<145)return;\n  const op={k,n:live.pos,id:Array.from(crypto.getRandomValues(new Uint8Array(12)),b=>b.toString(16).padStart(2,'0')).join('')};\n  try{persist(base,[...pending,op])}catch(e){fail('휴대폰 저장 공간을 확인해 주세요.');return}\n  if(!frStep(live,op)){persist(base,pending);return}\n  lastTap=now;pending.push(op);show();\n  status('휴대폰에 저장됨 · 동기화 중');\n  if(!sending&&!wait&&pending.length===1)queueSave(250);\n}\nasync function start(){\n  mini?.ready();mini?.expand();\n  if(!auth){el('info').textContent='댐봇의 평가 시작 버튼으로 열어 주세요.';return}\n  try{\n    live=await api('open');\n    storageKey='frame-pending-'+live.deck;\n    base=live.ops.length;\n    const saved=JSON.parse(localStorage.getItem(storageKey)||'null');\n    if(saved){\n      if(saved.offset>base)throw Error('conflict');\n      for(const [i,op] of saved.queue.entries()){\n        if(saved.offset+i<base){if(live.ops[saved.offset+i].id!==op.id)throw Error('conflict')}\n        else if(frStep(live,op))pending.push(op);\n        else throw Error('conflict');\n      }\n      persist(base,pending);\n    }\n    show();status(pending.length?'휴대폰에 저장됨 · 동기화 중':'저장 완료');queueSave(0);\n  }catch(e){\n    el('info').textContent=e.code===403?'댐봇에서 평가 시작을 다시 눌러 주세요.':e.message==='conflict'?'다른 기기와 진행 기록이 다릅니다. 미전송 기록을 보관했습니다.':'평가 기록을 열지 못했습니다.';\n    fail('평가 기록을 유지하고 있습니다.');\n  }\n}\nactions.forEach(k=>el(k).onclick=()=>act(k));\nel('retry').onclick=()=>{if(blocked||!live)location.reload();else{show();flush()}};\naddEventListener('online',()=>{if(live&&!blocked){show();flush()}});\nfunction leaving(){if(!wait)flush()}\ndocument.addEventListener('visibilitychange',()=>{if(document.hidden)leaving()});\naddEventListener('pagehide',leaving);\nstart();\n</script></body></html>\n";
+const frBytes = x => new TextEncoder().encode(x);
+const frHex = bytes => Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('');
+const frError = status => { throw Object.assign(new Error('frame'),{status}) };
+function frResponse(obj,status=200) {
+  return Response.json(obj,{status,headers:{'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}});
+}
+async function frHmacKey(bytes,uses){
+  return crypto.subtle.importKey('raw',bytes,{name:'HMAC',hash:'SHA-256'},false,uses);
+}
+async function frHmac(key,txt){
+  return crypto.subtle.sign('HMAC',await frHmacKey(key,['sign']),frBytes(txt));
+}
+async function frOwner(env,raw) {
+  if(!raw || raw.length>8192 || !env.TOKEN_DAM || !env.CHAT_ID)return false;
+  const p=new URLSearchParams(raw), hash=p.get('hash');
+  if(new Set(p.keys()).size!==Array.from(p).length || !/^[0-9a-f]{64}$/.test(hash||''))return false;
+  const age=Date.now()/1000-Number(p.get('auth_date'));
+  if(!Number.isFinite(age)||age < -30 || age>3600*8)return false;
+  p.delete('hash');p.sort();
+  const check=Array.from(p,([k,v])=>k+'='+v).join('\n');
+  const secret=await frHmac(frBytes('WebAppData'),env.TOKEN_DAM);
+  const valid=await crypto.subtle.verify('HMAC',await frHmacKey(secret,['verify']),
+      Uint8Array.from(hash.match(/../g),x=>parseInt(x,16)),frBytes(check));
+  if(!valid)return false;
+  try{
+    const u=JSON.parse(p.get('user'));
+    return u.id>0 && !u.is_bot && String(u.id)===String(env.CHAT_ID);
+  }catch{return false}
+}
+async function frBox(env,value,read=false) {
+  const raw=await frHmac(frBytes(env.TOKEN_DAM),'frame-public-practice-v1/ratings/storage');
+  const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['encrypt','decrypt']);
+  const iv=read?Uint8Array.from(atob(value.iv),x=>x.charCodeAt(0)):crypto.getRandomValues(new Uint8Array(12));
+  const opts={name:'AES-GCM',iv,additionalData:frBytes(frBranch)};
+  if(read){
+    const data=Uint8Array.from(atob(value.sealed),x=>x.charCodeAt(0));
+    return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt(opts,key,data)));
+  }
+  const c=new Uint8Array(await crypto.subtle.encrypt(opts,key,frBytes(JSON.stringify(value))));
+  let bin='';
+  for(let i=0;i<c.length;i+=8192)bin+=String.fromCharCode(...c.subarray(i,i+8192));
+  return {iv:btoa(String.fromCharCode(...iv)),sealed:btoa(bin)};
+}
+function frStorage(env){
+  async function call(file,method='GET',body=null,raw=false){
+    const url='https://api.github.com/repos/'+env.GH_REPO+'/contents/frame/'+file+(method==='GET'?'?ref='+frBranch:'');
+    const r=await fetch(url,{method,redirect:'error',
+      headers:{Authorization:'Bearer '+env.GH_TOKEN,'User-Agent':'practice-relay',
+        Accept:raw?'application/vnd.github.raw+json':'application/vnd.github+json','Content-Type':'application/json'},
+      ...(body?{body:JSON.stringify(body)}:{})});
+    if(!r.ok)frError(r.status===409||r.status===422?409:r.status===404?404:503);
+    return r;
+  }
+  return {
+    async read(file){
+      const x=await (await call(file)).json();
+      if(!x.content||!x.sha||x.encoding!=='base64')frError(503);
+      return {data:JSON.parse(b64decode(x.content)),sha:x.sha};
+    },
+    async write(data,sha){
+      const x=await (await call('state.json','PUT',{message:'Update practice state [skip ci]',branch:frBranch,
+        content:b64encode(JSON.stringify(data)),...(sha?{sha}:{})})).json();
+      if(!x.content?.sha)frError(503);
+      return x.content.sha;
+    },
+    async pack(n){
+      const file=await call('packs/'+n+'.json','GET',null,true);
+      return new Response(file.body,{headers:{'Content-Type':'application/json','Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}});
+    }
+  };
+}
+async function frStart(env,db,cfg,body,origin){
+  if(!/^[1-9][0-9]*$/.test(String(env.CHAT_ID)) || String(body.owner)!==String(env.CHAT_ID) ||
+     !env.TOKEN_DAM || body.deck!==cfg.deck || !Array.isArray(body.votes) || body.votes.length!==cfg.count ||
+     !body.votes.every(v=>['y','m','n','-'].includes(v)) ||
+     !Number.isInteger(body.pos)||body.pos<1||body.pos>cfg.count)frError(422);
+  const s={deck:cfg.deck,pos:body.pos,votes:body.votes,ops:[]};
+  if(typeof body.preview!=='string'||body.preview.length>2000000)frError(422);
+  const raw=atob(body.preview),photo=new Uint8Array(raw.length);
+  for(let i=0;i<raw.length;i++)photo[i]=raw.charCodeAt(i);
+  if(photo[0]!==255||photo[1]!==216||frHex(await crypto.subtle.digest('SHA-256',photo))!==cfg.publicJpeg[s.pos-1])frError(422);
+  const fd=new FormData();
+  fd.set('chat_id',String(env.CHAT_ID));fd.set('disable_notification','true');fd.set('protect_content','true');
+  fd.set('caption','스마트 액자 · 사진 평가\n'+s.votes.filter(x=>x!=='-').length+'장 평가 완료. '+s.pos+'번째 사진부터 이어서 보세요.\n버튼을 누르면 최신 진행 위치에서 열립니다.');
+  fd.set('reply_markup',JSON.stringify({inline_keyboard:[[{text:'사진 평가 시작',web_app:{url:origin+'/frame'}}]]}));
+  fd.set('photo',new Blob([photo],{type:'image/jpeg'}),'practice.jpg');
+  // A create-only reservation survives a Worker restart and an ambiguous response.
+  const box=await frBox(env,s);
+  const sha=await db.write({phase:'reserved',box});
+  const r=await fetch('https://api.telegram.org/bot'+env.TOKEN_DAM+'/sendPhoto',{method:'POST',body:fd,redirect:'error'});
+  const t=await r.json(), m=t.result;
+  if(!r.ok || !t.ok || !m?.photo?.length || m.chat?.type!=='private' || String(m.chat.id)!==String(env.CHAT_ID)
+     || !(m.message_id>0) || m.reply_markup?.inline_keyboard?.[0]?.[0]?.web_app?.url!==origin+'/frame')frError(502);
+  await db.write({phase:'sent',box},sha);
+  return frResponse({ok:true,phase:'sent',pos:s.pos});
+}
+async function frameRoute(request,env,url){
+  try{
+    const path=url.pathname;
+    if(path==='/frame' && request.method==='GET'){
+      return new Response(frPage,{headers:{'Content-Type':'text/html;charset=utf-8','Referrer-Policy':'no-referrer',
+        'Cache-Control':'no-store','X-Content-Type-Options':'nosniff',
+        'Content-Security-Policy':"default-src 'none'; img-src data:; connect-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline' https://telegram.org/js/; base-uri 'none'; form-action 'none'; frame-ancestors 'self' https://web.telegram.org https://*.telegram.org"}});
+    }
+    if(request.method!=='POST' || !/^application\/json\b/.test(request.headers.get('content-type')||'') ||
+       (request.headers.has('origin')&&request.headers.get('origin')!==url.origin))frError(403);
+    if(!env.TOKEN_DAM||!env.GH_TOKEN||!env.GH_REPO||!env.CHAT_ID)frError(503);
+    const db=frStorage(env), admin=['/frame/start','/frame/pull','/frame/check'].includes(path);
+    const group=path.match(/^\/frame\/pack\/(0|[1-9]\d{0,3})$/);
+    if(admin){
+      const key=request.headers.get('x-frame-key')||'';
+      if(!/^[0-9a-f]{64}$/.test(key))frError(403);
+      const a=frHex(await crypto.subtle.digest('SHA-256',frBytes(key)));
+      const cfg=(await db.read('config.json')).data;
+      if(a!==(path==='/frame/start'?cfg.invite:cfg.reader))frError(403);
+      if(path==='/frame/check'){
+        const probe=await request.json();
+        if(String(probe.owner)!==String(env.CHAT_ID)||probe.deck!==cfg.deck||
+           !Number.isInteger(probe.pos)||probe.pos<1||probe.pos>cfg.count)frError(403);
+        const pack=await db.pack(Math.floor((probe.pos-1)/6));
+        const digest=frHex(await crypto.subtle.digest('SHA-256',await pack.arrayBuffer()));
+        const bot=await (await fetch('https://api.telegram.org/bot'+env.TOKEN_DAM+'/getMe',
+            {method:'POST',redirect:'error'})).json();
+        if(!bot.ok||!bot.result?.is_bot)frError(503);
+        return frResponse({ok:true,digest});
+      }
+      if(path==='/frame/start')return await frStart(env,db,cfg,await request.json(),url.origin);
+    }else{
+      if(!await frOwner(env,request.headers.get('x-frame-init')))frError(403);
+      if(group)return await db.pack(group[1]);
+      if(!['/frame/save','/frame/open'].includes(path))frError(404);
+    }
+    const {data,sha}=await db.read('state.json');
+    if(data.phase!=='sent')frError(503);
+    const s=await frBox(env,data.box,true);
+    if(path!=='/frame/save')return frResponse(s);
+    const body=await request.json();
+    if(!Number.isSafeInteger(body.offset)||body.offset<0||!Array.isArray(body.ops)||!body.ops.length)frError(422);
+    if(body.offset>s.ops.length)frError(503);
+    const len=s.ops.length,ids=new Set(s.ops.map(x=>x.id));
+    for(const [i,op] of body.ops.entries()){
+      const pos=body.offset+i;
+      if(pos<len){
+        const prior=s.ops[pos];
+        if(prior.id!==op.id||prior.n!==op.n||prior.k!==op.k)frError(409);
+        continue;
+      }
+      if(ids.has(op.id)||!frStep(s,op))frError(422);
+      ids.add(op.id);
+    }
+    if(s.ops.length>len){
+      try{await db.write({phase:'sent',box:await frBox(env,s)},sha)}
+      catch(e){if(e.status===409)frError(503);throw e}
+    }
+    return frResponse({offset:body.offset+body.ops.length});
+  }catch(e){return frResponse({ok:false},e.status||503)}
+}
