@@ -1,64 +1,54 @@
-[docomomokorea-main] rendered 293 chars same
-[pyoungsong-event-rudolph] rendered 442 chars same
-[sejong-youth-prog-list] rendered 3026 chars CHANGED
-[ssg-fsale-coupon] rendered 2557 chars CHANGED
-[nol-product-26011246] rendered 2052 chars CHANGED
-[naver-booking-joyculture-daejeon] rendered 4091 chars CHANGED
-[namwon-missiontour] rendered 809 chars CHANGED
-[oworld-notice-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[donggu-yeyak-exprn-list] rendered 1342 chars CHANGED
+[pyoungsong-event-nunkkot] rendered 454 chars same
+[pyoungsong-event-piglets] rendered 484 chars same
+[pyoungsong-event-sandmagic] rendered 498 chars same
+[pyoungsong-event-stonesoup] rendered 335 chars same
+[donghae-dhdmo-program] rendered 275 chars same
+[daejeon-cafe-dodam-2801968] rendered 7737 chars CHANGED
+[cnu-jsh-schedule-178] rendered 2265 chars CHANGED
+[djac-perf-5603] rendered 3278 chars CHANGED
+[djac-perf-5606] rendered 3497 chars CHANGED
+[djac-perf-5441] rendered 3466 chars CHANGED
+[oasis-fsale-coupon] rendered 5872 chars CHANGED
+[nol-product-christmas-film-carol-festa-daejeon] rendered 3796 chars CHANGED
+[nol-product-stagem-christmas-carol-daejeon] rendered 2014 chars CHANGED
+[nol-product-lab-concert-daejeon] rendered 5561 chars CHANGED
+[djac-performance-2026-12-p2] rendered 5428 chars CHANGED
+[bscc-perf-2027-04] rendered 1515 chars CHANGED
+[leis-runningon-musimcheon-noeul-2027] rendered 3394 chars CHANGED
+[djsiseol-sajeong-inline-class-list] rendered 1837 chars same
+[wegive-event-835-wanju] rendered 5554 chars CHANGED
+[wegive-event-841] rendered 5554 chars CHANGED
+[shshopping-main] rendered 121 chars CHANGED
+[dmcc-notice-1653] rendered 979 chars CHANGED
+[dmcc-notice-1307982] rendered 435 chars CHANGED
+[mybanhada-event-list] rendered 3217 chars CHANGED
+[blog-042mom-seogu-lib-winter-reading-224512208828] rendered 7131 chars CHANGED
+[seogu-galmalib-main] rendered 1426 chars CHANGED
+[fsale-main] rendered 6099 chars CHANGED
+[fsale-onnuri] rendered 357 chars same
+[gcfct-schedule] rendered 372 chars CHANGED
+[royal-khs-events] rendered 1253 chars same
+[nol-upcoming-notice] rendered 15424 chars CHANGED
+[dmzforest-main] rendered 6274 chars CHANGED
+[sejong-notice-dance-free] rendered 1723 chars CHANGED
+[sejong-notice-family-magic-play] rendered 1928 chars CHANGED
+[melon-christmas-carol-212575] rendered 1851 chars CHANGED
+[woorisb-tok7-product] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.oworld.kr/newkfsweb/kfi/kfs/linkage/selectDccoLinkageList.do?mn=KFS_34_01_09_01", waiting until "domcontentloaded"
+  - navigating to "https://m.woorisavingsbank.com/product/deposite/view.do?prdSn=325", waiting until "domcontentloaded"
 
-[donggu-yeyak-exprn-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.donggu.go.kr/yeyak/www/selectTnExprnListU.do?key=215&rcpp=6", waiting until "domcontentloaded"
-
-[nol-product-ghibli-love-daejeon-2027] rendered 3277 chars CHANGED
-[nol-product-ghibli-disney-daejeon-2027] rendered 3558 chars CHANGED
-[nol-product-dorothy-oz-sejong] rendered 2297 chars CHANGED
-[miraeasset-kids-economic-class] rendered 102 chars same
-[aircanada-kr-flights-from-korea] rendered 24720 chars CHANGED
-[sslib-sanseong-lecture] rendered 1921 chars CHANGED
-[daejeoni-parent-edu-list] rendered 3201 chars CHANGED
-[ktostay-special-disaster-stay] rendered 212 chars CHANGED
-[kspo-svoucher-notice] rendered 1910 chars CHANGED
-[djsiseol-sajeong-inline-kids-class] rendered 1568 chars same
-[emart-event-progress-list] rendered 2632 chars CHANGED
-[blog-nanviolet-info-224496243765] rendered 209 chars CHANGED
-[leis-ski-areumdree-notices] RENDER ERROR rendered but too little text (79 chars)
-[dmcc-main] rendered 448 chars CHANGED
-[dmcc-notice] rendered 555 chars CHANGED
-[wegive-event-800-daejeon-seogu] rendered 5555 chars CHANGED
-[wegive-event-801-daejeon-seogu] rendered 5555 chars CHANGED
-[wegive-event-list] rendered 2314 chars CHANGED
-[yuseong-youthcenter-program-dearu-postbox] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://happy-you.kr/program/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176019423&t=board", waiting until "domcontentloaded"
-
-[yes24-perf-61477] rendered 198 chars CHANGED
-[vol-djv1365-schedule] rendered 649 chars CHANGED
-[sejong-council-mnts-6935] rendered 106779 chars CHANGED
-[sejong-council-mnts-6936] rendered 111710 chars CHANGED
-[sejong-council-mnts-6937] rendered 101263 chars CHANGED
-[kgascashback-main] rendered 2058 chars CHANGED
-[koreanair-promo-2027kgs] rendered 53503 chars CHANGED
-[chuncheon-festival-news-464131] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view", waiting until "domcontentloaded"
-
-[pyeongtaek-festival-alrimi] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.pyeongtaek.go.kr/alrimi/festival/list.do?mid=0101000000", waiting until "domcontentloaded"
-
-[pyeongtaek-gosi] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.pyeongtaek.go.kr/pyeongtaek/saeol/gosi/list.do?mid=0401020100", waiting until "domcontentloaded"
-
-[hanbat-library-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.daejeon.go.kr/hanbatlibrary/cultureEventListView.do?menuSeq=6234", waiting until "domcontentloaded"
-
-[chuncheon-festival-news-465019] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=465019&flag=view", waiting until "domcontentloaded"
-
+[mommom-sandmagic-a] rendered 95 chars CHANGED
+[mommom-sandmagic-b] rendered 95 chars CHANGED
+[sejong-notice-imnansu-play] rendered 881 chars CHANGED
+[icheon-ricefestival-schedule] rendered 9291 chars CHANGED
+[nol-product-kongsuni-daejeon] rendered 2557 chars CHANGED
+[andong-halftour] rendered 2560 chars CHANGED
+[kfe-main] rendered 6510 chars CHANGED
+[pyoungsong-event-snowwhite] rendered 432 chars same
+[nol-product-melon-disney-ghibli-christmas-daejeon] rendered 3168 chars CHANGED
+[usmint-product-schedule-2026] rendered 160 chars CHANGED
+[djbea-biz-pbnc] rendered 2242 chars CHANGED
+[chungbuk-picturebookgarden-programs] rendered 2148 chars CHANGED
+[koreanair-promo-2610prg] rendered 53638 chars CHANGED
+[koreanair-promo-list] rendered 58763 chars CHANGED
