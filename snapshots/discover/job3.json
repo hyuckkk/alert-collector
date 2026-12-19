@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T22:07:55+09:00",
+ "updated": "2026-12-19T23:07:55+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 44,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "이수만이 열고 A2O가 채운다…‘2026 KBS 가요대축제’ 출격 - 포커스타임즈",
@@ -21312,8 +21312,36 @@
   }
  ],
  "errors": [
-  "gnews '연세대 응원단 아카라카 티켓': HTTP Error 429: Too Many Requests",
-  "gnews '이해원 부산문화회관': HTTP Error 429: Too Many Requests"
+  "gnews 'A2O LITE 티켓오픈': HTTP Error 503: Service Unavailable",
+  "gnews '연세여 사랑한다 티켓': HTTP Error 503: Service Unavailable",
+  "gnews '이해원 소프라노': HTTP Error 503: Service Unavailable",
+  "gnews '아카라카를 온누리에 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '브랜든 최 공연': HTTP Error 503: Service Unavailable",
+  "gnews '박효신 티켓오픈': HTTP Error 503: Service Unavailable",
+  "gnews '배재대 축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '한남대 축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '락 페스티벌 인천 송소희': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '송소희 공연': HTTP Error 503: Service Unavailable",
+  "gnews '한남대 청림축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '박효신 콘서트': HTTP Error 503: Service Unavailable",
+  "gnews 'YENA festival': HTTP Error 503: Service Unavailable",
+  "gnews '아일릿 티켓오픈': HTTP Error 503: Service Unavailable",
+  "gnews '브랜든 최 리사이틀 예매': HTTP Error 503: Service Unavailable",
+  "gnews '최예나 공개방송': HTTP Error 503: Service Unavailable",
+  "gnews 'ITZY 행사 출연': HTTP Error 503: Service Unavailable",
+  "gnews '아일릿 콘서트': HTTP Error 503: Service Unavailable",
+  "gnews '연세대 총동문회 아카라카': HTTP Error 503: Service Unavailable",
+  "gnews 'A2O LITE 공연': HTTP Error 503: Service Unavailable",
+  "gnews '아일릿 팬콘서트': HTTP Error 503: Service Unavailable",
+  "gnews '아일릿 시상식 출연': HTTP Error 503: Service Unavailable",
+  "gnews '이해원 티켓오픈': HTTP Error 503: Service Unavailable",
+  "gnews '송소희 출연': HTTP Error 503: Service Unavailable",
+  "gnews '최예나 사녹': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학 축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '디 어워즈 남동체육관 예매 오픈': HTTP Error 503: Service Unavailable",
+  "gnews '아카라카 티켓 예매 일정': HTTP Error 503: Service Unavailable",
+  "gnews '아일릿 사녹': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
