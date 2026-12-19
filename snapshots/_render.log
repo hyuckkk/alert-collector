@@ -1,54 +1,44 @@
-[ysfesta-main] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[leis-runningwikii] RENDER ERROR rendered but too little text (51 chars)
+[kopis-daejeon-kids] rendered 30327 chars CHANGED
+[pyoungsong-performance] rendered 1379 chars CHANGED
+[dsecc-programs] rendered 2110 chars CHANGED
+[yangyang-cafe-balloon-15331] rendered 5260 chars CHANGED
+[komsco-shop-medal] rendered 243 chars CHANGED
+[komsco-shop-coin] rendered 244 chars CHANGED
+[komsco-shop-bar] rendered 244 chars CHANGED
+[visitkorea-travelmonth-local-all] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/local/all-common.do']' timed out after 75 seconds
+[visitkorea-travelmonth-benefit] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/benefit.do']' timed out after 75 seconds
+[hueandwork-busan-seogu-workation] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "http://ysfesta.com/", waiting until "domcontentloaded"
+  - navigating to "https://hueandwork.com/introduction", waiting until "domcontentloaded"
 
-[khs-main] rendered 1711 chars CHANGED
-[khs-eventinfo] rendered 1144 chars CHANGED
-[kopis-pf302030] rendered 7839 chars same
-[blog-gotaekmusicfesta-224428285877] rendered 2911 chars CHANGED
-[blog-gotaekmusicfesta-224426135103] rendered 3637 chars CHANGED
-[vol-djv1365-main] rendered 6840 chars CHANGED
-[leis-cycling-kcf] rendered 2189 chars CHANGED
-[sje-life-events] rendered 44882 chars CHANGED
-[nol-nutcracker-daejeon] rendered 7644 chars CHANGED
-[clipservice-dad-and-me-daejeon] RENDER ERROR rendered but too little text (0 chars)
-[mara1080-goldrun-geumsan] rendered 4301 chars CHANGED
-[runningon-schedule-open] rendered 10862 chars CHANGED
-[leis-ski-snowon] rendered 4470 chars CHANGED
-[leis-ski-snowon-notices] rendered 1022 chars CHANGED
-[leis-ski-snowon-youth] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[foresttrip-notice] rendered 141 chars same
+[foresttrip-main] rendered 7363 chars CHANGED
+[cwg-dmz-crane-notice] rendered 908 chars CHANGED
+[sejong-notice-gogohak-festa-alt] rendered 1268 chars CHANGED
+[kopis-perf-kids-circus-daejeon-2027] rendered 7787 chars same
+[kaist-orchestra-booking-vercel] rendered 4559 chars CHANGED
+[onsejong-localo-main] rendered 2512 chars CHANGED
+[onsejong-localo-family] rendered 154 chars CHANGED
+[yuseong-youthcenter-lecture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.snowon.or.kr/program/list.php?ca_id=20", waiting until "domcontentloaded"
+  - navigating to "https://happy-you.kr/49/", waiting until "domcontentloaded"
 
-[leis-ski-muju-school] rendered 1394 chars CHANGED
-[leis-ski-skiland-lessons] rendered 599 chars CHANGED
-[leis-ski-mentor-lessons] rendered 4746 chars CHANGED
-[leis-ski-jb-sports] rendered 1240 chars CHANGED
-[leis-ski-sejong-sports] rendered 783 chars CHANGED
-[leis-ski-snowon-lifestyle] rendered 914 chars CHANGED
-[leis-spectator-archery] rendered 3992 chars CHANGED
-[leis-spectator-archery-current] rendered 8340 chars CHANGED
-[sejong-notice-gogohak-festa] rendered 1268 chars CHANGED
-[djac-perf-1196656259] rendered 3699 chars CHANGED
-[bac-perf-253033] rendered 1752 chars CHANGED
-[bac-perf-253035] rendered 1778 chars CHANGED
-[swissmint-25-franc-gold-coin] rendered 2965 chars CHANGED
-[swissmintshop-25-franc-proof] rendered 706 chars same
-[ulibrary-event-list] rendered 1562 chars CHANGED
-[swissmintshop-gold-coins] rendered 668 chars same
-[swissmint-latest-news] rendered 1420 chars CHANGED
-[vol-commonz042-notice] rendered 1222 chars CHANGED
-[leis-cbsports-notice] rendered 1051 chars CHANGED
-[djac-perf-5653] rendered 3526 chars CHANGED
-[donggu-lib-contents-651] rendered 909 chars CHANGED
-[sje-math-expr-371] rendered 1231 chars CHANGED
-[sje-math-expr-372] rendered 1227 chars CHANGED
-[yuseong-youthcenter-notice] rendered 1490 chars CHANGED
-[yuseong-youthcenter-event] rendered 772 chars CHANGED
-[djkids-musical] rendered 1763 chars CHANGED
-[nol-family] rendered 4063 chars CHANGED
-[yes24-notice] rendered 196 chars CHANGED
-[oworld-notice] rendered 1701 chars same
-[baekje-schedule] rendered 1512 chars CHANGED
-[geumriver-dam] rendered 4584 chars CHANGED
-[pyeongtaek-main] rendered 15286 chars CHANGED
+[jangdae-youthhouse-program] rendered 829 chars CHANGED
+[dosol-youth-program] rendered 1797 chars same
+[galma-youth-program] RENDER ERROR rendered but too little text (76 chars)
+[leis-spectator-wrestling-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://result.sports.or.kr/WR/INF001.do", waiting until "domcontentloaded"
+
+[mintarchive-komsco-shop-renewal-1214] rendered 209 chars CHANGED
+[woosongart-schedule] rendered 599 chars CHANGED
+[kwater-realtime-multidam] rendered 315 chars CHANGED
+[ticketlink-kids-cat-daejeon] rendered 282055 chars CHANGED
+[gongjeon-kids] rendered 613 chars CHANGED
+[navy-visit-notice] RENDER ERROR rendered but too little text (34 chars)
+[katc-schedule] rendered 750 chars CHANGED
+[mokwon-events] rendered 819 chars same
+[science-reservation] rendered 679 chars CHANGED
+[khs-notice] rendered 309 chars same
+[seogu-exprn-list] rendered 799 chars CHANGED
