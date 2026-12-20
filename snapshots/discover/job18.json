@@ -1,8 +1,29 @@
 {
- "updated": "2026-12-21T04:07:54+09:00",
+ "updated": "2026-12-21T04:21:21+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 0,
+ "new_this_run": 3,
  "hits": [
+  {
+   "title": "4인가족 하면 54000원인데... 제 기준 넘 비싼데.... 뭐라도 잡히면 경험삼아 해볼까하는데 다녀오신분 계세요???새 창 열림",
+   "url": "https://cafe.naver.com/skybluezw4rh/14943292?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNreWJsdWV6dzRyaCIsImFydGljbGVJZCI6MTQ5NDMyOTIsImlzc3VlZEF0IjoxNzk3Nzk1NzMzNTgzfQ.sa5oyKT7Oau-o8AvtPh2DEcS5kaMWdwEhlyu4UaGibY",
+   "engine": "naver_all",
+   "query": "제부도 갯벌체험",
+   "first_seen": "2026-12-21T04:21:21+09:00"
+  },
+  {
+   "title": "아이와 함께 제부도 갯벌 체험을 다녀왔어요. 직접 갯벌에 들어가 조개도 찾아보고 작은 생물들도 관찰하면서 아이가 무척 신기해하고 즐거워했어요. 평소에는 쉽게 경험하기 어려운 자연 체험이라 더욱 특별했던 것 같습니다. 갯벌을 걸어 다니며 직접 찾아보는 재미가 있어서 아이가 시간 가는 줄 모르고 열심히 체험했어요. 가족끼리 함께 이야기하며 웃을 수 있어... ",
+   "url": "https://cafe.naver.com/mindy7857/5414242?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1pbmR5Nzg1NyIsImFydGljbGVJZCI6NTQxNDI0MiwiaXNzdWVkQXQiOjE3OTc3OTU3MzM1ODN9.S24pboqo9ttbfoyGz5cd1xbAW1GTXJFht3MlsAmHXCg",
+   "engine": "naver_all",
+   "query": "제부도 갯벌체험",
+   "first_seen": "2026-12-21T04:21:21+09:00"
+  },
+  {
+   "title": "해변 쪽에는 트릭아트와 포토존도 잘 마련돼 있었는데, 정작 조카들은 포토존엔 관심 없고 오로지 갯벌 생물 찾기에만 집중! 따개비인지 굴인지 모를 작은 생물들이 정말 많았고, 갯벌이... 예전엔 시설이 별로라는 이야기도 들었는데, 직접 와보니 주차·샤워·산책·체험까지 잘 갖춰진 곳이라 인상이 완전히 달라졌어요. 겨울에도 충분히 매력적인 제부도, 가볍게 떠나는",
+   "url": "https://cafe.naver.com/mindy7857/4981898?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1pbmR5Nzg1NyIsImFydGljbGVJZCI6NDk4MTg5OCwiaXNzdWVkQXQiOjE3OTc3OTU3MzM1ODN9.10-kMDKe9Jd6gffsyM2TDscSkdDX1jgF2kG120wQVC8",
+   "engine": "naver_all",
+   "query": "제부도 갯벌체험",
+   "first_seen": "2026-12-21T04:21:21+09:00"
+  },
   {
    "title": "네이버뉴스새 창 열림",
    "url": "https://n.news.naver.com/mnews/article/119/0003080318?sid=101",
@@ -15970,6 +15991,13 @@
    "first_seen": "2026-12-14T05:07:57+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 0
+ "errors": [
+  "daum_cafe '바지락 캐기 체험 마을': <urlopen error timed out>",
+  "daum_cafe '고창 하전 갯벌체험': <urlopen error timed out>",
+  "daum_news '꼬막 체험 벌교': <urlopen error timed out>",
+  "daum_news '갯벌 체험 어촌계 개장': <urlopen error timed out>",
+  "daum_blog '바지락 캐기 체험 마을': <urlopen error timed out>",
+  "daum_web '꼬막 체험 벌교': <urlopen error timed out>"
+ ],
+ "skipped_for_time": 25
 }
