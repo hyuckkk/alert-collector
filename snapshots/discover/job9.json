@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:07:54+09:00",
+ "updated": "2026-12-20T13:07:55+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
  "new_this_run": 0,
  "hits": [
@@ -3104,15 +3104,15 @@
    "engine": "naver_cafe",
    "query": "대청댐 홍수방류 재난문자",
    "first_seen": "2026-12-13T18:07:50+09:00"
-  },
-  {
-   "title": "기후변화에 따른 수온 상승과 생육기간의 연장, 상류에서 유입되는 질소와 인, 수리·수문 환경의 변화, 퇴적물 내 영양물질 축적 등이 복합적으로 작용하면서 일부 수생식물이 대규모... 따라서 상수원 본류와 댐 주변만 관리하는 방식으로는 오염문제를 근본적으로 해결하기 어렵다. 그동안 하천과 수로는 주로 물을 신속하게 배출하거나 홍수를 예방하기 위한 시설로...",
-   "url": "https://blog.naver.com/ryu1773/224505838669",
-   "engine": "naver_blog",
-   "query": "대청댐 수문",
-   "first_seen": "2026-12-13T13:07:50+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '대청댐 홍수조절': HTTP Error 503: Service Unavailable",
+  "gnews 'site:geumriver.go.kr 대청댐 방류 승인': HTTP Error 503: Service Unavailable",
+  "gnews 'site:kwater.or.kr 대청댐 수문 개방': HTTP Error 503: Service Unavailable",
+  "gnews '대청댐 방류': HTTP Error 503: Service Unavailable",
+  "gnews '대청댐 홍수방류 재난문자': HTTP Error 503: Service Unavailable",
+  "gnews '대청댐 수문': HTTP Error 503: Service Unavailable"
+ ],
  "skipped_for_time": 0
 }
