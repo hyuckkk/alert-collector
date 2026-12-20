@@ -3755,5 +3755,20 @@
   "url": "https://nol.yanolja.com/ticket/products/26017823",
   "render": true,
   "note": "NOL 지브리&디즈니 OST 콘서트 with 첼로댁 - 대전 2027-02-27 — 12/21 16:00 판매 개시·매수 제한 확인 (JOB1) | 2026-12-20 추가"
+ },
+ {
+  "id": "nol-product-26017821",
+  "url": "https://nol.yanolja.com/ticket/products/26017821",
+  "render": true,
+  "note": "NOL 상품 26017821 — 웹검색 '대전 어린이 가족뮤지컬 2027 1월' 결과에 제목 없이 노출, 세션에서 열리지 않아 작품·지역 확인용 (JOB1) | 2026-12-21 추가"
+ },
+ {
+  "id": "yuseong-lib-lecture-11665",
+  "url": "https://lib.yuseong.go.kr/web/program/lectureDetail.do?lectureIdx=11665",
+  "note": "유성구통합도서관 [구즉] 가족 뮤지컬 공연 상세 — 공연일·접수기간·대상 확인용 (JOB10, 세션 DNS 차단)",
+  "render": true,
+  "mac_mirror": true,
+  "disabled": true,
+  "disabled_reason": "서버(미국)에서 시간 초과 → 맥 kr_mirror.py가 snapshots/aside/<id>.txt로 올림"
  }
 ]
