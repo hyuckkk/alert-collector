@@ -1,52 +1,66 @@
-[ticketlink-product-65585] rendered 235500 chars CHANGED
-[yes24-perf-60278] rendered 198 chars CHANGED
-[chuncheon-notice-announcement] rendered 10506 chars CHANGED
-[chuncheon-notice-announcement-76219] rendered 8897 chars CHANGED
-[chuncheon-municipal-news] rendered 8524 chars CHANGED
-[mokwon-general-notice] rendered 819 chars same
-[templestay-main] rendered 2630 chars CHANGED
-[djkids-main] rendered 1727 chars CHANGED
-[djkids-program-notice] rendered 1215 chars CHANGED
-[kaist-orchestra-appassionato-booking] rendered 187 chars CHANGED
-[naver-blog-kaist-chorus-39th] rendered 10942 chars CHANGED
-[dmak-main] rendered 533 chars CHANGED
-[vol-djv1365-notice] rendered 1453 chars CHANGED
-[vol-djv1365-notice-411] rendered 673 chars CHANGED
-[vol-djv1365-bongsadan] rendered 877 chars CHANGED
-[yes24-mobile-notice-list] rendered 196 chars CHANGED
-[yes24-notice-18875] rendered 196 chars CHANGED
-[naver-booking-kids-circus-daejeon] rendered 2970 chars CHANGED
-[smart-science-exhibitions-list] RENDER ERROR rendered but too little text (55 chars)
-[leis-cycling-speedagency] rendered 337 chars CHANGED
-[bscc-perf-2027-04] rendered 1515 chars CHANGED
-[leis-runningon-musimcheon-noeul-2027] rendered 3425 chars CHANGED
-[djsiseol-sajeong-inline-class-list] rendered 1837 chars CHANGED
-[wegive-event-835-wanju] rendered 5440 chars CHANGED
-[wegive-event-841] rendered 5440 chars CHANGED
-[shshopping-main] rendered 122 chars CHANGED
-[dmcc-notice-1653] rendered 979 chars CHANGED
-[dmcc-notice-1307982] rendered 435 chars CHANGED
-[dmcc-reserve-41393] rendered 448 chars CHANGED
-[egnmall-main] RENDER ERROR rendered but too little text (63 chars)
-[sejong-notice-climbing-free] rendered 1405 chars CHANGED
-[oworld-event-list] rendered 1055 chars CHANGED
-[djsiseol-gujeuk-class-list] rendered 11052 chars CHANGED
-[tnc-korea-notices] rendered 8453 chars CHANGED
-[naver-booking-1771764] rendered 2283 chars CHANGED
-[perthmint-live-aid-2oz-pt] rendered 6149 chars CHANGED
-[ticketlink-facility-product-67360] rendered 202194 chars CHANGED
-[ticketlink-facility-product-67083] rendered 193871 chars CHANGED
-[blog-nanviolet-info-224501555398] rendered 5082 chars CHANGED
-[blog-candleyh-224501729472] rendered 5838 chars CHANGED
-[blog-cnos-224498272322] rendered 1301 chars CHANGED
-[blog-five95-ak-sejong-fireworks] rendered 5266 chars CHANGED
-[blog-ymillall-wyd-concert-the-way] rendered 5368 chars CHANGED
-[oworld-performance] rendered 426 chars CHANGED
-[naver-booking-jt-science-magic] rendered 11447 chars CHANGED
-[woosongart-schedule] rendered 599 chars CHANGED
-[pyeongtaek-main] rendered 22313 chars CHANGED
-[kopis-daejeon-kids] rendered 30328 chars same
-[kwater-realtime-multidam] rendered 315 chars CHANGED
-[ticketlink-kids-cat-daejeon] rendered 236065 chars CHANGED
-[gongjeon-kids] rendered 613 chars CHANGED
-[zeropay-events] rendered 581 chars CHANGED
+[chuncheon-festival-news] rendered 7636 chars CHANGED
+[chuncheon-festival-news-459539] rendered 7562 chars CHANGED
+[daejeon-okr-edu] rendered 1523 chars same
+[daejeon-okr-hanbatlib] rendered 1588 chars CHANGED
+[science-edu-reservation] rendered 2196 chars CHANGED
+[sejong-notice] rendered 2059 chars CHANGED
+[sejong-notice-greenfamily] rendered 1811 chars CHANGED
+[sejong-notice-birdwatch] rendered 1351 chars CHANGED
+[hwadong-main] rendered 9271 chars CHANGED
+[mokpo-harborfestival-main] rendered 8982 chars CHANGED
+[nol-product-26012487] rendered 1753 chars CHANGED
+[hanbat-library-media-friend] rendered 506 chars CHANGED
+[kopis-place-pyoungsong-small] rendered 9921 chars same
+[bok-press-list] rendered 720 chars CHANGED
+[blog-seogu-artfest-fringe-cvovz] rendered 5364 chars CHANGED
+[blog-seogu-artfest-blu2sky7] rendered 8422 chars CHANGED
+[kwater-realtime-sumun] rendered 315 chars CHANGED
+[cnu-jsh-schedule-178-2026-11] rendered 2384 chars CHANGED
+[cnu-jsh-schedule-178-2026-12] rendered 2130 chars CHANGED
+[leis-xcworks-race-view-20] rendered 7207 chars CHANGED
+[leis-xcworks-race-list] RENDER ERROR rendered but too little text (0 chars)
+[blog-oh_sis-224503798348] rendered 4421 chars CHANGED
+[blog-leeseojae1-224497311286] rendered 5711 chars CHANGED
+[blog-gh_o_1230-224503954894] rendered 5095 chars CHANGED
+[yuseong-youthcenter-program] rendered 634 chars CHANGED
+[yuseong-youthcenter-program-dearu-postbox] rendered 831 chars CHANGED
+[yes24-perf-61477] rendered 198 chars CHANGED
+[asiana-event-popular-routes] rendered 139326 chars CHANGED
+[sejong-upcycle-allprogram] rendered 1150 chars CHANGED
+[nol-product-26003896] rendered 2156 chars CHANGED
+[sejong-council-minutes-latest] rendered 1408 chars CHANGED
+[blog-lse900-hanbat-100th-concert] rendered 1844 chars CHANGED
+[vol-djv1365-schedule] rendered 649 chars CHANGED
+[daejeon-cardnews-gallery] rendered 965 chars CHANGED
+[sj1388-program-board] rendered 2126 chars same
+[safekorea-sms-259060] rendered 6053 chars CHANGED
+[newstnt-donggu-gao-xmas-732665] rendered 2984 chars CHANGED
+[nol-product-26017821] rendered 2002 chars CHANGED
+[navy-visit-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.navy.mil.kr/user/boardList.do?boardId=149&id=navy_030205000000", waiting until "domcontentloaded"
+
+[katc-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.katc.mil.kr/katc/guide/schedule.jsp", waiting until "domcontentloaded"
+
+[mnd-main] rendered 16869 chars CHANGED
+[mokwon-events] rendered 819 chars same
+[science-reservation] rendered 429 chars CHANGED
+[khs-notice] rendered 309 chars same
+[pyoungsong-performance] rendered 1349 chars same
+[kopis-time-beyond-daejeon] rendered 8087 chars same
+[dsecc-programs] rendered 2110 chars CHANGED
+[seogu-exprn-list] rendered 799 chars CHANGED
+[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
+
+[yangyang-cafe-balloon-15331] rendered 5257 chars CHANGED
+[komsco-shop-medal] rendered 246 chars CHANGED
+[komsco-shop-coin] rendered 246 chars CHANGED
+[komsco-shop-bar] rendered 246 chars CHANGED
+[komsco-shop-card] rendered 246 chars CHANGED
+[kmusic-calendar-2026-11] rendered 1571 chars CHANGED
+[kmusic-calendar-2026-12] rendered 1329 chars CHANGED
+[kmusic-calendar-year] rendered 6377 chars CHANGED
