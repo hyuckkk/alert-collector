@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-20T15:07:54+09:00",
+ "updated": "2026-12-20T16:07:55+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 139,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "화천산천어축제, 입장료 1만원 올려도 실질 부담은 그대로…상품권·경품 혜택 확대 - 투어코리아",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyWUpDNTZrTWxyUmZ1WVdGXzJJYmVEdXF1WVJfX0JRN1prdC1FbjczRmhsODRKcjlLaGhuRlJnY19MeThzZTFPdnl5cHZwQk41d0piVVJwWkh5N1I1R2FTZGx5X19fc2ZNTWI3X293?oc=5",
+   "pub": "Tue, 15 Dec 2026 04:09:58 GMT",
+   "engine": "gnews",
+   "query": "화천 산천어축제 얼음낚시",
+   "first_seen": "2026-12-20T16:07:55+09:00"
+  },
   {
    "title": "‘인삼송어의 매력’ 홍천강 꽁꽁축제, 내년 1월8일 개막 - 신아일보",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOb2hsdnNUcWZ6aFJnRl9NZWZ6djlaWVl5WmN3cGRLNE5sZEstb0VsTmRhOFV5RHRsVDN2QTkydmQ4QnF6b05rNllMSDVfNGtISHB1VkYzcVIxVS12MWY4eDVXQWYyZzNCcWtJWXl1Zmc?oc=5",
@@ -21071,18 +21079,10 @@
    "engine": "naver_cafe",
    "query": "영양 꽁꽁 겨울축제",
    "first_seen": "2026-12-19T01:07:54+09:00"
-  },
-  {
-   "title": "말린 과일 절임 저장성이 좋은 건무화과, 건포도, 말린 자두 등을 포도주나 꿀에 불려 겨울철 귀족들의 귀한 단맛으로 소비했습니다. 서민 디저트 종류 생무화과와 건무화과 당시 이베리아 반도 전역에서 가장 흔하게 재배되던 과일로, 서민들이 설탕 대신 단맛을 섭취하는 핵심 식품이었습니다. 햇볕에 말린 건무화과는 겨울철 최고의 간식이었습니다. 포도와 건포도 농사가",
-   "url": "https://cafe.naver.com/lefaljinf/8831?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxlZmFsamluZiIsImFydGljbGVJZCI6ODgzMSwiaXNzdWVkQXQiOjE3OTc2MTE0NTIyNjh9.15hVIIOvF8Jyh_S9NUSBuq4vv4FBv89k8OtgcGJGCRE&q=%ec%98%81%ec%96%91%20%ea%bd%81%ea%bd%81%20%ea%b2%a8%ec%9a%b8%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "영양 꽁꽁 겨울축제",
-   "first_seen": "2026-12-19T01:07:54+09:00"
   }
  ],
  "errors": [
-  "gnews '화천 산천어축제 얼음낚시': HTTP Error 429: Too Many Requests",
-  "gnews '빙어 얼음낚시 개장': HTTP Error 429: Too Many Requests"
+  "gnews '빙어낚시 축제': HTTP Error 429: Too Many Requests"
  ],
- "skipped_for_time": 10
+ "skipped_for_time": 0
 }
