@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-22T00:10:34+09:00",
+ "updated": "2026-12-22T01:08:13+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 0,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "기존 대청댐과 보령댐에 집중된 용수 공급 부담을 분산하고 충청권 메가프로젝트 등 향후 산업 개발에 필요한 물 공급 기반을 확충하는 역할도 기대된다.... 다만 실제 홍수 저감 효과는 강우 특성과 댐 운영방식, 하류 하천의 통수능력 등에 따라 달라지는 만큼 과학적인 수문 분석과 유역 단위의 통합적인 치수... 새 창 열림",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206397",
+   "engine": "naver_news",
+   "query": "대청댐 수문",
+   "first_seen": "2026-12-22T01:08:13+09:00"
+  },
   {
    "title": "네이버뉴스새 창 열림",
    "url": "https://n.news.naver.com/mnews/article/003/0014397731?sid=102",
@@ -3262,12 +3269,9 @@
   }
  ],
  "errors": [
-  "gnews '대청댐 홍수방류 재난문자': HTTP Error 503: Service Unavailable",
-  "gnews 'site:kwater.or.kr 대청댐 수문 개방': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 홍수조절': HTTP Error 503: Service Unavailable",
-  "gnews 'site:geumriver.go.kr 대청댐 방류 승인': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 여수로 방류 예정 변경 취소': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 수문': HTTP Error 503: Service Unavailable"
+  "daum_cafe 'site:kwater.or.kr 대청댐 수문 개방': <urlopen error timed out>",
+  "daum_web 'site:geumriver.go.kr 대청댐 방류 승인': <urlopen error timed out>",
+  "daum_web '대청댐 수문': <urlopen error timed out>"
  ],
- "skipped_for_time": 0
+ "skipped_for_time": 34
 }
