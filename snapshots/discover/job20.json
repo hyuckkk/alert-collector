@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-21T21:07:56+09:00",
+ "updated": "2026-12-21T22:07:54+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 95,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "업계를 대상으로 한 B2B 행사에 참가해 비즈니스 상담회, 경남 관광 홍보설명회, 관광업계 네트워킹이 진행됐으며, 재단은 고성공룡엑스포와 송학동고분군 등 고성군의 다양한 관광자원을 소개하고 고성 연계 관광상품 개발과 지원 사항 등을 논의했다. 16...",
+   "url": "http://v.daum.net/v/20261221213348318",
+   "engine": "daum_news",
+   "query": "공룡 엑스포",
+   "first_seen": "2026-12-21T22:07:54+09:00"
+  },
   {
    "title": "특별한 경험을 제공하는 여행지 몇 곳을 소개하겠습니다. 여행지 주요 특징 추천 활동 일본 온천과 전통문화 온천욕, 사계절의 아름다운 자연 감상 대만 맛있는 거리 음식 야시장 탐방, 역사 유적지 방문 태국 아름다운 해변과 친절한 사람들 해양 스포츠, 마사지 체험 프랑스 예술과 문화의 중심지 박물관 방문, 고급 레스토랑 탐방 호주 다양한 자연환경과 야생동물 일",
    "url": "https://dwqn.tistory.com/187",
@@ -21079,15 +21086,10 @@
    "engine": "naver_cafe",
    "query": "메기 잡기 체험 축제",
    "first_seen": "2026-12-21T00:50:17+09:00"
-  },
-  {
-   "title": "청덕·구성도서관 포함 용인시 도서관 14곳 연말 독서문화 행사 청덕도서관과 구성도서관 등 용인시 공공도서관 14곳이 12월 연말 독서문화 행사를 엽니다 청덕도서관은 그림책을 읽고 크리스마스 쿠키와 루돌프 케이크를 만드는 체험을, 구성도서관은 리스와 미니트리 만들기를 진행합니다 동백도서관의 조아용 산타 보물찾기, 기흥도서관의 그림책 크리스마스트리 꾸미기, 남",
-   "url": "https://cafe.naver.com/mulfurevillage/21459?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im11bGZ1cmV2aWxsYWdlIiwiYXJ0aWNsZUlkIjoyMTQ1OSwiaXNzdWVkQXQiOjE3OTc3ODM1NTE0MjZ9.jXp-TXLNZ97R0YsW-83BO-kI4Pg4VB86cwLHmaJ0QJk&q=%eb%a9%94%ea%b8%b0%20%ec%9e%a1%ea%b8%b0%20%ec%b2%b4%ed%97%98%20%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "메기 잡기 체험 축제",
-   "first_seen": "2026-12-21T00:50:17+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '어린이 사격 체험 행사': HTTP Error 429: Too Many Requests"
+ ],
  "skipped_for_time": 0
 }
