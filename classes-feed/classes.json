@@ -3257,7 +3257,7 @@
    "apply_method": "추첨(23~25일 신청, 25일 추첨)",
    "apply_start": "2026-12-23",
    "audience": "all",
-   "capacity": "1000명",
+   "capacity": "1000명(현재 1명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8233,7 +8233,7 @@
    "apply_method": null,
    "apply_start": null,
    "audience": "adult",
-   "capacity": "6개 반 정원 180명(현재 169명)",
+   "capacity": "6개 반 정원 180명",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8340,7 +8340,7 @@
    "apply_method": null,
    "apply_start": null,
    "audience": "adult",
-   "capacity": "6개 반 정원 180명(현재 175명)",
+   "capacity": "6개 반 정원 180명",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8447,7 +8447,7 @@
    "apply_method": null,
    "apply_start": null,
    "audience": "adult",
-   "capacity": "2개 반 정원 110명(현재 108명)",
+   "capacity": "2개 반 정원 110명",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8508,7 +8508,7 @@
    "apply_method": null,
    "apply_start": null,
    "audience": "adult",
-   "capacity": "55명(현재 54명)",
+   "capacity": "2개 반 정원 110명",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8541,9 +8541,18 @@
      "end": "12:20",
      "label": null,
      "start": "11:30"
+    },
+    {
+     "days": [
+      2,
+      4
+     ],
+     "end": "14:50",
+     "label": null,
+     "start": "14:00"
     }
    ],
-   "schedule_text": "아쿠아로빅_화목_11:30~12:20",
+   "schedule_text": "아쿠아로빅_화목_11:30~12:20 / 아쿠아로빅_화목_14:00~14:50",
    "sessions": null,
    "source": "djsiseol",
    "source_name": "대전시설관리공단 체육시설(한밭수영장·국민생활관 등)",
@@ -8558,7 +8567,7 @@
    "apply_method": null,
    "apply_start": null,
    "audience": "kids",
-   "capacity": "25명(현재 12명)",
+   "capacity": "25명",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8614,7 +8623,7 @@
    "apply_method": null,
    "apply_start": null,
    "audience": "adult",
-   "capacity": "20명(현재 16명)",
+   "capacity": "2개 반 정원 40명",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8648,9 +8657,19 @@
      "end": "10:50",
      "label": null,
      "start": "10:00"
+    },
+    {
+     "days": [
+      1,
+      3,
+      5
+     ],
+     "end": "19:50",
+     "label": null,
+     "start": "19:00"
     }
    ],
-   "schedule_text": "요가_월수금_10:00~10:50",
+   "schedule_text": "요가_월수금_10:00~10:50 / 요가_월수금_19:00~19:50",
    "sessions": null,
    "source": "djsiseol",
    "source_name": "대전시설관리공단 체육시설(한밭수영장·국민생활관 등)",
@@ -8665,7 +8684,7 @@
    "apply_method": null,
    "apply_start": null,
    "audience": "adult",
-   "capacity": "25명(현재 25명)",
+   "capacity": "25명",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8710,12 +8729,63 @@
    "url": "https://www.djsiseol.or.kr/res/www/1"
   },
   {
+   "address": "",
+   "apply_end": null,
+   "apply_method": null,
+   "apply_start": null,
+   "audience": "adult",
+   "capacity": "20명",
+   "category": "미술·공예",
+   "cond": {
+    "ages": null,
+    "birth": null,
+    "gender": "any",
+    "grades": null,
+    "none": false,
+    "residence": [],
+    "unclear": null
+   },
+   "dates": [],
+   "end": "2027-01-31",
+   "fee": "62,000원/월",
+   "fee_extra": null,
+   "first_seen": "2026-12-22",
+   "group": "길치문화체육센터 접수",
+   "gu": "",
+   "id": "djsiseol:DJSISEOL18:00056:0",
+   "note": "매달 이어지는 강습. 매달 접수(날짜는 시설 공지 확인)",
+   "org": "길치문화체육센터",
+   "org_type": "sports",
+   "place": null,
+   "rolling": false,
+   "schedule": [
+    {
+     "days": [
+      1,
+      3,
+      5
+     ],
+     "end": "14:50",
+     "label": null,
+     "start": "14:00"
+    }
+   ],
+   "schedule_text": "회화(미술)",
+   "sessions": null,
+   "source": "djsiseol",
+   "source_name": "대전시설관리공단 체육시설(한밭수영장·국민생활관 등)",
+   "start": "2027-01-01",
+   "target_text": "성인",
+   "title": "회화 미술",
+   "url": "https://www.djsiseol.or.kr/res/www/1"
+  },
+  {
    "address": "대전 유성구 와룡로 149",
    "apply_end": "2026-12-22",
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "300명(현재 93명)",
+   "capacity": "300명(현재 182명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8771,7 +8841,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "20명(현재 19명)",
+   "capacity": "20명(현재 23명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8824,7 +8894,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "20명(현재 10명)",
+   "capacity": "20명(현재 14명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8876,7 +8946,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "20명(현재 21명)",
+   "capacity": "20명(현재 27명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8928,7 +8998,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "20명(현재 28명)",
+   "capacity": "20명(현재 33명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -8981,7 +9051,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "20명(현재 10명)",
+   "capacity": "20명(현재 16명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -9033,7 +9103,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "20명(현재 32명)",
+   "capacity": "20명(현재 39명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -9137,7 +9207,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "20명(현재 35명)",
+   "capacity": "20명(현재 42명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -9189,7 +9259,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "20명(현재 3명)",
+   "capacity": "20명(현재 8명)",
    "category": "영어·외국어",
    "cond": {
     "ages": null,
@@ -9241,7 +9311,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "kids",
-   "capacity": "20명(현재 1명)",
+   "capacity": "20명(현재 4명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -9293,7 +9363,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "20명(현재 15명)",
+   "capacity": "20명(현재 20명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -9346,7 +9416,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "20명(현재 1명)",
+   "capacity": "20명(현재 5명)",
    "category": "음악",
    "cond": {
     "ages": null,
@@ -9383,7 +9453,7 @@
      "start": "09:30"
     }
    ],
-   "schedule_text": "■통기타(화목):오후,2개월",
+   "schedule_text": "■통기타(화목):오전,2개월",
    "sessions": null,
    "source": "djsiseol",
    "source_name": "대전시설관리공단 체육시설(한밭수영장·국민생활관 등)",
@@ -9398,7 +9468,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "20명(현재 6명)",
+   "capacity": "20명(현재 10명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -9449,7 +9519,7 @@
    "apply_method": "추첨(짝수 달 20~22일)",
    "apply_start": "2026-12-20",
    "audience": "all",
-   "capacity": "20명(현재 2명)",
+   "capacity": "20명(현재 7명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -9462,7 +9532,7 @@
    },
    "dates": [],
    "end": "2027-02-28",
-   "fee": "42,000~80,000원/월",
+   "fee": "54,000원/월",
    "fee_extra": null,
    "first_seen": "2026-12-18",
    "group": "구즉문화센터 추첨 신청",
@@ -9513,7 +9583,7 @@
    },
    "dates": [],
    "end": "2027-02-28",
-   "fee": "80,000원/월",
+   "fee": "54,000원/월",
    "fee_extra": null,
    "first_seen": "2026-12-18",
    "group": "구즉문화센터 추첨 신청",
@@ -9695,112 +9765,6 @@
    "target_text": "초등학생(키 130cm 이상)",
    "title": "푸른물결 초급반 수영교실",
    "url": "http://dsecc.djsch.kr/djsecc/lm/appl/fInfo.do?lectInfoSn=9792&mi=1115"
-  },
-  {
-   "address": "대전 중구 동서대로 1360",
-   "apply_end": "2026-11-30T18:00",
-   "apply_method": "추첨",
-   "apply_start": "2026-11-23T10:00",
-   "capacity": "12명",
-   "category": "생태·자연",
-   "cond": {
-    "ages": null,
-    "birth": null,
-    "gender": "any",
-    "grades": {
-     "from": "초1",
-     "to": "초4",
-     "year": 2026
-    },
-    "none": false,
-    "residence": [],
-    "unclear": null
-   },
-   "dates": [],
-   "end": "2026-12-14",
-   "fee": "무료",
-   "fee_extra": "재료비 전액 무료",
-   "first_seen": "2026-12-12",
-   "gu": "중구",
-   "id": "dsecc:9940:0",
-   "lat": 36.328222,
-   "lng": 127.403611,
-   "note": "수업 후 초1~3은 보호자가 직접 인솔해야 하며, 초4는 보호자 사전동의하에 자율 이동이 가능합니다.",
-   "org": "대전학생교육문화원",
-   "org_type": "lifelong",
-   "place": "1강좌실",
-   "rolling": false,
-   "schedule": [
-    {
-     "days": [
-      1
-     ],
-     "end": "17:00",
-     "label": null,
-     "start": "15:30"
-    }
-   ],
-   "schedule_text": "2026/12/07 ~ 2026/12/14 월 15:30 ~ 17:00",
-   "sessions": 2,
-   "source": "dsecc",
-   "source_name": "대전학생교육문화원",
-   "start": "2026-12-07",
-   "target_text": "초1~4, 12명",
-   "title": "겨울 자연을 담은 원예교실",
-   "url": "http://dsecc.djsch.kr/djsecc/lm/appl/fInfo.do?lectInfoSn=9940&mi=1115"
-  },
-  {
-   "address": "대전 중구 동서대로 1360",
-   "apply_end": "2026-11-30T18:00",
-   "apply_method": "추첨",
-   "apply_start": "2026-11-23T10:00",
-   "capacity": "12명",
-   "category": "미술·공예",
-   "cond": {
-    "ages": null,
-    "birth": null,
-    "gender": "any",
-    "grades": {
-     "from": "초3",
-     "to": "초6",
-     "year": 2026
-    },
-    "none": false,
-    "residence": [],
-    "unclear": null
-   },
-   "dates": [],
-   "end": "2026-12-14",
-   "fee": "무료",
-   "fee_extra": "재료비 전액 무료",
-   "first_seen": "2026-12-12",
-   "gu": "중구",
-   "id": "dsecc:9961:0",
-   "lat": 36.328222,
-   "lng": 127.403611,
-   "note": "수업 후 초3은 보호자가 직접 인솔해야 하며, 초4~6은 보호자 사전동의하에 자율 이동이 가능합니다.",
-   "org": "대전학생교육문화원",
-   "org_type": "lifelong",
-   "place": "2강좌실",
-   "rolling": false,
-   "schedule": [
-    {
-     "days": [
-      1
-     ],
-     "end": "17:00",
-     "label": null,
-     "start": "15:30"
-    }
-   ],
-   "schedule_text": "2026/12/07 ~ 2026/12/14 월 15:30 ~ 17:00",
-   "sessions": 2,
-   "source": "dsecc",
-   "source_name": "대전학생교육문화원",
-   "start": "2026-12-07",
-   "target_text": "초3~6, 12명",
-   "title": "색과 빛으로 만드는 겨울 공예",
-   "url": "http://dsecc.djsch.kr/djsecc/lm/appl/fInfo.do?lectInfoSn=9961&mi=1115"
   },
   {
    "address": "대전 서구 신갈마로155번길 38",
@@ -15502,57 +15466,6 @@
   {
    "address": "",
    "apply_end": "2026-12-10T18:00",
-   "apply_method": "OK예약서비스 인터넷 접수·추첨",
-   "apply_start": "2026-12-03T09:00",
-   "capacity": null,
-   "category": "체육·놀이",
-   "cond": {
-    "ages": null,
-    "birth": null,
-    "gender": "any",
-    "grades": null,
-    "none": false,
-    "residence": [
-     "대전"
-    ],
-    "unclear": "참여 가능한 자녀의 나이·학년과 가족 구성 조건이 명시되지 않았습니다."
-   },
-   "dates": [],
-   "end": "2027-03-26",
-   "fee": "30,000",
-   "fee_extra": "재료비는 수강료와 별도이며 재료비는 변경될 수 있습니다.",
-   "first_seen": "2026-12-12",
-   "gu": "서구",
-   "id": "okr:17477-38787:0",
-   "lat": 36.333051,
-   "lng": 127.371285,
-   "note": "목록 시간이 00:00~00:00으로 표시돼 실제 수업 시각을 확인할 수 없습니다.",
-   "org": "여성가족원(본원)",
-   "org_type": "etc",
-   "place": "여성가족원(본원)",
-   "rolling": false,
-   "schedule": [
-    {
-     "days": [
-      5
-     ],
-     "end": null,
-     "label": null,
-     "start": null
-    }
-   ],
-   "schedule_text": "(금) (00:00 ~ 00:00)",
-   "sessions": null,
-   "source": "okr",
-   "source_name": "대전시 OK예약(서구·유성구 강좌)",
-   "start": "2027-01-08",
-   "target_text": "대전 시민(주민등록상 거주지) 신청 가능(타지역 불가)",
-   "title": "가족이함께하는보드게임",
-   "url": "https://www.daejeon.go.kr/okr2019/eduRsvtList.do?menuSeq=8101"
-  },
-  {
-   "address": "",
-   "apply_end": "2026-12-10T18:00",
    "apply_method": "인터넷 접수·추첨",
    "apply_start": "2026-12-03T09:00",
    "audience": "all",
@@ -18531,6 +18444,216 @@
    "url": "https://www.daejeon.go.kr/okr2019/eduRsvtList.do?menuSeq=8101"
   },
   {
+   "address": "",
+   "apply_end": "2027-01-15T18:00",
+   "apply_method": "인터넷 선착순",
+   "apply_start": "2026-12-23T09:00",
+   "audience": "all",
+   "capacity": null,
+   "category": "미술·공예",
+   "cond": {
+    "ages": null,
+    "birth": null,
+    "gender": "any",
+    "grades": null,
+    "none": false,
+    "residence": [
+     "대전"
+    ],
+    "unclear": "대상 연령이 명시되지 않았습니다."
+   },
+   "dates": [],
+   "end": "2027-03-24",
+   "fee": "30,000",
+   "fee_extra": "재료비는 수강료와 별도이며 재료비는 변경될 수 있습니다. (강사에게 직접 문의)",
+   "first_seen": "2026-12-22",
+   "gu": "서구",
+   "id": "okr:17749-39239:0",
+   "lat": 36.333051,
+   "lng": 127.371285,
+   "note": "본인 명의로 신청하고 접수 당일 자정까지 결제해야 합니다.",
+   "org": "여성가족원(본원)",
+   "org_type": "etc",
+   "place": "여성가족원(본원)",
+   "rolling": false,
+   "schedule": [
+    {
+     "days": [
+      1,
+      3
+     ],
+     "end": null,
+     "label": null,
+     "start": null
+    }
+   ],
+   "schedule_text": "2027-01-04 ~ 2027-03-24 (월,수) (00:00 ~ 00:00)",
+   "sessions": null,
+   "source": "okr",
+   "source_name": "대전시 OK예약(서구·유성구 강좌)",
+   "start": "2027-01-04",
+   "target_text": "대전 시민(주민등록상 거주지) 신청 가능(타지역 불가)",
+   "title": "아동복",
+   "url": "https://www.daejeon.go.kr/okr2019/eduRsvtList.do?menuSeq=8101"
+  },
+  {
+   "address": "",
+   "apply_end": "2027-01-15T18:00",
+   "apply_method": "인터넷 선착순",
+   "apply_start": "2026-12-23T09:00",
+   "audience": "all",
+   "capacity": null,
+   "category": "체육·놀이",
+   "cond": {
+    "ages": null,
+    "birth": null,
+    "gender": "any",
+    "grades": null,
+    "none": false,
+    "residence": [
+     "대전"
+    ],
+    "unclear": "참여 가능 연령과 가족 동반 요건이 명시되지 않았습니다."
+   },
+   "dates": [],
+   "end": "2027-03-26",
+   "fee": "30,000원",
+   "fee_extra": "재료비는 수강료와 별도이며 재료비는 변경될 수 있습니다. (강사에게 직접 문의)",
+   "first_seen": "2026-12-22",
+   "gu": "서구",
+   "id": "okr:17781-39271:0",
+   "lat": 36.333051,
+   "lng": 127.371285,
+   "note": "본인 명의로 신청하고 접수 당일 자정까지 결제해야 합니다.",
+   "org": "여성가족원(본원)",
+   "org_type": "etc",
+   "place": "여성가족원(본원), 대전광역시 서구 배재로 181",
+   "rolling": false,
+   "schedule": [
+    {
+     "days": [
+      5
+     ],
+     "end": null,
+     "label": null,
+     "start": null
+    }
+   ],
+   "schedule_text": "2027-01-08 ~ 2027-03-26 (금) (00:00 ~ 00:00)",
+   "sessions": null,
+   "source": "okr",
+   "source_name": "대전시 OK예약(서구·유성구 강좌)",
+   "start": "2027-01-08",
+   "target_text": "대전 시민(주민등록상 거주지) 신청 가능(타지역 불가)",
+   "title": "가족이함께하는보드게임",
+   "url": "https://www.daejeon.go.kr/okr2019/eduRsvtList.do?menuSeq=8101"
+  },
+  {
+   "address": "",
+   "apply_end": "2027-01-15T18:00",
+   "apply_method": "OK예약서비스 인터넷 선착순",
+   "apply_start": "2026-12-23T09:00",
+   "audience": "all",
+   "capacity": null,
+   "category": "기타",
+   "cond": {
+    "ages": null,
+    "birth": null,
+    "gender": "any",
+    "grades": null,
+    "none": false,
+    "residence": [
+     "대전"
+    ],
+    "unclear": "연령 조건이 명시되지 않아 어린이·청소년 신청 가능 여부는 확인되지 않습니다."
+   },
+   "dates": [],
+   "end": "2027-03-24",
+   "fee": "30,000",
+   "fee_extra": "재료비는 수강료와 별도이며 재료비는 변경될 수 있습니다. (강사에게 직접 문의)",
+   "first_seen": "2026-12-22",
+   "gu": "서구",
+   "id": "okr:17791-39281:0",
+   "lat": 36.333051,
+   "lng": 127.371285,
+   "note": "본인 명의로 신청하고 접수 당일 자정까지 결제해야 합니다. 목록에 수업 시간이 00:00 ~ 00:00으로 표시되어 실제 시간은 확인되지 않습니다.",
+   "org": "여성가족원(본원)",
+   "org_type": "etc",
+   "place": "여성가족원(본원), 대전광역시 서구 배재로 181",
+   "rolling": false,
+   "schedule": [
+    {
+     "days": [
+      1,
+      3
+     ],
+     "end": null,
+     "label": null,
+     "start": null
+    }
+   ],
+   "schedule_text": "2027-01-04 ~ 2027-03-24 (월,수) (00:00 ~ 00:00)",
+   "sessions": null,
+   "source": "okr",
+   "source_name": "대전시 OK예약(서구·유성구 강좌)",
+   "start": "2027-01-04",
+   "target_text": "대전 시민(주민등록상 거주지) 신청 가능(타지역 불가)",
+   "title": "우리가족헤어스타일",
+   "url": "https://www.daejeon.go.kr/okr2019/eduRsvtList.do?menuSeq=8101"
+  },
+  {
+   "address": "",
+   "apply_end": "2027-01-15T18:00",
+   "apply_method": "인터넷 선착순",
+   "apply_start": "2026-12-23T09:00",
+   "audience": "all",
+   "capacity": null,
+   "category": "기타",
+   "cond": {
+    "ages": null,
+    "birth": null,
+    "gender": "any",
+    "grades": null,
+    "none": false,
+    "residence": [
+     "대전"
+    ],
+    "unclear": "공고에 연령 조건이 명시되지 않아 미성년자 신청 가능 여부는 확인되지 않습니다."
+   },
+   "dates": [],
+   "end": "2027-03-26",
+   "fee": "30,000원",
+   "fee_extra": "재료비는 수강료와 별도이며 재료비는 변경될 수 있습니다. (강사에게 직접 문의)",
+   "first_seen": "2026-12-22",
+   "gu": "서구",
+   "id": "okr:17792-39282:0",
+   "lat": 36.333051,
+   "lng": 127.371285,
+   "note": "본인 명의로 신청하고 접수 당일 자정까지 결제해야 합니다.",
+   "org": "여성가족원(본원)",
+   "org_type": "etc",
+   "place": "여성가족원(본원), 대전광역시 서구 배재로 181",
+   "rolling": false,
+   "schedule": [
+    {
+     "days": [
+      5
+     ],
+     "end": null,
+     "label": null,
+     "start": null
+    }
+   ],
+   "schedule_text": "2027-01-08 ~ 2027-03-26 (금) (00:00 ~ 00:00)",
+   "sessions": null,
+   "source": "okr",
+   "source_name": "대전시 OK예약(서구·유성구 강좌)",
+   "start": "2027-01-08",
+   "target_text": "대전 시민(주민등록상 거주지) 신청 가능(타지역 불가)",
+   "title": "가족건강경락마사지",
+   "url": "https://www.daejeon.go.kr/okr2019/eduRsvtList.do?menuSeq=8101"
+  },
+  {
    "address": "대전 서구 둔산대로 201",
    "apply_end": "2026-12-23T23:59",
    "apply_method": "인터넷 선착순(정원 70%) · 24일~말일 현장",
@@ -20627,7 +20750,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 34명",
+   "capacity": "2개 반 정원 34명(현재 5명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -20692,7 +20815,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 26명",
+   "capacity": "2개 반 정원 26명(현재 4명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -20757,7 +20880,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 35명",
+   "capacity": "2개 반 정원 35명(현재 8명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -20822,7 +20945,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 60명",
+   "capacity": "2개 반 정원 60명(현재 22명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -20887,7 +21010,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "13명",
+   "capacity": "13명(현재 2명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -20941,7 +21064,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "12명",
+   "capacity": "12명(현재 2명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -20995,7 +21118,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 59명",
+   "capacity": "3개 반 정원 59명(현재 14명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21071,7 +21194,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 49명",
+   "capacity": "2개 반 정원 49명(현재 25명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21136,7 +21259,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 72명",
+   "capacity": "3개 반 정원 72명(현재 34명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21212,7 +21335,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 20명",
+   "capacity": "2개 반 정원 20명(현재 1명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21277,7 +21400,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 25명",
+   "capacity": "2개 반 정원 25명(현재 4명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21342,7 +21465,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 25명",
+   "capacity": "2개 반 정원 25명(현재 2명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21407,7 +21530,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "13명",
+   "capacity": "13명(현재 2명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21460,7 +21583,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "4명",
+   "capacity": "4명(현재 2명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21513,7 +21636,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "5명",
+   "capacity": "5명(현재 1명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21566,7 +21689,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "9명",
+   "capacity": "9명(현재 6명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21619,7 +21742,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "20명",
+   "capacity": "20명(현재 16명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21672,7 +21795,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 50명",
+   "capacity": "2개 반 정원 50명(현재 19명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21737,7 +21860,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 25명",
+   "capacity": "2개 반 정원 25명(현재 9명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21802,7 +21925,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "30명",
+   "capacity": "30명(현재 12명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21856,7 +21979,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 60명",
+   "capacity": "2개 반 정원 60명(현재 18명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21921,7 +22044,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 90명(현재 9명)",
+   "capacity": "3개 반 정원 90명(현재 30명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -21997,7 +22120,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명",
+   "capacity": "15명(현재 5명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -22051,7 +22174,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 60명",
+   "capacity": "2개 반 정원 60명(현재 22명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -22186,7 +22309,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "all",
-   "capacity": "50명",
+   "capacity": "50명(현재 33명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -22508,7 +22631,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "30명(현재 1명)",
+   "capacity": "30명(현재 2명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -22914,7 +23037,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "7개 반 정원 210명(현재 2명)",
+   "capacity": "7개 반 정원 210명(현재 3명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -23583,7 +23706,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "500명(현재 151명)",
+   "capacity": "500명(현재 150명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24219,7 +24342,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "25명",
+   "capacity": "25명(현재 4명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24272,7 +24395,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "25명(현재 1명)",
+   "capacity": "25명(현재 2명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24325,7 +24448,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "25명",
+   "capacity": "25명(현재 4명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24378,7 +24501,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "25명(현재 1명)",
+   "capacity": "25명(현재 6명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24431,7 +24554,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "25명(현재 1명)",
+   "capacity": "25명(현재 11명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24484,7 +24607,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "25명(현재 7명)",
+   "capacity": "25명(현재 19명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24537,7 +24660,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 75명(현재 1명)",
+   "capacity": "3개 반 정원 75명(현재 6명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24610,7 +24733,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 75명(현재 1명)",
+   "capacity": "3개 반 정원 75명(현재 19명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24683,7 +24806,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 75명(현재 3명)",
+   "capacity": "3개 반 정원 75명(현재 14명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24756,7 +24879,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 75명(현재 5명)",
+   "capacity": "3개 반 정원 75명(현재 46명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24829,7 +24952,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 50명(현재 12명)",
+   "capacity": "2개 반 정원 50명(현재 36명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24892,7 +25015,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 50명(현재 8명)",
+   "capacity": "2개 반 정원 50명(현재 35명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -24955,7 +25078,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "25명(현재 4명)",
+   "capacity": "25명(현재 17명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -25008,7 +25131,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "25명(현재 6명)",
+   "capacity": "25명(현재 14명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -25061,7 +25184,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "kids",
-   "capacity": "25명",
+   "capacity": "25명(현재 7명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -25114,7 +25237,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 50명(현재 2명)",
+   "capacity": "2개 반 정원 50명(현재 7명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -25177,7 +25300,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 50명(현재 6명)",
+   "capacity": "2개 반 정원 50명(현재 18명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -25240,7 +25363,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 50명",
+   "capacity": "2개 반 정원 50명(현재 8명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -25303,7 +25426,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 50명(현재 6명)",
+   "capacity": "2개 반 정원 50명(현재 18명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -25366,7 +25489,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 50명(현재 5명)",
+   "capacity": "2개 반 정원 50명(현재 14명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -25429,7 +25552,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 50명(현재 3명)",
+   "capacity": "2개 반 정원 50명(현재 21명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -25492,7 +25615,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명",
+   "capacity": "15명(현재 1명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -25601,7 +25724,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 12명",
+   "capacity": "2개 반 정원 12명(현재 1명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -25662,7 +25785,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "6명",
+   "capacity": "6명(현재 1명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -25766,7 +25889,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 18명",
+   "capacity": "3개 반 정원 18명(현재 1명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -26004,7 +26127,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "1000명(현재 435명)",
+   "capacity": "1000명(현재 444명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -26061,7 +26184,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "30명(현재 1명)",
+   "capacity": "30명(현재 7명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -26173,7 +26296,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "kids",
-   "capacity": "1000명",
+   "capacity": "1000명(현재 1명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -26230,7 +26353,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "1000명(현재 157명)",
+   "capacity": "1000명(현재 163명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -26287,7 +26410,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "23명",
+   "capacity": "23명(현재 7명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -26391,7 +26514,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 18명",
+   "capacity": "3개 반 정원 18명(현재 8명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -26461,7 +26584,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 18명(현재 1명)",
+   "capacity": "3개 반 정원 18명(현재 2명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -26592,7 +26715,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "kids",
-   "capacity": "20명",
+   "capacity": "20명(현재 1명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -26748,7 +26871,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "kids",
-   "capacity": "20명",
+   "capacity": "20명(현재 1명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -26800,7 +26923,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명",
+   "capacity": "15명(현재 3명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -27007,7 +27130,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명(현재 1명)",
+   "capacity": "15명(현재 2명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -27215,7 +27338,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "kids",
-   "capacity": "2개 반 정원 40명",
+   "capacity": "2개 반 정원 40명(현재 2명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -27274,7 +27397,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "65명(현재 2명)",
+   "capacity": "65명(현재 9명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -27327,7 +27450,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "kids",
-   "capacity": "3개 반 정원 75명(현재 2명)",
+   "capacity": "3개 반 정원 75명(현재 14명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -27502,7 +27625,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명(현재 1명)",
+   "capacity": "15명(현재 2명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -27621,7 +27744,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "kids",
-   "capacity": "2개 반 정원 20명(현재 7명)",
+   "capacity": "2개 반 정원 20명(현재 10명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -27755,7 +27878,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "kids",
-   "capacity": "2개 반 정원 20명(현재 2명)",
+   "capacity": "2개 반 정원 20명(현재 4명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -27889,7 +28012,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "kids",
-   "capacity": "2개 반 정원 20명",
+   "capacity": "2개 반 정원 20명(현재 1명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -28720,7 +28843,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": null,
+   "capacity": "7명",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -28774,7 +28897,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명(현재 2명)",
+   "capacity": "8명(현재 4명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -28828,7 +28951,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 60명(현재 32명)",
+   "capacity": "2개 반 정원 60명(현재 41명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -28893,7 +29016,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명(현재 3명)",
+   "capacity": "15명(현재 4명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -28947,7 +29070,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 60명(현재 41명)",
+   "capacity": "2개 반 정원 60명(현재 46명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29012,7 +29135,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 92명(현재 67명)",
+   "capacity": "2개 반 정원 92명(현재 81명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29131,7 +29254,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명(현재 5명)",
+   "capacity": "15명(현재 9명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29185,7 +29308,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명(현재 3명)",
+   "capacity": "15명(현재 4명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29239,7 +29362,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "4개 반 정원 85명(현재 10명)",
+   "capacity": "4개 반 정원 85명(현재 18명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29326,7 +29449,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "4개 반 정원 55명(현재 12명)",
+   "capacity": "4개 반 정원 55명(현재 17명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29413,7 +29536,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 60명(현재 30명)",
+   "capacity": "3개 반 정원 60명(현재 36명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29489,7 +29612,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 55명(현재 20명)",
+   "capacity": "3개 반 정원 55명(현재 24명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29565,7 +29688,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "4개 반 정원 165명(현재 97명)",
+   "capacity": "4개 반 정원 165명(현재 114명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29652,7 +29775,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "teen",
-   "capacity": "35명(현재 6명)",
+   "capacity": "35명(현재 10명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29705,7 +29828,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "teen",
-   "capacity": "35명(현재 2명)",
+   "capacity": "35명(현재 6명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29758,7 +29881,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "teen",
-   "capacity": "2개 반 정원 70명(현재 2명)",
+   "capacity": "2개 반 정원 70명(현재 3명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29819,7 +29942,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "4개 반 정원 90명(현재 60명)",
+   "capacity": "4개 반 정원 90명(현재 73명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29906,7 +30029,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "30명(현재 12명)",
+   "capacity": "30명(현재 16명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -29960,7 +30083,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명(현재 3명)",
+   "capacity": "15명(현재 5명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30014,7 +30137,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "12명(현재 4명)",
+   "capacity": "12명(현재 5명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30122,7 +30245,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명(현재 7명)",
+   "capacity": "15명(현재 10명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30176,7 +30299,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "8명(현재 1명)",
+   "capacity": "8명(현재 2명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30230,7 +30353,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명(현재 1명)",
+   "capacity": "15명(현재 3명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30284,7 +30407,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명(현재 2명)",
+   "capacity": "15명(현재 4명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30338,7 +30461,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 90명(현재 38명)",
+   "capacity": "3개 반 정원 90명(현재 50명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30414,7 +30537,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "3개 반 정원 129명(현재 48명)",
+   "capacity": "3개 반 정원 129명(현재 78명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30490,7 +30613,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 60명(현재 15명)",
+   "capacity": "2개 반 정원 60명(현재 21명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30555,7 +30678,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 30명(현재 13명)",
+   "capacity": "2개 반 정원 30명(현재 20명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30620,7 +30743,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 60명(현재 32명)",
+   "capacity": "2개 반 정원 60명(현재 42명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30685,7 +30808,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 30명(현재 11명)",
+   "capacity": "2개 반 정원 30명(현재 16명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30750,7 +30873,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 200명(현재 153명)",
+   "capacity": "2개 반 정원 200명(현재 182명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30813,7 +30936,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "2개 반 정원 200명(현재 32명)",
+   "capacity": "2개 반 정원 200명(현재 34명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -30876,7 +30999,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "30명(현재 20명)",
+   "capacity": "30명(현재 25명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -31036,7 +31159,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명(현재 3명)",
+   "capacity": "15명(현재 7명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -31090,7 +31213,7 @@
    "apply_method": "온라인 반별 선착순(신규 25일~말일)",
    "apply_start": "2026-12-25",
    "audience": "adult",
-   "capacity": "15명(현재 6명)",
+   "capacity": "15명(현재 7명)",
    "category": "체육·놀이",
    "cond": {
     "ages": null,
@@ -32079,59 +32202,6 @@
   },
   {
    "address": "",
-   "apply_end": "2026-10-11T23:00",
-   "apply_method": null,
-   "apply_start": "2026-09-22T10:00",
-   "capacity": "20명",
-   "category": "과학",
-   "cond": {
-    "ages": null,
-    "birth": null,
-    "gender": "any",
-    "grades": {
-     "from": "초2",
-     "to": "초6",
-     "year": null
-    },
-    "none": false,
-    "residence": [],
-    "unclear": null
-   },
-   "dates": [],
-   "end": "2026-12-14",
-   "fee": null,
-   "fee_extra": "재료비: 50,000원(수급자 및 차상위계층 면제)",
-   "first_seen": "2026-12-12",
-   "gu": "서구",
-   "id": "seogu_lib:wolpyeonglib:LEC_000000004763:0",
-   "lat": 36.357103,
-   "lng": 127.372208,
-   "note": "재료비는 환불할 수 없으나 수업에 사용할 예정인 재료는 받을 수 있습니다.",
-   "org": "서구 월평도서관",
-   "org_type": "library",
-   "place": "월평도서관 3층 문화교실 2",
-   "rolling": false,
-   "schedule": [
-    {
-     "days": [
-      1
-     ],
-     "end": "17:10",
-     "label": null,
-     "start": "16:10"
-    }
-   ],
-   "schedule_text": "10. 12. (월) ~ 12. 14. (월) 16:10 ~ 17:10 / 10회",
-   "sessions": 10,
-   "source": "seogu_lib",
-   "source_name": "서구 구립도서관 5곳",
-   "start": "2026-10-12",
-   "target_text": "초등 2~6학년 20명",
-   "title": "생활과학교실 4기",
-   "url": "https://www.seogu.go.kr/library/wolpyeonglib/contents/learning/lib/02/lib.02.001.motion?bmode=detail&lecId=LEC_000000004763&mnucd=MENU0600030"
-  },
-  {
-   "address": "",
    "apply_end": "2027-01-15T23:00",
    "apply_method": null,
    "apply_start": "2026-12-16T10:00",
@@ -32322,7 +32392,7 @@
    "id": "seogu_lifelong:LEC_000000016737:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 개인 통기타 지참. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민(타구민 포함) 선착순, 홈페이지·방문 접수. 개인 통기타 지참. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실 / 갈마복합커뮤니티센터 평생학습관",
@@ -32342,14 +32412,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "(야간)통기타",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016737&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 접수 후 추첨",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -32372,7 +32442,7 @@
    "id": "seogu_lifelong:LEC_000000016738:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "준비물은 필기도구. 자격증 응시료 60,000원, 발급비 20,000원. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민(타구민 포함) 선착순, 홈페이지·방문 접수. 준비물 필기도구. 자격증 응시료 60,000원, 발급비 20,000원. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실2 / 갈마복합커뮤니티센터 평생학습원",
@@ -32392,14 +32462,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "동화구연지도사(3h)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016738&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 접수 후 추첨",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -32427,10 +32497,10 @@
    "id": "seogu_lifelong:LEC_000000016739:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "준비물은 아령, 풍선. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민(타구민 포함) 선착순, 홈페이지·방문 접수. 준비물 아령, 풍선. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
-   "place": "1층 무용실 / 갈마복합커뮤니티센터 평생학습원",
+   "place": "1층 무용실 / 갈마복합커뮤니티센터 평생학습관",
    "rolling": false,
    "schedule": [
     {
@@ -32447,7 +32517,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-08",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n시니어 건강체조(만65세 이상)\n대전광역시 서구민",
    "title": "시니어 건강체조(만65세 이상)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016739&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -32477,7 +32547,7 @@
    "id": "seogu_lifelong:LEC_000000016740:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 대상 홈페이지·방문 선착순. 기존 네일 재료를 사용할 수 있습니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "네일기본재료는 개별 준비하며 기존 재료도 사용 가능. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실2 / 갈마복합커뮤니티센터 평생학습원",
@@ -32497,7 +32567,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "셀프 네일아트",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016740&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -32527,7 +32597,7 @@
    "id": "seogu_lifelong:LEC_000000016741:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 대상 홈페이지·방문 선착순. 팬플루트가 없으면 강사와 상담 후 구입 가능합니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "팬플루트가 없으면 강사 상담 후 구입 가능. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실 / 갈마복합커뮤니티센터 평생학습관",
@@ -32547,7 +32617,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
-   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "팬플루트",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016741&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -32577,7 +32647,7 @@
    "id": "seogu_lifelong:LEC_000000016742:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실3 / 갈마복합커뮤니티센터 평생학습관",
@@ -32597,7 +32667,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "프랑스 자수",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016742&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -32627,7 +32697,7 @@
    "id": "seogu_lifelong:LEC_000000016743:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "안드로이드 스마트폰 필수(아이폰 불가). 부대비용란은 ‘0’, 교재비는 ‘추후 공지’로 기재. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "안드로이드 스마트폰 필수. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -32647,7 +32717,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나 / 대전광역시 서구민 / 안드로이드 기반 핸드폰만 신청 및 참여 가능합니다.",
+   "target_text": "성인 누구나\n대전광역시 서구민\n안드로이드 기반 핸드폰만 신청 및 참여 가능합니다.",
    "title": "실전 스마트폰",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016743&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -32677,7 +32747,7 @@
    "id": "seogu_lifelong:LEC_000000016744:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 대상 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실1 / 갈마복합커뮤니티센터 평생학습관",
@@ -32697,7 +32767,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "셀프 건강지압(이론)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016744&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -32720,14 +32790,14 @@
    },
    "dates": [],
    "end": "2027-03-11",
-   "fee": "30,000원",
+   "fee": "25,000원",
    "fee_extra": "150,000(재료비)(인원수에 따라 조정 가능)",
    "first_seen": "2026-12-12",
    "gu": "서구",
    "id": "seogu_lifelong:LEC_000000016745:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 요리실 / 갈마복합커뮤니티센터 평생학습관",
@@ -32747,7 +32817,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "전통음식 만들기 (3H) (10주과정)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016745&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -32777,7 +32847,7 @@
    "id": "seogu_lifelong:LEC_000000016746:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "재료비·교재비는 강의 시작 시 별도 납부. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실 / 갈마복합커뮤니티센터 평생학습관",
@@ -32797,7 +32867,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "성악",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016746&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -32827,7 +32897,7 @@
    "id": "seogu_lifelong:LEC_000000016747:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실3",
@@ -32847,7 +32917,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "우리가족 셀프 헤어컷(3H)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016747&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -32877,7 +32947,7 @@
    "id": "seogu_lifelong:LEC_000000016748:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실3 / 갈마복합커뮤니티센터 평생학습관",
@@ -32897,7 +32967,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-08",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "소잉 베이직 클래스",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016748&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -32927,7 +32997,7 @@
    "id": "seogu_lifelong:LEC_000000016750:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "교재와 필기도구를 준비합니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00 대전시민 대상 홈페이지·방문 선착순이며, 준비물은 스피킹 중국어 STEP1(최신개정)과 필기도구입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실1 / 갈마복합커뮤니티센터 평생학습관",
@@ -32947,7 +33017,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "생활 중국어",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016750&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33027,7 +33097,7 @@
    "id": "seogu_lifelong:LEC_000000016752:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "클래식 기타를 준비합니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00 대전시민 대상 홈페이지·방문 선착순이며, 준비물은 클래식 기타입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실 / 갈마복합커뮤니티센터 평생학습관",
@@ -33047,7 +33117,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "클래식 기타",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016752&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33070,14 +33140,14 @@
    },
    "dates": [],
    "end": "2027-03-11",
-   "fee": "30,000원",
+   "fee": "25,000원",
    "fee_extra": "120,000원(10주 전체 재료비)",
    "first_seen": "2026-12-12",
    "gu": "서구",
    "id": "seogu_lifelong:LEC_000000016753:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "앞치마, 행주, 용기를 준비합니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00 대전시민 대상 홈페이지·방문 선착순이며, 준비물은 앞치마, 행주, 용기입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 요리실 / 갈마복합커뮤니티센터 평생학습관",
@@ -33097,14 +33167,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
-   "title": "홈 베이킹",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "title": "홈 베이킹 (3H) (10주과정)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016753&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -33127,7 +33197,7 @@
    "id": "seogu_lifelong:LEC_000000016754:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 대상 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00 대전시민 대상 홈페이지·방문 선착순이며, 준비물은 편한 복장과 실내용 운동화입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -33148,7 +33218,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
-   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "라인댄스(월·수)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016754&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33178,7 +33248,7 @@
    "id": "seogu_lifelong:LEC_000000016755:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "주차장이 협소해 대중교통 이용을 안내합니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00 대전시민 대상 홈페이지·방문 선착순이며, 도서관 주차장이 협소해 대중교통 이용을 안내합니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "둔산도서관 2층 문화행사실",
@@ -33198,8 +33268,8 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
-   "title": "영화 속 클래식 음악",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "title": "(야간) 영화 속 클래식 음악",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016755&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -33211,7 +33281,12 @@
    "capacity": "8명",
    "category": "음악",
    "cond": {
-    "ages": null,
+    "ages": {
+     "as_of": null,
+     "kind": "만",
+     "max": 18,
+     "min": 8
+    },
     "birth": null,
     "gender": "any",
     "grades": {
@@ -33226,13 +33301,13 @@
    "dates": [],
    "end": "2027-04-03",
    "fee": "30,000원",
-   "fee_extra": "12,000원(교재비), 2~30만원(바이올린)",
+   "fee_extra": "12,000원(교재비), 2~30만원(바이올린)\n-재료비 : 20~30만원 - 바이올린(개별 악기구입)",
    "first_seen": "2026-12-12",
    "gu": "서구",
    "id": "seogu_lifelong:LEC_000000016756:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "본인 명의로 신청하고 첫 시간에 신분증을 확인합니다. A타임(10:00~10:40)과 B타임(10:50~11:30)에 4명씩 나눠 운영할 수 있습니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "4명씩 분반할 수 있으며 바이올린 비용은 부대비용란과 기타란의 표기가 다릅니다. 미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실",
@@ -33245,21 +33320,37 @@
      "end": "11:30",
      "label": null,
      "start": "10:00"
+    },
+    {
+     "days": [
+      6
+     ],
+     "end": "10:40",
+     "label": "A타임(분반 시)",
+     "start": "10:00"
+    },
+    {
+     "days": [
+      6
+     ],
+     "end": "11:30",
+     "label": "B타임(분반 시)",
+     "start": "10:50"
     }
    ],
-   "schedule_text": "토 10:00~11:30",
+   "schedule_text": "토 10:00~11:30 / A타임(10:00~10:40), B타임(10:50~11:30) 인원을 4명씩 나눠 운영할 수 있습니다.",
    "sessions": 12,
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-09",
-   "target_text": "초3~고3 청소년 (만 8~18세) / 대전광역시 서구민",
-   "title": "청소년 바이올린",
+   "target_text": "초3~고3 청소년 (만 8~18세)\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "title": "(주말)청소년 바이올린",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016756&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "15명",
@@ -33282,7 +33373,7 @@
    "id": "seogu_lifelong:LEC_000000016757:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 대상 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00 대전시민 대상 홈페이지·방문 선착순이며, 준비물은 간편복과 실내용 운동화입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -33303,7 +33394,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "점핑체형교정(화·목)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016757&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33333,7 +33424,7 @@
    "id": "seogu_lifelong:LEC_000000016758:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "데생·수채화 도구 개별 준비. 준비가 어려우면 첫날 강사 상담 후 개별 구입. 2차 추가접수는 미달강좌 대상 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 인터넷·방문 선착순. 준비물은 개별 지참하며 준비하지 못한 경우 첫날 강사와 상담 후 개별 구입. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -33353,7 +33444,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-08",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "데생&수채화(3H)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016758&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33364,7 +33455,7 @@
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
-   "category": "기타",
+   "category": "진로·체험",
    "cond": {
     "ages": null,
     "birth": null,
@@ -33377,13 +33468,13 @@
    "dates": [],
    "end": "2027-03-24",
    "fee": "30,000원",
-   "fee_extra": "40,000원(재료비 27,000원, 교재비 13,000원)",
+   "fee_extra": "40,000원(재료비 27,000원, 교재비 13,000원)\n응시료(35,000원), 발급비(31,000원)",
    "first_seen": "2026-12-12",
    "gu": "서구",
    "id": "seogu_lifelong:LEC_000000016760:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "자격증 취득은 8회 이상 출석 및 2공간 이상 정리 전후 사진 제출, 10주차 검정시험, 응시료 35,000원·발급비 31,000원. 2차 추가접수는 미달강좌 대상 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 인터넷·방문 선착순. 자격증 취득에는 8회 이상 출석과 종강일까지 2공간 이상 정리 전후 사진 제출이 필요하며 검정시험은 10주차. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실2",
@@ -33403,7 +33494,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "정리수납 지도사",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016760&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33433,7 +33524,7 @@
    "id": "seogu_lifelong:LEC_000000016761:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 대상 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 인터넷·방문 선착순. 연필, 팔토시, 앞치마 또는 더러워져도 되는 옷, 칼, 휴지, 물티슈 준비. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -33453,7 +33544,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "오일 파스텔",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016761&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33483,7 +33574,7 @@
    "id": "seogu_lifelong:LEC_000000016762:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "편안한 옷 준비. 2차 추가접수는 미달강좌 대상 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 인터넷·방문 선착순. 준비물은 편안한 옷. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -33503,7 +33594,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "(야간) 웰니스 요가",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016762&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33533,7 +33624,7 @@
    "id": "seogu_lifelong:LEC_000000016763:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "노트북 지참 권장. 2차 추가접수는 미달강좌 대상 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 인터넷·방문 선착순. 노트북 지참 권장. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실1",
@@ -33553,7 +33644,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "나만의 에세이 이북 제작",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016763&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33583,7 +33674,7 @@
    "id": "seogu_lifelong:LEC_000000016764:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "첫날 연습용 천 또는 손수건 준비. 2차 추가접수는 미달강좌 대상 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 인터넷·방문 선착순. 첫날 연습용 천 또는 손수건 준비. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실3",
@@ -33603,7 +33694,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "재봉틀 생활소품 제작(3H)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016764&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33633,7 +33724,7 @@
    "id": "seogu_lifelong:LEC_000000016765:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "트레몰로 Ckey 하모니카와 리더스 하모니카 교본 개별 준비. 2차 추가접수는 미달강좌 대상 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 인터넷·방문 선착순. 트레몰로 C키 하모니카와 리더스 하모니카 교본 개별 준비. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실",
@@ -33653,7 +33744,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "하모니카",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016765&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33683,7 +33774,7 @@
    "id": "seogu_lifelong:LEC_000000016766:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 인터넷·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 요리실",
@@ -33703,8 +33794,8 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
-   "title": "홈카페 브런치(3H) (10주과정)",
+   "target_text": "성인 누구나\n대전광역시 서구민",
+   "title": "홈카페 브런치(3H)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016766&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -33716,7 +33807,12 @@
    "capacity": "10명",
    "category": "미술·공예",
    "cond": {
-    "ages": null,
+    "ages": {
+     "as_of": null,
+     "kind": "만",
+     "max": 12,
+     "min": 8
+    },
     "birth": null,
     "gender": "any",
     "grades": {
@@ -33737,7 +33833,7 @@
    "id": "seogu_lifelong:LEC_000000016767:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "자녀 명의 계정으로 신청해야 하며 계정 연락처는 보호자 번호로 등록할 수 있습니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "자녀 명의 계정으로 신청 필수. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 타구민 포함 대전시민 대상, 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -33757,8 +33853,8 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-09",
-   "target_text": "초3~6학년(만 8~12세)\n대전광역시 서구민",
-   "title": "어린이 미술교실",
+   "target_text": "초3~6학년(만 8~12세)\n모집제한: 대전광역시 서구민",
+   "title": "(주말)어린이 미술교실",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016767&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -33787,7 +33883,7 @@
    "id": "seogu_lifelong:LEC_000000016768:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "준비물 구입이 어려우면 첫날 강사와 상담 후 구입. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 타구민 포함 대전시민 대상, 홈페이지·방문 선착순. 준비물 구입이 어려우면 첫날 강사와 상담 후 구입. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -33807,7 +33903,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "채색민화(3H)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016768&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33837,7 +33933,7 @@
    "id": "seogu_lifelong:LEC_000000016769:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "자격증 응시료 150,000원, 발급비 30,000원 별도. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 타구민 포함 대전시민 대상, 홈페이지·방문 선착순. 자격증 발급비 30,000원, 응시료 150,000원. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실1",
@@ -33857,7 +33953,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "이혈(耳穴) 테라피",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016769&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33887,7 +33983,7 @@
    "id": "seogu_lifelong:LEC_000000016770:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순. 준비물은 치마와 슈즈입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 타구민 포함 대전시민 대상, 홈페이지·방문 선착순. 준비물은 치마와 슈즈. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -33907,7 +34003,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "우리춤",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016770&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33937,7 +34033,7 @@
    "id": "seogu_lifelong:LEC_000000016771:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 타구민 포함 대전시민 대상, 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -33957,7 +34053,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "영화 인문학(3H)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016771&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -33987,7 +34083,7 @@
    "id": "seogu_lifelong:LEC_000000016772:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "통기타, 피크, 조율기 지참. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 타구민 포함 대전시민 대상, 홈페이지·방문 선착순. 통기타·피크·조율기 지참. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실",
@@ -34007,7 +34103,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "(주간) 통기타",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016772&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -34037,7 +34133,7 @@
    "id": "seogu_lifelong:LEC_000000016773:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "봉제도구, 원단 부자재 준비. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 타구민 포함 대전시민 대상, 홈페이지·방문 선착순. 준비물은 봉제도구와 원단 부자재. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실3",
@@ -34057,14 +34153,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "내가 만드는 옷과 소품(3H)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016773&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 접수 후 추첨",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -34087,7 +34183,7 @@
    "id": "seogu_lifelong:LEC_000000016774:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "필기도구 지참. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 타구민 포함 대전시민 대상, 홈페이지·방문 선착순. 준비물은 필기도구. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실1",
@@ -34107,14 +34203,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-09",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "(주말) 팝송영어",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016774&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "30명",
@@ -34137,7 +34233,7 @@
    "id": "seogu_lifelong:LEC_000000016775:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 준비물은 필기구와 스마트폰. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "필기구와 스마트폰 지참. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -34187,7 +34283,7 @@
    "id": "seogu_lifelong:LEC_000000016776:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "재봉용구, 원단, 필기구 개별 준비. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "재봉용구, 원단, 필기구는 각자 준비. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실3",
@@ -34207,7 +34303,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "(야간) 간단한 생활복 만들기(3H)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016776&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -34237,7 +34333,7 @@
    "id": "seogu_lifelong:LEC_000000016777:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "운동화, 아령 1~2kg 1~2개, 밴드 지참. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "운동화, 1~2kg 아령 1~2개, 밴드 지참. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -34257,7 +34353,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "(야간) 근력&스트레칭",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016777&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -34287,7 +34383,7 @@
    "id": "seogu_lifelong:LEC_000000016778:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "3·6·9주차 현장견학. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "3·6·9주차 현장견학. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 요리실",
@@ -34307,14 +34403,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "약초 이야기",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016778&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -34337,7 +34433,7 @@
    "id": "seogu_lifelong:LEC_000000016779:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순. 준비물은 교재와 필기도구입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "교재와 필기도구 지참. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실1",
@@ -34357,7 +34453,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-08",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "여행 일본어",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016779&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -34387,7 +34483,7 @@
    "id": "seogu_lifelong:LEC_000000016780:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "스케치북(220g~300g), 연필(2B), 펜, 수채화 도구 지참. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "스케치북(220g~300g), 2B연필, 펜, 수채화 도구 지참. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -34407,7 +34503,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "어반스케치(수)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016780&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -34437,7 +34533,7 @@
    "id": "seogu_lifelong:LEC_000000016781:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "개인 플루트 지참, 수업 중 5명까지 대여 가능. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "개인 플루트 지참, 악기가 없으면 수업 시간에 한해 5명 대여 가능. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실",
@@ -34457,14 +34553,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "플루트",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016781&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "15명",
@@ -34487,7 +34583,7 @@
    "id": "seogu_lifelong:LEC_000000016782:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순. 준비물은 HB연필입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "HB연필 지참. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -34507,8 +34603,8 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민",
-   "title": "색연필 드로잉",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "title": "(야간) 색연필 드로잉",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016782&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -34542,7 +34638,7 @@
    "id": "seogu_lifelong:LEC_000000016783:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "준비물은 간편복과 실내운동화입니다. 미달 시 2차 추가접수 2026-12-22 09:00~12-24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 준비물은 간편복과 실내운동화입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -34562,7 +34658,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "만 65세 이상\n대전광역시 서구민",
+   "target_text": "만 65세 이상\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "시니어 레크댄스(만 65세 이상)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016783&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -34575,12 +34671,7 @@
    "capacity": "10명",
    "category": "독서·글쓰기",
    "cond": {
-    "ages": {
-     "as_of": null,
-     "kind": "만",
-     "max": 12,
-     "min": 8
-    },
+    "ages": null,
     "birth": null,
     "gender": "any",
     "grades": {
@@ -34601,7 +34692,7 @@
    "id": "seogu_lifelong:LEC_000000016784:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "1차는 타인 명의·대리 신청 불가이며 첫 시간에 신분증을 확인합니다. 미달 시 2차 추가접수 2026-12-22 09:00~12-24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 타인 명의·대리 신청 불가, 첫 시간 신분증 확인. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실2",
@@ -34621,7 +34712,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-09",
-   "target_text": "초등학교 3~6학년(만8~12세)\n대전광역시 서구민",
+   "target_text": "초등학교 3~6학년(만8~12세)\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "(주말)어린이 독서논술 (시사톡톡)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016784&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -34651,7 +34742,7 @@
    "id": "seogu_lifelong:LEC_000000016785:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "강사 사정으로 1월 20일에 시작합니다. 미달 시 2차 추가접수 2026-12-22 09:00~12-24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 강사 사정으로 1월 20일 개강하며 위생복(앞치마)과 행주를 준비합니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 요리실",
@@ -34671,7 +34762,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-20",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "구움과자 베이킹(3H) (10주과정)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016785&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -34701,7 +34792,7 @@
    "id": "seogu_lifelong:LEC_000000016786:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "준비물은 스마트폰과 필기구입니다. 미달 시 2차 추가접수 2026-12-22 09:00~12-24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 준비물은 스마트폰과 필기구입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -34721,7 +34812,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-08",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "나만의 AI비서 만들기",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016786&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -34751,7 +34842,7 @@
    "id": "seogu_lifelong:LEC_000000016787:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "준비물은 앞치마, 행주, 담아갈 통입니다. 미달 시 2차 추가접수 2026-12-22 09:00~12-24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 준비물은 앞치마, 행주, 담아갈 통입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 요리실",
@@ -34771,7 +34862,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "영양만점요리(3H) (10주과정)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016787&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -34801,7 +34892,7 @@
    "id": "seogu_lifelong:LEC_000000016788:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 2026-12-22 09:00~12-24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실1",
@@ -34821,7 +34912,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "(야간) 사주 명리학",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016788&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -34851,7 +34942,7 @@
    "id": "seogu_lifelong:LEC_000000016789:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "교재는 선택 준비이며 교재비는 공고에 ‘16,0000원’으로 표기되어 있습니다. 미달 시 2차 추가접수 2026-12-22 09:00~12-24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 교재는 선택 준비이며 교재비 ‘16,0000원’은 공고 원문 표기입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -34871,7 +34962,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "(야간) 데생과 스케치",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016789&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -34901,7 +34992,7 @@
    "id": "seogu_lifelong:LEC_000000016791:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "오카리나는 첫 강의 때 강사와 상담 후 구입. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 오카리나는 첫 강의 시 강사와 상담 후 구입. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실",
@@ -34921,14 +35012,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-08",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "오카리나(금)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016791&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "15명",
@@ -34951,7 +35042,7 @@
    "id": "seogu_lifelong:LEC_000000016792:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순. 안드로이드 스마트폰 필수(아이폰 불가). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "안드로이드 스마트폰 필수(아이폰 불가). 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -34978,7 +35069,7 @@
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -35001,7 +35092,7 @@
    "id": "seogu_lifelong:LEC_000000016793:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "필기구 지참. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "준비물은 필기구. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -35028,7 +35119,7 @@
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -35071,14 +35162,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "(야간) 부동산과 세금",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016794&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -35101,7 +35192,7 @@
    "id": "seogu_lifelong:LEC_000000016795:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 준비물은 폼롤러. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "준비물은 폼롤러. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -35121,25 +35212,20 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "내 몸에 맞는 근력운동",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016795&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "kids",
    "capacity": "4명",
    "category": "요리",
    "cond": {
-    "ages": {
-     "as_of": null,
-     "kind": "만",
-     "max": 9,
-     "min": 6
-    },
+    "ages": null,
     "birth": null,
     "gender": "any",
     "grades": {
@@ -35160,7 +35246,7 @@
    "id": "seogu_lifelong:LEC_000000016797:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "부모 중 보호자 1명 동반 필수, 앞치마·락앤락 통 지참. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "부모 중 보호자 1명 동반 필수, 준비물은 앞치마와 락앤락 통. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 요리실",
@@ -35187,18 +35273,13 @@
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "kids",
    "capacity": "4명",
    "category": "요리",
    "cond": {
-    "ages": {
-     "as_of": null,
-     "kind": "만",
-     "max": 9,
-     "min": 6
-    },
+    "ages": null,
     "birth": null,
     "gender": "any",
     "grades": {
@@ -35219,7 +35300,7 @@
    "id": "seogu_lifelong:LEC_000000016798:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "부모 중 보호자 1명 동반 필수, 앞치마·락앤락통 지참. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "부모 중 보호자 1명 동반 필수, 준비물은 앞치마와 락앤락통. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 요리실",
@@ -35246,18 +35327,13 @@
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "kids",
    "capacity": "4명",
    "category": "요리",
    "cond": {
-    "ages": {
-     "as_of": null,
-     "kind": "만",
-     "max": 9,
-     "min": 6
-    },
+    "ages": null,
     "birth": null,
     "gender": "any",
     "grades": {
@@ -35278,7 +35354,7 @@
    "id": "seogu_lifelong:LEC_000000016799:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "부모 중 보호자 1명 동반 필수, 앞치마·락앤락통 지참. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "부모 중 보호자 1명 동반 필수, 준비물은 앞치마와 락앤락통. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 요리실",
@@ -35328,7 +35404,7 @@
    "id": "seogu_lifelong:LEC_000000016800:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "풀치마·버선(슈즈) 지참. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "준비물은 풀치마, 버선(슈즈). 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -35355,7 +35431,7 @@
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 접수 후 추첨",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "16명",
@@ -35378,7 +35454,7 @@
    "id": "seogu_lifelong:LEC_000000016801:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "구글 계정 및 엑셀 사용 능력 필수. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "구글 계정과 엑셀 사용 능력 필수. 미달 강좌에 한해 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순 홈페이지·방문 접수. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -35398,14 +35474,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나\n대전광역시 서구민\n엑셀 가능자(필수)",
-   "title": "업무에 필요한 실용AI",
+   "target_text": "성인 누구나\n대전광역시 서구민\n구글계정, 엑셀 가능자(필수)",
+   "title": "(야간) 업무에 필요한 실용AI",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016801&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 접수 후 추첨",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "30명",
@@ -35428,7 +35504,7 @@
    "id": "seogu_lifelong:LEC_000000016802:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "필기도구 지참. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌에 한해 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순 홈페이지·방문 접수. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -35449,7 +35525,7 @@
    "source_name": "서구평생학습관",
    "start": "2027-01-09",
    "target_text": "성인 누구나\n대전광역시 서구민",
-   "title": "부동산 경매",
+   "title": "(주말)부동산 경매",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016802&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -35478,7 +35554,7 @@
    "id": "seogu_lifelong:LEC_000000016803:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순. 준비물은 스마트폰, 구글 계정, 이어폰입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "스마트폰·구글 계정·이어폰 준비. 미달 강좌에 한해 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순 홈페이지·방문 접수. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -35500,13 +35576,13 @@
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
    "target_text": "성인 누구나\n대전광역시 서구민",
-   "title": "1기 생활 속AI",
+   "title": "1기 생활 속AI (월·수)(4주)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016803&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 접수 후 추첨",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "16명",
@@ -35529,7 +35605,7 @@
    "id": "seogu_lifelong:LEC_000000016804:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "스마트폰·구글 계정·이어폰 준비, 1~3기 교육내용 동일. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "스마트폰·구글 계정·이어폰 준비, 1~3기 교육내용 동일. 미달 강좌에 한해 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순 홈페이지·방문 접수. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -35551,7 +35627,7 @@
    "source_name": "서구평생학습관",
    "start": "2027-02-01",
    "target_text": "성인 누구나\n대전광역시 서구민",
-   "title": "2기 생활 속AI",
+   "title": "2기 생활 속AI (월·수)(4주)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016804&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -35580,7 +35656,7 @@
    "id": "seogu_lifelong:LEC_000000016805:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순. 준비물은 스마트폰, 구글 계정, 이어폰이며 1·2·3기 교육 내용은 동일합니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "스마트폰·구글 계정·이어폰 준비, 1~3기 교육내용 동일. 미달 강좌에 한해 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순 홈페이지·방문 접수. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -35602,13 +35678,13 @@
    "source_name": "서구평생학습관",
    "start": "2027-03-08",
    "target_text": "성인 누구나\n대전광역시 서구민",
-   "title": "3기 생활 속AI",
+   "title": "3기 생활 속AI (월·수)(4주)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016805&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 접수 후 추첨",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "30명",
@@ -35636,7 +35712,7 @@
    "id": "seogu_lifelong:LEC_000000016806:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "운동화 지참. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "운동화 지참. 미달 강좌에 한해 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순 홈페이지·방문 접수. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -35657,13 +35733,13 @@
    "source_name": "서구평생학습관",
    "start": "2027-01-08",
    "target_text": "만 65세 이상\n대전광역시 서구민",
-   "title": "시니어 라인댄스",
+   "title": "시니어 라인댄스(만65세이상)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016806&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 접수 후 추첨",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "kids",
    "capacity": "12명",
@@ -35690,7 +35766,7 @@
    "id": "seogu_lifelong:LEC_000000016807:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "1차는 타인 명의·대리 신청이 불가하며 첫 시간에 신분증을 확인합니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "타인 명의·대리 신청 불가. 미달 강좌에 한해 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순 홈페이지·방문 접수. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -35710,14 +35786,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "초등학교 1~6학년(만6~12세) / 대전광역시 서구민",
+   "target_text": "초등학교 1~6학년(만6~12세)\n대전광역시 서구민",
    "title": "K-POP 어린이 댄스",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016807&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 접수 후 추첨",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -35740,7 +35816,7 @@
    "id": "seogu_lifelong:LEC_000000016808:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "준비물은 필기도구입니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌에 한해 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순 홈페이지·방문 접수. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실1",
@@ -35760,18 +35836,18 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n대전광역시 서구민",
    "title": "생활 일본어",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016808&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "16명",
-   "category": "코딩·로봇",
+   "category": "기타",
    "cond": {
     "ages": null,
     "birth": null,
@@ -35790,7 +35866,7 @@
    "id": "seogu_lifelong:LEC_000000016809:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 준비물은 스마트폰. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "스마트폰 지참. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -35810,14 +35886,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
-   "title": "(야간) AI콘텐츠 만들기",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "title": "AI콘텐츠 만들기",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016809&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "16명",
@@ -35840,7 +35916,7 @@
    "id": "seogu_lifelong:LEC_000000016810:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "1~3기 교육 내용 동일, 필기도구와 본인 계정 로그인·인증용 스마트폰 지참. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "1~3기 교육 내용 동일. 본인 계정 로그인·인증용 스마트폰과 필기도구 지참. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -35856,19 +35932,19 @@
      "start": "13:30"
     }
    ],
-   "schedule_text": "화·목 13:30~15:30 (4주)",
+   "schedule_text": "화·목 13:30~15:30",
    "sessions": 8,
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
    "title": "1기 AI 도구를 활용한 홍보물 제작",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016810&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "16명",
@@ -35891,7 +35967,7 @@
    "id": "seogu_lifelong:LEC_000000016811:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "1~3기 교육 내용 동일, 필기도구와 본인 계정 로그인·인증용 스마트폰 지참. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "1~3기 교육 내용 동일. 본인 계정 로그인·인증용 스마트폰과 필기도구 지참. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -35907,19 +35983,19 @@
      "start": "13:30"
     }
    ],
-   "schedule_text": "화·목 13:30~15:30 (4주)",
+   "schedule_text": "화·목 13:30~15:30",
    "sessions": 8,
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-02-02",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
    "title": "2기 AI 도구를 활용한 홍보물 제작",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016811&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "16명",
@@ -35942,7 +36018,7 @@
    "id": "seogu_lifelong:LEC_000000016812:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "1~3기 교육 내용 동일, 필기도구와 본인 계정 로그인·인증용 스마트폰 지참. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "1~3기 교육 내용 동일. 본인 계정 로그인·인증용 스마트폰과 필기도구 지참. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -35958,19 +36034,19 @@
      "start": "13:30"
     }
    ],
-   "schedule_text": "화·목 13:30~15:30 (4주)",
+   "schedule_text": "화·목 13:30~15:30",
    "sessions": 8,
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-03-04",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
    "title": "3기 AI 도구를 활용한 홍보물 제작",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016812&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -35992,13 +36068,13 @@
    "dates": [],
    "end": "2027-03-30",
    "fee": "0원",
-   "fee_extra": "20,000원(교재비)\n응시료 및 발급비 : 100,000원",
+   "fee_extra": "20,000원(교재비) / 응시료 및 발급비 : 100,000원",
    "first_seen": "2026-12-12",
    "gu": "서구",
    "id": "seogu_lifelong:LEC_000000016813:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "가수원도서관 5층 시청각실",
@@ -36018,14 +36094,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "만 65세 이상\n대전광역시 서구민",
+   "target_text": "만 65세 이상 / 대전광역시 서구민",
    "title": "시니어 웃음 교실",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016813&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "10명",
@@ -36048,7 +36124,7 @@
    "id": "seogu_lifelong:LEC_000000016814:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "개인 바이올린 지참. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "개인 바이올린 지참. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실",
@@ -36068,20 +36144,25 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
    "title": "바이올린",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016814&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "kids",
    "capacity": "8명",
    "category": "체육·놀이",
    "cond": {
-    "ages": null,
+    "ages": {
+     "as_of": null,
+     "kind": "만",
+     "max": 10,
+     "min": 6
+    },
     "birth": null,
     "gender": "any",
     "grades": {
@@ -36102,7 +36183,7 @@
    "id": "seogu_lifelong:LEC_000000016815:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "스태킹컵 필수, 기록측정세트는 첫 수업 후 선택 구입. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "스태킹컵 필수, 기록측정세트 선택 구입. 대리 신청 불가. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실3",
@@ -36122,20 +36203,25 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-09",
-   "target_text": "초등학교 1~4학년(만6~10세)\n대전광역시 서구민",
+   "target_text": "초등학교 1~4학년(만6~10세) / 대전광역시 서구민",
    "title": "어린이 스포츠스태킹",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016815&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "kids",
    "capacity": "8명",
    "category": "체육·놀이",
    "cond": {
-    "ages": null,
+    "ages": {
+     "as_of": null,
+     "kind": "만",
+     "max": 12,
+     "min": 6
+    },
     "birth": null,
     "gender": "any",
     "grades": {
@@ -36156,7 +36242,7 @@
    "id": "seogu_lifelong:LEC_000000016816:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "1차 타인 명의·대리 신청 불가, 첫 수업 신분증 확인. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "대리 신청 불가, 첫 시간 신분증 확인. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -36176,8 +36262,8 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-09",
-   "target_text": "초등학교 1~6학년(만6~12세)\n대전광역시 서구민",
-   "title": "(주말)어린이 연극놀이",
+   "target_text": "초등학교 1~6학년(만6~12세) / 대전광역시 서구민",
+   "title": "어린이 연극놀이",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016816&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -36206,7 +36292,7 @@
    "id": "seogu_lifelong:LEC_000000016817:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -36221,19 +36307,19 @@
      "start": "19:00"
     }
    ],
-   "schedule_text": "화 19:00~20:30",
+   "schedule_text": "화 19:00~20:30(10주과정)",
    "sessions": 10,
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
    "target_text": "성인 누구나 / 대전광역시 서구민",
-   "title": "(야간) 주식 투자와 자산관리(10주과정)",
+   "title": "주식 투자와 자산관리",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016817&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -36256,7 +36342,7 @@
    "id": "seogu_lifelong:LEC_000000016818:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -36276,7 +36362,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
    "title": "명화로 보는 서양미술",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016818&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -36306,7 +36392,7 @@
    "id": "seogu_lifelong:LEC_000000016819:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "실내용 운동화와 가벼운 옷차림을 준비합니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "실내용 운동화와 가벼운 옷차림 준비. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -36356,7 +36442,7 @@
    "id": "seogu_lifelong:LEC_000000016820:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "실내용 운동화와 운동하기 편한 복장을 준비합니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "실내용 운동화와 운동하기 편한 복장 준비. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -36383,7 +36469,7 @@
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "15명",
@@ -36406,7 +36492,7 @@
    "id": "seogu_lifelong:LEC_000000016821:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 재료비는 첫 수업에서 안내합니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "재료비는 첫 수업에서 안내 예정. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -36426,14 +36512,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
    "title": "아크릴화",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016821&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -36456,7 +36542,7 @@
    "id": "seogu_lifelong:LEC_000000016822:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실2",
@@ -36476,14 +36562,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민",
-   "title": "(야간) 올라 스페인어",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "title": "올라 스페인어",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016822&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "15명",
@@ -36506,7 +36592,7 @@
    "id": "seogu_lifelong:LEC_000000016823:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 캘리그라피 3급 응시료 50,000원(희망자). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "희망자 캘리그라피 3급 응시료 50,000원, 발급비 0원. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -36526,18 +36612,18 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
-   "title": "캘리그라피(화)",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "title": "캘리그라피",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016823&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷·방문 접수 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "12명",
-   "category": "기타",
+   "category": "코딩·로봇",
    "cond": {
     "ages": null,
     "birth": null,
@@ -36556,7 +36642,7 @@
    "id": "seogu_lifelong:LEC_000000016824:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "안드로이드 스마트폰 지참(아이폰 사용 불가). 1~3기 교육내용 동일. 미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "안드로이드 스마트폰 필수(아이폰 불가), 1·2·3기 교육내용 동일. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민(타구민 포함) 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -36572,13 +36658,13 @@
      "start": "13:30"
     }
    ],
-   "schedule_text": "월·화 13:30~15:30",
+   "schedule_text": "월·화 13:30~15:30(4주)",
    "sessions": 8,
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
    "target_text": "성인 누구나 / 대전광역시 서구민",
-   "title": "1기 AI로 똑똑하게 일하기 (월·화)(4주)",
+   "title": "1기 AI로 똑똑하게 일하기",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016824&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -36588,7 +36674,7 @@
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "12명",
-   "category": "기타",
+   "category": "코딩·로봇",
    "cond": {
     "ages": null,
     "birth": null,
@@ -36607,7 +36693,7 @@
    "id": "seogu_lifelong:LEC_000000016825:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "안드로이드 스마트폰 지참(아이폰 사용 불가). 1~3기 교육내용 동일. 미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "안드로이드 스마트폰 필요(아이폰 안됨). 1~3기 교육내용 동일. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -36623,13 +36709,13 @@
      "start": "13:30"
     }
    ],
-   "schedule_text": "월·화 13:30~15:30",
+   "schedule_text": "월·화 13:30~15:30 (4주)",
    "sessions": 8,
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-02-01",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
-   "title": "2기 AI로 똑똑하게 일하기 (월·화)(4주)",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "title": "2기 AI로 똑똑하게 일하기",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016825&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -36639,7 +36725,7 @@
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "12명",
-   "category": "기타",
+   "category": "코딩·로봇",
    "cond": {
     "ages": null,
     "birth": null,
@@ -36658,7 +36744,7 @@
    "id": "seogu_lifelong:LEC_000000016826:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "안드로이드 스마트폰 지참(아이폰 사용 불가). 1~3기 교육내용 동일. 미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "안드로이드 스마트폰 필요(아이폰 안됨). 1~3기 교육내용 동일. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -36674,13 +36760,13 @@
      "start": "13:30"
     }
    ],
-   "schedule_text": "월·화 13:30~15:30",
+   "schedule_text": "월·화 13:30~15:30 (4주)",
    "sessions": 8,
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-03-09",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
-   "title": "3기 AI로 똑똑하게 일하기 (월·화)(4주)",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "title": "3기 AI로 똑똑하게 일하기",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016826&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -36709,7 +36795,7 @@
    "id": "seogu_lifelong:LEC_000000016827:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "앞치마와 포장용기 지참. 미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "준비물은 앞치마와 포장용기. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 요리실",
@@ -36720,7 +36806,7 @@
       4
      ],
      "end": "20:30",
-     "label": null,
+     "label": "야간",
      "start": "19:00"
     }
    ],
@@ -36729,8 +36815,8 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
-   "title": "(야간) 직장인 도시락 만들기",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "title": "직장인 도시락 만들기",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016827&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -36753,13 +36839,13 @@
    "dates": [],
    "end": "2027-03-30",
    "fee": "30,000원",
-   "fee_extra": "0",
+   "fee_extra": "150,000원(12주 기준)",
    "first_seen": "2026-12-12",
    "gu": "서구",
    "id": "seogu_lifelong:LEC_000000016828:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "학습자준비물란에 ‘150,000원(12주 기준)’으로 기재. 미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "공고의 부대비용 칸에는 0, 학습자준비물 칸에는 150,000원(12주 기준)으로 표기. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 요리실",
@@ -36770,7 +36856,7 @@
       2
      ],
      "end": "20:30",
-     "label": null,
+     "label": "야간",
      "start": "18:30"
     }
    ],
@@ -36779,18 +36865,18 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
-   "title": "(야간) 가성비 집밥 레시피",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "title": "가성비 집밥 레시피",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016828&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 접수 후 추첨",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "15명",
-   "category": "기타",
+   "category": "진로·체험",
    "cond": {
     "ages": null,
     "birth": null,
@@ -36809,7 +36895,7 @@
    "id": "seogu_lifelong:LEC_000000016829:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "자격증 응시료와 발급비는 각각 30,000원입니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "자격증 응시료·발급비 각각 30,000원. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실2",
@@ -36829,7 +36915,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "타로심리상담사(3H)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016829&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -36859,7 +36945,7 @@
    "id": "seogu_lifelong:LEC_000000016830:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "갤럭시 스마트폰 지참(아이폰 사용 불가). 미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "갤럭시 스마트폰 필요(아이폰 안됨). 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -36879,7 +36965,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "스마트폰 활용",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016830&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -36909,7 +36995,7 @@
    "id": "seogu_lifelong:LEC_000000016831:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "준비물은 운동복, 운동화, 수건, 물. 미달 강좌 2차 추가접수는 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "준비물은 운동복, 운동화, 수건, 물. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -36929,14 +37015,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "다이어트 댄스",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016831&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 접수 후 추첨",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -36959,7 +37045,7 @@
    "id": "seogu_lifelong:LEC_000000016832:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미술관 탐방 일정은 전시 일정에 따라 달라질 수 있습니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미술관 탐방 일정은 전시에 따라 변경될 수 있음. 미달강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -36979,7 +37065,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
    "title": "유럽미술관 산책",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016832&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -37009,7 +37095,7 @@
    "id": "seogu_lifelong:LEC_000000016833:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "개인 우쿨렐레를 지참합니다. 부대비용 칸은 0이며 기타란에 교재 가격 10,000원이 기재되어 있습니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 개인 우쿨렐레 지참. 부대비용란에는 0, 기타란에는 교재 가격 10,000원으로 표기. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실",
@@ -37029,7 +37115,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "우쿨렐레",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016833&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -37059,7 +37145,7 @@
    "id": "seogu_lifelong:LEC_000000016834:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "첫 수업에는 보유한 색연필만 지참하며 세부 준비물은 첫 수업에서 안내합니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 첫 수업에는 기존 색연필만 지참하며 세부 준비물은 첫 수업에서 안내. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -37079,7 +37165,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-08",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "색연필화",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016834&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -37109,7 +37195,7 @@
    "id": "seogu_lifelong:LEC_000000016835:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실4",
@@ -37129,7 +37215,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-08",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "이야기 세계사",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016835&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -37159,7 +37245,7 @@
    "id": "seogu_lifelong:LEC_000000016836:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "부대비용 칸은 0이며 60,000원은 준비물 칸에, 응시료는 자격정보에 기재되어 있습니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 부대비용란에는 0, 준비물란에는 60,000원(12주 기준)으로 표기. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 요리실",
@@ -37179,7 +37265,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "바리스타 자격과정(3H)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016836&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -37209,7 +37295,7 @@
    "id": "seogu_lifelong:LEC_000000016837:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 부대비용란에는 0, 준비물란에는 교재비 15,000원으로 표기. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실",
@@ -37229,7 +37315,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-08",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "가요교실",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016837&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -37259,7 +37345,7 @@
    "id": "seogu_lifelong:LEC_000000016838:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "준비물은 필기도구와 스마트폰입니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 준비물은 필기도구와 스마트폰. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실1",
@@ -37279,7 +37365,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
-   "target_text": "성인 누구나\n대전광역시 서구민",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "여행 영어",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016838&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -37313,7 +37399,7 @@
    "id": "seogu_lifelong:LEC_000000016839:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "코딩교구는 재료비에 포함되며 타인 명의·대리 신청은 불가합니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 대리 신청 불가, 재료비에 코딩교구 포함. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -37333,7 +37419,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-09",
-   "target_text": "초등학교 1~6학년(만7~12세)\n대전광역시 서구민",
+   "target_text": "초등학교 1~6학년(만7~12세)\n모집제한: 대전광역시 서구민",
    "title": "(주말)어린이 로봇코딩",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016839&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -37363,7 +37449,7 @@
    "id": "seogu_lifelong:LEC_000000016840:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 준비물은 2B연필, 미술용 지우개, 200g 백상지 16절. 6주차부터 수채화 도구, 유성펜, 수성펜 추가. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00 대전시민 선착순(홈페이지·방문). 6주차부터 수채화 도구, 유성펜, 수성펜 필요. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -37383,14 +37469,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나\n모집제한: 대전광역시 서구민",
    "title": "어반스케치(월)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016840&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 접수 후 추첨",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -37413,7 +37499,7 @@
    "id": "seogu_lifelong:LEC_000000016841:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "준비물은 힙 스카프입니다. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "힙 스카프 준비. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -37463,7 +37549,7 @@
    "id": "seogu_lifelong:LEC_000000016842:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 준비물은 연습 종이. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "연습 종이 준비. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -37483,8 +37569,8 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
-   "title": "캘리그라피(월)",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "title": "캘리그라피",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016842&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -37513,7 +37599,7 @@
    "id": "seogu_lifelong:LEC_000000016843:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 준비물은 간편복, 폼롤러(90×15). 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "간편복, 폼롤러(90×15) 준비. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -37533,7 +37619,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-08",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
    "title": "요가&폼롤러 (힐링)",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016843&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -37563,7 +37649,7 @@
    "id": "seogu_lifelong:LEC_000000016844:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "발레슈즈와 발레복 지참. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 타 구 거주 대전시민도 홈페이지·방문 선착순 신청 가능. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "발레슈즈, 발레복 준비. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -37584,8 +37670,8 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
-   "title": "성인발레(수·금)",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "title": "성인발레",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016844&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -37614,7 +37700,7 @@
    "id": "seogu_lifelong:LEC_000000016845:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "폼롤러(90cm) 개인 지참. 미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 타 구 거주 대전시민도 홈페이지·방문 선착순 신청 가능. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "폼롤러(90cm) 개인지참. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 무용실",
@@ -37634,7 +37720,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-06",
-   "target_text": "성인 누구나\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
    "title": "매트 필라테스",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016845&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -37664,7 +37750,7 @@
    "id": "seogu_lifelong:LEC_000000016846:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 성조 기본 숙지 필요, 교재는 『푸통푸통 중국어 2 여행편』. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "중국어 성조 기본 숙지 필요, 교재는 푸통푸통 중국어 2 여행편. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실1",
@@ -37684,7 +37770,7 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
    "title": "여행 중국어",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016846&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
@@ -37714,7 +37800,7 @@
    "id": "seogu_lifelong:LEC_000000016847:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 선착순(홈페이지·방문). 준비물은 예시작, 프린트물, 기본 도구. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "준비물은 예시작, 프린트물, 기본 도구. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 미술실",
@@ -37734,14 +37820,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
-   "title": "어반스케치(화)",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "title": "어반스케치",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016847&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷신청 후 추첨, 평일 방문신청 가능",
+   "apply_method": "인터넷·방문 신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "16명",
@@ -37764,7 +37850,7 @@
    "id": "seogu_lifelong:LEC_000000016848:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1~3기 교육 내용 동일, 필기도구 지참 및 필요시 교재 구입. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "필기도구 지참, 필요시 교재 구입, 1~3기 교육내용 동일. 미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -37785,14 +37871,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-04",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
-   "title": "1기 컴퓨터와 친해지기 (월·수)(4주)(3H)",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "title": "1기 컴퓨터와 친해지기",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016848&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷신청 후 추첨, 평일 방문신청 가능",
+   "apply_method": "인터넷신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "16명",
@@ -37815,7 +37901,7 @@
    "id": "seogu_lifelong:LEC_000000016849:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1~3기 교육 내용 동일, 필기도구 지참 및 필요시 교재 구입. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "2차 추가접수는 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -37836,14 +37922,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-02-01",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
-   "title": "2기 컴퓨터와 친해지기 (월·수)(4주)(3H)",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "title": "2기 컴퓨터와 친해지기",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016849&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷신청 후 추첨, 평일 방문신청 가능",
+   "apply_method": "인터넷신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "16명",
@@ -37866,7 +37952,7 @@
    "id": "seogu_lifelong:LEC_000000016850:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 1~3기 교육 내용 동일, 필기도구 지참 및 필요시 교재 구입. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "공통 안내상 미달강좌 2차 추가접수는 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "3층 정보화실",
@@ -37887,14 +37973,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-03-08",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
-   "title": "3기 컴퓨터와 친해지기 (월·수)(4주)(3H)",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "title": "3기 컴퓨터와 친해지기",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016850&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷·방문 신청 후 추첨",
+   "apply_method": "인터넷신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "20명",
@@ -37917,7 +38003,7 @@
    "id": "seogu_lifelong:LEC_000000016851:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 강좌 2차 추가접수 12/22 09:00~12/24 18:00, 타 구 거주 대전시민도 홈페이지·방문 선착순 신청 가능. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "공통 안내상 미달강좌 2차 추가접수는 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "4층 배움실1",
@@ -37937,14 +38023,14 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-07",
-   "target_text": "성인 누구나\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
    "title": "(야간) 영어회화",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016851&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
    "address": "대전 서구 갈마중로 21",
    "apply_end": "2026-12-11T18:00",
-   "apply_method": "인터넷신청 후 추첨, 평일 방문신청 가능",
+   "apply_method": "인터넷신청 후 추첨",
    "apply_start": "2026-12-07T09:00",
    "audience": "adult",
    "capacity": "12명",
@@ -37967,7 +38053,7 @@
    "id": "seogu_lifelong:LEC_000000016855:0",
    "lat": 36.348177,
    "lng": 127.372251,
-   "note": "미달 시 2차 추가접수 12/22 09:00~12/24 18:00, 대전시민 홈페이지·방문 선착순. 오카리나와 필기도구는 개인 준비. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
+   "note": "오카리나 개인 준비. 공통 안내상 미달강좌 2차 추가접수는 12/22 09:00~12/24 18:00, 대전시민 대상 홈페이지·방문 선착순입니다. 1차 서구민 우선 추첨, 미달 시 2차 추가접수(대전시민 선착순)",
    "org": "서구평생학습관",
    "org_type": "lifelong",
    "place": "1층 음악실",
@@ -37987,8 +38073,8 @@
    "source": "seogu_lifelong",
    "source_name": "서구평생학습관",
    "start": "2027-01-05",
-   "target_text": "성인 누구나\n대전광역시 서구민\n<서구민>만 신청 가능하며, 타인 명의로 수강 신청 및 대리 신청 불가(첫 시간 신분증 확인, 신청 시 주민등록지 조회 후 신청 가능)",
-   "title": "오카리나(화)",
+   "target_text": "성인 누구나 / 대전광역시 서구민",
+   "title": "오카리나",
    "url": "https://www.seogu.go.kr/learning/damoa/contents/learning/edu/01/edu.01.001.motion?mnucd=MENU0100061&bmode=detail1&lecId=LEC_000000016855&ordCd=ORD_000000001422&ordSidoCd=36&ordLocalCd=9999999"
   },
   {
@@ -63073,31 +63159,31 @@
    "listed": 153,
    "name": "유성구 평생학습원",
    "ok": true,
-   "secs": 83,
+   "secs": 84,
    "source": "yuseong_lifelong"
   },
   {
-   "count": 21,
+   "count": 20,
    "listed": 97,
    "name": "서구 구립도서관 5곳",
    "ok": true,
-   "secs": 12,
+   "secs": 13,
    "source": "seogu_lib"
   },
   {
    "count": 112,
-   "listed": 118,
+   "listed": 138,
    "name": "서구평생학습관",
    "ok": true,
-   "secs": 9,
+   "secs": 11,
    "source": "seogu_lifelong"
   },
   {
-   "count": 148,
-   "listed": 517,
+   "count": 151,
+   "listed": 603,
    "name": "대전시 OK예약(서구·유성구 강좌)",
    "ok": true,
-   "secs": 349,
+   "secs": 378,
    "source": "okr"
   },
   {
@@ -63109,11 +63195,11 @@
    "source": "nsm"
   },
   {
-   "count": 3,
+   "count": 1,
    "listed": 0,
    "name": "대전학생교육문화원",
    "ok": true,
-   "secs": 4,
+   "secs": 3,
    "source": "dsecc"
   },
   {
@@ -63121,7 +63207,7 @@
    "listed": 6,
    "name": "유성구청소년수련관",
    "ok": true,
-   "secs": 7,
+   "secs": 8,
    "source": "happy_you"
   },
   {
@@ -63204,7 +63290,7 @@
    "listed": 117,
    "name": "유성구 동 행정복지센터 주민자치 강좌",
    "ok": true,
-   "secs": 35,
+   "secs": 36,
    "source": "ysdong"
   },
   {
@@ -63212,15 +63298,15 @@
    "listed": 167,
    "name": "서구 공공체육시설(관저·도마실·서구국민·남선)",
    "ok": true,
-   "secs": 1,
+   "secs": 0,
    "source": "seogu_gym"
   },
   {
-   "count": 154,
-   "listed": 154,
+   "count": 155,
+   "listed": 155,
    "name": "대전시설관리공단 체육시설(한밭수영장·국민생활관 등)",
    "ok": true,
-   "secs": 0,
+   "secs": 1,
    "source": "djsiseol"
   },
   {
@@ -63232,5 +63318,5 @@
    "source": "yssc"
   }
  ],
- "updated": "2026-12-21T04:23:00+09:00"
+ "updated": "2026-12-22T04:23:05+09:00"
 }
