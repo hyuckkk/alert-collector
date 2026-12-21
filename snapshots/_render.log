@@ -1,49 +1,51 @@
-[leis-runningwikii] RENDER ERROR rendered but too little text (51 chars)
-[daejeontour-bread-festival] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[royalmint-lotr] rendered 772 chars CHANGED
+[sejong-youth-prog-list] rendered 3026 chars CHANGED
+[ssg-fsale-coupon] rendered 2763 chars CHANGED
+[djac-perf-5487] rendered 3948 chars CHANGED
+[nol-product-26015783] rendered 3003 chars CHANGED
+[nol-product-26016080] rendered 2945 chars CHANGED
+[leis-cycling-cbsports-list] RENDER ERROR rendered but too little text (65 chars)
+[epost-fsale-coupon] rendered 1299 chars CHANGED
+[sejong-notice-gogohak-festa] rendered 1268 chars CHANGED
+[sejong-notice-gogohak-festa-alt] rendered 1268 chars CHANGED
+[kopis-perf-kids-circus-daejeon-2027] rendered 7787 chars same
+[kaist-orchestra-booking-vercel] rendered 4559 chars CHANGED
+[kywa-camp-reservation-list] rendered 3690 chars same
+[blog-mandoodad-224482518648] rendered 3579 chars CHANGED
+[ticketlink-product-64315] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://daejeontour.co.kr/festival_djt/46", waiting until "domcontentloaded"
+  - navigating to "https://www.ticketlink.co.kr/product/64315", waiting until "domcontentloaded"
 
-[visitisland-main] rendered 917 chars CHANGED
-[visitkorea-tour50-notice] rendered 628 chars CHANGED
-[runningon-schedule-open] rendered 11152 chars CHANGED
-[leis-ski-snowon] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.snowon.or.kr/", waiting until "domcontentloaded"
-
-[leis-ski-snowon-notices] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.snowon.or.kr/bbs/board.php?tbl=bbs41", waiting until "domcontentloaded"
-
-[leis-ski-snowon-youth] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.snowon.or.kr/program/list.php?ca_id=20", waiting until "domcontentloaded"
-
-[leis-ski-muju-school] rendered 1394 chars CHANGED
-[leis-ski-skiland-lessons] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://skiland.kr/lessons", waiting until "domcontentloaded"
-
-[leis-ski-mentor-lessons] rendered 4747 chars CHANGED
-[leis-ski-jb-sports] rendered 1240 chars CHANGED
-[leis-ski-sejong-sports] rendered 768 chars CHANGED
-[leis-ski-snowon-lifestyle] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.snowon.or.kr/program/list.php?ca_id=10", waiting until "domcontentloaded"
-
-[leis-spectator-archery] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://m.archery.or.kr/mediaRoom/notice/5428", waiting until "domcontentloaded"
-
-[leis-spectator-archery-current] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://m.archery.or.kr/", waiting until "domcontentloaded"
-
-[visitkorea-travelmonth-local-all] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/local/all-common.do']' timed out after 75 seconds
-[visitkorea-travelmonth-benefit] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/benefit.do']' timed out after 75 seconds
-[hueandwork-busan-seogu-workation] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://hueandwork.com/introduction", waiting until "domcontentloaded"
-
-[foresttrip-notice] rendered 141 chars same
-[foresttrip-main] rendered 7366 chars CHANGED
-[cwg-dmz-crane-notice] rendered 908 chars CHANGED
+[naver-cafe-everandon-main] rendered 495 chars CHANGED
+[naver-cafe-everandon-252] rendered 2854 chars CHANGED
+[djto-press] rendered 1556 chars CHANGED
+[koreanair-promo-2027kgs] rendered 53760 chars CHANGED
+[djkids-musical] rendered 1763 chars CHANGED
+[nol-family] rendered 4007 chars CHANGED
+[yes24-notice] rendered 196 chars CHANGED
+[oworld-notice] rendered 1701 chars CHANGED
+[baekje-schedule] rendered 1512 chars CHANGED
+[geumriver-dam] rendered 4584 chars CHANGED
+[mommom-place-6a7d51b7] rendered 95 chars CHANGED
+[blog-first_seogu-224428074790] rendered 3287 chars CHANGED
+[blog-dooglami-224433357728] rendered 4694 chars CHANGED
+[yes24-genre-children] rendered 196 chars CHANGED
+[pyoungsong-event-feed] rendered 34079 chars same
+[pyoungsong-monthly] rendered 634 chars same
+[pyoungsong-wp-event-api] rendered 208 chars same
+[pyoungsong-tribe-events-api] rendered 170934 chars same
+[pyoungsong-event-list] rendered 303 chars same
+[ticketlink-notice-65862] RENDER ERROR Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[naver-cafe-everandon-251] rendered 2816 chars CHANGED
+[jeonju-board-jeollagamyeong] rendered 1899 chars CHANGED
+[onsejong-localo-main] rendered 2512 chars CHANGED
+[onsejong-localo-family] rendered 154 chars CHANGED
+[perthmint-upcoming-releases] rendered 8931 chars CHANGED
+[sooperang-event-board] rendered 1413 chars CHANGED
+[ticketlink-product-64605] rendered 281869 chars CHANGED
+[sslib-sanseong-notice] rendered 1400 chars CHANGED
+[sslib-sanseong-lect-list] rendered 2113 chars CHANGED
+[belift-illit-schedule] rendered 8797 chars CHANGED
+[thekpop-illit-schedule] rendered 21381 chars CHANGED
+[thekpop-yena-schedule] rendered 21589 chars CHANGED
+[daumcafe-yena-schedule] rendered 1072 chars same
