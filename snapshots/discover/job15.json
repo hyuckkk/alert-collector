@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-22T06:07:55+09:00",
+ "updated": "2026-12-22T07:07:54+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 3,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "강진 남미륵사, 1만 5천포기 김장김치 나눔 > 뉴스 - 더코리아",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SZmR4UzJYSXl5dXFaZkQtQU1PRGtKN0Q0Y1RZVDI5SzBObzNjdFZ5VTZrdkNUeks3M0p3YnRrRkxKQkhCQy05R09zNA?oc=5",
+   "pub": "Mon, 21 Dec 2026 20:46:34 GMT",
+   "engine": "gnews",
+   "query": "대전 김장 나눔 가족 봉사",
+   "first_seen": "2026-12-22T07:07:54+09:00"
+  },
   {
    "title": "보은군장애인후원회 후원의 밤 개최 - 대전일보",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lTkVKZW1pdE9ZaS1JMllPZnNNTEE0c2xETm0tSjVnTVIzZVZ6UThHTUlaS193RDVvY0dKanc2Z0NHbVEzci1zcDZQWUpTWWdwTWN5cjZ4WkJTR3Z2N2VxMnhyZ2JMNGNEdlBYM3dSONIBc0FVX3lxTE5ERFN0ajZkR1Jndm10bGY4alcwRXplWXNBVndYTTJnZkhKUzBZLURzVjRxSnhTd0tLTnViWHpEYTRrUS1TVlBhRGl6ZmdLcDBuMC1KTjVJYno5Q1FRWHZ4MTZqczk0emdLSFhOQXNVTGw5c1k?oc=5",
@@ -21127,15 +21135,20 @@
    "engine": "naver_blog",
    "query": "대전 김장 나눔 가족 봉사",
    "first_seen": "2026-12-20T21:12:12+09:00"
-  },
-  {
-   "title": "이 밖에도 청계천 준설 사업을 통해 한양 도성의 수해 예방과 도시 정비를 이루었으며, 《속대전》, 《동국문헌비고》... 출신의 콤플렉스와 가족사의 비극이라는 어두운 그림자 속에서도, 그는 결코 개인의 안일에 빠지지 않고 매일... *********************************************** 오늘도 나눔에 동참하신 봉사자, 후원자께 ",
-   "url": "https://blog.naver.com/wongaksa_freemeal/224523871200",
-   "engine": "naver_blog",
-   "query": "대전 김장 나눔 가족 봉사",
-   "first_seen": "2026-12-20T21:12:12+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '대전 플로깅 가족 참여': HTTP Error 503: Service Unavailable",
+  "gnews '대전 나무심기 시민 참여': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족봉사단 모집': HTTP Error 503: Service Unavailable",
+  "gnews '갑천 정화활동 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '세종 가족봉사단 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족 자원봉사 초등학생': HTTP Error 503: Service Unavailable",
+  "gnews '대전 자원봉사센터 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '유등천 정화 활동 참여자 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 나눔 꾸러미 만들기 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 복지관 가족 봉사 프로그램': HTTP Error 503: Service Unavailable",
+  "gnews '유성구 가족 자원봉사 모집': HTTP Error 503: Service Unavailable"
+ ],
  "skipped_for_time": 0
 }

@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-22T06:07:55+09:00",
+ "updated": "2026-12-22T07:07:54+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 2,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "학생생활관 RC센터, 2026학년도 RC 프로그램 수료식 개최 - 뉴스미터",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rcGxzMGgzbGpybnNJMW85cmxRVzJZcmo0a2tFejktRDlRTXI0WkVDWlJXTC1BM3VQdVlaSWoxaU9hSUk3NnQ5Wm44STQxU0M0?oc=5",
+   "pub": "Mon, 21 Dec 2026 06:50:54 GMT",
+   "engine": "gnews",
+   "query": "충남대 공연",
+   "first_seen": "2026-12-22T07:07:54+09:00"
+  },
   {
    "title": "피아니스트 정한빈 목원대 교수, ‘자랑스러운 대전예술인상’ 수상 - 웨슬리안타임즈",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ITWpXZWJnNnhtSkZyVUlvR1g3Sm9mRjhEdjJEbjNtb2VDcm9NNGVNU2tnS1M5TFpPeTdOMmVVci1aUmRFaC1leWNsNEpzRmVrTm91YnJ0NXpNdDZHUEliZjVPbEpwbEl3SHc?oc=5",
@@ -21059,17 +21067,39 @@
    "engine": "naver_cafe",
    "query": "한밭대 100주년 송년음악회",
    "first_seen": "2026-12-21T05:12:43+09:00"
-  },
-  {
-   "title": "함께하는 송년 콘서트로, 뮤지컬 넘버 공연과 오케스트라의 심포닉 연주가 번갈아 진행된다. 출연: 민우혁, 유리아 ✨ 뮤지컬 배우의 라이브 넘버와 오케스트라의 심포닉 연주를 한 무대에서 교차로 선보이는 구성이 특징이다. 전석 50,000원 https://nol.yanolja.com/ticket/products/26014827 10. 2026 고양월드클래식, ",
-   "url": "https://cafe.naver.com/zeloso21/2054?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InplbG9zbzIxIiwiYXJ0aWNsZUlkIjoyMDU0LCJpc3N1ZWRBdCI6MTc5Nzc5NzYyMzc1Nn0.GOtMlqzXP4kFt5rG20uLX7dQO7TgkNRNUP2rv0kcaO8&q=%ed%95%9c%eb%b0%ad%eb%8c%80%20100%ec%a3%bc%eb%85%84%20%ec%86%a1%eb%85%84%ec%9d%8c%ec%95%85%ed%9a%8c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "한밭대 100주년 송년음악회",
-   "first_seen": "2026-12-21T05:12:43+09:00"
   }
  ],
  "errors": [
-  "gnews '충남대 공연': HTTP Error 429: Too Many Requests"
+  "gnews '카이스트 공연 동아리': HTTP Error 503: Service Unavailable",
+  "gnews '한밭대 축제': HTTP Error 503: Service Unavailable",
+  "gnews '목원대학교 음악대학 합창 정기연주회': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학 합창단 영화음악 뮤지컬 공연': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST LUNATIC 정기공연': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 공연': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학 방송국 방송제 관람': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 연주회': HTTP Error 503: Service Unavailable",
+  "gnews '목원 PLAY 앵커': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 대동제 시절인연': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 대동제 2026 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 백마홀 공연 11월': HTTP Error 503: Service Unavailable",
+  "gnews '대전음악협회 11월 공연 무료': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학 오케스트라 정기연주회 무료': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 대강당 무료 공연 선착순 입장': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 축제 외부인': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 앵커 행사': HTTP Error 503: Service Unavailable",
+  "gnews '대학 원어연극 대전': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 정기공연': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 태울석림제': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST CHORUS 정기연주회 합창단': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 정심화홀 정기연주회': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 11월 정기공연': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 루나틱': HTTP Error 503: Service Unavailable",
+  "gnews '한밭대 100주년 송년음악회': HTTP Error 429: Too Many Requests",
+  "gnews '카펠솔리스텐 한밭대': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 축제': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 총학생회 이음 대동제': HTTP Error 503: Service Unavailable",
+  "gnews '백마대동제': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
