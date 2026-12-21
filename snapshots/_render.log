@@ -1,52 +1,48 @@
-[runningon-schedule-open] rendered 10828 chars CHANGED
-[leis-ski-snowon] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.snowon.or.kr/", waiting until "domcontentloaded"
-
-[leis-ski-snowon-notices] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.snowon.or.kr/bbs/board.php?tbl=bbs41", waiting until "domcontentloaded"
-
-[leis-ski-snowon-youth] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.snowon.or.kr/program/list.php?ca_id=20", waiting until "domcontentloaded"
-
-[leis-ski-muju-school] rendered 1394 chars CHANGED
-[leis-ski-skiland-lessons] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://skiland.kr/lessons", waiting until "domcontentloaded"
-
-[leis-ski-mentor-lessons] rendered 4747 chars CHANGED
-[leis-ski-jb-sports] rendered 1240 chars CHANGED
-[leis-ski-sejong-sports] rendered 783 chars CHANGED
-[leis-ski-snowon-lifestyle] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.snowon.or.kr/program/list.php?ca_id=10", waiting until "domcontentloaded"
-
-[leis-spectator-archery] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://m.archery.or.kr/mediaRoom/notice/5428", waiting until "domcontentloaded"
-
-[leis-spectator-archery-current] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://m.archery.or.kr/", waiting until "domcontentloaded"
-
-[visitkorea-travelmonth-local-all] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/local/all-common.do']' timed out after 75 seconds
-[visitkorea-travelmonth-benefit] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/benefit.do']' timed out after 75 seconds
-[hueandwork-busan-seogu-workation] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://hueandwork.com/introduction", waiting until "domcontentloaded"
-
-[foresttrip-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssList.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&nowPage=1", waiting until "domcontentloaded"
-
-[foresttrip-main] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.foresttrip.go.kr/main.do?hmpgId=FRIP", waiting until "domcontentloaded"
-
-[cwg-dmz-crane-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.cwg.go.kr/dmzmpt/selectBbsNttList.do?bbsNo=123&key=1242", waiting until "domcontentloaded"
-
-[djto-press] rendered 1556 chars CHANGED
+[leis-ski-snowon] rendered 4402 chars CHANGED
+[leis-ski-snowon-notices] rendered 1022 chars CHANGED
+[leis-ski-snowon-youth] rendered 766 chars CHANGED
+[leis-ski-skiland-lessons] rendered 599 chars CHANGED
+[visitkorea-travelmonth-local-all] rendered 30419 chars CHANGED
+[visitkorea-travelmonth-benefit] rendered 30494 chars CHANGED
+[foresttrip-main] rendered 7366 chars CHANGED
+[djto-expo-notice] rendered 1758 chars CHANGED
+[seogu-yeyak] rendered 2791 chars CHANGED
+[pyoungsong] rendered 870 chars same
+[djkids-notice] rendered 1030 chars CHANGED
+[dctf] rendered 1426 chars same
+[andong-halftour] rendered 2560 chars CHANGED
+[kfe-main] rendered 6510 chars CHANGED
+[blog-tjrudska82-224434527430] rendered 4667 chars CHANGED
+[blog-dooglami-224434696671] rendered 4849 chars CHANGED
+[dsecc-programs-p2] rendered 2110 chars CHANGED
+[dsecc-programs-p3] rendered 2110 chars CHANGED
+[mommom-place-6a868bff] rendered 95 chars CHANGED
+[mommom-place-6a2b946b] rendered 95 chars CHANGED
+[mommom-place-6a2b94f5] rendered 95 chars CHANGED
+[mommom-place-6a2b9455] rendered 95 chars CHANGED
+[nol-product-phantom-40th] rendered 8350 chars CHANGED
+[daejeontour-bread-festival] rendered 7520 chars CHANGED
+[royalmint-lotr] rendered 5144 chars CHANGED
+[sejong-youth-prog-list] rendered 3026 chars CHANGED
+[ssg-fsale-coupon] rendered 2557 chars CHANGED
+[djac-perf-5487] rendered 3948 chars CHANGED
+[nol-product-26015783] rendered 3041 chars CHANGED
+[nol-product-26016080] rendered 2945 chars CHANGED
+[leis-cycling-cbsports-list] rendered 1013 chars same
+[epost-fsale-coupon] rendered 1298 chars CHANGED
+[sejong-notice-gogohak-festa] rendered 1268 chars CHANGED
+[sejong-notice-gogohak-festa-alt] rendered 1268 chars CHANGED
+[kopis-perf-kids-circus-daejeon-2027] rendered 7787 chars same
+[kaist-orchestra-booking-vercel] rendered 4559 chars CHANGED
+[kywa-camp-reservation-list] rendered 3690 chars same
+[blog-mandoodad-224482518648] rendered 3907 chars CHANGED
+[ticketlink-product-64315] rendered 284338 chars CHANGED
+[naver-cafe-everandon-main] rendered 495 chars CHANGED
+[naver-cafe-everandon-252] rendered 2871 chars CHANGED
+[naver-cafe-everandon-251] rendered 2833 chars CHANGED
+[jeonju-board-jeollagamyeong] rendered 1924 chars CHANGED
+[onsejong-localo-main] rendered 2512 chars CHANGED
+[onsejong-localo-family] rendered 154 chars CHANGED
+[perthmint-upcoming-releases] rendered 8931 chars CHANGED
+[sooperang-event-board] rendered 1413 chars CHANGED
+[ticketlink-product-64605] rendered 282055 chars CHANGED
