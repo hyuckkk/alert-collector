@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-21T19:07:57+09:00",
+ "updated": "2026-12-21T20:07:54+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 2,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "2027 화천산천어축제 언제 갈까…26일 선등거리부터 새해 얼음낚시까지 - 강릉뉴스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96Y2tpYVllVWlPdVBvakloSHJVTFhnbGxUMWpqaXlDM2ttLUMxRHFWNjJsdGNyTnVTcU9DbDRTTVF4ZDhWRXNqZzRlVWdEaHRvakdkR3lIMkdOWnlFSUtTZ3FraV9sdHVwRlNKeTNGRQ?oc=5",
+   "pub": "Mon, 21 Dec 2026 10:48:14 GMT",
+   "engine": "gnews",
+   "query": "맨손 물고기잡기 축제",
+   "first_seen": "2026-12-21T20:07:54+09:00"
+  },
   {
    "title": "상시 운영되는 '산타 공룡의 가족사진'은 전시관 1층에서 산타와 공룡 의상을 착용하고 즉석 사진을 촬영한 뒤 2층 체험활동 공간...발자국전시관의 연말 특별 체험 행사 ‘메리 다이노마스’ 안내 포스터. 행사는 오는 19일부터 31일까지 진행된다. '산타 공룡의...",
    "url": "http://v.daum.net/v/20261217142650642",
@@ -21078,33 +21086,10 @@
    "engine": "naver_blog",
    "query": "메기 잡기 체험 축제",
    "first_seen": "2026-12-21T00:50:17+09:00"
-  },
-  {
-   "title": "같은 겨울축제에 두 번 가볼 수 있는 거리라면 첫날은 썰매, 두 번째는 조명처럼 나눠도 좋아요. 날마다 체험 운영이 같은지 단정하기 어려우니 둘 다 반드시 하겠다고 정해두기보다 도착 시각과 아이의 컨디션으로 하나를 먼저 골라보세요. 사진이 목적일 때는 트리나 물에 비친 조명처럼 가까운 지점 하나를 정해도 야경을 충분히 보기 좋아요.새 창 열림",
-   "url": "https://blog.naver.com/todaysmemo365/224524405657",
-   "engine": "naver_blog",
-   "query": "메기 잡기 체험 축제",
-   "first_seen": "2026-12-21T00:50:17+09:00"
   }
  ],
  "errors": [
-  "gnews '송어 맨손잡기 체험 가족': HTTP Error 503: Service Unavailable",
-  "gnews '열기구 탑승 체험': HTTP Error 503: Service Unavailable",
-  "gnews '사격장 가족 체험의 날': HTTP Error 503: Service Unavailable",
-  "gnews '반딧불이 관찰 체험 예약': HTTP Error 503: Service Unavailable",
-  "gnews '천문대 관측회 가족': HTTP Error 503: Service Unavailable",
-  "gnews '공룡발자국 체험 행사': HTTP Error 503: Service Unavailable",
-  "gnews '열기구 축제': HTTP Error 503: Service Unavailable",
-  "gnews '화석 발굴 체험': HTTP Error 503: Service Unavailable",
-  "gnews '가족 카누 체험 무료': HTTP Error 503: Service Unavailable",
-  "gnews '어린이 카약 체험 모집': HTTP Error 503: Service Unavailable",
-  "gnews '메기 잡기 체험 축제': HTTP Error 503: Service Unavailable",
-  "gnews '물고기잡기 체험 사전예약': HTTP Error 503: Service Unavailable",
-  "gnews '유성우 공개 관측회': HTTP Error 503: Service Unavailable",
-  "gnews '자연사박물관 특별전 공룡': HTTP Error 503: Service Unavailable",
-  "gnews '어린이 사격 체험 행사': HTTP Error 503: Service Unavailable",
-  "gnews '반딧불이 축제': HTTP Error 503: Service Unavailable",
-  "gnews '가족 래프팅 체험 지자체': HTTP Error 503: Service Unavailable"
+  "gnews '열기구 탑승 체험': HTTP Error 429: Too Many Requests"
  ],
  "skipped_for_time": 0
 }

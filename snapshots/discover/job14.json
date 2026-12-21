@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-21T19:07:57+09:00",
+ "updated": "2026-12-21T20:07:54+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 13,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "NOL에서 한국발 마카오행 항공권과 홍콩 숙소를 1박 이상 구매한 대한민국 여권 소지 고객에게 마카오~홍콩을 오가는 터보젯(TurboJET...지급된다. 항공권과 숙소 구매 후 터보젯 공식 프로모션 페이지에서 티켓을 신청하고 마카오 외항 페리 터미널에서 실물 티켓...",
+   "url": "http://v.daum.net/v/20261218162830727",
+   "engine": "daum_news",
+   "query": "알래스카항공 한국 프로모션",
+   "first_seen": "2026-12-21T20:07:54+09:00"
+  },
   {
    "title": "에어캐나다(Air Canada)에서 에어로플랜(Aeroplan) 마일리지 항공권 최대 25% 할인 세일 프로모션을 진행합니다.... 노선 캐나다, 미국, 멕시코, 카리브해, 유럽, 남미, 아시아 태평양 등 전 세계 에어캐나다 목적지 할인 혜택... 25% 할인 이용 전 체크 포인트! 별도 코드 불필요: 프로모션 코드를 입력할 필요 없이, 에어캐나다 로그인 ",
    "url": "https://blog.naver.com/l3l2l1l/224378500709",
@@ -21010,36 +21017,10 @@
    "engine": "naver_blog",
    "query": "에어프레미아 미주 특가",
    "first_seen": "2026-12-21T00:50:17+09:00"
-  },
-  {
-   "title": "스코어카드 구분 내용 비고 현재가 162,000원 26.12.18 종가 52주 범위 약 86,600원 ~ 467,500원 고가는 6/2 장중(엔비디아... 5만(12/2), iM 25만(12/14), 신한 29만(10/2) (출처: 중앙이코노미뉴스 12/18 시세, 파이낸셜뉴스 10/7, LG전자 3Q 실적... 결정타는 북미 인프라 기업 에어 컨트롤 콘셉",
-   "url": "https://blog.naver.com/spica0322/224524440803",
-   "engine": "naver_blog",
-   "query": "에어캐나다 카드 할인 이벤트 현대카드 신한카드 삼성카드",
-   "first_seen": "2026-12-21T00:50:17+09:00"
   }
  ],
  "errors": [
-  "gnews '아시아나 미주 특가': HTTP Error 429: Too Many Requests",
-  "gnews '유나이티드항공 할인코드 인천': HTTP Error 503: Service Unavailable",
-  "gnews '델타항공 인천 출발 특가': HTTP Error 503: Service Unavailable",
-  "gnews '에어캐나다 특가': HTTP Error 503: Service Unavailable",
-  "gnews '에어캐나다 KB국민카드 연말연시 행사 미국행 편도': HTTP Error 503: Service Unavailable",
-  "gnews '파라타항공 미주 프로모션': HTTP Error 503: Service Unavailable",
-  "gnews '에어캐나다 카드 할인 이벤트 현대카드 신한카드 삼성카드': HTTP Error 503: Service Unavailable",
-  "gnews '에어프레미아 신한카드 할인 이벤트': HTTP Error 503: Service Unavailable",
-  "gnews '에어캐나다 인천 덴버 편도 프로모션': HTTP Error 503: Service Unavailable",
-  "gnews '아시아나 인기 노선 특가 탑승기간': HTTP Error 503: Service Unavailable",
-  "gnews '에어프레미아 미주 특가': HTTP Error 503: Service Unavailable",
-  "gnews '에어캐나다 한국 블랙프라이데이 탑승기간 제외일': HTTP Error 503: Service Unavailable",
-  "gnews '에어캐나다 프로모션 코드': HTTP Error 503: Service Unavailable",
-  "gnews '유나이티드항공 한국 출발 프로모션': HTTP Error 503: Service Unavailable",
-  "gnews 'KB국민카드 에어캐나다 유학 워킹홀리데이 탑승기간': HTTP Error 503: Service Unavailable",
-  "gnews '에어캐나다 한국 출발 미국 할인코드 2027 6월': HTTP Error 503: Service Unavailable",
-  "gnews '인천 덴버 항공권 특가': HTTP Error 503: Service Unavailable",
-  "gnews 'Korean Air US sale': HTTP Error 503: Service Unavailable",
-  "gnews '에어캐나다 할인 이벤트 카드': HTTP Error 503: Service Unavailable",
-  "gnews '에어프레미아 프로모션 LA': HTTP Error 503: Service Unavailable"
+  "gnews 'United Airlines Korea sale': HTTP Error 429: Too Many Requests"
  ],
  "skipped_for_time": 0
 }
