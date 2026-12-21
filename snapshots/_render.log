@@ -1,61 +1,68 @@
-[pyoungsong-performance] rendered 1349 chars same
-[kopis-time-beyond-daejeon] rendered 8087 chars same
-[seogu-exprn-list] rendered 799 chars CHANGED
-[chuncheon-festival-news] rendered 7636 chars CHANGED
-[chuncheon-festival-news-459539] rendered 7562 chars CHANGED
-[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[nol-upcoming-notice] rendered 30216 chars CHANGED
+[dsecc-programs] rendered 2110 chars CHANGED
+[chuncheon-festival-news-464131] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
+  - navigating to "https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view", waiting until "domcontentloaded"
 
-[daejeon-okr-edu] rendered 1523 chars same
-[daejeon-okr-hanbatlib] rendered 1763 chars same
-[science-edu-reservation] rendered 2196 chars CHANGED
-[sejong-notice] rendered 2185 chars CHANGED
-[sejong-notice-greenfamily] rendered 1811 chars CHANGED
-[sejong-notice-birdwatch] rendered 1351 chars CHANGED
-[yangyang-cafe-balloon-15331] rendered 5342 chars CHANGED
-[komsco-shop-medal] rendered 246 chars CHANGED
-[komsco-shop-coin] rendered 245 chars CHANGED
-[komsco-shop-bar] rendered 245 chars CHANGED
-[komsco-shop-card] rendered 246 chars CHANGED
-[hwadong-main] rendered 9275 chars CHANGED
-[mokpo-harborfestival-main] rendered 8982 chars CHANGED
-[nol-product-26012487] rendered 1715 chars CHANGED
-[chungbuk-picturebookgarden-programs] rendered 2148 chars CHANGED
-[koreanair-promo-2610prg] rendered 53629 chars CHANGED
-[koreanair-promo-list] rendered 58754 chars CHANGED
-[sejong-notice-yeondong-storyfest] rendered 2179 chars CHANGED
-[djkids-main] rendered 1770 chars CHANGED
-[djkids-program-notice] rendered 1215 chars CHANGED
-[kaist-orchestra-appassionato-booking] rendered 187 chars CHANGED
-[naver-blog-kaist-chorus-39th] rendered 10708 chars CHANGED
-[dmak-main] rendered 533 chars CHANGED
-[vol-djv1365-notice] rendered 1453 chars CHANGED
-[vol-djv1365-notice-411] rendered 673 chars CHANGED
-[vol-djv1365-bongsadan] rendered 877 chars CHANGED
-[yes24-mobile-notice-list] rendered 196 chars CHANGED
-[djsiseol-sajeong-inline-kids-class] rendered 1568 chars same
-[emart-event-progress-list] rendered 281 chars CHANGED
-[blog-nanviolet-info-224496243765] rendered 4606 chars CHANGED
-[leis-ski-areumdree-notices] RENDER ERROR rendered but too little text (79 chars)
-[dmcc-main] rendered 448 chars CHANGED
-[dmcc-notice] rendered 555 chars CHANGED
-[wegive-event-800-daejeon-seogu] rendered 5401 chars CHANGED
-[wegive-event-801-daejeon-seogu] rendered 5401 chars CHANGED
-[wegive-event-list] rendered 2313 chars CHANGED
-[dosol-youth-program] rendered 1797 chars same
-[galma-youth-program] RENDER ERROR rendered but too little text (76 chars)
-[leis-spectator-wrestling-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[pyeongtaek-news-board] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://result.sports.or.kr/WR/INF001.do", waiting until "domcontentloaded"
+  - navigating to "https://www.pyeongtaek.go.kr/pyeongtaek/board/post/list.do?mid=0401010000&bcIdx=41", waiting until "domcontentloaded"
 
-[leis-spectator-jujitsu-domestic] rendered 1525 chars CHANGED
-[mintarchive-komsco-shop-renewal-1214] rendered 2859 chars CHANGED
-[daedeok-ansanlib-winter-special-10605] RENDER ERROR Error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?bmode=detail&mnucd=MENU0400041&nttId=10605
+[pyeongtaek-festival-alrimi] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?bmode=d
-[ticketlink-notice] rendered 64915 chars CHANGED
-[fsale-main] rendered 6509 chars CHANGED
-[fsale-onnuri] rendered 368 chars same
-[gcfct-schedule] rendered 371 chars CHANGED
-[royal-khs-events] rendered 1253 chars same
+  - navigating to "https://www.pyeongtaek.go.kr/alrimi/festival/list.do?mid=0101000000", waiting until "domcontentloaded"
+
+[pyeongtaek-gosi] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.pyeongtaek.go.kr/pyeongtaek/saeol/gosi/list.do?mid=0401020100", waiting until "domcontentloaded"
+
+[komsco-shop-currency-set] rendered 244 chars CHANGED
+[cnu-jsh-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://jsh.cnu.ac.kr/segio/jsh/html/event_month_schedule.php?shell=%2Findex.shell%3A313&htype=J", waiting until "domcontentloaded"
+
+[bok-commemorative-coin-news] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.bok.or.kr/portal/bbs/B0000502/list.do?menuNo=201265", waiting until "domcontentloaded"
+
+[daejeon-cafe-100papa-40250] rendered 5397 chars CHANGED
+[sejong-notice-hangeulday-book] rendered 1182 chars CHANGED
+[hanbat-library-media-friend] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/hanbatlibrary/board/boardNormalView.do?boardId=normal_1020&menuSeq=6242&ntatcSeq=1522905385", waiting until "domcontentloaded"
+
+[kopis-place-pyoungsong-small] rendered 9917 chars CHANGED
+[bok-press-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.bok.or.kr/portal/bbs/B0000338/list.do?menuNo=200761", waiting until "domcontentloaded"
+
+[blog-seogu-artfest-fringe-cvovz] rendered 5365 chars CHANGED
+[blog-seogu-artfest-blu2sky7] rendered 6642 chars CHANGED
+[kwater-realtime-sumun] rendered 315 chars CHANGED
+[cnu-jsh-schedule-178-2026-11] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://jsh.cnu.ac.kr/segio/jsh/html/event_month_schedule.php?shell=/index.shell:178&menu=&year=2026&month=11", waiting until "domcontentloaded"
+
+[cnu-jsh-schedule-178-2026-12] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://jsh.cnu.ac.kr/segio/jsh/html/event_month_schedule.php?shell=/index.shell:178&menu=&year=2026&month=12", waiting until "domcontentloaded"
+
+[kmusic-calendar-2026-11] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/kmusic/kmsPublicPerformanceCalendarMList.do?menuSeq=5308&searchYearMonth=2026-11", waiting until "domcontentloaded"
+
+[kmusic-calendar-2026-12] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/kmusic/kmsPublicPerformanceCalendarMList.do?menuSeq=5308&searchYearMonth=2026-12", waiting until "domcontentloaded"
+
+[yes24-notice-18875] rendered 196 chars CHANGED
+[naver-booking-kids-circus-daejeon] rendered 4483 chars CHANGED
+[smart-science-exhibitions-list] RENDER ERROR rendered but too little text (55 chars)
+[leis-cycling-speedagency] rendered 337 chars CHANGED
+[bscc-perf-2027-04] rendered 1515 chars CHANGED
+[leis-runningon-musimcheon-noeul-2027] rendered 3428 chars CHANGED
+[djsiseol-sajeong-inline-class-list] rendered 1837 chars same
+[wegive-event-835-wanju] rendered 3783 chars CHANGED
+[wegive-event-841] rendered 3783 chars CHANGED
+[shshopping-main] rendered 120 chars CHANGED
+[dmcc-notice-1653] rendered 979 chars CHANGED
