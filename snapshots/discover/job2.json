@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T22:08:12+09:00",
+ "updated": "2026-12-22T23:07:58+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 84,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "공연: 동틀무렵(KAIST학생 밴드 동아리) 일시: 10월9일(금) 저녁 8시 장소: 대전시민천문대 앞마당 무대 참여대상: 누구나 참여가능 (무료, 예약 없음) 인원제한은 없으나 의자 개수가 한정되어 있습니다. ※주의 및 안내사항※ - 공연장 내 안전사고 예방을 위해 반려동물의 입장을 제한합니다. (단, 이동장을 이용하시는 경우에는 입장 가능하지만 이동장 ",
@@ -20471,36 +20471,10 @@
   }
  ],
  "errors": [
-  "gnews '목원대 대동제 10월 28일': HTTP Error 503: Service Unavailable",
-  "gnews '목원대학교 음악대학 합창 정기연주회': HTTP Error 503: Service Unavailable",
-  "daum_news '대전음악협회 11월 공연 무료': <urlopen error timed out>",
-  "daum_news 'KAIST 합창단 INTO THE UNKNOWN': <urlopen error timed out>",
-  "gnews '충남대 11월 정기공연': HTTP Error 503: Service Unavailable",
-  "daum_cafe '대전 합창 축제 무료 입장 누구나': <urlopen error timed out>",
-  "daum_news '대전 대학 합창단 디즈니 애니메이션 공연': <urlopen error timed out>",
-  "gnews '충남대 축제': HTTP Error 503: Service Unavailable",
-  "daum_news '대전 대학 오케스트라 정기연주회 무료': <urlopen error timed out>",
-  "daum_news '한밭대 100주년 송년음악회': <urlopen error timed out>",
-  "daum_cafe '목원대 연주회': <urlopen error timed out>",
-  "daum_news '백마대동제': <urlopen error timed out>",
-  "daum_cafe 'KAIST CHORUS 정기연주회 합창단': <urlopen error timed out>",
-  "gnews '대전음악협회 11월 공연 무료': HTTP Error 503: Service Unavailable",
-  "daum_cafe 'KAIST 태울석림제': <urlopen error timed out>",
-  "daum_blog '충남대 공연': <urlopen error timed out>",
-  "daum_news '목원대 대동제 2026 라인업': <urlopen error timed out>",
-  "daum_cafe '목원대 정기공연': <urlopen error timed out>",
-  "daum_web 'KAIST 루나틱': <urlopen error timed out>",
-  "daum_news '대전 대학축제 라인업': <urlopen error timed out>",
-  "daum_web '충남대 방송제 외부인 관람': <urlopen error timed out>",
-  "daum_web '충남대 동아리 정기공연 외부인': <urlopen error timed out>",
-  "gnews '한밭대 공연': HTTP Error 503: Service Unavailable",
-  "daum_web 'KAIST 오케스트라 정기연주회': <urlopen error timed out>",
-  "daum_blog '한밭대 응원단 댄스 밴드 공연': <urlopen error timed out>",
-  "daum_blog '충남대 동아리 정기공연 외부인': <urlopen error timed out>",
-  "daum_blog '충남대 11월 정기공연': <urlopen error timed out>",
-  "daum_web '목원대 축제 외부인': <urlopen error timed out>",
-  "daum_web '대전 대학 합창단 디즈니 애니메이션 공연': <urlopen error timed out>",
-  "daum_news 'KAIST 루나틱': <urlopen error timed out>"
+  "gnews '충남대 방송제 외부인 관람': HTTP Error 429: Too Many Requests",
+  "gnews '대전 대학 합창단 디즈니 애니메이션 공연': HTTP Error 429: Too Many Requests",
+  "gnews '충남대 축제 외부인': HTTP Error 429: Too Many Requests",
+  "gnews '대전 대학 방송국 방송제 관람': HTTP Error 429: Too Many Requests"
  ],
- "skipped_for_time": 218
+ "skipped_for_time": 0
 }

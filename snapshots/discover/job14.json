@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T22:08:12+09:00",
+ "updated": "2026-12-22T23:07:58+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 198,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "캐나다 국적 항공사인 에어캐나다가 한국 취항 30년이 되는 올해 8월 1일부터 지사 체제로 변경되어 새로운 사무실에서 새출발을 하게 될 예정이다. 1994년 한국에 첫 취항한 에어캐나다는 1990년에 동보항공을 여객 부분 총판대리점 (General Sales Agency)으로 선정하여,34년 동안 파트너쉽 관계를 유지해왔다. 키요 와이즈 에어캐나다 아시아 ",
@@ -20420,36 +20420,7 @@
   }
  ],
  "errors": [
-  "daum_blog 'Korean Air US sale': <urlopen error timed out>",
-  "gnews '에어프레미아 카드 제휴 할인쿠폰 미주': HTTP Error 503: Service Unavailable",
-  "daum_news 'KB국민카드 에어캐나다 유학 워킹홀리데이 탑승기간': <urlopen error timed out>",
-  "daum_news '에어프레미아 카드 제휴 할인쿠폰 미주': <urlopen error timed out>",
-  "daum_cafe '에어캐나다 카드 할인 이벤트 현대카드 신한카드 삼성카드': <urlopen error timed out>",
-  "gnews '에어프레미아 신한카드 할인 이벤트': HTTP Error 503: Service Unavailable",
-  "gnews '에어캐나다 특가': HTTP Error 503: Service Unavailable",
-  "daum_news '아시아나 인기 노선 특가 탑승기간': <urlopen error timed out>",
-  "gnews 'Delta Korea promo': HTTP Error 503: Service Unavailable",
-  "daum_web '에어캐나다 밴쿠버 경유 덴버': <urlopen error timed out>",
-  "daum_cafe '에어캐나다 특가': <urlopen error timed out>",
-  "daum_blog '에어프레미아 카드 제휴 할인쿠폰 미주': <urlopen error timed out>",
-  "daum_web '일본항공 미주 특가 인천': <urlopen error timed out>",
-  "daum_web 'site:aircanada.com/ko-kr 프로모션 약관': <urlopen error timed out>",
-  "gnews 'KB국민카드 에어캐나다 유학 워킹홀리데이 탑승기간': HTTP Error 503: Service Unavailable",
-  "daum_cafe '인천 덴버 항공권 특가': <urlopen error timed out>",
-  "daum_cafe '에어캐나다 한국 출발 미국 할인코드 2027 6월': <urlopen error timed out>",
-  "daum_blog '파라타항공 미주 프로모션': <urlopen error timed out>",
-  "daum_blog '에어캐나다 카드 할인 이벤트 현대카드 신한카드 삼성카드': <urlopen error timed out>",
-  "daum_news 'United Airlines Korea sale': <urlopen error timed out>",
-  "daum_web '파라타항공 미주 프로모션': <urlopen error timed out>",
-  "gnews '델타항공 인천 출발 특가': HTTP Error 503: Service Unavailable",
-  "daum_news '유나이티드항공 한국 출발 프로모션': <urlopen error timed out>",
-  "daum_blog '유나이티드항공 할인코드 인천': <urlopen error timed out>",
-  "daum_web 'Air Canada promo code Seoul': <urlopen error timed out>",
-  "daum_web 'KB국민카드 에어캐나다 유학 워킹홀리데이 탑승기간': <urlopen error timed out>",
-  "daum_news '에어프레미아 신한카드 할인 이벤트': <urlopen error timed out>",
-  "daum_web '유나이티드항공 할인코드 인천': <urlopen error timed out>",
-  "daum_news '에어프레미아 프로모션 LA': <urlopen error timed out>",
-  "gnews 'site:aircanada.com/ko-kr 프로모션 약관': HTTP Error 503: Service Unavailable"
+  "gnews '인천 덴버 항공권 특가': HTTP Error 429: Too Many Requests"
  ],
- "skipped_for_time": 165
+ "skipped_for_time": 0
 }
