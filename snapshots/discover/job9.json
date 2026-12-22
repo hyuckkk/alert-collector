@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-23T02:07:57+09:00",
+ "updated": "2026-12-23T03:07:56+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 0,
+ "new_this_run": 2,
  "hits": [
+  {
+   "title": "2006년, 밤하늘 아래 거세게 쏟아지던 대청댐 방류 모습입니다. 방류하는 물줄기 위로 빨강, 노랑, 초록, 파랑, 보라빛 조명이 차례로 물들 때마다 같은 자리인데도 전혀 다른 밤 풍경이 펼쳐집니다. 오래된 사진첩을 정리하다 오랜만에 꺼내 본, 시원한 물소리가 들리는 듯한 밤의 기록입니다.새 창 열림",
+   "url": "https://blog.naver.com/dark_cha/224508351708",
+   "engine": "naver_web",
+   "query": "대청댐 방류",
+   "first_seen": "2026-12-23T03:07:56+09:00"
+  },
+  {
+   "title": "저: 용담댐은 금강 상류이고, 대청댐(대청호)은 금강줄기에 속해 있습니다. 곧, 용담댐에서 방류한 물이 대청호로 유입된다는거죠. 아래 사진은 용담댐과 대청댐 정보 입니다. ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ 아래 사진은 금강 정보 입니다. ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ 용담댐부터 금강휴게소까지의 경로중 군데군데를 설정하여... 새 창 열림",
+   "url": "https://cafe.naver.com/qotmtkfkd/142188?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InFvdG10a2ZrZCIsImFydGljbGVJZCI6MTQyMTg4LCJpc3N1ZWRBdCI6MTc5Nzk2MzM1MjkxOX0.VojdPwcoQS2GzfV8eSnJfoMcWda7tBEbtF1jEMJTB4I",
+   "engine": "naver_web",
+   "query": "대청댐 방류",
+   "first_seen": "2026-12-23T03:07:56+09:00"
+  },
   {
    "title": "물문화관과 조형열주, 수문까지 천천히 광장을 따라 대청댐 물문화관과 조형열주, 수문을 천천히 둘러봤어요 소나무와 단풍이 어우러진 물문화관 주변은 산책만 해도 기분이... 메타세쿼이아의 붉은빛과 다리, 굽이굽이 흐르는 물길이 어우러져서 그림 같았어요 반대편으로는 대청댐과 대청호가 한눈에 들어와요. 노을 지는 시간에 꼭 한번 올라가 보세요 5. 나들이... 새",
    "url": "https://blog.naver.com/ymart1103/224527034073",
@@ -3115,6 +3129,9 @@
    "first_seen": "2026-12-16T05:07:50+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '대청댐 홍수조절': HTTP Error 503: Service Unavailable",
+  "gnews '대청댐 방류': HTTP Error 503: Service Unavailable"
+ ],
  "skipped_for_time": 0
 }
