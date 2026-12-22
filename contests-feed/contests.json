@@ -17937,7 +17937,7 @@
    "listed": 115,
    "name": "콘테스트코리아",
    "ok": true,
-   "secs": 49,
+   "secs": 48,
    "source": "contestkorea"
   },
   {
@@ -17945,7 +17945,7 @@
    "listed": 1140,
    "name": "이상댄스 무용콩쿨달력",
    "ok": true,
-   "secs": 23,
+   "secs": 22,
    "source": "esang"
   },
   {
@@ -17965,19 +17965,19 @@
    "source": "allcon"
   },
   {
-   "count": 22,
-   "listed": 35,
+   "count": 0,
+   "listed": 0,
    "name": "세종시청 공지",
-   "ok": true,
-   "secs": 20,
+   "note": "목록을 못 읽음: HTTP 503",
+   "ok": false,
    "source": "sejong_notice"
   },
   {
-   "count": 2,
-   "listed": 5,
+   "count": 0,
+   "listed": 0,
    "name": "세종소방본부 공지",
-   "ok": true,
-   "secs": 5,
+   "note": "목록을 못 읽음: HTTP 503",
+   "ok": false,
    "source": "sejong_fire"
   },
   {
@@ -17985,7 +17985,7 @@
    "listed": 14,
    "name": "유성구청 공지",
    "ok": true,
-   "secs": 19,
+   "secs": 18,
    "source": "yuseong"
   },
   {
@@ -17994,7 +17994,7 @@
    "name": "서구청 공지",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 10,
+   "secs": 11,
    "source": "seogu"
   },
   {
@@ -18027,7 +18027,7 @@
    "listed": 5,
    "name": "동명중 공지(대전 초등 음악 콩쿠르)",
    "ok": true,
-   "secs": 1,
+   "secs": 2,
    "source": "dongmyung"
   },
   {
@@ -18044,7 +18044,7 @@
    "name": "대전시 보도자료",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 14,
+   "secs": 15,
    "source": "dj_press"
   },
   {
@@ -18084,7 +18084,7 @@
    "listed": 7,
    "name": "충남대 무용학과 공지",
    "ok": true,
-   "secs": 2,
+   "secs": 1,
    "source": "cnu_dance"
   },
   {
@@ -18092,7 +18092,7 @@
    "listed": 10,
    "name": "세종 무용협회·대전교통공사·대전연극협회 블로그",
    "ok": true,
-   "secs": 3,
+   "secs": 2,
    "source": "blogs"
   },
   {
@@ -18125,7 +18125,7 @@
    "listed": 9,
    "name": "목원대·배재대 공지",
    "ok": true,
-   "secs": 2,
+   "secs": 3,
    "source": "univ"
   },
   {
@@ -18190,7 +18190,7 @@
    "listed": 15,
    "name": "중구·동구·대덕 문화원 행사 달력",
    "ok": true,
-   "secs": 39,
+   "secs": 40,
    "source": "cc_centers"
   },
   {
@@ -18198,15 +18198,15 @@
    "listed": 3,
    "name": "세종 비오케이아트센터",
    "ok": true,
-   "secs": 4,
+   "secs": 5,
    "source": "bok"
   },
   {
-   "count": 1,
-   "listed": 4,
+   "count": 0,
+   "listed": 0,
    "name": "세종시 행사 달력",
-   "ok": true,
-   "secs": 21,
+   "note": "목록을 못 읽음: HTTP 503",
+   "ok": false,
    "source": "sejong_cal"
   },
   {
@@ -18246,7 +18246,7 @@
    "listed": 18,
    "name": "문화원 공지(중구·동구·대덕·서구·유성)",
    "ok": true,
-   "secs": 8,
+   "secs": 11,
    "source": "cc_notices"
   },
   {
@@ -18316,15 +18316,15 @@
    "name": "유성구 보도자료",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 9,
+   "secs": 8,
    "source": "yuseong_press"
   },
   {
-   "count": 3,
-   "listed": 10,
+   "count": 0,
+   "listed": 0,
    "name": "세종시 보도자료",
-   "ok": true,
-   "secs": 6,
+   "note": "목록을 못 읽음: HTTPSConnectionPool(host='www.sejong.go.kr', port=443): Read timed out. (read ti",
+   "ok": false,
    "source": "sejong_press"
   },
   {
@@ -18333,7 +18333,7 @@
    "name": "대전시 시정소식",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 5,
+   "secs": 4,
    "source": "dj_news"
   },
   {
@@ -18350,7 +18350,7 @@
    "listed": 70,
    "name": "씽굿(어린이·초등)",
    "ok": true,
-   "secs": 9,
+   "secs": 8,
    "source": "thinkgood"
   },
   {
@@ -18362,5 +18362,5 @@
    "source": "ggilbo"
   }
  ],
- "updated": "2026-12-22T17:47:05+09:00"
+ "updated": "2026-12-23T05:47:05+09:00"
 }
