@@ -1554,12 +1554,6 @@
   "render": true
  },
  {
-  "id": "leis-ski-skiland-lessons",
-  "url": "https://skiland.kr/lessons",
-  "note": "JOB16 스키 | 무주 사업자 직접 강습안내; 단체1:5이상 가격/충원조건·이번시즌 검증",
-  "render": true
- },
- {
   "id": "leis-ski-mentor-lessons",
   "url": "https://mentorski.com/%EA%B0%95%EC%8A%B5%EC%95%88%EB%82%B4",
   "note": "JOB16 스키 | 무주 사업자 직접 강습안내; 합반/단체모집만 검토, 고가상시광고 제외",
@@ -3792,24 +3786,6 @@
   "added": "2026-12-22"
  },
  {
-  "id": "airpremia-talk-employee-id",
-  "url": "https://www.airpremia.com/p/2026-talk-employee-id",
-  "note": "JOB14 에어프레미아 톡사원증 인증 할인(구매 2026-12-17~2027-08-31, 미주 10~15%, 웹검색 기준) — 편도 적용·동반자·한국 출발 탑승기간 확인용(세션 DNS 차단) | 2026-12-22 추가",
-  "render": true
- },
- {
-  "id": "kma-daejeon-edu-naverform",
-  "url": "https://form.naver.com/response/3FMD0g9q2W2",
-  "note": "JOB10 대전지방기상청 메인 팝업의 네이버폼 링크(메인 links.json에서 '이달의 체험프로그램' 팝업 주소 바로 옆) — 겨울방학 기상기후 체험교실 신청폼으로 추정, 수업일·회차·정원 확인용. 팝업(kma-daejeon-edu-popup)은 렌더해도 0자 | 2026-12-22 추가",
-  "render": true
- },
- {
-  "id": "kma-daejeon-popup-notice-1193871",
-  "url": "https://www.kma.go.kr/kma/news/notice.jsp?mode=view&num=1193871",
-  "note": "JOB10 대전지방기상청 메인 팝업에 걸린 기상청 공지(네이버폼 링크 옆, 제목 미확인) — 체험교실 공지인지 확인용, 아니면 삭제 | 2026-12-22 추가",
-  "render": true
- },
- {
   "id": "kopis-pf309421",
   "url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20Id=PF309421&mt10Id=undefined&search=plc&",
   "render": true,
@@ -3834,5 +3810,45 @@
   "id": "woosongart-detail-484",
   "url": "https://woosongart.wsu.ac.kr/proc/art_detail.jsp?id=484",
   "note": "우송예술회관 공연 상세(메인 links.json의 최신 상세 번호, 뮤지컬 꽥꽥 탐험대 - 대전 2027-04-03~04로 추정) — 회차·관람연령·가격·예매처 확인용, 다른 공연이면 삭제 (JOB1) | 2026-12-22 JOB1 추가"
+ },
+ {
+  "id": "djstar-notice-172",
+  "url": "https://www.djstar.kr/bbs/board.php?bo_table=web_notice&wr_id=172",
+  "note": "JOB10 대전시민천문대 겨울방학 천문공작교실 상세"
+ },
+ {
+  "id": "mintarchive-komsco-incense-burner-1222",
+  "url": "https://blog.naver.com/mintarchivecom/224526802461",
+  "note": "JOB13 금동대향로 요판화 가격·수량·한도 확인",
+  "render": true
+ },
+ {
+  "id": "blog-hunhunsusan-224526628406",
+  "url": "https://blog.naver.com/hunhunsusan/224526628406",
+  "note": "JOB8 수산대전 12월 특별전 주차별 쿠폰",
+  "render": true
+ },
+ {
+  "id": "blog-thecrab444-224526743278",
+  "url": "https://blog.naver.com/thecrab444/224526743278",
+  "note": "JOB8 수산대전 12월 특별전 품목·기간",
+  "render": true
+ },
+ {
+  "id": "djac-perf-5690",
+  "url": "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5690",
+  "note": "JOB1 대전시립합창단 어린이 음악회 상세(연령·가격·예매). 번호는 목록 순서로 추정, 다른 공연이면 삭제",
+  "render": true
+ },
+ {
+  "id": "leis-ski-gimje-sports-notice",
+  "url": "https://gimjesportal.or.kr/%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/",
+  "note": "JOB16 김제시체육회 공지(스키캠프)"
+ },
+ {
+  "id": "leis-ski-playwinter-academy",
+  "url": "https://playwinter.com/kr/html/index/",
+  "note": "JOB16 플레이윈터 아카데미 접수",
+  "render": true
  }
 ]
