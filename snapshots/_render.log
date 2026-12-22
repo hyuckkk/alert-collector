@@ -1,52 +1,59 @@
-[djac-perf-1196656259] rendered 3699 chars CHANGED
-[bac-perf-253033] rendered 1752 chars CHANGED
-[bac-perf-253035] rendered 1778 chars CHANGED
-[swissmint-25-franc-gold-coin] rendered 2965 chars CHANGED
-[swissmintshop-25-franc-proof] rendered 706 chars same
-[ulibrary-event-list] rendered 1563 chars CHANGED
-[ticketlink-facility-notice] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://facility.ticketlink.co.kr/help/notice']' timed out after 75 seconds
-[swissmintshop-gold-coins] rendered 668 chars same
-[swissmint-latest-news] rendered 1420 chars CHANGED
-[vol-commonz042-notice] rendered 1222 chars CHANGED
-[leis-cbsports-notice] rendered 1051 chars CHANGED
-[djac-perf-5653] rendered 3526 chars CHANGED
-[djto-expo-notice] rendered 1758 chars CHANGED
-[woosongart-schedule] rendered 599 chars CHANGED
-[pyeongtaek-main] rendered 17272 chars CHANGED
-[kopis-daejeon-kids] rendered 31196 chars same
-[kwater-realtime-multidam] rendered 315 chars CHANGED
-[ticketlink-kids-cat-daejeon] rendered 266561 chars CHANGED
-[gongjeon-kids] rendered 613 chars CHANGED
-[navy-visit-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[sje-edu-culture-programs] rendered 9539 chars CHANGED
+[leis-spectator-rowing-schedule] rendered 1729 chars CHANGED
+[wegive-event-775-goesan] rendered 5408 chars CHANGED
+[leis-run-seocheon-2027] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.navy.mil.kr/user/boardList.do?boardId=149&id=navy_030205000000", waiting until "domcontentloaded"
+  - navigating to "https://scrun.co.kr/", waiting until "domcontentloaded"
 
-[katc-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[daejeon-its-3999-yearend-events] rendered 7032 chars CHANGED
+[nol-product-26017440] rendered 2862 chars CHANGED
+[nol-product-26017283] rendered 2308 chars CHANGED
+[ticketlink-notice] rendered 140310 chars CHANGED
+[fsale-main] rendered 6497 chars CHANGED
+[fsale-onnuri] rendered 368 chars same
+[gcfct-schedule] rendered 372 chars CHANGED
+[royal-khs-events] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.katc.mil.kr/katc/guide/schedule.jsp", waiting until "domcontentloaded"
+  - navigating to "https://royal.khs.go.kr/", waiting until "domcontentloaded"
 
-[mokwon-events] rendered 819 chars same
-[science-reservation] rendered 429 chars CHANGED
-[khs-notice] rendered 309 chars same
-[zeropay-events] rendered 581 chars CHANGED
-[sslib-sanseong-lecture] rendered 1921 chars CHANGED
-[daejeoni-parent-edu-list] rendered 3200 chars CHANGED
-[ktostay-special-disaster-stay] rendered 212 chars CHANGED
-[kspo-svoucher-notice] rendered 1913 chars CHANGED
-[leis-ski-kssa-notices] RENDER ERROR rendered but too little text (76 chars)
-[leis-ski-kssa-season-class-580] RENDER ERROR rendered but too little text (76 chars)
-[leis-runningon-justrun10-sejong-2027] rendered 3186 chars CHANGED
-[leis-run-runten-main] rendered 6268 chars CHANGED
-[leis-cbsports-notice-view-12315] rendered 1019 chars CHANGED
-[leis-run-runten-justrun10-sejong-2027] rendered 928 chars CHANGED
-[taean-halftour-notice] rendered 761 chars CHANGED
-[nmcik-reserve-main] rendered 2584 chars CHANGED
-[bac-perf-253034] rendered 1770 chars CHANGED
-[cheongju-ticket-exprn-key62] rendered 2797 chars CHANGED
-[cheongju-ticket-exprn-key10-svc02] rendered 5699 chars CHANGED
-[cheongju-ticket-exprn-key9-svc01] rendered 2305 chars CHANGED
-[ticketlink-facility-product-67375] rendered 242145 chars CHANGED
-[dcaf-board-374] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[pyoungsong-performance] rendered 1349 chars same
+[kopis-time-beyond-daejeon] rendered 8087 chars same
+[seogu-exprn-list] rendered 799 chars CHANGED
+[chuncheon-festival-news] rendered 7636 chars CHANGED
+[chuncheon-festival-news-459539] rendered 7562 chars CHANGED
+[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://dcaf.or.kr/web/board.do?menuIdx=374&extends8=Y", waiting until "domcontentloaded"
+  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
 
+[daejeon-okr-edu] rendered 1522 chars CHANGED
+[daejeon-okr-hanbatlib] rendered 1580 chars CHANGED
+[science-edu-reservation] rendered 2186 chars CHANGED
+[sejong-notice] rendered 2099 chars CHANGED
+[sejong-notice-greenfamily] rendered 1811 chars CHANGED
+[sejong-notice-birdwatch] rendered 1351 chars CHANGED
+[ticketlink-product-65585] rendered 244933 chars CHANGED
+[yes24-perf-60278] rendered 199 chars CHANGED
+[chuncheon-notice-announcement] rendered 10413 chars CHANGED
+[chuncheon-notice-announcement-76219] rendered 8897 chars CHANGED
+[chuncheon-municipal-news] rendered 8534 chars CHANGED
+[mokwon-general-notice] rendered 819 chars same
+[templestay-main] rendered 2620 chars CHANGED
+[oasis-fsale-coupon] rendered 5986 chars CHANGED
+[nol-product-christmas-film-carol-festa-daejeon] rendered 5645 chars CHANGED
+[nol-product-stagem-christmas-carol-daejeon] rendered 1959 chars CHANGED
+[nol-product-lab-concert-daejeon] rendered 5562 chars CHANGED
+[djac-performance-2026-12-p2] rendered 5465 chars CHANGED
+[nol-product-melon-disney-ghibli-christmas-daejeon] rendered 3167 chars CHANGED
+[usmint-product-schedule-2026] rendered 160 chars CHANGED
+[djbea-biz-pbnc] rendered 2233 chars CHANGED
+[yonseinmall-notice] rendered 159 chars CHANGED
+[sejong-council-mnts-6938] RENDER ERROR rendered but too little text (60 chars)
+[leis-run-asanhope-2027] rendered 1254 chars CHANGED
+[sejong-council-mnts-6939] rendered 140268 chars CHANGED
+[sejong-council-mnts-6941] rendered 4444 chars CHANGED
+[sejong-council-mnts-6942] rendered 151877 chars CHANGED
+[sejong-council-mnts-6943] rendered 197086 chars CHANGED
+[sejong-council-mnts-6944] rendered 1009 chars CHANGED
+[sejong-council-mnts-6945] rendered 4830 chars CHANGED
+[sejong-council-mnts-6946] rendered 178306 chars CHANGED
+[blog-sleebi-sejong-math-224506392664] rendered 1958 chars CHANGED
