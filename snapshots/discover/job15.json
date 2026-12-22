@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-23T01:07:57+09:00",
+ "updated": "2026-12-23T02:07:57+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 162,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "NH농협생명, ‘2026 서울사회공헌대전’ 사회공헌 부문 수상 - 사회적경제뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50OHZMSUNncU1SLWRYRXRrMnNwWUpRbFRYMzlQSTJnbU1pMU9TV085c3ZUbEVJSkpTMThiT2ZGbw?oc=5",
+   "pub": "Mon, 21 Dec 2026 00:18:00 GMT",
+   "engine": "gnews",
+   "query": "대전 복지관 가족 봉사 프로그램",
+   "first_seen": "2026-12-23T02:07:57+09:00"
+  },
   {
    "title": "42분 대전 7시 42분, 광주 7시 41분, 제주 7시 38분, 해남 땅끝마을 7시 40분 안면도 꽃지 7시 46분, 당진 왜목마을 7시 47분, 서울 7시... 관람객 참여 이벤트, 낙화놀이가 이어져요. 자정이 지나면 약 20분 동안 대형 불꽃이 방파제 하늘을 채워요. 경포해변 중앙광장에는 정미년 양을 주제로 한 조명 포토존과 소원터널이 들어서요. 소원",
    "url": "https://blog.naver.com/guswlss2/224527257413",
@@ -21145,19 +21153,10 @@
    "engine": "naver_cafe",
    "query": "유등천 정화 활동 참여자 모집",
    "first_seen": "2026-12-21T11:29:14+09:00"
-  },
-  {
-   "title": "■ 이벤트 기간: 12월 17일(목) ~ 12월 20일(일) ■ 모집 인원: 다섯 분 (콩자반: 2분) ■ 서평단 발표 및 명단 전달 : 12월 21일(월) 명단은 다음날 전달.(금요일 발표인 경우 명단은 월요일 전달) ■ 서평 완료일 : 1월 7일 (목) ■ 참여 방법 : 닉네임 / 서평 등록 사이트 (인터넷서점 두... □ 타 카페 중복 당첨 시 3개월",
-   "url": "https://cafe.naver.com/booknbeanstalk/1434342?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJvb2tuYmVhbnN0YWxrIiwiYXJ0aWNsZUlkIjoxNDM0MzQyLCJpc3N1ZWRBdCI6MTc5NzgyMjQxOTU1M30.xPRc9p6j-Kdl8n3PFNEuzDNjS4bWktBztoYrBgO00F4&q=%ec%9c%a0%eb%93%b1%ec%b2%9c%20%ec%a0%95%ed%99%94%20%ed%99%9c%eb%8f%99%20%ec%b0%b8%ec%97%ac%ec%9e%90%20%eb%aa%a8%ec%a7%91&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "유등천 정화 활동 참여자 모집",
-   "first_seen": "2026-12-21T11:29:14+09:00"
   }
  ],
  "errors": [
-  "gnews '대전 자원봉사센터 가족 봉사': HTTP Error 503: Service Unavailable",
-  "gnews '유성구 가족 자원봉사 모집': HTTP Error 503: Service Unavailable",
-  "gnews '대전 김장 나눔 가족 봉사': HTTP Error 503: Service Unavailable"
+  "gnews '대전 나눔 꾸러미 만들기 봉사': HTTP Error 429: Too Many Requests"
  ],
- "skipped_for_time": 6
+ "skipped_for_time": 0
 }

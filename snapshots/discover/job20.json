@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T01:07:57+09:00",
+ "updated": "2026-12-23T02:07:57+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 155,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "I. 본문의 구속사적 맥락과 구조 <어둠을 뚫고 임한 여호와의 영광과 열방의 회귀 (1절~9절)> ① 흑암으로 덮인 열방 가운데 시온 위에 떠오르는 여호와의 영광 (1절~3절) : 이사야 59장 끝에서 구속자가 시온에 오셔서 성령과 말씀의 언약을 세우신 직후, 60장 1절~3절은 시온을 향해 잠에서 일어나 빛을 비추라고 힘차게 부르십니다. 온 땅과 모든 민",
@@ -21074,16 +21074,6 @@
    "first_seen": "2026-12-21T23:07:55+09:00"
   }
  ],
- "errors": [
-  "gnews '메기 잡기 체험 축제': HTTP Error 429: Too Many Requests",
-  "gnews '물고기잡기 체험 사전예약': HTTP Error 429: Too Many Requests",
-  "gnews '은어 맨손잡기 축제': HTTP Error 503: Service Unavailable",
-  "gnews '가족 카누 체험 무료': HTTP Error 503: Service Unavailable",
-  "gnews '열기구 축제': HTTP Error 503: Service Unavailable",
-  "gnews '월식 관측 행사': HTTP Error 503: Service Unavailable",
-  "gnews '화석 발굴 체험': HTTP Error 503: Service Unavailable",
-  "gnews '반딧불이 관찰 체험 예약': HTTP Error 503: Service Unavailable",
-  "gnews '어린이 사격 체험 행사': HTTP Error 503: Service Unavailable"
- ],
- "skipped_for_time": 16
+ "errors": [],
+ "skipped_for_time": 0
 }
