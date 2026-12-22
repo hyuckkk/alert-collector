@@ -1,8 +1,24 @@
 {
- "updated": "2026-12-22T23:07:58+09:00",
+ "updated": "2026-12-23T00:07:58+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 15,
+ "new_this_run": 2,
  "hits": [
+  {
+   "title": "日원잠 추진 겨눈 北… “전범국의 위험천만한 전쟁도박” - 문화일보",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RQ09yUFV2T1BKVUFIclpNdWUxTl9mSUZVUTdTdFk5Qng5a056TUdYT0dQR192QnVVUWRCSlhfOXljVmcyX0RpZ09UQzJYUS1z?oc=5",
+   "pub": "Sun, 20 Dec 2026 08:10:31 GMT",
+   "engine": "gnews",
+   "query": "잠수함 공개",
+   "first_seen": "2026-12-23T00:07:58+09:00"
+  },
+  {
+   "title": "(정부1년 현장행보) 외교부, K-방산 현장에 주요 수출대상국 포함 주한외교단 초청 - 서울Pn",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5dklpVFRIQ3R6WGtHUFp4dGtkZHRaaDFJMXotUEJDM0JQMWdhNjBKNGk2djBvM1FqXzhWT0ZCU3Y5X1Fqb2dBUnZHUndyd2x3UElMRDZNMGxtNWFUUjNsV1lDUjUwSjJfTnR2ZzVZdzhNUDNHbzlXSm01Yw?oc=5",
+   "pub": "Thu, 17 Dec 2026 21:51:15 GMT",
+   "engine": "gnews",
+   "query": "장갑차 탑승 체험",
+   "first_seen": "2026-12-23T00:07:58+09:00"
+  },
   {
    "title": "김정은, 8700t급 핵잠 공개하더니…日엔 “거대한 바다괴물” 발끈 [밀리터리+] - 나우뉴스",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zYndtUlJyTFcxcG9nNFhwR0JhVUpucldjY041UFhTeWE1OHZwWlV5RGJDZUk3WVNBZUlrRW9wTXBWYjJPOU9KWlhxanlUVms2MHdGdlZacGdreXV5TGthbV90czZNbHlMa0ttcmhRS08?oc=5",
@@ -20251,9 +20267,8 @@
   }
  ],
  "errors": [
-  "gnews '해병대 문화축제 2026 일정': HTTP Error 429: Too Many Requests",
-  "gnews '용산기지 둘레길 산책 신청 안내': HTTP Error 429: Too Many Requests",
-  "gnews '헬기 체험 비행 신청 연령 보호자': HTTP Error 429: Too Many Requests"
+  "gnews '실습함 공개 견학': HTTP Error 429: Too Many Requests",
+  "naver_web '공군 기지 개방 추첨 신청': HTTP Error 403: Forbidden"
  ],
  "skipped_for_time": 0
 }

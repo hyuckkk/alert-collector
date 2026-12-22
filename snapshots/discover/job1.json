@@ -1,8 +1,32 @@
 {
- "updated": "2026-12-22T23:07:58+09:00",
+ "updated": "2026-12-23T00:07:58+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 12,
+ "new_this_run": 3,
  "hits": [
+  {
+   "title": "세계대전 당시 폴란드 아이들 꿈 이야기 춘천서 연극 무대 - 강원도민일보",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4QmxZS2hDYzBRdVJ5b1Q1ci16X2JoN1pWcTNUSzI3MF80RC1YZF9VYnllS1FSVkFWeEtyeDQyVjVieXdwTmE1QWlzX3FVd1RqamY4UVlkQWphNTFXakNmNGN4b0Zqekhr?oc=5",
+   "pub": "Tue, 22 Dec 2026 15:02:02 GMT",
+   "engine": "gnews",
+   "query": "대전 어린이 연극",
+   "first_seen": "2026-12-23T00:07:58+09:00"
+  },
+  {
+   "title": "세종시가족센터, 2026년 사업 결과보고 및 평가회 개최 - 세종의소리",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HaVBXNkMtOWhIbzE3RmR6UTg0Y2NIYVp1MlFJcVVOWmRZb2hjYkR5Y3JxOTl3X1pOYkJzZ0FPejZDNE5ZVE1lUWhIeFZZcWx0eHlIWldhN2Z5ZXVFRmJfRUsxcTZ4MVk?oc=5",
+   "pub": "Tue, 22 Dec 2026 11:44:39 GMT",
+   "engine": "gnews",
+   "query": "세종 가족 공연",
+   "first_seen": "2026-12-23T00:07:58+09:00"
+  },
+  {
+   "title": "함안군, 겨울철 잦은 강우·일조 부족에 따른 원예작물 피해 대응 - 뉴스미터",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TSG45RFpnU2xTUXNLOS10V051YlNyZjMtRU51NFAwb2RkbnBoSjEzTEQ4YVBZQjFDZDUyalNOZ01lZ3BEVlVwd1hTTUlNUjlM?oc=5",
+   "pub": "Sun, 20 Dec 2026 08:14:55 GMT",
+   "engine": "gnews",
+   "query": "대전 도서관 어린이 공연 시간표",
+   "first_seen": "2026-12-23T00:07:58+09:00"
+  },
   {
    "title": "전남광주통합특별시교육청영암도서관, 2026년 연말 독서문화 공연 성료 > 뉴스 - 더코리아",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1WE5vVEFIcGV6Wk5CSGRqbUJSbGlDdWo5cWtpTk81THhhLVFrUDhIZ21lekwtc2FycDVnZ1NIUzBfeWNUMlpmblFhVQ?oc=5",
@@ -20445,9 +20469,11 @@
   }
  ],
  "errors": [
-  "gnews '대전 도서관 12월 어린이 공연 신청': HTTP Error 429: Too Many Requests",
-  "gnews '대전 가족 매직쇼 네이버예약': HTTP Error 429: Too Many Requests",
-  "gnews '대전 어린이 연극': HTTP Error 429: Too Many Requests"
+  "gnews '대전 가족 뮤지컬 티켓오픈': HTTP Error 429: Too Many Requests",
+  "gnews '대전 무료 공연 선착순 어린이': HTTP Error 429: Too Many Requests",
+  "gnews '대전 샌드매직쇼': HTTP Error 429: Too Many Requests",
+  "gnews '대전어린이회관 다음달 프로그램 예약': HTTP Error 429: Too Many Requests",
+  "gnews '환상극장 마술공연': HTTP Error 429: Too Many Requests"
  ],
  "skipped_for_time": 0
 }

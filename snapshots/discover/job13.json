@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-22T23:07:58+09:00",
+ "updated": "2026-12-23T00:07:58+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 4,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "정기예금 금리 최고 年 4.3%…연말 은행권 수신 경쟁 후끈 - 매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VOGRLOVo1cjA3blY4dWRxUWhqc0FzSkcxN1pvaDZ2X0ZPeFZuTndSY3RFd28tZF9LaHpWTE1iOUp4b3ZJRjBocWpHd0R0VGNUUFhGRDBB?oc=5",
+   "pub": "Fri, 18 Dec 2026 08:14:11 GMT",
+   "engine": "gnews",
+   "query": "특판 적금 고금리",
+   "first_seen": "2026-12-23T00:07:58+09:00"
+  },
   {
    "title": "우리금융, 보호아동 6500명에 8억원 크리스마스 선물 - 재경일보",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsY2NEZmF1dDVqMlQ5bDdsamJOR0pycm5QSFVrYWdYOE9jWlNZVWF6WC1CQjgwS2RxdXBkeUx2OEJXUG5YbndXQ0hITQ?oc=5",
@@ -21056,15 +21064,12 @@
    "engine": "naver_blog",
    "query": "개인투자용 국채 청약",
    "first_seen": "2026-12-22T11:07:58+09:00"
-  },
-  {
-   "title": "한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 투자 기사를 찾아볼 수 있습니다. 현대차 주가가 21 IMM인베 등 130억 베팅…인포시즈, 산업용 AI로 증시 노크 IMM인베스트먼트, 한국투자파트너스 등 국내 벤처캐피털(VC)의 투자를 받은 ",
-   "url": "https://blog.naver.com/cavin419/224526050576",
-   "engine": "naver_blog",
-   "query": "개인투자용 국채 청약",
-   "first_seen": "2026-12-22T11:07:58+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews 'Swissmint 25프랑 금화 출시': HTTP Error 429: Too Many Requests",
+  "gnews '은행 기념 골드바 출시': HTTP Error 429: Too Many Requests",
+  "gnews '중국인민은행 기념주화 국내 출시': HTTP Error 429: Too Many Requests"
+ ],
  "skipped_for_time": 0
 }
