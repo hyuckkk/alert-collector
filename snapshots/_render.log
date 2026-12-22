@@ -1,63 +1,65 @@
-[shshopping-main] rendered 120 chars CHANGED
-[dmcc-notice-1653] rendered 979 chars CHANGED
-[dmcc-notice-1307982] rendered 435 chars CHANGED
-[dmcc-reserve-41393] rendered 448 chars CHANGED
-[egnmall-main] RENDER ERROR rendered but too little text (63 chars)
-[sejong-notice-climbing-free] RENDER ERROR rendered but too little text (15 chars)
-[oworld-event-list] rendered 1055 chars CHANGED
-[donggu-lib-contents-651] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[royal-khs-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.donggu.go.kr/dg/lib/contents/651", waiting until "domcontentloaded"
+  - navigating to "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?schBcid=notice01", waiting until "domcontentloaded"
 
-[sje-math-expr-371] rendered 1231 chars CHANGED
-[sje-math-expr-372] rendered 1227 chars CHANGED
-[yuseong-youthcenter-notice] rendered 1490 chars CHANGED
-[yuseong-youthcenter-event] rendered 772 chars CHANGED
-[yuseong-youthcenter-lecture] rendered 570 chars CHANGED
-[djkids-musical] rendered 1763 chars CHANGED
-[nol-family] rendered 3937 chars CHANGED
-[yes24-notice] rendered 196 chars CHANGED
-[baekje-schedule] rendered 1512 chars CHANGED
-[geumriver-dam] rendered 4584 chars CHANGED
-[mommom-place-6a7d51b7] rendered 95 chars CHANGED
-[blog-first_seogu-224428074790] rendered 3279 chars CHANGED
-[blog-dooglami-224433357728] rendered 5377 chars CHANGED
-[yes24-genre-children] rendered 196 chars CHANGED
-[pyoungsong-event-feed] rendered 34079 chars same
-[pyoungsong-monthly] rendered 634 chars same
-[pyoungsong-wp-event-api] rendered 208 chars same
-[pyoungsong-tribe-events-api] rendered 170934 chars same
-[pyoungsong-event-list] rendered 303 chars same
-[ticketlink-notice-65862] RENDER ERROR rendered but too little text (0 chars)
-[pyoungsong-event-rudolph] rendered 442 chars same
-[pyoungsong-event-snowwhite] rendered 432 chars same
-[kopis-pf302030] rendered 7840 chars same
-[blog-gotaekmusicfesta-224428285877] rendered 2910 chars CHANGED
-[blog-gotaekmusicfesta-224426135103] rendered 3636 chars CHANGED
-[vol-djv1365-main] rendered 4861 chars CHANGED
-[leis-cycling-kcf] rendered 2210 chars CHANGED
-[sje-life-events] rendered 43281 chars CHANGED
-[nol-nutcracker-daejeon] rendered 7644 chars CHANGED
-[clipservice-dad-and-me-daejeon] RENDER ERROR rendered but too little text (0 chars)
-[mara1080-goldrun-geumsan] rendered 4301 chars CHANGED
-[runningon-schedule-open] rendered 11460 chars CHANGED
-[leis-ski-snowon] rendered 653 chars CHANGED
-[leis-ski-snowon-notices] rendered 1022 chars CHANGED
-[leis-ski-snowon-youth] rendered 766 chars CHANGED
-[leis-ski-muju-school] rendered 1394 chars CHANGED
-[leis-ski-mentor-lessons] rendered 4747 chars CHANGED
-[leis-ski-jb-sports] rendered 1240 chars CHANGED
-[leis-ski-sejong-sports] rendered 768 chars CHANGED
-[leis-ski-snowon-lifestyle] rendered 905 chars CHANGED
-[leis-spectator-archery] rendered 3992 chars CHANGED
-[leis-spectator-archery-current] rendered 8340 chars CHANGED
-[djsiseol-gujeuk-class-list] rendered 2385 chars same
-[tnc-korea-notices] rendered 8453 chars CHANGED
-[naver-booking-1771764] rendered 2283 chars CHANGED
-[perthmint-live-aid-2oz-pt] rendered 6149 chars CHANGED
-[ticketlink-facility-product-67360] rendered 222166 chars CHANGED
-[ticketlink-facility-product-67083] rendered 215579 chars CHANGED
-[blog-nanviolet-info-224501555398] rendered 5138 chars CHANGED
-[dosol-youth-program] rendered 1797 chars same
-[galma-youth-program] RENDER ERROR rendered but too little text (76 chars)
-[blog-namuac21-224427113169] rendered 4855 chars CHANGED
+[taean-halftour-apply] rendered 3911 chars CHANGED
+[seocheon-halftour-apply] rendered 1414 chars CHANGED
+[komsco-shop-cate2284] rendered 244 chars CHANGED
+[mcst-culture-71983] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=71983", waiting until "domcontentloaded"
+
+[aircanada-korea] rendered 22989 chars CHANGED
+[visitkorea-travelmonth-local-all] rendered 31947 chars CHANGED
+[visitkorea-travelmonth-benefit] rendered 31953 chars CHANGED
+[hueandwork-busan-seogu-workation] rendered 9654 chars same
+[foresttrip-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssList.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&nowPage=1", waiting until "domcontentloaded"
+
+[foresttrip-main] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.foresttrip.go.kr/main.do?hmpgId=FRIP", waiting until "domcontentloaded"
+
+[cwg-dmz-crane-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.cwg.go.kr/dmzmpt/selectBbsNttList.do?bbsNo=123&key=1242", waiting until "domcontentloaded"
+
+[royalmint-lotr] rendered 773 chars CHANGED
+[sejong-youth-prog-list] rendered 3026 chars CHANGED
+[ssg-fsale-coupon] rendered 2557 chars CHANGED
+[djac-perf-5487] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5487&yyyymm=202612&type=image&listCondition=&pageIndex=1", waiting until "domcontentloaded"
+
+[nol-product-26015783] rendered 3041 chars CHANGED
+[nol-product-26016080] rendered 2945 chars CHANGED
+[leis-cycling-cbsports-list] rendered 1013 chars CHANGED
+[epost-fsale-coupon] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://mall.epost.go.kr/fo/display/plnbefDspyNewView.do?plnbefId=10027894", waiting until "domcontentloaded"
+
+[sejong-notice-gogohak-festa] RENDER ERROR rendered but too little text (15 chars)
+[sejong-notice-gogohak-festa-alt] RENDER ERROR rendered but too little text (15 chars)
+[kopis-perf-kids-circus-daejeon-2027] rendered 7787 chars same
+[kaist-orchestra-booking-vercel] rendered 4559 chars CHANGED
+[kywa-camp-reservation-list] rendered 3690 chars same
+[blog-mandoodad-224482518648] rendered 3927 chars CHANGED
+[ticketlink-product-64315] rendered 235553 chars CHANGED
+[naver-cafe-everandon-main] rendered 495 chars CHANGED
+[naver-cafe-everandon-252] rendered 2871 chars CHANGED
+[blog-candleyh-224501729472] rendered 6414 chars CHANGED
+[blog-cnos-224498272322] rendered 1302 chars CHANGED
+[blog-five95-ak-sejong-fireworks] rendered 4968 chars CHANGED
+[blog-ymillall-wyd-concert-the-way] rendered 5417 chars CHANGED
+[oworld-performance] rendered 426 chars CHANGED
+[naver-booking-jt-science-magic] rendered 12265 chars CHANGED
+[leis-xcworks-race-view-20] rendered 7207 chars CHANGED
+[leis-xcworks-race-list] rendered 1082 chars CHANGED
+[blog-oh_sis-224503798348] rendered 4461 chars CHANGED
+[blog-leeseojae1-224497311286] rendered 5743 chars CHANGED
+[blog-gh_o_1230-224503954894] rendered 5017 chars CHANGED
+[sejong-math-list] rendered 5855 chars CHANGED
+[leis-spectator-wrestling-schedule] rendered 1326 chars CHANGED
+[leis-spectator-jujitsu-domestic] rendered 1525 chars CHANGED
+[mintarchive-komsco-shop-renewal-1214] rendered 2759 chars CHANGED
