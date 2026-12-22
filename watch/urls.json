@@ -2087,7 +2087,7 @@
   "id": "koreanair-promo-list",
   "url": "https://www.koreanair.com/contents/promotion/list",
   "render": true,
-  "note": "대한항공 프로모션 목록 — 한국 출발 미주 특가 신규 게시 감시 (JOB14) | 2026-11-16 추가"
+  "note": "대한항공 프로모션 목록 — 한국 출발 미주 특가 신규 게시 감시 (JOB14) | 2026-11-16 추가 | 12-22: 스냅샷에서 목록은 'ct-api/data.promotion.content.list.do' 줄 바로 아래 한 줄(슬러그·제목·기간)에 있음. 9건만 잡히고 운임 프로모션(2027kgskorko 등)은 빠져 있어 일부만 수집되는 것으로 보임"
  },
  {
   "id": "djac-perf-5487",
@@ -3051,6 +3051,12 @@
   "note": "NOL '2027 이천문화재단 신년음악회 - 송소희&김준수&두번째달 모던민요' 1/23 이천아트홀 — 일반예매 오픈 일시·가격 확인용(WebFetch 차단) (JOB3) | 2026-12-07 추가"
  },
  {
+  "id": "nol-product-26017891",
+  "url": "https://nol.yanolja.com/ticket/products/26017891",
+  "render": true,
+  "note": "NOL '광진구민과 함께하는 2027 신년음악회' 1/14 나루아트센터 — 12/22 14:00 티켓오픈 후 판매 상태·출연진(브랜든 최) 공식 표기 확인용(WebFetch DNS 차단) (JOB3) | 2026-12-22 추가"
+ },
+ {
   "id": "ncrc-gap-care-guide",
   "url": "https://www.ncrc.or.kr/ncrc/cm/cntnts/cntntsView.do?cntntsId=1552&mi=1587",
   "render": true,
@@ -3770,6 +3776,12 @@
   "id": "kma-daejeon-main",
   "url": "https://www.kma.go.kr/daejeon/",
   "note": "JOB10 대전지방기상청 메인 — 겨울방학 기상기후 체험교실 등 어린이 체험 팝업·공지(세션 DNS 차단) | 2026-12-21 추가",
+  "render": true
+ },
+ {
+  "id": "kma-daejeon-edu-popup",
+  "url": "https://www.kma.go.kr/daejeon/html/pop/edu/edu.html",
+  "note": "JOB10 대전지방기상청 '이달의 체험프로그램' 팝업(메인 links.json에 나온 주소) — 체험교실 수업일·정원 확인용, 메인은 메뉴·날씨만 수집됨 | 2026-12-22 추가",
   "render": true
  }
 ]
