@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-23T22:07:57+09:00",
+ "updated": "2026-12-23T23:07:55+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 246,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "★ 보다 상세한 주식투자정보가 필요하시면 네이버 프리미엄 콘텐츠에서 [BSD주식탐방노트]를 검색하세요 ★ 네이버프리미엄콘텐츠 BSD주식탐방노트 바로가기 https://contents.premium.naver.com/bsdstock/kysstock BSD주식탐방노트 : 네이버 프리미엄콘텐츠 본 채널은 주식시장에 오래 몸담고 오랜 기관투자자 경력을 통해 핵심 ",
+   "url": "https://cafe.naver.com/kysstock/8222?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imt5c3N0b2NrIiwiYXJ0aWNsZUlkIjo4MjIyLCJpc3N1ZWRBdCI6MTc5ODAzNDkxNDI5Nn0.erMJQA2jjaNuvDPxbJeVWBnsY1aPmPJDCj2EJ_0DHwE&q=%ec%97%90%ec%96%b4%ec%ba%90%eb%82%98%eb%8b%a4%20%ed%95%9c%ea%b5%ad%20%eb%b8%94%eb%9e%99%ed%94%84%eb%9d%bc%ec%9d%b4%eb%8d%b0%ec%9d%b4%20%ed%83%91%ec%8a%b9%ea%b8%b0%ea%b0%84%20%ec%a0%9c%ec%99%b8%ec%9d%bc&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "에어캐나다 한국 블랙프라이데이 탑승기간 제외일",
+   "first_seen": "2026-12-23T23:07:55+09:00"
+  },
   {
    "title": "알래스카항공이 인천-시애틀 노선 취항 1주년을 맞아 한국 고객을 위한 특별한 이벤트를 마련했습니다. 미국 여행을 계획하고 있다면 왕복 항공권과 다양한 굿즈를 받을 수 있는 인스타그램 이벤트와 특별 운임 프로모션을 눈여겨볼 만합니다. 알래스카항공 인천-시애틀 취항 1주년 기념 인스타그램 이벤트. 인천-시애틀 왕복 항공권 증정 이번 이벤트는 9월 14일부터..",
    "url": "https://blog.naver.com/beautytravelnews/224410962782",
@@ -21016,35 +21023,38 @@
    "engine": "naver_cafe",
    "query": "대한항공 미주 프로모션 2027",
    "first_seen": "2026-12-23T03:07:56+09:00"
-  },
-  {
-   "title": "■ 무슨 일인가 파라타항공이 내년 5월 첫 미주 노선인 로스앤젤레스 취항을 앞두고 항공권을 판매하고 있습니다. 특가 프로모션이 제외된 왕복 항공권 가격은 238만 9300원으로 책정되었습니다. 이는 동일한 일정의 대한항공 왕복 항공권과 비교했을 때 오히려 약 47만 원 더 비싼 수준입니다. ■ 여행자에게 어떤 의미인가 신규 항공사나 저비용 항공사라고 해서.",
-   "url": "https://cafe.naver.com/bluefild/38230?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJsdWVmaWxkIiwiYXJ0aWNsZUlkIjozODIzMCwiaXNzdWVkQXQiOjE3OTc5NjU0NjM5MDZ9.5v1SinZKPFkN3LxDLhxR3s52Cm0l5N9cNAByD6CyCwI&q=%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5%20%eb%af%b8%ec%a3%bc%20%ed%94%84%eb%a1%9c%eb%aa%a8%ec%85%98%202027&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "대한항공 미주 프로모션 2027",
-   "first_seen": "2026-12-23T03:07:56+09:00"
   }
  ],
  "errors": [
-  "gnews '에어캐나다 프로모션 코드': HTTP Error 429: Too Many Requests",
-  "gnews '델타항공 프로모션 코드 한국': HTTP Error 429: Too Many Requests",
-  "gnews '대한항공 미주 특가': HTTP Error 503: Service Unavailable",
-  "gnews 'ANA 미주 특가 한국 출발': HTTP Error 503: Service Unavailable",
-  "gnews 'Korean Air US sale': HTTP Error 503: Service Unavailable",
-  "gnews '파라타항공 미주 프로모션': HTTP Error 503: Service Unavailable",
-  "gnews '에어프레미아 프로모션 LA': HTTP Error 503: Service Unavailable",
-  "gnews 'site:aircanada.com/ko-kr 프로모션 약관': HTTP Error 503: Service Unavailable",
-  "gnews '에어캐나다 카드 할인 이벤트 현대카드 신한카드 삼성카드': HTTP Error 503: Service Unavailable",
-  "gnews '파라타항공 LA 특가 탑승기간': HTTP Error 503: Service Unavailable",
-  "gnews '에어프레미아 미주 특가': HTTP Error 503: Service Unavailable",
-  "gnews '알래스카항공 한국 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews '아시아나 인기 노선 특가 탑승기간': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 인천 덴버 편도 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 항공권 기획전 여행사 미국': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 특가': HTTP Error 503: Service Unavailable",
   "gnews 'Air Canada Korea origin USA June 2027 promo code': HTTP Error 503: Service Unavailable",
-  "gnews 'United Airlines Korea sale': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 한국 블랙프라이데이 탑승기간 제외일': HTTP Error 503: Service Unavailable",
+  "gnews '델타항공 프로모션 코드 한국': HTTP Error 503: Service Unavailable",
+  "gnews 'site:aircanada.com ICN DEN June 2027 sale': HTTP Error 503: Service Unavailable",
+  "gnews '유나이티드항공 한국 출발 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews '알래스카항공 한국 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews 'Air Canada sale Korea': HTTP Error 503: Service Unavailable",
+  "gnews 'KB국민카드 에어캐나다 유학 워킹홀리데이 탑승기간': HTTP Error 503: Service Unavailable",
+  "gnews '에어프레미아 신한카드 할인 이벤트': HTTP Error 503: Service Unavailable",
+  "gnews 'site:aircanada.com/ko-kr 프로모션 약관': HTTP Error 503: Service Unavailable",
+  "gnews '에어프레미아 카드 제휴 할인쿠폰 미주': HTTP Error 503: Service Unavailable",
   "gnews '일본항공 미주 특가 인천': HTTP Error 503: Service Unavailable",
-  "gnews '인천 덴버 항공권 특가': HTTP Error 503: Service Unavailable",
+  "gnews '대한항공 미주 특가': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 밴쿠버 경유 덴버': HTTP Error 503: Service Unavailable",
+  "gnews '에어프레미아 프로모션 LA': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 카드 할인 이벤트 현대카드 신한카드 삼성카드': HTTP Error 503: Service Unavailable",
+  "gnews 'Air Canada promo code Seoul': HTTP Error 503: Service Unavailable",
   "gnews '아시아나 미주 특가': HTTP Error 503: Service Unavailable",
-  "gnews '대한항공 미주 프로모션 2027': HTTP Error 503: Service Unavailable",
-  "gnews '에어캐나다 특가': HTTP Error 503: Service Unavailable"
+  "gnews '에어캐나다 한국 출발 미국 할인코드 2027 6월': HTTP Error 503: Service Unavailable",
+  "gnews 'Delta Korea promo': HTTP Error 503: Service Unavailable",
+  "gnews '유나이티드항공 할인코드 인천': HTTP Error 503: Service Unavailable",
+  "gnews '에어프레미아 미주 특가': HTTP Error 503: Service Unavailable",
+  "gnews '파라타항공 미주 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 할인 이벤트 카드': HTTP Error 503: Service Unavailable",
+  "gnews '미국행 항공권 특가 카드 할인': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 19
+ "skipped_for_time": 0
 }
