@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T09:58:59+09:00",
+ "updated": "2026-12-23T10:50:06+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 3,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "낙농강 하구둑 수문개방에 따른 하류 해수역 영향 10. 낙동강 수계 댐방류량 소설을 위한 하도 추적 모형개발 연구 (2차) 11. 금강하류 홍수 유출을 고리한 대청댐 저수지 운영도형 개발 (2차) 12 저수지 수질모의 기법 연구 (2차) 13. 댐규모 결정을 위한 의사결정 지원시스템 개발 (2차) 14. 미래 수자원 전망에 관한 연구 (2차) 15. 댐 건",
@@ -3060,13 +3060,7 @@
   }
  ],
  "errors": [
-  "gnews 'site:kwater.or.kr 대청댐 수문 개방': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 여수로 방류 예정 변경 취소': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 방류': HTTP Error 503: Service Unavailable",
-  "gnews 'site:geumriver.go.kr 대청댐 방류 승인': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 홍수조절': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 홍수방류 재난문자': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 수문': HTTP Error 503: Service Unavailable"
+  "gnews 'site:kwater.or.kr 대청댐 수문 개방': HTTP Error 429: Too Many Requests"
  ],
- "skipped_for_time": 5
+ "skipped_for_time": 0
 }
