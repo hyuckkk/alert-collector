@@ -1,53 +1,51 @@
-[djto-press] rendered 1563 chars CHANGED
-[nol-product-26017821] rendered 2137 chars CHANGED
-[nol-product-26018033] rendered 1751 chars CHANGED
-[sje-life-program-list] rendered 7372 chars CHANGED
-[blog-happy-yc-224528363395] rendered 12121 chars CHANGED
-[blog-hamkke-224516920302] rendered 15877 chars CHANGED
-[oworld-notice] rendered 1707 chars same
-[woosongart-schedule] rendered 599 chars CHANGED
-[pyeongtaek-main] rendered 21330 chars CHANGED
-[kopis-daejeon-kids] rendered 30725 chars same
-[pyoungsong-tribe-events-api] rendered 170934 chars same
-[pyoungsong-event-list] rendered 303 chars same
-[ticketlink-notice-65862] RENDER ERROR rendered but too little text (0 chars)
-[pyoungsong-event-rudolph] rendered 442 chars same
-[pyoungsong-event-snowwhite] rendered 432 chars same
-[blog-namuac21-224427113169] rendered 4854 chars CHANGED
-[royal-khs-notice] rendered 1298 chars CHANGED
-[taean-halftour-apply] rendered 3911 chars CHANGED
-[seocheon-halftour-apply] rendered 1414 chars CHANGED
-[komsco-shop-cate2284] rendered 246 chars CHANGED
-[mcst-culture-71983] rendered 1098 chars CHANGED
-[aircanada-korea] rendered 23080 chars CHANGED
-[blog-gotaekmusicfesta-224426168539] rendered 2671 chars CHANGED
-[ysfesta-main] rendered 133 chars CHANGED
-[khs-main] rendered 1707 chars CHANGED
-[khs-eventinfo] rendered 1144 chars CHANGED
-[kopis-pf302030] rendered 7840 chars same
-[blog-gotaekmusicfesta-224428285877] rendered 2911 chars CHANGED
-[blog-gotaekmusicfesta-224426135103] rendered 3637 chars CHANGED
-[vol-djv1365-main] rendered 9012 chars CHANGED
-[leis-cycling-kcf] rendered 2223 chars CHANGED
-[sje-life-events] rendered 42419 chars CHANGED
-[leis-ski-kssa-notices] RENDER ERROR rendered but too little text (76 chars)
-[leis-ski-kssa-season-class-580] RENDER ERROR rendered but too little text (76 chars)
-[leis-runningon-justrun10-sejong-2027] rendered 2971 chars CHANGED
-[leis-run-runten-main] rendered 6268 chars CHANGED
-[leis-cbsports-notice-view-12315] rendered 1019 chars CHANGED
-[leis-run-runten-justrun10-sejong-2027] rendered 928 chars CHANGED
-[taean-halftour-notice] rendered 761 chars CHANGED
-[nmcik-reserve-main] rendered 2701 chars CHANGED
-[bac-perf-253034] rendered 1770 chars CHANGED
-[cheongju-ticket-exprn-key62] rendered 2798 chars CHANGED
-[cheongju-ticket-exprn-key9-svc01] rendered 2418 chars CHANGED
-[ticketlink-facility-product-67375] rendered 222174 chars same
-[ticketlink-notice] rendered 33334 chars CHANGED
-[kwater-realtime-multidam] rendered 315 chars CHANGED
-[gongjeon-kids] rendered 723 chars CHANGED
-[navy-visit-notice] RENDER ERROR rendered but too little text (34 chars)
-[nol-nutcracker-daejeon] rendered 7644 chars CHANGED
-[clipservice-dad-and-me-daejeon] RENDER ERROR rendered but too little text (0 chars)
-[mara1080-goldrun-geumsan] rendered 4301 chars CHANGED
-[runningon-schedule-open] rendered 11104 chars CHANGED
-[leis-ski-snowon] rendered 653 chars CHANGED
+[leis-ski-snowon-notices] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.snowon.or.kr/bbs/board.php?tbl=bbs41", waiting until "domcontentloaded"
+
+[leis-ski-snowon-youth] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.snowon.or.kr/program/list.php?ca_id=20", waiting until "domcontentloaded"
+
+[leis-ski-muju-school] rendered 1394 chars CHANGED
+[leis-ski-mentor-lessons] rendered 4747 chars CHANGED
+[leis-ski-jb-sports] rendered 1230 chars CHANGED
+[leis-ski-sejong-sports] rendered 768 chars CHANGED
+[leis-ski-snowon-lifestyle] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.snowon.or.kr/program/list.php?ca_id=10", waiting until "domcontentloaded"
+
+[leis-spectator-archery] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://m.archery.or.kr/mediaRoom/notice/5428", waiting until "domcontentloaded"
+
+[leis-spectator-archery-current] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://m.archery.or.kr/", waiting until "domcontentloaded"
+
+[visitkorea-travelmonth-local-all] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/local/all-common.do']' timed out after 75 seconds
+[visitkorea-travelmonth-benefit] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/benefit.do']' timed out after 75 seconds
+[hueandwork-busan-seogu-workation] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://hueandwork.com/introduction", waiting until "domcontentloaded"
+
+[foresttrip-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssList.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&nowPage=1", waiting until "domcontentloaded"
+
+[foresttrip-main] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.foresttrip.go.kr/main.do?hmpgId=FRIP", waiting until "domcontentloaded"
+
+[cwg-dmz-crane-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.cwg.go.kr/dmzmpt/selectBbsNttList.do?bbsNo=123&key=1242", waiting until "domcontentloaded"
+
+[royalmint-lotr] rendered 5144 chars CHANGED
+[sejong-youth-prog-list] rendered 2988 chars CHANGED
+[naver-booking-kids-circus-daejeon] rendered 4483 chars CHANGED
+[smart-science-exhibitions-list] RENDER ERROR rendered but too little text (55 chars)
+[leis-cycling-speedagency] rendered 337 chars CHANGED
+[cheongju-ticket-exprn-key10-svc02] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=10&searchSvcTyCd=EXPSVC02", waiting until "domcontentloaded"
+
