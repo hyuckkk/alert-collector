@@ -1,51 +1,55 @@
-[leis-ski-snowon-lifestyle] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[navy-visit-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.snowon.or.kr/program/list.php?ca_id=10", waiting until "domcontentloaded"
+  - navigating to "https://www.navy.mil.kr/user/boardList.do?boardId=149&id=navy_030205000000", waiting until "domcontentloaded"
 
-[leis-spectator-archery] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[hueandwork-busan-seogu-workation] rendered 9654 chars same
+[foresttrip-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://m.archery.or.kr/mediaRoom/notice/5428", waiting until "domcontentloaded"
+  - navigating to "https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssList.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&nowPage=1", waiting until "domcontentloaded"
 
-[leis-spectator-archery-current] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[foresttrip-main] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://m.archery.or.kr/", waiting until "domcontentloaded"
+  - navigating to "https://www.foresttrip.go.kr/main.do?hmpgId=FRIP", waiting until "domcontentloaded"
 
-[visitkorea-travelmonth-local-all] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/local/all-common.do']' timed out after 75 seconds
-[visitkorea-travelmonth-benefit] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/benefit.do']' timed out after 75 seconds
-[shshopping-main] rendered 119 chars CHANGED
-[dmcc-notice-1653] rendered 979 chars CHANGED
-[dmcc-notice-1307982] rendered 435 chars CHANGED
-[dmcc-reserve-41393] rendered 448 chars CHANGED
-[egnmall-main] RENDER ERROR rendered but too little text (63 chars)
-[sejong-notice-climbing-free] rendered 1405 chars CHANGED
-[oworld-event-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[cwg-dmz-crane-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.oworld.kr/newkfsweb/kfi/kfs/event/selectDccoEventList.do?mn=KFS_34_02_03_01", waiting until "domcontentloaded"
+  - navigating to "https://www.cwg.go.kr/dmzmpt/selectBbsNttList.do?bbsNo=123&key=1242", waiting until "domcontentloaded"
 
-[djsiseol-gujeuk-class-list] rendered 2385 chars same
-[tnc-korea-notices] rendered 8453 chars CHANGED
-[naver-booking-1771764] rendered 3174 chars CHANGED
-[perthmint-live-aid-2oz-pt] rendered 6160 chars CHANGED
-[ticketlink-facility-product-67360] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[royalmint-lotr] rendered 775 chars CHANGED
+[sejong-youth-prog-list] rendered 2988 chars CHANGED
+[ssg-fsale-coupon] rendered 2557 chars CHANGED
+[djac-perf-5487] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://facility.ticketlink.co.kr/product/67360", waiting until "domcontentloaded"
+  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5487&yyyymm=202612&type=image&listCondition=&pageIndex=1", waiting until "domcontentloaded"
 
-[ticketlink-facility-product-67083] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[nol-product-26015783] rendered 3041 chars CHANGED
+[nol-product-26016080] rendered 2945 chars CHANGED
+[leis-cycling-cbsports-list] rendered 1013 chars CHANGED
+[epost-fsale-coupon] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://facility.ticketlink.co.kr/product/67083", waiting until "domcontentloaded"
+  - navigating to "https://mall.epost.go.kr/fo/display/plnbefDspyNewView.do?plnbefId=10027894", waiting until "domcontentloaded"
 
-[blog-nanviolet-info-224501555398] rendered 5128 chars CHANGED
-[donggu-lib-contents-651] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[sejong-notice-gogohak-festa] rendered 1268 chars CHANGED
+[sejong-notice-gogohak-festa-alt] rendered 1268 chars CHANGED
+[kopis-perf-kids-circus-daejeon-2027] rendered 7787 chars same
+[kaist-orchestra-booking-vercel] rendered 4559 chars CHANGED
+[kywa-camp-reservation-list] rendered 3690 chars same
+[blog-mandoodad-224482518648] rendered 3921 chars CHANGED
+[ticketlink-product-64315] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/product/64315']' timed out after 75 seconds
+[naver-cafe-everandon-main] rendered 495 chars CHANGED
+[naver-cafe-everandon-252] rendered 2777 chars CHANGED
+[blog-candleyh-224501729472] rendered 6419 chars CHANGED
+[blog-cnos-224498272322] rendered 1303 chars CHANGED
+[blog-five95-ak-sejong-fireworks] rendered 4967 chars CHANGED
+[blog-ymillall-wyd-concert-the-way] rendered 5427 chars CHANGED
+[oworld-performance] rendered 426 chars CHANGED
+[naver-booking-jt-science-magic] rendered 11453 chars CHANGED
+[leis-xcworks-race-view-20] rendered 7207 chars CHANGED
+[leis-xcworks-race-list] rendered 1082 chars CHANGED
+[blog-oh_sis-224503798348] rendered 4478 chars CHANGED
+[blog-leeseojae1-224497311286] rendered 5740 chars CHANGED
+[blog-gh_o_1230-224503954894] rendered 4907 chars CHANGED
+[sje-math-expr-372] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.donggu.go.kr/dg/lib/contents/651", waiting until "domcontentloaded"
+  - navigating to "https://edu.sje.go.kr/math/home/experienceDetail.do?exprSeq=372&menu_cd=000018", waiting until "domcontentloaded"
 
-[sje-math-expr-371] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://edu.sje.go.kr/math/home/experienceDetail.do?exprSeq=371&menu_cd=000018", waiting until "domcontentloaded"
-
-[ticketlink-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.ticketlink.co.kr/help/notice", waiting until "domcontentloaded"
-
-[kwater-realtime-multidam] rendered 315 chars CHANGED
-[gongjeon-kids] rendered 723 chars CHANGED
