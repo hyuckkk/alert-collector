@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T02:39:25+09:00",
+ "updated": "2026-12-24T03:30:34+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 40,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "2km 람사르습지 시점 (5m) GS25편의점, 레드엔풀빌라 11:49 8분 고랫부리갯벌 시점 & 람사르습지 시점 대부도(고랫부리)갯벌 습지보호구역 안내판 쪽박섬4.0km 메추리섬3.2km 습지보호구역 전망대... 고랫부리갯벌 종점 & 람사르습지 종점 대부도(고랫부리)갯벌 습지보호구역 안내판 중부흥슈퍼 (15m) 13:23 15분 중부흥슈퍼 버스정류장 실로",
@@ -15780,6 +15780,8 @@
    "first_seen": "2026-12-17T04:07:52+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 3
+ "errors": [
+  "gnews '조개잡이 갯벌 체험 가족': HTTP Error 429: Too Many Requests"
+ ],
+ "skipped_for_time": 0
 }
