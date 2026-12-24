@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T02:40:01+09:00",
+ "updated": "2026-12-25T03:07:56+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 30,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "그는 로스앤젤레스 라디오 방송국 KFVD에서 일하며 힐빌리 음악을 연주하며 어느 정도 명성을 얻었고, 윌 기어와 존 스타인벡과 친분을 쌓았으며, 1939년 5월부터 1940년 1월까지 공산주의 신문 『인민의... [24] 거스리는 하모니카로 블루스를 연주하던 아프리카계 미국인 구두 닦이 소년 조지와 친구가 되었다. 조지의 연주를 들은 후, 거스리는 자신의 ",
@@ -21112,7 +21112,36 @@
   }
  ],
  "errors": [
-  "gnews 'KAIST 합창단 INTO THE UNKNOWN': HTTP Error 429: Too Many Requests"
+  "gnews '카이스트 루나틱 힙합 공연': HTTP Error 429: Too Many Requests",
+  "gnews '목원대학교 음악대학 합창 정기연주회': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 태울석림제': HTTP Error 503: Service Unavailable",
+  "gnews '한밭대 응원단 댄스 밴드 공연': HTTP Error 503: Service Unavailable",
+  "gnews '대학 원어연극 대전': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 오케스트라 정기연주회': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 공연': HTTP Error 503: Service Unavailable",
+  "gnews '목원 PLAY 앵커': HTTP Error 503: Service Unavailable",
+  "gnews '카이스트 합창단 제39회 정기연주회': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학 도서관 음악회': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 대강당 무료 공연 선착순 입장': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 대동제 2026 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 동아리 정기공연 외부인': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 오케스트라 연극 뮤지컬': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 앵커 행사': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 대동제 시절인연': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 축제 외부인': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 공연': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 축제 외부인': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 루나틱': HTTP Error 503: Service Unavailable",
+  "gnews '한밭대 100주년 송년음악회': HTTP Error 503: Service Unavailable",
+  "gnews 'KAIST 축제': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 대동제 10월 28일': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 정기공연': HTTP Error 503: Service Unavailable",
+  "gnews '대전음악협회 11월 공연 무료': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 방송제 외부인 관람': HTTP Error 503: Service Unavailable",
+  "gnews '대전합창페스티벌': HTTP Error 503: Service Unavailable",
+  "gnews '대전 합창 축제 무료 입장 누구나': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 축제': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학 합창단 영화음악 뮤지컬 공연': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }

@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-25T02:40:01+09:00",
+ "updated": "2026-12-25T03:07:56+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 32,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "포천 백운계곡 동장군축제 12월 24일 개막…2027년 2월 9일까지 - 국제뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LZlpxMURLV0JZc25mRXhHZzhKSG5fZ1IwWU9zY0VhTUdqbmxKMnpWTFZqcDduODIyTkliV05abGprYlpLdmQ5S20yWXFGeEQtdW1QWlAzQUV1b3ZMR2ZyX3ZGVlBTM0wyT29HSnB3?oc=5",
+   "pub": "Tue, 22 Dec 2026 12:06:56 GMT",
+   "engine": "gnews",
+   "query": "포천 동장군축제",
+   "first_seen": "2026-12-25T03:07:56+09:00"
+  },
   {
    "title": "지구온난화로 인해 강원도 인제군 빙어축제가 취소될 가능성이 높아졌다. '모두의 AI' 이용자가 급감했다. 인상 깊은 기사 - 체스가 더 재미있어졌다. AI가 인간보다 체스를 더 잘 두게 되었답니다. 그런데 온라인 체스 플랫폼 '체스닷컴'의 가입자는 외려 3억 명을 넘어섰다고 해요. 왜 그럴까요? 승부욕 때문일까요? 놀랍게도 AI가 기존의 체스 룰을 깨뜨리면",
    "url": "https://blog.naver.com/jaehyung137/224529906649",
@@ -21118,17 +21126,22 @@
    "engine": "naver_cafe",
    "query": "얼음낚시터 개장 저수지",
    "first_seen": "2026-12-24T04:07:53+09:00"
-  },
-  {
-   "title": "포인트: 함지골 낚시터 대상어종: 감성돔, 농어, 전갱이 채비: 찌낚시, 루어 채비 최근조황: 사리권 물때 적합, 초들물 타임 감성돔 및 잡어 입질 확인 . 17. 포인트: 청사포 몽돌해변 대상어종: 농어, 삼치, 볼락 채비: 메탈지그, 미노우, 볼락 루어 최근조황: 북풍 영향 점검 필요, 해질녘 전후 농어 및 볼락 루어 반응 확인 . 18. 포인트: 이기",
-   "url": "https://cafe.naver.com/magicsky/146817?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1hZ2ljc2t5IiwiYXJ0aWNsZUlkIjoxNDY4MTcsImlzc3VlZEF0IjoxNzk4MDU1MDAwNDI4fQ.FHvXhqy0cKfW27M0qRX7DauRBiMZAkLPiHTg4jm4_yA&q=%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%ed%84%b0%20%ea%b0%9c%ec%9e%a5%20%ec%a0%80%ec%88%98%ec%a7%80&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "얼음낚시터 개장 저수지",
-   "first_seen": "2026-12-24T04:07:53+09:00"
   }
  ],
  "errors": [
-  "gnews '강화 양오 빙어축제': HTTP Error 429: Too Many Requests"
+  "gnews '홍천강 꽁꽁축제': HTTP Error 503: Service Unavailable",
+  "gnews '빙어축제 결빙 연기': HTTP Error 503: Service Unavailable",
+  "gnews '빙어 얼음낚시 개장': HTTP Error 503: Service Unavailable",
+  "gnews '빙어 얼음낚시 체험 마을': HTTP Error 503: Service Unavailable",
+  "gnews '얼음낚시 취소 얼음 두께': HTTP Error 503: Service Unavailable",
+  "gnews '인제 빙어축제': HTTP Error 503: Service Unavailable",
+  "gnews '청양 알프스마을 얼음분수축제': HTTP Error 503: Service Unavailable",
+  "gnews '영양 꽁꽁 겨울축제': HTTP Error 503: Service Unavailable",
+  "gnews '강화 양오 빙어축제': HTTP Error 503: Service Unavailable",
+  "gnews '얼음낚시터 개장 저수지': HTTP Error 503: Service Unavailable",
+  "gnews '화천 산천어축제 얼음낚시': HTTP Error 503: Service Unavailable",
+  "gnews '얼음낚시 축제 개막': HTTP Error 503: Service Unavailable",
+  "gnews '평창 송어축제': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }

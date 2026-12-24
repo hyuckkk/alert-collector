@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T02:40:01+09:00",
+ "updated": "2026-12-25T03:07:56+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 245,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "춘천시, 올해 마지막 고향사랑기부 이벤트 진행 - 강원도민일보",
@@ -21450,10 +21450,36 @@
   }
  ],
  "errors": [
-  "gnews '겨울방학 틈새돌봄 신청': HTTP Error 429: Too Many Requests",
-  "gnews '반값여행 가족 신청': HTTP Error 429: Too Many Requests",
-  "gnews '충북도청 그림책정원 작가 강연 가족': HTTP Error 429: Too Many Requests",
-  "gnews '대전 동구 가족 체험': HTTP Error 429: Too Many Requests"
+  "gnews '워케이션 숙박비 추가 지원 여행가는 달': HTTP Error 429: Too Many Requests",
+  "gnews '반값여행 3차 신청': HTTP Error 429: Too Many Requests",
+  "gnews '방학 돌봄 공백 초등 지원 신청 2027': HTTP Error 503: Service Unavailable",
+  "gnews '여행가는 가을 지역 혜택': HTTP Error 503: Service Unavailable",
+  "gnews '숙박세일페스타': HTTP Error 503: Service Unavailable",
+  "gnews '산림청 휴양림 가족 여행 지원 모집': HTTP Error 503: Service Unavailable",
+  "gnews '공무원 가족 캠프 모집': HTTP Error 503: Service Unavailable",
+  "gnews '겨울방학 가족캠프 숙박형 모집': HTTP Error 503: Service Unavailable",
+  "gnews '다자녀 하이패스 통행료 감면 등록': HTTP Error 503: Service Unavailable",
+  "gnews '무료 가족캠프 1박2일 숙박 교통 지원': HTTP Error 503: Service Unavailable",
+  "gnews '대전 동구 가족 체험': HTTP Error 503: Service Unavailable",
+  "gnews '청주 가족 체험 모집': HTTP Error 503: Service Unavailable",
+  "gnews '어린이 경제캠프 무료 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 중구 가족 체험': HTTP Error 503: Service Unavailable",
+  "gnews '가족 윈터캠프 숙박 할인 모집': HTTP Error 503: Service Unavailable",
+  "gnews '겨울방학 틈새돌봄 신청': HTTP Error 503: Service Unavailable",
+  "gnews '대전 아빠 자녀 체험': HTTP Error 503: Service Unavailable",
+  "gnews '소상공인 육아 지원 본인부담금 신청': HTTP Error 503: Service Unavailable",
+  "gnews '천문대 가족캠프 1박2일 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 출산 양육 지원금 2027 변경 온통대전': HTTP Error 503: Service Unavailable",
+  "gnews '가족캠프 무료 모집': HTTP Error 503: Service Unavailable",
+  "gnews '부산형 워케이션 숙박비 지원 신청': HTTP Error 503: Service Unavailable",
+  "gnews '세종 평생교육 가족 체험 모집': HTTP Error 503: Service Unavailable",
+  "gnews '다자녀 가구 바우처 신청 2027': HTTP Error 503: Service Unavailable",
+  "gnews '다자녀 가족 무료 체험': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족 프로그램 모집': HTTP Error 503: Service Unavailable",
+  "gnews '반값여행 가족 신청': HTTP Error 503: Service Unavailable",
+  "gnews '전북 가족 역사문화 투어 무료 참가자 모집': HTTP Error 503: Service Unavailable",
+  "gnews '국립 과학관 개관 무료': HTTP Error 503: Service Unavailable",
+  "gnews '휴양림 무료 숙박 가족': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }

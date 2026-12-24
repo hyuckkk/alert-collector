@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-25T02:40:01+09:00",
+ "updated": "2026-12-25T03:07:56+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 13,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "대전시, 엑스포과학공원 ‘2026 딜라잇 크리스마스’ 개최 - 글로벌뉴스통신GNA",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GMjIwU1JqNC1LUFdCWmVDYmE2cGtSM0FUNXMwaGV5T0F0SS1HVXpFTG1FZTQzeF9lbC1EYnZiXzNMYTRJYmpaQTZldTQ3WXVDQkJxTHlubEVyb05pV2FfakREaEktVlhmMHlVYlgxRTRVZkZw?oc=5",
+   "pub": "Mon, 21 Dec 2026 23:41:03 GMT",
+   "engine": "gnews",
+   "query": "대전 불꽃쇼",
+   "first_seen": "2026-12-25T03:07:56+09:00"
+  },
   {
    "title": "천안문화재단, 2026 제야 행사 개최 - 대전시티저널",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ydzhkdkNsQjZid0Z3OExvRnZDOFZlMER4XzBQQ1p2TElxQkFvaTZqTlFCX21pT1FtT0VnM2JfMGRVLU90SFlob21yUGRFTlZpX0s4Y0V3eUpUaDN2VVdmX2V2VW1PUQ?oc=5",
@@ -21072,15 +21080,25 @@
    "engine": "naver_all",
    "query": "오월드 크리스마스 주간 즐길거리 안내",
    "first_seen": "2026-12-23T18:07:55+09:00"
-  },
-  {
-   "title": "한국은행은 세종으로, 농협중앙회는 전북으로, 코트라는 부산으로 옮기는 계획입니다. 배치표를 보면서 저는 의정부와 동두천이 떠올랐습니다. 양주·포천·연천을 포함한... 2025년 11월 경기도의회 행정사무감사에서 보고된 자료에 따르면 경기북부 10개 시·군의 평균 재정자립도는 25.9%로, 경기남부의 39.7%보다 13.8%포인트 낮았습니다. 경기북부 행정구",
-   "url": "https://blog.naver.com/yjywf/224528224635",
-   "engine": "naver_blog",
-   "query": "세종시의회 낙화 행정사무감사",
-   "first_seen": "2026-12-23T18:07:55+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '불꽃놀이 대신 드론쇼 대전': HTTP Error 503: Service Unavailable",
+  "gnews '세종 불꽃 행사 용역 과업지시서': HTTP Error 503: Service Unavailable",
+  "gnews '동구동락 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '제야 불꽃 대전 근교 12월 31일': HTTP Error 503: Service Unavailable",
+  "gnews '세종시의회 경제문화위원회 예산 낙화축제': HTTP Error 503: Service Unavailable",
+  "gnews '대전 불꽃놀이': HTTP Error 503: Service Unavailable",
+  "gnews '딜라잇 엑스포 브릿지': HTTP Error 503: Service Unavailable",
+  "gnews '엑스포다리 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '옥천 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '2027 세종낙화축제 예산 계수조정': HTTP Error 503: Service Unavailable",
+  "gnews '청주 불꽃축제': HTTP Error 503: Service Unavailable",
+  "gnews '세종시의회 낙화 행정사무감사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 축제 개막식 불꽃놀이': HTTP Error 503: Service Unavailable",
+  "gnews '유성국화축제 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '금산 불꽃': HTTP Error 503: Service Unavailable",
+  "gnews '대전 오월드 불꽃 취소 우천': HTTP Error 503: Service Unavailable"
+ ],
  "skipped_for_time": 0
 }

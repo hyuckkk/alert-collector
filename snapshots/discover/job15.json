@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T02:40:01+09:00",
+ "updated": "2026-12-25T03:07:56+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 2,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "강화군 자원봉사센터, 재난 취약계층에 ‘온기나눔 재난 꾸러미’ 전달 - 세계타임즈",
@@ -21121,6 +21121,14 @@
    "first_seen": "2026-12-23T19:07:55+09:00"
   }
  ],
- "errors": [],
+ "errors": [
+  "gnews '대전 가족센터 가족봉사단 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 자원봉사센터 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '대전 나무심기 시민 참여': HTTP Error 503: Service Unavailable",
+  "gnews '세종 가족봉사단 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 유기동물보호소 가족 봉사': HTTP Error 503: Service Unavailable",
+  "gnews '유등천 정화 활동 참여자 모집': HTTP Error 503: Service Unavailable",
+  "gnews '갑천 정화활동 가족 봉사': HTTP Error 503: Service Unavailable"
+ ],
  "skipped_for_time": 0
 }

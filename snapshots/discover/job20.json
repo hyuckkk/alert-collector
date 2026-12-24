@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T02:40:01+09:00",
+ "updated": "2026-12-25T03:07:56+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 32,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "네이버뉴스새 창 열림",
@@ -21073,7 +21073,17 @@
   }
  ],
  "errors": [
-  "gnews '반딧불이 축제': HTTP Error 429: Too Many Requests"
+  "gnews '열기구 축제': HTTP Error 503: Service Unavailable",
+  "gnews '송어 맨손잡기 체험 가족': HTTP Error 503: Service Unavailable",
+  "gnews '가족 카누 체험 무료': HTTP Error 503: Service Unavailable",
+  "gnews '은어 맨손잡기 축제': HTTP Error 503: Service Unavailable",
+  "gnews '어린이 카약 체험 모집': HTTP Error 503: Service Unavailable",
+  "gnews '메기 잡기 체험 축제': HTTP Error 503: Service Unavailable",
+  "gnews '어린이 사격 체험 행사': HTTP Error 503: Service Unavailable",
+  "gnews '반딧불이 축제': HTTP Error 503: Service Unavailable",
+  "gnews '자연사박물관 특별전 공룡': HTTP Error 503: Service Unavailable",
+  "gnews '천문대 관측회 가족': HTTP Error 503: Service Unavailable",
+  "gnews '월식 관측 행사': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }

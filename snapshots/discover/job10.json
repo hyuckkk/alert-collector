@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T02:40:01+09:00",
+ "updated": "2026-12-25T03:07:56+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 303,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "대전시 동구 \"아이를 키우는 아빠로서 이런 디자인들을 보면서 영유아의 교육에 대한 관심이 더 높아졌고...\" 대전에서는 트램 건설이 한창인데요. 대전의 산 능선에서 영감을 얻은 트램 전용 좌석 시스템, 휠체어 바퀴를 고정하는 장치로 불편할 수 있는 흔들림을...",
@@ -21318,7 +21318,36 @@
   }
  ],
  "errors": [
-  "gnews '세종 가족 체험 모집': HTTP Error 429: Too Many Requests"
+  "gnews '유성구 아빠': HTTP Error 429: Too Many Requests",
+  "gnews '관저문예회관 무료 공연': HTTP Error 429: Too Many Requests",
+  "gnews '장대청소년문화의집': HTTP Error 429: Too Many Requests",
+  "gnews '유청수 이벤트': HTTP Error 503: Service Unavailable",
+  "gnews '대전 서구 통합예약 체험': HTTP Error 503: Service Unavailable",
+  "gnews '국립중앙과학관 11월 교육 신청': HTTP Error 503: Service Unavailable",
+  "gnews '계족산 울림축제 사전신청': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족 체험 선착순': HTTP Error 503: Service Unavailable",
+  "gnews '유성구행복누리재단 가족 모집': HTTP Error 503: Service Unavailable",
+  "gnews '유성구청소년수련관 공연': HTTP Error 503: Service Unavailable",
+  "gnews '세종 육아종합지원센터 12월 프로그램 가족': HTTP Error 503: Service Unavailable",
+  "gnews '세종 스포츠히어로즈 체험': HTTP Error 503: Service Unavailable",
+  "gnews '대전수학문화관 토요 가족 수학체험교실': HTTP Error 503: Service Unavailable",
+  "gnews '세종 크리스마스 축제': HTTP Error 503: Service Unavailable",
+  "gnews '국립중앙과학관 주말과학교실': HTTP Error 503: Service Unavailable",
+  "gnews '세종 아빠 자녀 프로그램': HTTP Error 503: Service Unavailable",
+  "gnews '유성구 가족 프로그램 모집': HTTP Error 503: Service Unavailable",
+  "gnews '다함께돌봄 캠프 대전': HTTP Error 503: Service Unavailable",
+  "gnews '유성구청소년어울림마당': HTTP Error 503: Service Unavailable",
+  "gnews '세종시 문화유산 체험 참가자 모집': HTTP Error 503: Service Unavailable",
+  "gnews '유교전통의례관 축제': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족 프로그램 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 서구 가족 체험': HTTP Error 503: Service Unavailable",
+  "gnews '대전시민천문대 천문공작교실': HTTP Error 503: Service Unavailable",
+  "gnews '노리마루 부모 자녀 체험': HTTP Error 503: Service Unavailable",
+  "gnews '유성온천 크리스마스축제': HTTP Error 503: Service Unavailable",
+  "gnews '대전시립미술관 교육 접수': HTTP Error 503: Service Unavailable",
+  "gnews '남세종 달빛제': HTTP Error 503: Service Unavailable",
+  "gnews '대전 청소년수련관 가족 체험 모집': HTTP Error 503: Service Unavailable",
+  "gnews '세종공공스포츠클럽 무료체험': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }

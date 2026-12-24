@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-25T02:40:01+09:00",
+ "updated": "2026-12-25T03:07:56+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 72,
+ "new_this_run": 1,
  "hits": [
+  {
+   "title": "'카우몰' 최예나·이영지 댄스 대결 - bnt뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ILXowZkctS2pXTUlBNWlGT0Njc0dLR21JSnd0V2RhXzdhRXl2aFh6OHcwQk5leHo5QXhaelJvaklRbWViUnNlR0JnWHNmdzlTbnVMVGZwZTgwOVFGbldRQjJJaFo?oc=5",
+   "pub": "Wed, 23 Dec 2026 20:58:55 GMT",
+   "engine": "gnews",
+   "query": "최예나 공개방송",
+   "first_seen": "2026-12-25T03:07:56+09:00"
+  },
   {
    "title": "화성아트홀 내년 1월 30일 신년음악회… 송소희·KBS국악관현악단 출연 - 미디어와이",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pN0haQ1Z5VTg3YVR6bENFNUNCV0NCREJzclhya2FFOUpSblR5UGl3M09pR09pbEJLWXEtYmRrbFp6VmEzU0J6UGZkLXJVcEN1VHptRFczQTNSOFRMb19FdXc5MWY3cU5YaE9v0gFuQVVfeXFMUDFua25UZ3lyd1FyMVpTU0JpTEJtM2JqZmJIVTFjMi1qRVVHVDRYYTlLZXFmUXZ1QTROVHZ5bmV0cWYyclN5ZktXc1NxSnhrTWxNcjZpZkFXelFIMEx4V2VTYlh0TG5wZGt0ZnVGS0E?oc=5",
@@ -21352,18 +21360,39 @@
    "engine": "naver_web",
    "query": "이해원 티켓오픈",
    "first_seen": "2026-12-24T17:08:17+09:00"
-  },
-  {
-   "title": "'2026 SBS 가요대전' 기본 정보 & 방송 시간 * 행사명: 2026 SBS 가요대전: 30TH * 일정: 2026년 12월 24일(목) ~ 12월 25일(금) (양일간)... 주요 출연진 * 레전드 & 솔로: 샤이니(SHINee), CL(씨엘), 티아라(T-ARA), 지수(BLACKPINK), 소연((여자)아이들) * 보이/걸그룹: 스트레이 키즈(S",
-   "url": "https://blog.naver.com/rlaehdgus2026/224528842737",
-   "engine": "naver_blog",
-   "query": "ITZY 행사 출연",
-   "first_seen": "2026-12-24T17:08:17+09:00"
   }
  ],
  "errors": [
-  "gnews '박효신 선예매 팬클럽 티켓 오픈': HTTP Error 429: Too Many Requests",
-  "gnews '앙코르 콘서트 예매 일정 공지': HTTP Error 429: Too Many Requests"
+  "gnews '송소희 축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '이해원 공연': HTTP Error 503: Service Unavailable",
+  "gnews 'ITZY 공개방송': HTTP Error 503: Service Unavailable",
+  "gnews '연말 카운트다운 출연 걸그룹 무료': HTTP Error 503: Service Unavailable",
+  "gnews '연세여 사랑한다 티켓': HTTP Error 503: Service Unavailable",
+  "gnews '이적 콘서트': HTTP Error 503: Service Unavailable",
+  "gnews 'Masters & Protégés 브랜든 최': HTTP Error 503: Service Unavailable",
+  "gnews '아카라카 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '최예나 티켓오픈': HTTP Error 503: Service Unavailable",
+  "gnews '이해원 티켓오픈': HTTP Error 503: Service Unavailable",
+  "gnews '가요대축제 방청 신청 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '앙코르 콘서트 예매 일정 공지': HTTP Error 503: Service Unavailable",
+  "gnews 'ITZY 콘서트': HTTP Error 503: Service Unavailable",
+  "gnews '최예나 사녹': HTTP Error 503: Service Unavailable",
+  "gnews '이적 대학 축제 게스트': HTTP Error 503: Service Unavailable",
+  "gnews '배재대 축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '최예나 출연': HTTP Error 503: Service Unavailable",
+  "gnews '브랜든 최 12월 공연': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학 축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '아일릿 콘서트': HTTP Error 503: Service Unavailable",
+  "gnews '아일릿 공연': HTTP Error 503: Service Unavailable",
+  "gnews '아일릿 시상식 출연': HTTP Error 503: Service Unavailable",
+  "gnews '가장 아름다운 노래 부산 이해원': HTTP Error 503: Service Unavailable",
+  "gnews '송소희 페스티벌 라인업 멜론티켓': HTTP Error 429: Too Many Requests",
+  "gnews '있지 ITZY 티켓오픈': HTTP Error 503: Service Unavailable",
+  "gnews 'ITZY 팬미팅': HTTP Error 503: Service Unavailable",
+  "gnews '빌리프랩 아일릿 출연': HTTP Error 503: Service Unavailable",
+  "gnews 'A2O LITE 공연': HTTP Error 503: Service Unavailable",
+  "gnews 'ILLIT Weverse 공개방송 신청': HTTP Error 503: Service Unavailable",
+  "gnews '연세인몰 아카라카 동문 티켓': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
