@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T04:07:57+09:00",
+ "updated": "2026-12-25T05:08:07+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 12,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "바지락·굴·홍합은 1kg, 문어류는 3마리, 전복·소라·꽃게 등은 5마리, 주꾸미는 20마리가 품목별 한도예요. 그런데 한도를 다 지켜도... 장소는 마을어장, 양식어장 같은 면허 수역에서 금지예요. 동력 장비와 집어등도 쓸 수 없습니다. 과태료는 기사에 따라 최대 300만... 넘습니다 #해루질 #해루질규정 #수산자원관리법 #해루질5kg #해루질과태료 #",
@@ -15437,6 +15437,19 @@
    "first_seen": "2026-12-18T05:08:08+09:00"
   }
  ],
- "errors": [],
- "skipped_for_time": 0
+ "errors": [
+  "daum_cafe '바지락 캐기 체험 마을': <urlopen error timed out>",
+  "daum_web '고창 하전 갯벌체험': <urlopen error timed out>",
+  "daum_cafe '고창 하전 갯벌체험': <urlopen error timed out>",
+  "daum_blog '갯벌 체험 어촌계 개장': <urlopen error timed out>",
+  "daum_news '고창 하전 갯벌체험': <urlopen error timed out>",
+  "daum_cafe '조개잡이 갯벌 체험 가족': <urlopen error timed out>",
+  "daum_news '조개잡이 갯벌 체험 가족': <urlopen error timed out>",
+  "daum_blog '조개잡이 갯벌 체험 가족': <urlopen error timed out>",
+  "daum_web '조개잡이 갯벌 체험 가족': <urlopen error timed out>",
+  "daum_news '바지락 캐기 체험 마을': <urlopen error timed out>",
+  "daum_cafe '갯벌 체험 어촌계 개장': <urlopen error timed out>",
+  "daum_news '꼬막 체험 벌교': <urlopen error timed out>"
+ ],
+ "skipped_for_time": 22
 }
