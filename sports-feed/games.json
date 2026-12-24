@@ -1,6 +1,6 @@
 {
  "schema": "kr-sports-feed/1",
- "updated": "2026-12-24T06:39+09:00",
+ "updated": "2026-12-25T06:19+09:00",
  "range": [
   "2026-12-01",
   "2027-07-01"
@@ -49,9 +49,9 @@
   },
   {
    "source": "kbsa",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "note": "ConnectionError: HTTPSConnectionPool(host='www.korea-baseball.com', port=443): Read timed out.",
+   "note": "https://www.korea-baseball.com/game/game_list?season=Y&kind_cd=11/21/31/41&lig_idx=… 리그 62개 확인; 2027 시즌 목록 없음(kind 11), 2027 시즌 목록 없음(kind 21), 2027 시즌 목록 없음(ki",
    "name": "대한야구소프트볼협회 일정"
   },
   {
