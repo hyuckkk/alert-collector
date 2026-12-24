@@ -1,48 +1,60 @@
-[naver-cafe-everandon-251] rendered 2741 chars CHANGED
-[leis-xcworks-race-view-20] rendered 7207 chars CHANGED
-[leis-xcworks-race-list] rendered 1082 chars CHANGED
-[blog-oh_sis-224503798348] rendered 4442 chars CHANGED
-[blog-leeseojae1-224497311286] rendered 5701 chars CHANGED
-[blog-gh_o_1230-224503954894] rendered 5113 chars CHANGED
-[yuseong-youthcenter-program] rendered 634 chars CHANGED
-[yuseong-youthcenter-program-dearu-postbox] rendered 831 chars CHANGED
-[yes24-perf-61477] rendered 198 chars CHANGED
-[asiana-event-popular-routes] rendered 139393 chars CHANGED
-[sejong-upcycle-allprogram] rendered 1150 chars CHANGED
-[nol-product-26003896] rendered 2136 chars CHANGED
-[sje-math-expr-372] rendered 1227 chars CHANGED
-[yuseong-youthcenter-notice] rendered 1476 chars CHANGED
-[yuseong-youthcenter-event] rendered 772 chars CHANGED
-[yuseong-youthcenter-lecture] rendered 570 chars CHANGED
-[dosol-youth-program] rendered 1797 chars same
-[galma-youth-program] RENDER ERROR rendered but too little text (76 chars)
-[sejong-math-list] rendered 5614 chars CHANGED
-[djkids-musical] rendered 1763 chars CHANGED
-[nol-family] rendered 3858 chars CHANGED
-[ticketlink-notice] rendered 4153 chars CHANGED
-[yes24-notice] rendered 196 chars CHANGED
-[baekje-schedule] rendered 1512 chars CHANGED
-[geumriver-dam] rendered 4584 chars CHANGED
-[kfe-main] rendered 6870 chars CHANGED
-[blog-tjrudska82-224434527430] rendered 4646 chars CHANGED
-[blog-dooglami-224434696671] rendered 4835 chars CHANGED
-[dsecc-programs-p2] rendered 2110 chars CHANGED
-[daejeoni-parent-edu-list] rendered 3186 chars CHANGED
-[ktostay-special-disaster-stay] rendered 212 chars CHANGED
-[kspo-svoucher-notice] rendered 1914 chars CHANGED
-[oasis-fsale-coupon] rendered 6290 chars CHANGED
-[nol-product-christmas-film-carol-festa-daejeon] rendered 5585 chars CHANGED
-[nol-product-stagem-christmas-carol-daejeon] rendered 1905 chars CHANGED
-[nol-product-lab-concert-daejeon] rendered 5106 chars CHANGED
-[djac-performance-2026-12-p2] rendered 5955 chars CHANGED
-[nol-product-melon-disney-ghibli-christmas-daejeon] rendered 2834 chars CHANGED
-[usmint-product-schedule-2026] rendered 160 chars CHANGED
-[djbea-biz-pbnc] rendered 2233 chars CHANGED
-[chungbuk-picturebookgarden-programs] rendered 1752 chars CHANGED
-[koreanair-promo-2610prg] rendered 53629 chars CHANGED
-[koreanair-promo-list] rendered 58754 chars CHANGED
-[jeonju-board-jeollagamyeong] rendered 1839 chars CHANGED
-[onsejong-localo-main] rendered 2512 chars CHANGED
-[onsejong-localo-family] rendered 154 chars CHANGED
-[perthmint-upcoming-releases] rendered 8808 chars CHANGED
-[sooperang-event-board] rendered 1413 chars CHANGED
+[ticketlink-product-64605] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/product/64605']' timed out after 75 seconds
+[sslib-sanseong-notice] rendered 1400 chars CHANGED
+[sslib-sanseong-lect-list] rendered 2113 chars CHANGED
+[belift-illit-schedule] rendered 8797 chars CHANGED
+[sejong-council-minutes-latest] rendered 1431 chars CHANGED
+[blog-lse900-hanbat-100th-concert] rendered 1844 chars CHANGED
+[vol-djv1365-schedule] rendered 649 chars CHANGED
+[daejeon-cardnews-gallery] rendered 964 chars CHANGED
+[sj1388-program-board] rendered 2127 chars same
+[safekorea-sms-259060] rendered 5844 chars CHANGED
+[newstnt-donggu-gao-xmas-732665] rendered 3096 chars CHANGED
+[nol-product-26017385] rendered 3050 chars CHANGED
+[nol-product-26017891] rendered 2967 chars CHANGED
+[ncrc-gap-care-guide] rendered 1115 chars CHANGED
+[ncrc-gap-care-center-list] rendered 2227 chars CHANGED
+[leis-spectator-wrestling-schedule] rendered 1326 chars CHANGED
+[leis-spectator-jujitsu-domestic] rendered 1525 chars CHANGED
+[mintarchive-komsco-shop-renewal-1214] rendered 2430 chars CHANGED
+[daedeok-ansanlib-learning-board] RENDER ERROR Error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?mnucd=MENU0400041
+Call log:
+  - navigating to "https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?mnucd=MENU0400041", waiting unti
+[daedeok-ansanlib-winter-special-10605] RENDER ERROR Error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?bmode=detail&mnucd=MENU0400041&nttId=10605
+Call log:
+  - navigating to "https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?bmode=d
+[nol-product-26017503] rendered 3554 chars CHANGED
+[nol-product-26017578] rendered 2336 chars CHANGED
+[blog-k1020taijiwx2-dawards-incheon] rendered 4883 chars CHANGED
+[nol-product-26016153] rendered 3359 chars CHANGED
+[instiz-yearend] rendered 5134 chars CHANGED
+[nol-product-26017823] rendered 2767 chars CHANGED
+[oworld-notice] rendered 1707 chars CHANGED
+[woosongart-schedule] rendered 599 chars CHANGED
+[pyeongtaek-main] rendered 21404 chars CHANGED
+[kopis-daejeon-kids] rendered 31266 chars CHANGED
+[kwater-realtime-multidam] rendered 315 chars CHANGED
+[gongjeon-kids] rendered 723 chars CHANGED
+[navy-visit-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.navy.mil.kr/user/boardList.do?boardId=149&id=navy_030205000000", waiting until "domcontentloaded"
+
+[melon-christmas-carol-212575] RENDER ERROR Error: Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://ticket.melon.com/performance/index.htm?prodId=212575
+Call log:
+  - navigating to "https://ticket.melon.com/performance/index.htm?prodId=212575", waiting until "domcontentloaded"
+
+[icheon-ricefestival-schedule] rendered 9291 chars CHANGED
+[dsecc-programs-p3] rendered 2110 chars CHANGED
+[mommom-place-6a868bff] rendered 95 chars CHANGED
+[mommom-place-6a2b946b] rendered 95 chars CHANGED
+[mommom-place-6a2b94f5] rendered 95 chars CHANGED
+[mommom-place-6a2b9455] rendered 95 chars CHANGED
+[nol-product-phantom-40th] rendered 8183 chars CHANGED
+[daejeontour-bread-festival] rendered 7976 chars CHANGED
+[visitisland-main] rendered 917 chars CHANGED
+[visitkorea-tour50-notice] rendered 628 chars CHANGED
+[mommom-place-6a7d51b7] rendered 95 chars CHANGED
+[blog-first_seogu-224428074790] rendered 3283 chars CHANGED
+[blog-dooglami-224433357728] rendered 5097 chars CHANGED
+[yes24-genre-children] rendered 196 chars CHANGED
+[pyoungsong-event-feed] rendered 34079 chars same
+[pyoungsong-monthly] rendered 634 chars same
