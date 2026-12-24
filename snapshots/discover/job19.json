@@ -1,8 +1,1006 @@
 {
- "updated": "2026-12-24T17:08:17+09:00",
+ "updated": "2026-12-24T18:08:11+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 54,
+ "new_this_run": 141,
  "hits": [
+  {
+   "title": "[1분뉴스] '인삼 송어 낚시·겨울 체험 풍성' 제15회 홍천강 꽁꽁축제 내달 8일 개막 - 전국매일신문",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DbjV2NHB6ZnJLbkxkZ180Q2dwNnJvNS1NaHJ0VFBLb2VqVHBVOGxkdmNGbDN5bHdZVGhLeWd6RlBldDU3R29BT2VTckdqUWIzMjNwUFBGRVFvcDFQbnY0cE1KQUhaZGFKWkRIaWJR?oc=5",
+   "pub": "Mon, 21 Dec 2026 05:32:24 GMT",
+   "engine": "gnews",
+   "query": "홍천강 꽁꽁축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "강원특별자치도, 체류 ․ 소비형관광으로 체질전환 추진 - 강원타임즈",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RlJkcEMwMmc4UXVkRjlQYkxfakx2aHFobnRnZjhRdldOWlBQalBseXlweDBLbVhVR1ctazVBeHd0RGFzTzJUV25QREc4bTVLVVpOQnRwbFRJdkR3?oc=5",
+   "pub": "Mon, 21 Dec 2026 12:14:00 GMT",
+   "engine": "gnews",
+   "query": "평창 송어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "강원도, 외국인 관광객 346만 역대 최대…내년은 ‘체류·만족’으로 승부 - 프레시안",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MNHpRTlhZcmNoeGdBNjhwZW9yT1MyZU9sT3RMaGJ2aWM1VFM2T1dyS1hSZEoweTRDN2JfYTd1NUNBcTdZVFJnOVF6cXBRdERLYzYxWDJjb3dqcmw2V2xBenc1OWluNC1BMV9z?oc=5",
+   "pub": "Mon, 21 Dec 2026 10:23:15 GMT",
+   "engine": "gnews",
+   "query": "평창 송어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "강원 관광객 2026년 11월까지 1억 4000만 명...2027년 '머무는 관광'에 615억 원 - 강릉넷TV",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rQTRtZEh2ZlBiTW9Zd1Q2LVdqbGlYa3JjSm9hYUlhdFI1RElKX0ZtTUdXZlpIdmdlWGFsNjQyWUQzYkFnRmpfa2hGZENtWGFsUl9wVFFUM2drV3N1Y3VkRXdQcE50NmY0M2c?oc=5",
+   "pub": "Tue, 22 Dec 2026 02:40:25 GMT",
+   "engine": "gnews",
+   "query": "평창 송어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "강원특별자치도, 체류·소비형 관광으로 체질전환 추진 - 뉴스줌",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VZHVZNnVRd0hhejIxRUlvNzdwV3VMUjlCZTNldzFKSnhnV1R2eHZ1RHJrNTBIeERhTkxOZXV6TFJfSEtX?oc=5",
+   "pub": "Mon, 21 Dec 2026 04:40:00 GMT",
+   "engine": "gnews",
+   "query": "평창 송어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "문화누리카드 지역축제 사용방법, 체험 프로그램 입장료 - 브런치",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JcUs4WlFoaENxbEFNZ2JnelBndWdoUTlYb0tNWklkNU1DM29QVjZzSGxmR2lzNWNyU0NLTjJCRXJQaTFuZHc4Y3lCTmZ4WGtWWVE?oc=5",
+   "pub": "Wed, 23 Dec 2026 08:48:30 GMT",
+   "engine": "gnews",
+   "query": "평창 송어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "관광객 1억 5000만 명 시대…강원도 '찾는 관광'서 '머무는 관광'으로 - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZRFFiWUtxRS1OblBCUXdaRmk0ZXJXWHRnWlV6cmlrbkl2bVpSWGI4X0RqbEJ2MzNfLTlRZjJ6QnV1WTF5M0dTZnRyNFpUbzdpcVRjMw?oc=5",
+   "pub": "Mon, 21 Dec 2026 05:20:54 GMT",
+   "engine": "gnews",
+   "query": "평창 송어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "[이번 주말, 뭐 하지?] 한 해의 마음을 내려놓는 겨울 산사여행 - 강릉뉴스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqRzJPdTBDZzJ0VTJRUUNHT21VQ1pKQ3VYTG1Hbk54TUo2TW1jaDF2cGRFaUJGY09QSDJyMklsbEZwVklVd2N5ZjRnZTlUeWNRcE0zSnV3VXRmWFV1QVVtb2NzYjBJUlNGNDA1OThtMA?oc=5",
+   "pub": "Wed, 23 Dec 2026 14:55:39 GMT",
+   "engine": "gnews",
+   "query": "평창 송어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "“낮엔 내가 산천어를 낚고, 밤엔 산천어가 나를 낚네” - 강원일보",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vdVRsbnE1ZkVBZWlPN2M4UGhCN1ZEeUhrc1hKV29HTV9mbldpUXZKSHNNN2pqOXVRWkN3VzhnSmN3ZVBoVXg1aE1OeHk5bEpPSDBkTEJKWkNDWk0?oc=5",
+   "pub": "Sun, 20 Dec 2026 15:00:00 GMT",
+   "engine": "gnews",
+   "query": "화천 산천어축제 얼음낚시",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "“산천어 대물 낚고 50만원도 벌고!”…화천산천어축제, 지역화폐 ‘펑펑’ 쏜다 - 마이데일리",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xZlpxSDlLdFQxbmEwTE42ZEZUdlRzbkt2NWVEamNkOVdrakJZd01VeG1fWGxlcmItNS1TUjVvN0VEUm9meEpKT1hrNS1fTVZoSHd1MzZtdGJ1ZEtGXzdoZg?oc=5",
+   "pub": "Mon, 21 Dec 2026 01:12:31 GMT",
+   "engine": "gnews",
+   "query": "화천 산천어축제 얼음낚시",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "청양 알프스마을에 피어난 거대한 얼음왕국…크리스마스이브에 문 연다 - 여행레저신문",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzJHcERtSU1HYmdGWFRIcHh4TExzYVZUVVc3RHFaSkdVZ3p0SkFZNVhOYlMwd01qdGRDLW83Ui1TZ3I5OU5BYy1sS1U4aUZzZnp0WjNPSHlZN0ZSWTF4NWx2UmJ6NWN6SkRCTlpRdzNKekdGQ1BNNWpvUmdmVjFLZy12LWU3Zi1pdnQtN2Zn?oc=5",
+   "pub": "Wed, 23 Dec 2026 07:49:45 GMT",
+   "engine": "gnews",
+   "query": "청양 알프스마을 얼음분수축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/421/0009358032?sid=102",
+   "engine": "naver_all",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "━━━━━━━━━━━━━━━━━━━━ 정리 ✔️ 인제빙어축제: 2027년 1월 23일~30일 잠정, 결빙 상태를 보고 최종 결정 ✔️ 열리면 4년 만의 재개 ✔️ 1월 강원 얼음축제: 홍천(1/8 개막 예정), 화천(1/9~1/31), 평창(연기 검토 중) ✔️ 출발 전에는 각 축제의 공식 공지를 꼭 다시 확인하기 인제빙어축제 일정이 확정되면 다시 소식 전",
+   "url": "https://blog.naver.com/wlsdn701/224508939399",
+   "engine": "naver_all",
+   "query": "빙어축제 결빙 연기",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "이번 축제는 총 17일간 진행될 예정이며, 홍천강변을 중심으로 다양한 겨울 체험 공간이 마련됩니다. 펌 ✔️ 홍천강 꽁꽁축제에서 즐길 거리 1. 얼음낚시 홍천강 꽁꽁축제의 대표 프로그램은 역시 얼음낚시입니다. 꽁꽁 언 강 위에 마련된 낚시터에서 얼음구멍 사이로 낚싯대를 드리우고 송어를 기다리는 재미가 있는데요. 직접 송어를 낚는 경험은 평소 쉽게 해보기..",
+   "url": "https://cafe.naver.com/ungsangjang/892419?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTI0MTksImlzc3VlZEF0IjoxNzk4MTAzNzMyMzU1fQ.oPXIocqMsKSgIDVdqp0Wmvq7svpN-cNjW2Qrj-ZN250",
+   "engine": "naver_web",
+   "query": "홍천강 꽁꽁축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "2027년 1월 8일부터 24일까지 홍천강 꽁꽁축제가 열립니다. 꽁꽁축제에서는 홍천 6년근 인삼 농축액을 사료에 섞어 키운 인삼송어를 낚습니다. 모든 체험은 현장에서 표를 사는 방식이라 미리 예약할 필요가 없고요, 홍천읍 홍천강변의 얼음판과 부교, 실내낚시터에서 송어를 잡고 회센터와 향토음식점에서 맛볼 수 있습니다. 제15회 홍천강 꽁꽁축제 기간... 새 ",
+   "url": "https://blog.naver.com/lemoni23/224527813679",
+   "engine": "naver_web",
+   "query": "홍천강 꽁꽁축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "#강원도홍천겨울축제 #홍천겨울축제 #2027겨울축제 #홍천강꽁꽁축제 #홍천강얼음축제 #홍천송어축제 #홍천얼음낚시 #홍천송어잡기 #홍천가볼만한곳 #홍천여행 #강원도겨울축제 #강원도가볼만한곳 #비발디파크 #스노위랜드 #홍천눈썰매장 #겨울방학가볼만한곳 #아이와가볼만한곳 #가족여행추천 #겨울여행추천 #국내겨울축제새 창 열림",
+   "url": "https://cafe.naver.com/ungsangjang/892221?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTIyMjEsImlzc3VlZEF0IjoxNzk4MTAzNzMyMzU1fQ.UIFLj2ke6KND614x0u0X-sTF1AnNr5vofefJdO9FP08",
+   "engine": "naver_web",
+   "query": "홍천강 꽁꽁축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "축제위원회는 12월 18일 공지에서 이 날짜도 개장 예정일이고 기후에 따라 바뀔 수 있다고 했으니 출발 전에 공지 한 번 더 확인하세요. 문의는 033-336-4000입니다. 2. 홍천강 꽁꽁축제도 1월 8일 개막 제15회 홍천강 꽁꽁축제가 1월 8일~24일까지 17일간 홍천강변주차장 일원에서 열립니다. 홍천 6년근 인삼 농축액으로 키운 인삼송어가 특징이고",
+   "url": "https://cafe.naver.com/smart7/3307?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNtYXJ0NyIsImFydGljbGVJZCI6MzMwNywiaXNzdWVkQXQiOjE3OTgxMDM3MzIzNTV9.vuj9rzipiwXy9Fbyf_5XjGrZPTQNvV0GQhjDLsSo9VM",
+   "engine": "naver_web",
+   "query": "홍천강 꽁꽁축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "24(일) 구분 내용 운영시간 09:00~17:30 장소 홍천강변주차장 일원 개장식 1월 8일 오전 10시 문의 033-439-5852~5 홍천강 꽁꽁축제에서는 6년근 인삼을 먹고 자란 송어를 직접 잡아볼 수 있어요! 얼음낚시뿐만 아니라 부교낚시, 맨손 송어잡기까지 즐길 수 있는데요. 잡은 송어는 축제장에서 회나 구이로도 맛볼 수 있어요 얼음낚시터는 날씨에",
+   "url": "https://blog.naver.com/zimingz/224529561139",
+   "engine": "naver_web",
+   "query": "홍천강 꽁꽁축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "빙어체험은 눈썰매장 기본 이용과 별도로 요금이 부과된다. 2027년에는 물썰매장 운영 예정 김해가야테마파크는 겨울철 눈썰매장 운영에 이어 2027년 하절기 물썰매장도 다시 문을 열 예정이다. 계절에 따라 눈썰매와 물썰매를 선보이며 가족 방문객에게 각기 다른 체험을 제공한다는 계획이다. 방문 전 확인할 사항 눈썰매장 운영 일정은 기상 상황에 따라 달라질 수 ",
+   "url": "https://cafe.naver.com/gyeongnamzine/1537?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imd5ZW9uZ25hbXppbmUiLCJhcnRpY2xlSWQiOjE1MzcsImlzc3VlZEF0IjoxNzk4MTAzODI5MzIzfQ.KHqA4scFGsHohZRgkhu36tSTEj7nUIT-gTwao78JX5k&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "올해는 대형 크리스마스트리와 산타 퍼레이드, 눈썰매장, 빙어잡기 등 겨울철 즐길 거리가 풍성하게 준비되어 있습니다. 아이들과 함께 신나는 겨울 축제를 즐기고 맛있는 임실 치즈 먹거리까지 경험할 수 있는 행사입니다. **축제 장소** 전북특별자치도 임실군 성수면 도인2길 50 임실치즈테마파크 일원 **축제 일정** 2026년 12월 25일(금) ~ 12월 2",
+   "url": "https://cafe.naver.com/ungsangjang/893742?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM3NDIsImlzc3VlZEF0IjoxNzk4MTAzODI5MzIzfQ.KVshVncmSImTGxEAzQTw11yoag51ZMxh4LcNCGAQn3U&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "서울: 잠실래미안아이파크, 잠실르엘, 에디슨타운, 트루엘 힐스테이트이수역센트럴, 호반리젠시빌, 크로바 오투그란데, 링컨타운,진아리채,힐튼아파트,애비뉴 마포자이3차, 서울원아이파크, 에일린의뜰, 개포자이 아이에스동서, 월배아파트, 삼부르네상스,한신서래 서초그랑자이,디에이치자이개포,래미안리더스원 메이플자이, 디에이치방배,라이프,오벨리스크 트리니원, 이문아이파크",
+   "url": "https://cafe.naver.com/jingwansa/133?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imppbmd3YW5zYSIsImFydGljbGVJZCI6MTMzLCJpc3N1ZWRBdCI6MTc5ODEwMzgyOTMyM30.NJLGdW17upeumk6N5U_6qQvlm_yHqVQ3iUDQpcRWgoQ&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "충남 서산시에 겨울철 가족 나들이 장소로 인기 있는 서산시 겨울테마파크가 2026년 12월 25일 개장해요! ⛸️ 아이스링크부터 아이스 튜브 슬라이드, 빙어체험까지 즐길 수 있어 초등학생 아이들과 겨울방학 나들이를 가기에 좋은 곳이에요. 1. 기본 정보 올해는 총 52일간 운영해요. 12월 25일 오후 2시 30분 개장행사가 예정되어 있습니다. 2. 어떤 ",
+   "url": "https://cafe.naver.com/ungsangjang/893619?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM2MTksImlzc3VlZEF0IjoxNzk4MTAzODI5MzIzfQ.HSLCRtJfYUQrAaBFZ60UDTGxrDtlGHOKosQ_IDWx6iM&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "임실 산타축제 정리 - 기간: 12월 25일(금)~27일(일), 임실치즈테마파크 일원 - 6개 테마 28개 프로그램, 체험존은 오전 10시~오후 5시 - 대형 산타 눈썰매 5천원, 소형 3천원, 빙어잡기 1만원 - 치즈컬링, VR... 크리스마스 겨울축제 정리 - 기간: 12월 23일~27일, 강릉 월화거리 일원(홈플러스 강릉점 옆) - 운영 오전 11시~",
+   "url": "https://cafe.naver.com/dfan/37957?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRmYW4iLCJhcnRpY2xlSWQiOjM3OTU3LCJpc3N1ZWRBdCI6MTc5ODEwMzgyOTMyM30.A0Pwk4tmXMUYjmiuMmvzxe5f__Vcp0JF9DDg8a6-KIU&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "타고 빙어 낚고…서산시 겨울 테마파크 25… 당진 당진시, 명예감사관 100명과 시민 참여형 감사행정… 당진 당진 필경사 심훈 향나무, 국가산림문화자산 지정 새로 나온 지원금·혜택 정부 (2027년 대학생 첫 경력 지원 사업) 대학생 6… 이번 주 마감 서산문화복지센터, 청소년 강좌 21일까지 접수…독서… 서산시육아종합지원센터, ‘어린이집 놀이의...",
+   "url": "https://cafe.naver.com/seosantoday/35?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlb3NhbnRvZGF5IiwiYXJ0aWNsZUlkIjozNSwiaXNzdWVkQXQiOjE3OTgxMDM4MjkzMjN9.RztBSC-uP3mMbx2DyDJo7OG0hIIDPvCOGYQ5MQa2nn0&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "서산 겨울 테마파크, 25일 개장 성연면 왕정리 687번지 일원에서 12월 25일부터 내년 2월 14일까지 운영합니다. 구분 | 내용 시설 | 돔형 아이스링크, 아이스 튜브 슬라이드, 빙어낚시 체험장, 쉼카페, 매점, 주차장 300면 요금 | 입장 무료 / 링크·튜브 슬라이드 각 2,000원 / 피겨스케이트 대여 4,000원 / 개인 장비 지참 시 링크 1",
+   "url": "https://cafe.naver.com/dj114/921591?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRqMTE0IiwiYXJ0aWNsZUlkIjo5MjE1OTEsImlzc3VlZEF0IjoxNzk4MTAzODI5MzIzfQ.unb3ZpmyLVyiNJRw2AvAjY9eLOOV0P6gjjafEts52U4&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "스케이트 타고 빙어 낚고…서산시 겨울 테마파크 25일 개장",
+   "url": "https://cafe.naver.com/likehobby/22763?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imxpa2Vob2JieSIsImFydGljbGVJZCI6MjI3NjMsImlzc3VlZEF0IjoxNzk4MTAzODI5MzIzfQ.XbND-NsR7jss1V-Y_V0kjpj-iNASBu6KBxw9DkGZkMQ&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "10000원 빙어 뜰채잡기 5000원 얼음기차 5000원 군밤 굽기 5000원 떡 쫀드기 마시멜로 달고나 체험 5000원 체험 프로그램별 별도 요금이며 현장 운영에 따라 달라질 수 있으니 방문 전 확인해 주세요. 주차 축제장 주차 가능 겨울방학에 아이들과 색다른 추억 만들고 싶으셨다면 무주 초리 꽁꽁놀이축제도 일정에 넣어보세요~ 대형 테마파크와는 또 다른 ",
+   "url": "https://cafe.naver.com/ungsangjang/893482?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM0ODIsImlzc3VlZEF0IjoxNzk4MTAzODI5MzIzfQ.2zs-zPl2cyEopqf1Gs3NZcdtk8Y6Jg7Z2gykGRf2B9o&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "2026년 임실 산타축제는 12월 25일부터 27일까지 임실치즈테마파크에서 열립니다. 입장은 무료이며 눈썰매 요금은 대형 5,000원, 소형 3... 임실 산타축제 눈썰매 요금과 무료 체험 대형 산타 눈썰매는 5,000원, 소형은 3,000원이며 빙어잡기는 10,000원입니다. 가족트리·오너먼트... 축제 마지막 날인 12월 27일 일요일에는 겨울 놀이와 ",
+   "url": "https://cafe.naver.com/allinfonews/7894?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjo3ODk0LCJpc3N1ZWRBdCI6MTc5ODEwMzgyOTMyM30.IzVGjEgYt46yBYjUXidDgmQ8kSGq08ETxY_Xh8bOtyg&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "2026 임실 산타축제 일정 및 개최장소 올해 임실 산타축제는 6개 테마와 28개 프로그램, 100여 개의 체험 및 판매부스로 구성됩니다. 대형 크리스마스트리와 산타 조형물 등 다양한 겨울 포토존도 마련됩니다. 2026 임실 산타축제 기본정보 축제기간: 2026년 12월 25일~12월 27일 개최장소: 임실치즈테마파크 일원 주요 체험 운영시간: 오전 10시",
+   "url": "https://cafe.naver.com/trainbusschedule/1732?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRyYWluYnVzc2NoZWR1bGUiLCJhcnRpY2xlSWQiOjE3MzIsImlzc3VlZEF0IjoxNzk4MTAzODI5MzIzfQ.PmdVFq06KcNZ9Lhyp0c19uqi5Z-EfUjH-CvOzNo_rXo&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "크리스마스에 아이들과 임실 산타축제도 한번 보세요~ 올해도 임실치즈테마파크에서 크리스마스 분위기 가득한 산타축제가 열리는데요. 눈썰매부터 빙어잡기, 산타 퍼레이드, 치즈체험까지 준비돼 있어 겨울 가족 나들이 장소로 괜찮겠더라고요~ 2026임실 산타 축제 일정 축제 기간 2026년 12월 25일 금요일 ~ 12월 27일 일요일 운영시간 오전 10시 ~ 오후 ",
+   "url": "https://cafe.naver.com/ungsangjang/893233?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTMyMzMsImlzc3VlZEF0IjoxNzk4MTAzODI5MzIzfQ.JditELuK5S3Roq_TAID-i6nyAVKqtoLZ29lgOkqTRiE&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "안녕하세요 이장김진철임니다 다름이 아니오라 입주민깨서도 다 아시다시피 서산시겨울테마파크 개방을 26년 12월25일부터 27년 2월14일까지 운영을 하오니 많은 관심 주시면 감사하겠습니다",
+   "url": "https://cafe.naver.com/seosansiianapt/21132?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlb3NhbnNpaWFuYXB0IiwiYXJ0aWNsZUlkIjoyMTEzMiwiaXNzdWVkQXQiOjE3OTgxMDM4MjkzMjN9.6j4l7r9oTBODI-jiM-ZG7hxNe2IGZiPBSGYUaVrt0E0&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "크리스마스를 맞아 김해의 대표 관광명소인 가야테마파크, 김해천문대, 낙동강레일파크와 와인동굴에서 특별한 겨울 행사가 펼쳐집니다. 눈 내리는 크리스마스 트리부터 눈썰매, 빙어잡기 체험, 슈퍼문 관측, 동굴 음악회까지 다양한 즐길 거리가 준비되어 있는데요.... 김해가야테마파크 주소 : 경남 김해시 가야테마길 161 크리스마스 당일부터 이틀간 가야테마파크에서는",
+   "url": "https://cafe.naver.com/ungsangjang/893154?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTMxNTQsImlzc3VlZEF0IjoxNzk4MTAzODI5MzIzfQ.RaXJST1YFpULb-SL_SPxIkLY4Iviek2Hntw-I03O_8Y&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "많은 분들이 이미 눈치채고 계시겠지만, 인터넷에 올라오는 부동산 관련 글은 상당수가 업자에 의해 작성된 것으로 보입니다. 혹시 아직 이런 정황을 모르신 상태에서 이사를 고민하거나 집을 알아보기 위해, 또는 거주 중인 아파트명을 검색해서 참고하다가 제 글도 클릭하신 분들은 무슨 말이지?? 싶으실 수도 있습니다. 사람들이 이사를 고려할 때 인터넷에 직접 어디가",
+   "url": "https://cafe.naver.com/jingwansa/132?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imppbmd3YW5zYSIsImFydGljbGVJZCI6MTMyLCJpc3N1ZWRBdCI6MTc5ODEwMzgyOTMyM30.7T-kI3Eah0k-fmU2_5SfAQurehYJPUd6BYFD4WKFTA4&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "찾아보니까 청양 알프스 마을은 썰매도 탈 수 있고 빙어잡이 체험도 할 수 있다더라고요! 애들이 워낙 활동적인 걸 좋아해서 하루 종일... 주말나들이 #겨울체험 ---------- \"같은 숙소, 같은 일정인데 옆 방보다 10만 원 더 비싸게 결제하셨나요?\" 입장권 제값 다 내고.. 렌터카 할인 놓치면 여행 전부터 속 쓰리잖아요. 발품 손품 팔 시간 없으신 회",
+   "url": "https://cafe.naver.com/everytravel/646?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImV2ZXJ5dHJhdmVsIiwiYXJ0aWNsZUlkIjo2NDYsImlzc3VlZEF0IjoxNzk4MTAzODI5MzIzfQ.R5llQa0MULZCqWW80MWh6c9Nz0vjHr8zkMTxiYCptuw&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "아름다운 크리스마스트리와 산타 퍼레이드 신나는 눈썰매까지 준비되어 있어 아이들과 함께하는 가족 나들이 장소로 추천합니다^^ 축제 일정 - 기간 : 2026년 12월 25일(금) ~ 12월 27일(일) - 장소 : 전북 임실치즈테마파크 일원 - 운영시간 : 체험 프로그램 오전 10시 ~ 오후 5시 주요 볼거리 및 즐길거리 - 대형 크리스마스트리와 겨울 포토존",
+   "url": "https://cafe.naver.com/ungsangjang/892855?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTI4NTUsImlzc3VlZEF0IjoxNzk4MTAzODI5MzIzfQ.4vxC1aYRr9zrpAfogPLMoYyXi1BdulN3KpF-12Isvww&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "겨울에만 열리는 충남 겨울왕국 모음집❄️⛄️ 슬로프 따라 튜브 눈썰매 타고~ 도심 야외 링크에서 스케이트도 지치고 얼음 위 빙어 낚시에 군밤 굽기까지 한번에✨ 겨울 시즌 한정으로... (금) 개장 예정 서산 | 겨울테마파크 · 충남 서산시 성연면 왕정리 687 ⭐26. 12. 25. (금) - 27. 2. 14. (일) 천안 | 도솔공원 야외스케이트장 · ",
+   "url": "https://cafe.naver.com/00auto/18357?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjAwYXV0byIsImFydGljbGVJZCI6MTgzNTcsImlzc3VlZEF0IjoxNzk4MTAzODI5MzIzfQ.LIerf01OtmIEA5QJFfcI0BNpCKPCDBSXJfzcVAbXDoI&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "임실치즈테마파크에서 25일부터 27일까지 2026 임실 산타축제가 열립니다. 눈썰매와 빙어잡기, 따뜻한 먹거리를 준비했습니다. 2026 임실 산타축제 12월 25일(금)~27일(일) ⏰ 체험존 오전 10시~오후 5시... 실시간 신청 현황은 임실치즈테마파크 누리집에서 확인할 수 있습니다. http://www.cheesepark.kr #전주닷컴 #임실군 #임",
+   "url": "https://cafe.naver.com/ijeonju/78832?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImlqZW9uanUiLCJhcnRpY2xlSWQiOjc4ODMyLCJpc3N1ZWRBdCI6MTc5ODEwMzgyOTMyM30.Boon3BgEwaJtx87Q4CQvR4S-SBLiuxYtc9qjZ-Xo0ps&q=%ec%84%9c%ec%82%b0%20%ea%b2%a8%ec%9a%b8%20%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac%20%eb%b9%99%ec%96%b4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "서산 겨울 테마파크 빙어",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "2027 전국 얼음낚시 축제 일정 • 인천·경기권 * 양평빙송어축제: 2026.12.05~2027.03.07 * 포천 백운계곡 동장군축제: 2026.12.24~2027.02.09 * 강화 양오 빙어축제: 2026.12.25~2027.02.21 • 강원·경북권 * 평창송어축제: 2027.01.08~02.09 * 홍천강 꽁꽁축제: 2027.01.08~01.24",
+   "url": "https://blog.naver.com/life_ondo/224529580600",
+   "engine": "naver_blog",
+   "query": "강화 양오 빙어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "1월 중순 이후에도 가능한 행사 * 연수구 경관조명: 1월 15일까지 * 계양구 트리·포토존: 1월 31일까지 * 강화 양오 빙어축제: 주최 측 게시 일정상 1월 포함, 현장 운영 확인 필요 연수구와 계양구는 종료일이 다릅니다. 1월 하순에 방문한다면 연수구 트리행사가 계속 열린다고 생각하지 않도록 주의하세요. 날씨가 나쁠 때 함께 볼 장소 * 국립인천해양",
+   "url": "https://blog.naver.com/thesaltflower/224502219797",
+   "engine": "naver_blog",
+   "query": "강화 양오 빙어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "[변동 가능] 양평 빙송어축제와 강화 빙어축제 강화 양오 빙어축제(공식 홈페이지) 양평 빙송어축제는 내년 3월 7일까지 단월면 봉상2리 일원에서 열려요. 돔빙어 체험 패키지는 할인가 1만 원, 돔송어는 1만 9천 원이에요. 강화에서는 크리스마스 당일 송해면 양오낚시터에서 제9회 양오 빙어축제가 열려요. 체크리스트 ✓ 서울랜드 24~27일 불꽃쇼... 새 창",
+   "url": "https://blog.naver.com/jullynine/224528192488",
+   "engine": "naver_blog",
+   "query": "강화 양오 빙어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "개장을 앞둔 5곳은 포천 백운계곡 동장군축제(12월 24일), 강화 양오 빙어축제(12월 25일), 평창 송어축제·홍천강 꽁꽁축제(1월 8일), 화천 산천어축제(1월 9일)입니다. 지금 운영 중인 4곳 — 개장일·요금·운영시간 장소 지역 2026-27 기간 운영시간 요금 양평 빙송어축제(수미마을) 경기 양평 12/5~2027.3/7 10:00~17:00 돔",
+   "url": "https://blog.naver.com/k8535/224527892223",
+   "engine": "naver_blog",
+   "query": "강화 양오 빙어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "* #강화도황청낚시터 #황청낚시터 #황청낚시터가격 #황청낚시터예약 #강화도좌대낚시 #강화도수상방갈로 #강화도빙어낚시 #강화도실내빙어낚시 #강화도민물낚시 #강화도야간낚시 #강화도밤낚시 #인천근교낚시터 #초보낚시터추천 #강화도가볼만한곳 #부부데이트 #낚시터먹방 #강화도빙어축제 #강화양오빙어축제 #강화도양오낚시터새 창 열림",
+   "url": "https://blog.naver.com/jihyeoni22/224527833531",
+   "engine": "naver_blog",
+   "query": "강화 양오 빙어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "2026년 12월 23일 최신 정보 기준 2027 전국 얼음낚시 축제 일정 한눈에 보기 축제명 개최 기간 개최 여부 양평 빙송어축제 2026.12.05~2027.03.07 일정 확정 평창 송어축제 01.08~02.09 일정 확정 홍천강 꽁꽁축제 01.08~01.24 일정 확정 화천 산천어축제 01.09~01.31 일정 확정 강화 양오 빙어축제 공식 일정 확",
+   "url": "https://blog.naver.com/y_yyyyyj/224527485111",
+   "engine": "naver_blog",
+   "query": "강화 양오 빙어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "겨울철 얼음축제에 가면 꼭 있는 단골 체험, 바로 빙어 체험이죠. 낚시가 어려운 아이들도 쉽게 즐길 수 있는 뜰채로 빙어를 뜨는 방식인데요. 정해진 시간 안에 빙어를 잡아보고 이후에 다시 놓아주는 방식이라 재미있더라고요. 마지막으로 소소하지만 아이들이 꼭 한 번씩 해보고 싶어 하는 동물 먹이주기 체험! 토끼와 염소 등 귀여운 동물들에게 직접 먹이주기... ",
+   "url": "https://blog.naver.com/seohyun_9088/224529604754",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "송어회·구이가 4만 원, 빙어회가 1만 5천 원이에요. 한 마리도 못 낚은 사람을 위한 '꽝 조사 이벤트'도 프로그램에 들어 있습니다. 3. 떠나기 전에 볼 것 얼음낚시 축제는 얼음 두께와 날씨에 따라 운영이 바뀔 수 있습니다. 떠나기 전날 공지를 한 번 더 보는 편이 안전합니다. 강변의 얼음 위는 생각보다 바닥 냉기가 셉니다. 아이가 눈썰매까지 타려면 발",
+   "url": "https://blog.naver.com/when_is_it/224529009457",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "고씨낚시 뽑기식 빙어낚시대 세트 75 송어 산천어 축제 얼음낚시 채비 단품 고씨낚시 naver.me 얼음 위에 오래 서 있거나 앉아 있으면 발부터 차가워져요. 안감이 따뜻하고 밑창이 덜 미끄러운 방한화가 있으면 오래 버티기 쉽습니다. 발목을 덮는 높이인지, 안감이 보온 소재인지, 밑창이 미끄럽지 않은지 보고 고르세요. PWX 손 안 대고 신는 바로인 루디 ",
+   "url": "https://blog.naver.com/donnawa_com/224529057844",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "전국 곳곳에서 얼음낚시, 눈썰매, 빛축제, 겨울 먹거리 축제가 한창 준비되고 있습니다. 그래서 오늘은 2027년 1월에 가볼 만한 전국 겨울축제를 한곳에 모아봤습니다. 가족과... 특산물 축제입니다. 곶감 판매뿐 아니라 곶감 디저트 만들기, 빙어잡기, 겨울 간식 굽기 등 다양한 체험과 공연이 준비됩니다. 문의: 043-745-8922 --- 4. 경상도 겨",
+   "url": "https://blog.naver.com/sjhcap1/224529593564",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "공간·연출 추천 포인트: 포천 백운계곡 동장군축제장 안으로 들어서면 웅장하게 얼어붙은 얼음성과 얼음나무들이 계곡 풍경과 어우러져 이색적인 사진 명소를 이룹니다. 추천 프로그램 즐기기: 아이 동반 가족이라면 눈썰매와 전통 얼음썰매로 신나게 몸을 움직인 뒤 송어 체험이나 빙어낚시 체험으로 이어 가면 하루가 금세 지나갑니다. 구체적 관람 전략: 주말 오전... ",
+   "url": "https://blog.naver.com/lth0001/224529578161",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "눈썰매와 놀이기구, 실내 빙어낚시(15,000원)는 중단 공지에 없다. 실내 송어낚시(30,000원)도 쉬는지는 전화로 묻는다. 먹거리는 우거지국밥 10,000원, 떡볶이 6,000원, 송어회 한 마리 35,000원이다. 03 가는 길과 주차 축제 누리집 주소는 경기 포천시 이동면 포화로 233이다. 버스는 일동 쪽에서 3번 버스로 갈아타고 '백운계곡관광지",
+   "url": "https://blog.naver.com/dailyinfo25/224529576482",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "이번 축제에서는 눈썰매와 빙어낚시 등 겨울 체험을 준비하고 있습니다. 썰매를 타고 내려오는 짧은 순간이나 물속을 들여다보며 물고기를 기다리는 시간이 오히려 아이들에게 가장 오래 기억되는 여행의 한 장면이 될지도 모르겠습니다. 체험별 운영시간과 요금, 참가 조건은 방문 전에 공식 안내를 확인해 주세요. 아이와 함께라면 여분의 장갑과 양말도 챙기는... 새 창",
+   "url": "https://blog.naver.com/metcajp/224529575314",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "왼쪽이 빙어 / 오른쪽 송어 빙어는 낚시뜰채?같은걸로 잡고 송어는 직접 손으로 잡는 체험이었다..ㄷㄷ 송어 낚시 준비 완..! 못잡겠어요...결국 포기 ㅋㅋㅋ 진심 미끄덩거리는거 소름끼쳐 ㅠㅠㅋㅋㅋㅋ 잘잡는 친구들 넘신기;; 체험이 다 끝나고 식당으로 가면 송어튀김을 맛볼수 있다. 약간 구운 연어 먹는? 느낌이기도하고 암튼 생각보다 맛은 괜찮았음 (패키지에",
+   "url": "https://blog.naver.com/ricolife/224529570420",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "2027년 칠갑산 얼음분수축제는 1월 1일부터 2월 14일까지 열립니다. 그보다 앞서 12월 24일부터 31일까지는 임시로 문을 엽니다. 겨울방학 나들이로 생각한다면 요금 구조부터 보는... 빙어낚시는 입장료 2,000원이 있고 낚싯대와 미끼는 9,000원입니다. 아이가 하고 싶다는 것을 모두 고르면 금액이 빠르게 늘어납니다. 출발 전에 한 사람당 두 가지",
+   "url": "https://blog.naver.com/ddingeul/224529569270",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "귀여운 포켓몬스터 트리와 청계천 서울빛초롱축제 후기 청계천 빛초롱 축제 기간 2026-12-11 ~ 2027-1-31 청계광장 ~ 삼일교 무료관람 오늘은 바로 크리스마스 이브~ 크리스마스가 다가오면... 겨울이랑 너무 잘어울리는 빙어 낚시 !!! 모형도 있었는데 너무 귀여워~~ 이번에 청계천 방문 목적인 포켓몬스터 크리스마스 트리 구경하기! 평소에는 포켓몬",
+   "url": "https://blog.naver.com/7476512lee/224529557258",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "보세요 #양평빙송어축제 #양평수미마을 #수미마을빙송어축제 #양평겨울축제 #2026겨울축제 #2027겨울축제 #경기도겨울축제 #빙어낚시 #송어낚시 #얼음낚시 #빙어잡기 #송어맨손잡기 #양평눈썰매장 #딸기따기체험 #피자만들기체험 #겨울방학체험 #양평아이와가볼만한곳 #경기도아이와가볼만한곳 #서울근교가볼만한곳 #수도권겨울축제 #아이와겨울여행 #겨울나들이... 새 ",
+   "url": "https://blog.naver.com/ddohing-/224529548851",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "주말엔 아빠와 빙어낚시 어때? 얼음 위가 아니어도 즐기는 겨울 가족 나들이 ━━━━━━━━━━━━ 이번 주말 열리는 축제 · 행사 최근 일주일 기사에 소개된 축제·행사 중 아이와 가기 좋은 곳을 골랐어요. 정확한 시간·장소는 기사 원문으로 확인해 주세요. 1. 아이들은 눈썰매... 새 창 열림",
+   "url": "https://blog.naver.com/yunsub2002/224529547319",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "송어낚시와 빙어잡기 체험 겨울축제 하면 빠질 수 없는 것이 얼음낚시입니다. 백운계곡 동장군축제에서는 송어와 빙어를 만날 수 있는 다양한 낚시 체험도 운영합니다. 송어 체험 송어 얼음낚시 실내 송어 낚시 빙어 체험 빙어 뜰채낚시 실내 빙어 낚시 추운 날씨가 걱정되는 방문객이라면 실내 낚시 프로그램을 살펴보는 것도 좋겠습니다. 다만 최근 이상기온으로... 새 ",
+   "url": "https://blog.naver.com/infospoon_note/224529546295",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "공식 안내: http://yywinter.kr/ 주차: 축제장 주변에 주차할 수 있어요. 아이랑 팁: 올해 낚시 물고기가 빙어에서 송어로 바뀌었어요. 얼음이 안전하게 얼지 않으면 얼음 위 행사가 취소될 수 있어요. 출발 전날 공지를 확인하세요. 문의 054-680-6450 울진 — 왕피천공원 빙상장 (실외) 장소명: 울진 왕피천공원 빙상장 주소: 경상북도 ",
+   "url": "https://blog.naver.com/momo_ababy/224529284194",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "구경만 하는 축제는 아니에요. 눈썰매와 얼음썰매, 얼음 봅슬레이처럼 몸으로 타는 겨울 놀이가 여럿 있어요. 장작불에 직접 구워 먹는 군밤 체험도 있어요. 빙어 낚시와 뜰채 체험도 준비돼 있어서 가족끼리 하루 보내기 좋은 구성이죠. 썰매를 실컷 타고 나서 군밤으로 손을 녹이는 순서를 떠올리면 아이들과 하루 일정이 금방 짜여요. 사람이 많이 몰리는 축제라 안전",
+   "url": "https://blog.naver.com/for118/224529281414",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "12월 24일부터 27일 사이에 열리는 크리스마스 축제를 지자체 발표로 다시 골라 봤어요. 지난주에 소개한 광주·함평·횡성·남원·양평 축제는 이번엔 뺐어요. 담양, 임실... 달고나 · 빙어 자석낚시 ️ 주차 6곳 1,470면 · 셔틀버스 3대 30분 간격 장소 전남 담양군 메타세쿼이아랜드 일원 예약 예약 없이 현장 입장 (일부 체험은 사전 신청 마감) 2",
+   "url": "https://blog.naver.com/jjong-tip/224529529638",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "마시멜로 굽기 소시지 굽기 빙어 자석 낚시 달고나 만들기 방한 쉼터 이용 추운 겨울날 따뜻한 화로 주변에서 간식도 즐길 수 있어 가족 나들이 장소로도 좋겠습니다. ④ 산타 포토존 및 사진 이벤트 축제장에 마련된 지정 사진 명소 6곳에서 인증하거나 SNS에 축제 사진을 올리면 기념품을 받을 수 있습니다. 무료 사진 인화 서비스도 운영될 예정이니 예쁜... 새",
+   "url": "https://blog.naver.com/chun190323/224529483720",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "충남 청양 알프스마을 얼음분수축제는 12월 24~31일 임시개장하고 2027년 1월 1일~2월 14일 본행사가 열려요. 올해 현장 입장료는 12,000원, 입장권과 썰매를 함께 사면 34,000원.... 빙어낚시(1시간)는 입장 2,000원, 낚시와 미끼 9,000원으로 안내돼요. 따뜻한 군밤을 준비하는 시간도 겨울 추억이 될 수 있어요. (연출 이미지) ",
+   "url": "https://blog.naver.com/bapfullab/224529527233",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "한국관광공사 축제 목록 535건에도 없어서, 축제 누리집 안내를 기준으로 썼어요. 같이 보면 좋은 글 파주 송어축제 2027 열리나요 글 : https://blog.naver.com/still_blue_earth/224527527879 #안성빙어축제2027 #안성빙어축제 #동막골빙어축제 #두메낚시터 #안성빙어낚시 #빙어물낚시 #안성겨울축제 #안성아이와가볼만",
+   "url": "https://blog.naver.com/still_blue_earth/224529525637",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "F A M I L Y T R A V E L 충남 · 청양 알프스마을 칠갑산 얼음분수축제 아이와 함께 떠나는 겨울왕국 안녕하세요. 올키드입니다 :) 추운 겨울이 되면 아이들과 함께 눈썰매도 타고... 12,000원 빙어낚시 (1시간) 11,000원 ※ 빙어낚시 : 입장 2,000원+낚시·미끼 9,000원 체험존 운영 마감은 17시, 발권기 마감은 16시 30",
+   "url": "https://blog.naver.com/dumtang/224529518896",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "청양 알프스마을 얼음분수축제 2026~2027 입장료 12,000원, 12월 24일 임시개장 (알프스마을 공지·예매 화면 확인) 청양 알프스마을 칠갑산 얼음분수축제가 12월 24일부터... 본행사 때는 빙어낚시 같은 겨울 체험도 선보일 예정이라고 해요. 청양군 관광 안내에는 얼음썰매, 튜브 눈썰매, 짚트랙도 놀거리로 올라와 있어요. 매년의 일반 소개라서 올",
+   "url": "https://blog.naver.com/oa2020/224529515849",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "태백산 눈꽃축제 프로그램, 눈조각 보고 눈썰매·빙어낚시까지 태백산 눈꽃축제의 대표 콘텐츠는 대형 눈조각 전시예요. 몸으로 즐기는 체험으로는 눈썰매와 빙어낚시 등이 마련돼요. 나머지 체험 목록과 행사 시간표, 운영 시간, 입장료, 태백산 눈축제 주차·셔틀은 아직 발표 전이라 태백시문화재단 공식 홈페이지 안내가 올라와야 알 수 있어요. 1월 22일부터... 새",
+   "url": "https://blog.naver.com/goooooks/224529475637",
+   "engine": "naver_blog",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "얼음분수축제 임시개장: 2026년 12월 24일(목) ~ 12월 31일(목) 본 개장: 2027년 1월 1일(금) ~ 2월 14일(일) 주소: 충남 청양군 정산면 천장호길 223-35 (알프스마을) 문의: 041-942-0797 주차: 방문객 주차장 무료 이용 가능 임시개장 기간에는 결빙... 군밤 굽기나 빙어 체험 같은 체험존은 일찍 마감하니 오전에 먼저",
+   "url": "https://blog.naver.com/dndlehd92/224529516035",
+   "engine": "naver_blog",
+   "query": "빙어축제 결빙 연기",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "놀이기구와 체험은 별도 비용이며, 12월 22일 발표 기준 빙어잡기는 6,000원입니다. 점심시간에 도착하면 바로 썰매를 타지 못합니다 두 곳 모두 평소 운영 시간은 오전 9시부터 오후... 개장 연기 및 신년 운영 발표 (2026.12.22) • 미래한강본부 — 겨울축제 안내(슬로프 연령 기준) • 미래한강본부 — 한강버스 겨울 여행 안내(12월 17일 ",
+   "url": "https://blog.naver.com/yomocok/224529454704",
+   "engine": "naver_blog",
+   "query": "빙어축제 결빙 연기",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "눈썰매장과 민속 얼음썰매장, 꽁꽁 DJ와 꽝 조사 이벤트, 무대 공연과 사진 공모전, 행운권 추첨도 함께 열립니다. 먹거리는 회센터와 향토음식점, 실외 음식점, 농특산물 판매장에서 해결할 수 있습니다. 지난 겨울 홍천강 꽁꽁축제 방문객은 전년보다 4만 명 늘었다고 합니다. 태백·평창·화천과 함께 강원 4대 겨울축제로 꼽히는데, 그중 오름세가 가장 가파르다는",
+   "url": "https://blog.naver.com/wcaon/224528785258",
+   "engine": "naver_blog",
+   "query": "홍천강 꽁꽁축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "홍천강 꽁꽁축제가 내년 1월 8일에 개막해요. 1월 24일까지 17일 동안 홍천강변주차장 일원에서 열려요. 낚시 요금은 2만 원으로 올랐지만 상품권으로 일부를 돌려받아요.... 함께 보면 좋은 글 (사진 출처 - 홍천문화재단 홍천축제 포털 · 지난 축제 모습) #홍천강꽁꽁축제 #홍천강꽁꽁축제2027 #홍천송어축제 #송어낚시 #강원도겨울축제 #아이와겨울여행.",
+   "url": "https://blog.naver.com/byeolttara/224528561684",
+   "engine": "naver_blog",
+   "query": "홍천강 꽁꽁축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "홍천강 꽁꽁 축제 인삼 먹은 송어! 건강+, 항산화+ ✧˖° ♡ °˖✧ 축제 정보 제15회 홍천강 꽁꽁축제는 2027. 01. 08(금) ~ 01. 24(일) 17일간 강원특별자치도 홍천군 홍천강변 일원에서... 가족여행 #아이와가볼만한곳 #겨울데이트 #주말나들이 #당일치기여행 #겨울방학체험 #추억만들기 #겨울왕국 #꽁꽁얼음 #홍천강 #축제 #2027년축제",
+   "url": "https://blog.naver.com/angellapael1/224529545892",
+   "engine": "naver_blog",
+   "query": "홍천강 꽁꽁축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "강화 양오 빙어축제 2026 일정 입장료 얼음썰매 주차 겨울에만 즐길 수 있는 체험 빙어 낚시~ 인천 강화군 양오낚시터에서 제9회 강화 양오 빙어축제가 열립니다 이번 주에요~ 얼음에 뚫린 구멍에 낚싯줄을 드리우고 빙어를 직접 잡아보는 체험으로 낚시를 처음 해보는 아이들도 도전할 수 있어요~ 저도 아직 안 해 봤네요~ 낚시도 하고 얼음썰매와 빙어 뜰채 체험도",
+   "url": "https://cafe.naver.com/ungsangjang/893513?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM1MTMsImlzc3VlZEF0IjoxNzk4MTA1MTQzNTY4fQ.1Ry10mDB3xx0C9xM_jwbGuDxOaQJx5x91o3jx4rn2iE&q=%ea%b0%95%ed%99%94%20%ec%96%91%ec%98%a4%20%eb%b9%99%ec%96%b4%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "강화 양오 빙어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "강화 얼음판의 겨울 손맛 강화 양오 빙어축제 제9회 강화 양오 빙어축제는 인천광역시 강화군 송해면 양오리 134-4에 있는 양오낚시터 일원에서 열린다. 행사 기간은 2026년 12월 25일부터 2027년 2월 21일까지다. 겨울의 양오낚시터에서는 얼음 위에 자리를 잡고 구멍 아래로 낚싯줄을 내려 빙어를 기다릴 수 있다. 낚싯대 끝에서 전해지는 작은 움직임에",
+   "url": "https://cafe.naver.com/incheonzine/1466?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImluY2hlb256aW5lIiwiYXJ0aWNsZUlkIjoxNDY2LCJpc3N1ZWRBdCI6MTc5ODEwNTE0MzU2OH0.-PdPz22WCkrQ8PVR-2RnxyvBh3kwYBnVk_94g0yGEvo&q=%ea%b0%95%ed%99%94%20%ec%96%91%ec%98%a4%20%eb%b9%99%ec%96%b4%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "강화 양오 빙어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "인천 강화군 송해면의 양오 빙어축제가 12월 25일부터 2027년 2월 21일까지 열릴 예정입니다. 장소는 양오낚시터(송해면 전망대로423번길 161)입니다. 빙어낚시 등 겨울 체험을 계획하신다면 방문 전에 현장 운영 여부와 이용요금, 준비물을 확인하세요. 출처: 인천시 공식 관광포털 인천투어 https://itour.incheon.go.kr/ssst/ss",
+   "url": "https://cafe.naver.com/nusudalinhome/211?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im51c3VkYWxpbmhvbWUiLCJhcnRpY2xlSWQiOjIxMSwiaXNzdWVkQXQiOjE3OTgxMDUxNDM1Njh9.MO7y6jVw-DdTte7uEsYZk2yKQWKe-_rE442GZth-80Q&q=%ea%b0%95%ed%99%94%20%ec%96%91%ec%98%a4%20%eb%b9%99%ec%96%b4%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "강화 양오 빙어축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "안성시 죽산면 두메호수로 90 0507-1429-7838 안성 빙어낚시 변경 공지 02 양평 수미마을 양평빙송어축제는 2026년 12월 5일부터 2027년 3월 7일까지예요. 아이랑 처음 가는데 낚싯대부터 사려니 한 번 쓰고 베란다에 둘까 봐 고민되죠. 수미마을 예약창에서 ‘야외낚시패키지’를 열고 빙어낚시 2시간을 골라 보세요. 의자와 낚싯대, 미끼와 물고",
+   "url": "https://cafe.naver.com/hellosundayclub/64?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhlbGxvc3VuZGF5Y2x1YiIsImFydGljbGVJZCI6NjQsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUyfQ.OG-PtjhcJ_31f8rG6tcZko6WSFCdmIjmjebgKvHFn9g&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "장작불에 직접 구워 먹는 군밤 체험, 빙어 낚시와 뜰채 체험도 있어서 아이를 동반한 가족 단위 방문객이 즐길 거리가 꽤 다양합니다. 주차와 찾아가는 길 알프스마을은 충남 청양군 정산면 천장호길 223-35에 자리하고 있으며, 칠갑산 정상 바로 아래 산기슭에 위치합니다. 축제장 내 주차시설과 화장실이 마련돼 있어 큰 불편 없이 방문할 수 있습니다. 다만 매년",
+   "url": "https://cafe.naver.com/goodinfo53/3407?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvb2RpbmZvNTMiLCJhcnRpY2xlSWQiOjM0MDcsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUyfQ.lpXdQWAicshG1jBwZIkZxkJueJKo1LVsXHtQZAODioY&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "영양 꽁꽁겨울축제 송어낚시 이용방법 지난 축제에서는 빙어낚시를 즐길 수 있었지만 2027년에는 송어 얼음낚시로 변경됐어요. 운영시간 : 오전 10시~오후 4시 40분 동시 수용인원 : 1,600명 이용요금 : 1인 20,000원 영양사랑상품권 : 10,000원 지급 유료 송어낚시 이용객 1인당 송어 2마리 반출 가능 낚싯대 등 낚시용품은 개인적으로 준비하거",
+   "url": "https://cafe.naver.com/7dutyfree/65857?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjdkdXR5ZnJlZSIsImFydGljbGVJZCI6NjU4NTcsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUyfQ.J-AB8pN63ufm3ljVwuVU2oUC1TlhO9RVnTHMM2ZWtX0&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "오늘인 12월 24일부터 청양 알프스마을 칠갑산 얼음분수축제가 임시 개장에 들어가는데요. 거대한 얼음분수와 얼음동굴, 눈 조각은 물론 눈썰매와 빙어낚시까지 즐길 수 있는 대표적인 겨울 여행지입니다. 크리스마스 나들이나 아이들 겨울방학 여행지로 눈여겨보시면 좋겠어요ㅎㅎ ｜제19회 칠갑산 얼음분수축제 일정 임시개장 : 2026년 12월 24일~31일 정식개장 ",
+   "url": "https://cafe.naver.com/pyeonhae/433?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InB5ZW9uaGFlIiwiYXJ0aWNsZUlkIjo0MzMsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUyfQ.YVTL_S-PPIihp6YV44CSj3LAVSWtsPZ2xDwzToGpRfc&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "■ 안동 암산얼음축제 썰매·빙어낚시 체험요금 2027년 체험요금은 아직 발표되지 않아 마지막으로 개최된 2025년 축제 요금을 참고하시면 됩니다. 체험 종류 2025년 기준 요금 1인용 얼음썰매 11,000원 2인용 얼음썰매 16,000원 3인용 얼음썰매 20,000원 빙어낚시 16,000원 스케이트 20,000원 2025년에는 일부 유료 체험 이용 시 안",
+   "url": "https://cafe.naver.com/7dutyfree/65853?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjdkdXR5ZnJlZSIsImFydGljbGVJZCI6NjU4NTMsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUyfQ.yorOaTeg-XT3noePQQThsRTKWUJNsooT2PRVRPNGwvg&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "지난 축제 당시 입장료 무료 빙어낚시 15000원 1인용 얼음썰매 10000원 2~3인용 썰매 15000원 축제 일정 및 장소 기간 2027년 1월 23일 토요일 ~ 1월 31일 일요일 장소 경북 안동시 남후면 암산유원지 운영시간 및 이용요금 추후 확인 필요 축제 즐길 거리 대표적인 체험은 얼음썰매와 스케이트예요. 아이들이 직접 얼음 위에서 썰매를 타며 겨",
+   "url": "https://cafe.naver.com/ungsangjang/893710?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM3MTAsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUyfQ.Nha96CCRP0iQbAEPf293LQDjudGOiq9yq_es6TNwry8&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "#견지낚시 #낚시 #피싱 #견지대 #수제견지대 #목연견지낚시 #빙어낚시 #베스낚시 #쏘가리낚시 #바다낚시 #민물낚시 #플라이낚시 #목연 #견지대 #섭대 #목연수제견지대 #목연견지대 #견지키트 #행사이벤트... 루어낚시 #쭈꾸미낚시 #캠핑 #차박 #차박캠핑 #축제 #얼음낚시 #송어낚시 #섭대 #견지키트조립 #유튜브 #드론 #영상 #사진 #여행 #도루묵 #도루",
+   "url": "https://cafe.naver.com/greenug5ph/11544?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVudWc1cGgiLCJhcnRpY2xlSWQiOjExNTQ0LCJpc3N1ZWRBdCI6MTc5ODEwNTY3MTQ1Mn0.JqmdPc5152UO23DMTHettncI6g1dUr-ZFOZEUMzj3t8&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "#견지낚시 #낚시 #피싱 #견지대 #수제견지대 #목연견지낚시 #빙어낚시 #베스낚시 #쏘가리낚시 #바다낚시 #민물낚시 #플라이낚시 #목연 #견지대 #섭대 #목연수제견지대 #목연견지대 #견지키트 #행사이벤트... 루어낚시 #쭈꾸미낚시 #캠핑 #차박 #차박캠핑 #축제 #얼음낚시 #송어낚시 #섭대 #견지키트조립 #유튜브 #드론 #영상 #사진 #여행 #도루묵 #도루",
+   "url": "https://cafe.naver.com/greenug5ph/11543?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVudWc1cGgiLCJhcnRpY2xlSWQiOjExNTQzLCJpc3N1ZWRBdCI6MTc5ODEwNTY3MTQ1Mn0.FHsqxTSSUu2p0qzkfnIIR92HJdi4UkXQFpQ7kAwIGwk&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "빙어를 낚고 맨손으로 잡는 행사입니다. · 평창 송어축제도 강원도에서 열리는 겨울 낚시 축제입니다. · 청양 알프스마을 얼음분수축제는 충청남도에서 열립니다. 물을 뿌려 얼음기둥을 만드는 곳입니다. · 이 세 곳의 2027년 날짜는 제가 확인하지 못했습니다. 각 시군청 누리집에서 보십시오. · 서울과 수도권에서는 큰 얼음축제가 드뭅니다. 눈썰매장과 야외 스케",
+   "url": "https://cafe.naver.com/jalsaracafe/782?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImphbHNhcmFjYWZlIiwiYXJ0aWNsZUlkIjo3ODIsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUyfQ.NrrKw5k1zsnEkzQjbifj0W50LjvScSZZJ677db-kYz4&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "송어낚시와 빙어 뜰채낚시, 실내 송어낚시와 실내 빙어낚시까지 다양한 체험이 안내되어 있답니다. 전통 팽이치기와 모닥불 체험구이도 있어 겨울축제 분위기를 느끼기 좋겠어요. 이용요금 참고하세요~ 입장료 3000원 입장 시 2000원 상품권 제공 튜브 눈썰매 15000원 어린이 눈썰매 12000원 회전썰매 10000원 눈썰매 세트 25000원 종합이용권 4500",
+   "url": "https://cafe.naver.com/ungsangjang/893662?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM2NjIsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUyfQ.w9pLfUpFHrG1K2hKDjc6rab2DNY9kKdg_BNrzWVxcCM&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "#견지낚시 #낚시 #피싱 #견지대 #수제견지대 #목연견지낚시 #빙어낚시 #베스낚시 #쏘가리낚시 #바다낚시 #민물낚시 #플라이낚시 #목연 #견지대 #섭대 #목연수제견지대 #목연견지대 #견지키트 #행사이벤트... 루어낚시 #쭈꾸미낚시 #캠핑 #차박 #차박캠핑 #축제 #얼음낚시 #송어낚시 #섭대 #견지키트조립 #유튜브 #드론 #영상 #사진 #여행 #도루묵 #도루",
+   "url": "https://cafe.naver.com/greenug5ph/11542?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVudWc1cGgiLCJhcnRpY2xlSWQiOjExNTQyLCJpc3N1ZWRBdCI6MTc5ODEwNTY3MTQ1Mn0.2X2PjsuKU5meB3TICuc7IRYQIjcAmgcrqGvD3aN_FHM&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "#견지낚시 #낚시 #피싱 #견지대 #수제견지대 #목연견지낚시 #빙어낚시 #베스낚시 #쏘가리낚시 #바다낚시 #민물낚시 #플라이낚시 #목연 #견지대 #섭대 #목연수제견지대 #목연견지대 #견지키트 #행사이벤트... 루어낚시 #쭈꾸미낚시 #캠핑 #차박 #차박캠핑 #축제 #얼음낚시 #송어낚시 #섭대 #견지키트조립 #유튜브 #드론 #영상 #사진 #여행 #도루묵 #도루",
+   "url": "https://cafe.naver.com/greenug5ph/11541?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVudWc1cGgiLCJhcnRpY2xlSWQiOjExNTQxLCJpc3N1ZWRBdCI6MTc5ODEwNTY3MTQ1Mn0.UxPSubEdGKsPupy5OmpBQP7gC_HqwNaXhSJL1VXLh2U&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "예산 ② 청양 알프스마을에서 셋 다 썰매 타기 제19회 칠갑산 얼음분수축제 공지 기준 일반 입장·썰매권은 현장에서 한 명당 34... 27 공개 · 공공누리 제1유형 출처 기사 · 사진 원본 보기 빙어 뜰채 체험은 아이가 몇 번 참여할지 미리 정해두면 예산을 잡기 쉬워요.... 겨울 실내 여행지 7곳｜과학관부터 별을 보는 극장까지 얼음낚시부터 송어잡이까지 ",
+   "url": "https://cafe.naver.com/unidailo/165?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuaWRhaWxvIiwiYXJ0aWNsZUlkIjoxNjUsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUyfQ.aeCHywKR5FfbSy2DfJUMdxFvXqFs2xEtFdskg_u57jE&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "■ 이렇게 하세요 · 양평이나 영양 축제 방문 시 빙어 및 송어 낚시용 장비와 방한용품을 챙기세요. · 제주 성산일출 행사에 참여하려면 일출 시각에 맞춰 이동 수단과 숙소를 점검하세요. · 주말 차량 혼잡에 대비해 각 지역 축제장까지의 이동 동선을 사전에 파악하세요. ───────────────────────── 참고 기사...",
+   "url": "https://cafe.naver.com/bluefild/38247?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJsdWVmaWxkIiwiYXJ0aWNsZUlkIjozODI0NywiaXNzdWVkQXQiOjE3OTgxMDU2NzE0NTJ9.tdlyDtyXEiO6zcdZXXSin9WtoCaRc5iJkwTGLQtPaTs&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "#견지낚시 #낚시 #피싱 #견지대 #수제견지대 #목연견지낚시 #빙어낚시 #베스낚시 #쏘가리낚시 #바다낚시 #민물낚시 #플라이낚시 #목연 #견지대 #섭대 #목연수제견지대 #목연견지대 #견지키트 #행사이벤트... 루어낚시 #쭈꾸미낚시 #캠핑 #차박 #차박캠핑 #축제 #얼음낚시 #송어낚시 #섭대 #견지키트조립 #유튜브 #드론 #영상 #사진 #여행 #도루묵 #도루",
+   "url": "https://cafe.naver.com/greenug5ph/11540?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVudWc1cGgiLCJhcnRpY2xlSWQiOjExNTQwLCJpc3N1ZWRBdCI6MTc5ODEwNTY3MTQ1M30.FPeT9ml5hKScCI0u6H4XdPRROJP_qHN5ov-BcJh65h8&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "축제장 먹거리 및 매점 빙어 낚시만 즐기는 게 아니라 축제장 안 매점에서 따뜻한 간식과 식사도 해결할 수 있어요~ 직접 잡은 빙어를 바삭하게 튀겨 먹을 수 있는 빙어튀김이 대표 메뉴이고 떡볶이, 어묵, 라면, 우동, 김밥 등 간단한 분식도 판매해요! 매점 메뉴 및 가격 빙어튀김 10000원 떡볶이 5000원 우동 5000원 라면 5000원 어묵 3개 300",
+   "url": "https://cafe.naver.com/ungsangjang/893513?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM1MTMsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUzfQ.B-zFM7dxqA4uPJms4QX6a0madpdNLO-XGJ9BET-QpPY&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "포천 동장군축제에서 어린이 눈썰매와 실내 빙어낚시를 하나씩 고르면 체험비는 27,000원이에요. 공식 포스터 · 한국관광공사 대한민국 구석구석 입장료랑 체험비는 따로예요 일반 입장 3,000원 (입장 시 2,000원 상품권 지급) 어린이 눈썰매 12,000원 튜브 눈썰매 15,000원 회전썰매 10,000원 (4세 이상) 실내 빙어낚시 15,000원 (뜰채",
+   "url": "https://cafe.naver.com/jjoycrewofficial/3863?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Impqb3ljcmV3b2ZmaWNpYWwiLCJhcnRpY2xlSWQiOjM4NjMsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUzfQ.YnGZhIru9sOuTlLXa9gHcSJ6VffznlPg8lBtvKSfoyo&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "첨부파일 [다비엘놀이터]빙어낚시만들기.pptx 자료를 받으시면, 딱 이 두 가지만 꼭 부탁드릴게요! 1️⃣ '좋아요' 한 번 꾹 눌러주기 2️⃣ 댓글 한마디 남겨주기 (거창할 필요 없어요!) #다비엘놀이터 #빙어낚시 #빙어낚시만들기 #자석낚시놀이 #얼음낚시 #겨울체험놀이 #겨울놀이자료 #빙어축제 #유치원놀이 #어린이집놀이",
+   "url": "https://cafe.naver.com/daviel/3898?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRhdmllbCIsImFydGljbGVJZCI6Mzg5OCwiaXNzdWVkQXQiOjE3OTgxMDU2NzE0NTN9.kP9GH-YHDgNx5SSXfZYfrP1PnBZm_uVteEzbHJ_GQu0&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "겨울에 아이들과 어디 갈지 고민이시라면 청양 알프스마을 칠갑산 얼음분수축제 어떠세요?ㅎㅎ 거대한 얼음분수와 얼음조각이 가득해서 마치 겨울왕국에 온 것 같은 분위기인데요. 눈썰매부터 얼음썰매, 빙어낚시, 군밤 굽기까지 즐길 거리가 정말 많다고 해요. 특히 밤에는 얼음조각에 조명이 들어와 낮과는 또 다른 분위기를 즐길 수 있답니다. 축제 일정 및 장소 임시 개",
+   "url": "https://cafe.naver.com/purplejuwr6/390?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InB1cnBsZWp1d3I2IiwiYXJ0aWNsZUlkIjozOTAsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUzfQ.w4zRpLWaMidTXZQACzLLB9zXDc6KdySn_u8tpVcR0uY&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "양평 빙송어축제 포천 동장군축제 중심으로 볼 것 빙어·송어 체험 낚시와 겨울 놀이 빙어 체험 뜰채 체험, 낚시 패키지 빙어 뜰채낚시, 실내 빙어낚시 다른 놀거리 눈썰매, 만들기 체험 눈썰매, 놀이기구, 전통놀이 추천 상황 빙어잡기가 가장 기대될 때 낚시 외 놀거리도 중요할 때 두 곳 다 눈썰매와 낚시 체험이 있어서, 집에서 가까운 곳과 아이가 하고 싶은 체",
+   "url": "https://cafe.naver.com/chaejipso/642?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNoYWVqaXBzbyIsImFydGljbGVJZCI6NjQyLCJpc3N1ZWRBdCI6MTc5ODEwNTY3MTQ1M30.EIdvP2Q74cVjBOylF5Rblhx6E3KDXSJaSWqZZ4blMLI&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "마무리 아름다운 얼음분수와 신나는 겨울 체험, 따뜻한 먹거리가 함께하는 제19회 칠갑산 얼음분수축제! 거대한 얼음조각부터 눈썰매와 얼음봅슬레이, 빙어낚시, 군밤 굽기까지 다양한 즐길 거리를 만나볼 수 있습니다. 크리스마스 나들이는 물론 2027년 새해 여행과 겨울방학 가족 여행을 계획하고 계신 분들이라면 충남 청양 알프스마을로 떠나보시는 건 어떨까요? 올겨",
+   "url": "https://cafe.naver.com/foodtruckh/187?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZvb2R0cnVja2giLCJhcnRpY2xlSWQiOjE4NywiaXNzdWVkQXQiOjE3OTgxMDU2NzE0NTN9.q8XwIkbl81xD7rBJbF-7o-4Iem3Jwf4a-Zu2aAk6Rj4&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "축제 정보 축제명 : 포천백운계곡 동장군축제 축제기간 : 2026년 12월 24일(목) ~ 2027년 2월 9일(화) 축제장소 : 백운계곡관광단지 주소 : 경기도 포천시 이동면 포화로 259 이용요금 : 유료 주최 : 백운계곡상인협동조합 문의전화 : ***-***-**** 공식 홈페이지 : https://dongjangkun.com/index.php 체험 ",
+   "url": "https://cafe.naver.com/cj24maket/14729?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNqMjRtYWtldCIsImFydGljbGVJZCI6MTQ3MjksImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUzfQ.H6DdKXFK2U3gm1OPA2RpgWC6wVT_rfMV0K5hoe76Bpk&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "포천백운계곡동장군축제는 2026년 12월 24일부터 2027년 2월 9일까지 열릴 예정입니다. 일반 입장료는 3,000원이며 2,000원 상당의 상품권을 받습니다. 눈썰매와 낚시는 별도 요금이 들며, 야외... 실내 송어낚시는 30,000원, 실내 빙어낚시는 15,000원으로, 야외 낚시의 초등학생 미만 무료 조건이 실내에도 적용되는지는 별도로 확인하셔야 ",
+   "url": "https://cafe.naver.com/allinfonews/7719?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjo3NzE5LCJpc3N1ZWRBdCI6MTc5ODEwNTY3MTQ1M30.X4NqjkyKbaBXb6igzqWAWZj8PFSJ3Ig2foelajjCnhM&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "#견지낚시 #낚시 #피싱 #견지대 #수제견지대 #목연견지낚시 #빙어낚시 #베스낚시 #쏘가리낚시 #바다낚시 #민물낚시 #플라이낚시 #목연 #견지대 #섭대 #목연수제견지대 #목연견지대 #견지키트 #행사이벤트... 루어낚시 #쭈꾸미낚시 #캠핑 #차박 #차박캠핑 #축제 #얼음낚시 #송어낚시 #섭대 #견지키트조립 #유튜브 #드론 #영상 #사진 #여행 #도루묵 #도루",
+   "url": "https://cafe.naver.com/greenug5ph/11539?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVudWc1cGgiLCJhcnRpY2xlSWQiOjExNTM5LCJpc3N1ZWRBdCI6MTc5ODEwNTY3MTQ1M30.SXiT38LT6zNxM6lp2-sGIXv4vLh1hxXWJFfESjcUO44&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "직접 잡은 빙어를 맛있게 요리하는 흉내도 내고, 친구들과 음식을 나누어 먹으며 겨울 축제의 분위기를 한껏 즐겼어요. 눈썰매부터 빙어 낚시, 겨울 간식 가게까지! 놀이 속에서 마음껏 상상하고 친구들과 함께 어울리며 웃음꽃을 피운 하루였습니다. 겨울의 즐거움과 크리스마스의 설렘이 가득했던 오늘, 봉곡 친구들에게 또 하나의 행복한 추억이 쌓였습니다. ❤️",
+   "url": "https://cafe.naver.com/qhdrhr94/2697?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InFoZHJocjk0IiwiYXJ0aWNsZUlkIjoyNjk3LCJpc3N1ZWRBdCI6MTc5ODEwNTY3MTQ1M30.Eeip160HdmVo5UtEg3waf7eXKeg9r6LwUm6BXuwUxWo&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "❄️ 꽁꽁 언 얼음 위 짜릿한 빙어낚시에 기름 오른 제철 대방어 한 상! 얼어붙은 바다 위로 번지는 노을까지 한겨울에만 즐길 수 있는 것들이 강화도에 다 모여 있기 때문이랍니다~ 길상빙어축제 (12.25. ~ 2027.3.1.) 얼음 구멍 사이로 올라오는 은빛 빙어, 짜릿한 손맛의 시작! 맛있는 먹거리가 있는 매점과 갓 잡은 빙어튀김은 필수 코스 바다호 겨",
+   "url": "https://cafe.naver.com/00auto/18434?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjAwYXV0byIsImFydGljbGVJZCI6MTg0MzQsImlzc3VlZEF0IjoxNzk4MTA1NjcxNDUzfQ.LCZAaMsloVuOe3VS5ElfF6haMoQ6hGTZQSCQ99_D_MA&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "수도권 빙어 낚시터 개장일 정보 및 겨울 축제 소식을 모아 봤습니다. AI 에이전트의 힘을 빌어 좀 더 보기 편하게~ 뙇! 아무쪼록 26~27 겨울 시즌도 건강한 출조 되시길 바랍니다! (잘못된 정보나 변경된 사항이 있으면, 댓글 부탁 드립니다.) ★ 성숙한 낚시문화 함께 만들어 가요~ ★ ★ 마무리는 항상 아니온듯 깔끔하게~ ★ ★ 쓰레기는 모아 놓지 말",
+   "url": "https://cafe.naver.com/ujft/142196?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVqZnQiLCJhcnRpY2xlSWQiOjE0MjE5NiwiaXNzdWVkQXQiOjE3OTgxMDU2NzE0NTN9.WB_FWq9zr7yvMM6CDut7U5bBJxxaLCFhjf_aU4uMKuQ&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "산천어, 송어, 빙어 얼음낚시 축제가 다가옵니다.! 각 축제별 이용요금과 예약, 준비물 꿀팁 정리한 캠팸 블로그글이 업데이트 되었습니다. 1. 2027시즌 전국 얼음낚시 축제 산천어 송어 축제 총정리 ~!! https://blog.naver.com/guisin73/224515602905 2. 2027 화천 산천어축제 총정리! 일정·이용요금·얼음낚시 예약방법",
+   "url": "https://cafe.naver.com/camfam1/24470?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNhbWZhbTEiLCJhcnRpY2xlSWQiOjI0NDcwLCJpc3N1ZWRBdCI6MTc5ODEwNTY3MTQ1M30.9jvm8oW2exEiq_Cq2EqaTAcMZL3ydrI_-f1Hi-01eWA&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "빙어 뜰채 잡기와 송어 맨손잡기, 빙어·송어 낚시를 비롯해 눈썰매와 피자·찐빵 만들기까지 다양한 프로그램을 즐길 수 있는 겨울 체험 축제입니다. 아이들에게는 색다른 경험을, 가족에게는 즐거운 겨울 추억을 선물해 줄 나들이 장소예요. 수미마을 공식 홈페이지 5. 양평｜겨울엔 양평 불빛애(愛) 일정: 2026.12.31. 주소: 경기도 양평군 양평물맑은시장 및",
+   "url": "https://cafe.naver.com/byungs94/7874914?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJ5dW5nczk0IiwiYXJ0aWNsZUlkIjo3ODc0OTE0LCJpc3N1ZWRBdCI6MTc5ODEwNTY3MTQ1M30.Ip9mws2gaYwmKDa5NoMB7_Djwrtyp_ncGcmJBv08Nfc&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "다음 주 축제 시작이라 길상낚시터에도 물품을 준비 중이라고 하시네요. 오늘은 그냥 차에 있는 낚시대로 ㄱㄱ싱 ~ 빙어 장비 슬~ 꺼낼 때가 된 것인가^^ 다음 주 부터는 그냥 가셔도 낚시터에 장비구매 가능하다고 하니 그냥 고고싱 하시면 됩니다. \" 뭐 올라오겠어?\" 허고 던저 봅니다. 테스트니 암대나 던져 봅시다! 어허 이거 ㅡ.ㅡ:: 올라오겠어요? ~ .",
+   "url": "https://cafe.naver.com/cjjuny/4021?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNqanVueSIsImFydGljbGVJZCI6NDAyMSwiaXNzdWVkQXQiOjE3OTgxMDU2NzE0NTN9.62_1bKw1ANAMazhiIdOa2jNQgWFkh8QBFEp-O4I5Yas&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%b6%95%ec%a0%9c&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "어린이도 1인 27,000원으로 계산해요. 카드 명의자 본인이 해당 카드로 결제하고 이용 실적을 충족해야 해요. 카드사 이름이 같아도 상품마다 다르니 ‘제휴서비스 대상 확인’을 눌러 보세요. 예약은... 031-320-5000 캐리비안 베이 네이버 지도 입장권과 대여 요금 한눈에 보기 아이와 짐 쌀 때 준비물 보기 ⛄ 겨울방학 다른 하루는 이렇게 방학에 하",
+   "url": "https://cafe.naver.com/hellosundayclub/66?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhlbGxvc3VuZGF5Y2x1YiIsImFydGljbGVJZCI6NjYsImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU1fQ.iINHImwu7FSa0Pt2RJ-zeIzJ4Gu2tOnsjuByRNEEFlg&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "오산 낚시 밴드 월 1회 출조 참여 오산 봉사 밴드 월 1회 봉사 참여 오산 맛집 탐방 밴드 매월 새로운 맛집 방문 참여 AI 공부 밴드 매주... 오산 등산 동호회 연간 활동계획 예시 시기 공동활동 1월 신년 모임·친목 식사 2월 근교 산책 3월 봄맞이 등산 4월 봄꽃 여행 5월 가족... 통기타·색소폰·노래 어린이 체육행사 생활체육·학부모 지역 축제 사",
+   "url": "https://cafe.naver.com/114gs/355?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjExNGdzIiwiYXJ0aWNsZUlkIjozNTUsImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU1fQ.1A1I2Gv-GogG7sKvdbj8XZEZF_I2GwPzKzyQJkF84X0&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "중요한 것은 모임의 종류를 무작정 늘리는 게 아니라, 지역·연령·가족·학교·아파트·운동·취미·문화·친목·직업 등으로 분류해서... 아파트 어린이 부모 모임 아파트 시니어 모임 아파트 반려동물 모임 아파트 운동·걷기 모임 아파트 공동육아 모임 아파트 생활정보... 취미·레저 모임 낚시 동호회 캠핑 동호회 여행 동호회 맛집 탐방 모임 자동차 동호회 오토바이·라",
+   "url": "https://cafe.naver.com/114gs/354?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjExNGdzIiwiYXJ0aWNsZUlkIjozNTQsImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU1fQ.3H9_mwmry_I5l17j6NxigLw5-6Q97UHuXKdx2FceaEM&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "안성은 물 위 부교에서만 낚시해요. 양평도 얼음이 안전할 때만 첫 사진처럼 얼음낚시를 할 수 있어요. 우리 가족 네 명, 얼마 들까? 어른... 수미마을 예약창에서 ‘야외낚시패키지’를 열고 빙어낚시 2시간을 골라 보세요. 의자와 낚싯대, 미끼와 물고기 통까지 현장에서 빌려 쓰는 구성이에요. 온라인 1인 13,000원 · 현장 15,000원 어린이와 어른 요",
+   "url": "https://cafe.naver.com/hellosundayclub/64?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhlbGxvc3VuZGF5Y2x1YiIsImFydGljbGVJZCI6NjQsImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU1fQ.K0Bg6lGIPmyWlHdBm3HzCNBxoI05nvISntI6i5wraRw&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "장작불에 직접 구워 먹는 군밤 체험, 빙어 낚시와 뜰채 체험도 있어서 아이를 동반한 가족 단위 방문객이 즐길 거리가 꽤 다양합니다. 주차와 찾아가는 길 알프스마을은 충남 청양군 정산면 천장호길 223-35에 자리하고 있으며, 칠갑산 정상 바로 아래 산기슭에 위치합니다. 축제장 내 주차시설과 화장실이 마련돼 있어 큰 불편 없이 방문할 수 있습니다. 다만 매년",
+   "url": "https://cafe.naver.com/goodinfo53/3407?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvb2RpbmZvNTMiLCJhcnRpY2xlSWQiOjM0MDcsImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU1fQ.ADhItXhP1l_zJ5WY8XyxIceIM12Cf5x2hWTlhiVYM1s&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "동반 가족여행 · 서핑 · 해양생태 체험 하루 종일 빌라에 머물러도 좋지만, 이곳은 바다에서 놀 거리가 많은 리조트다.... 싶은 가족에게 맞는 육상 객실이다. 일반 파빌리온보다 침실 구성에 여유가 있다. 선라이즈 비치 빌라 위드 풀 Sunrise Beach Villa with... 싶은 가족을 위한 동쪽 해안 객실이다. 선셋 패밀리 비치 빌라 위드 풀 S",
+   "url": "https://cafe.naver.com/poolvillaclub/701?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBvb2x2aWxsYWNsdWIiLCJhcnRpY2xlSWQiOjcwMSwiaXNzdWVkQXQiOjE3OTgxMDU2ODk2NTV9.vKNDx3t6ZxF6ezuWgYyYnX_Ia5JNYkOPTuKijWb1YYo&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "실내낚시터도 마련되어 있어 가족 단위 방문객에게 추천합니다. 구분 핵심정보 축제 기간 2027.1.8~1.24 개최 장소 홍천강변주차장 일원 이용요금 얼음낚시 초등학생 이상 20,000원 예약 현장 발권 등... 구분 핵심정보 축제 기간 2026.12.4~2027.3.14 개최 장소 아침고요수목원 이용요금 성인 11,000원, 청소년 8,500원, 어린이 ",
+   "url": "https://cafe.naver.com/traveldiscovery/239?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRyYXZlbGRpc2NvdmVyeSIsImFydGljbGVJZCI6MjM5LCJpc3N1ZWRBdCI6MTc5ODEwNTY4OTY1NX0.RWPLwbn4ZJ5BlWBO5c4zRL0-FvGjCCc2P0paDq0IM7Q&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "타려면 가족 실내낚시가 좋습니다 1회 1시간이고 낚싯대를 무료로 빌려줍니다 올해 홍천강 꽁꽁축제는 실내낚시터를 3곳에서 5곳으로 늘렸습니다 미취학 어린이는 무료로 들어가지만 송어를 가져갈 수는 없습니다 맨손잡기는 초등학생부터 할 수 있습니다 가슴장화와 수건을 주지만 옷이 젖을 수 있으니 갈아입을 옷을 챙기세요 따뜻한 날씨가 걱정될 때 기온이 높으면 얼음낚시",
+   "url": "https://cafe.naver.com/lifecurate/527?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxpZmVjdXJhdGUiLCJhcnRpY2xlSWQiOjUyNywiaXNzdWVkQXQiOjE3OTgxMDU2ODk2NTV9.k6oymIrQMvkN3zKSzTOtY1x4_Tl0CpICVXzyRZJ-EQ8&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "소개합니다, 쇼크사이트의 가장 유명한 게시물 쇼크사이트의 가장 유명한 게시물을 소개하기 위해 시작한 글이지만, 조금 바꿔야겠습니다. ‘사례를 통해 알아보는 세상의 가장 어두운 면’으로요. 고어와 그로테스크, 멕시코 마약 카르텔, 개발도상국 여성 인권 문제, BDSM과 가학/시체성애, 마약 남용 결과, 전쟁과 민간인 범죄, 자살과 자해에 관한 포괄적인 정보를",
+   "url": "https://cafe.naver.com/sumalco/24967?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InN1bWFsY28iLCJhcnRpY2xlSWQiOjI0OTY3LCJpc3N1ZWRBdCI6MTc5ODEwNTY4OTY1NX0.p6-87PYKAV7rt1_rsIaxNUl1izvw_LshtJV9cEVhZcE&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "겨울 풍경을 배경으로 사진도 남기고 활동적인 놀이도 하고 싶은 가족에게 어울립니다. 임시개장 안내: 2026.12.24.~12.31. 본행사: 2027.1.1.~2.14. 장소: 청양군 정산면 알프스마을 주요 프로그램: 얼음분수·조각 관람, 눈썰매, 얼음봅슬레이, 빙어 체험 요금: 유료. 입장권과... 지역 농·축산물을 구워 먹는 그릴존과 어린이 겨울놀이 ",
+   "url": "https://cafe.naver.com/opdipclan/1592?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im9wZGlwY2xhbiIsImFydGljbGVJZCI6MTU5MiwiaXNzdWVkQXQiOjE3OTgxMDU2ODk2NTV9.6zCcmehuwNxv-qoj92wxFBgqK-HQ8CAdJOFiv60cO_4&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "직접 빙어를 잡아보고 따뜻한 군밤과 떡을 구워 먹으며 시골 마을의 정겨운 겨울 분위기도 느껴볼 수 있답니다. 무료 체험 프로그램 - 널뛰기 체험 - 어린이 줄타기 - 얼음판 팽이치기 부모님에게는 어린 시절의 추억을, 아이들에게는 색다른 재미를 선사하는 전통놀이도 마련되어 있습니다. 특별 이벤트 누가누가 잘하나 레크리에이션 페스티벌 - 주말 운영 - 단체 예",
+   "url": "https://cafe.naver.com/ungsangjang/893753?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM3NTMsImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU1fQ.KJ_oPoj3JFhig_UpVGXayFfZqzYPZDYIgHRRqRyOEX4&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "운영시간및 이용 규정 확인하라고하네요 방갈로 좌대 예약 가능 여부확인하라고하네요",
+   "url": "https://cafe.naver.com/jnc3/325871?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImpuYzMiLCJhcnRpY2xlSWQiOjMyNTg3MSwiaXNzdWVkQXQiOjE3OTgxMDU2ODk2NTV9.h3XD7lWVQQBJTj1smoMiKU_lBCtBZm7ME-IPYTF-pIw&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "겨울방학을 맞은 어린이와 가족이 함께 즐길 수 있도록 눈썰매 레인부터 눈놀이 체험 공간, 사진 촬영 공간까지 다양한 겨울 시설을 마련한다. 눈썰매장에는 짜릿한 속도감을 느낄 수 있는 6개 레인이... 빙어체험은 눈썰매장 기본 이용과 별도로 요금이 부과된다. 2027년에는 물썰매장 운영 예정 김해가야테마파크는 겨울철 눈썰매장 운영에 이어 2027년 하절기 물",
+   "url": "https://cafe.naver.com/gyeongnamzine/1537?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imd5ZW9uZ25hbXppbmUiLCJhcnRpY2xlSWQiOjE1MzcsImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU1fQ.4XsgiY1YXIrCHRZvKGPJAv5dHIKRDW8owc7FvrXe0co&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "이번 축제에서는 기존 빙어낚시 대신 송어낚시를 즐길 수 있고 고무다라이 썰매와 회전눈썰매 등 다양한 겨울 체험도 마련된다고 해요. 통합이용권은 1인 27,000원으로 영양사랑상품권 10,000원을... 송어 얼음낚시 천연 빙상장 스케이트 얼음썰매 고무다라이 썰매 얼음열차 대형 눈썰매장 회전눈썰매 이글루 및 눈동산 어린아이들은 얼음썰매와 눈썰매를 즐기고 어른",
+   "url": "https://cafe.naver.com/7dutyfree/65857?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjdkdXR5ZnJlZSIsImFydGljbGVJZCI6NjU4NTcsImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU2fQ.5ZMVZIRyVotetMuYragoLL_ezrO7rPKJsnDliKua9j4&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "■ 안동 암산얼음축제 체험 프로그램 ✔ 얼음썰매 타기 ✔ 스케이트 ✔ 빙어낚시 ✔ 송어잡이 ✔ 전통 팽이치기 ✔ 미니컬링 ✔ 얼음조각 전시 ✔ 얼음빙벽 관람 ✔ 창작썰매 경연대회 ✔ 겨울 먹거리 아이들에게는 평소 경험하기 힘든 겨울놀이를, 어른들에게는 어린 시절의 추억을 떠올리게 하는 축제예요. 특히 얼음 위에 앉아 빙어가 잡히기를 기다리는 재미와 온 가족",
+   "url": "https://cafe.naver.com/7dutyfree/65853?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjdkdXR5ZnJlZSIsImFydGljbGVJZCI6NjU4NTMsImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU2fQ.yy5fVvfXTcRVf6ZG_sl-AfzHorkTqi2HObhFgCD1fek&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "이렇게 보관할 계획이고, 빈 공간에 어탐기부터 다양한 빙어 낚시 장비들 수납해서 다닐 계획입니다. 와이캐치(왜 잡아) 영자님은 본인은 안먹고 가족을 위해 낚시한다는 이야기를 들었습니다. 저는 생물을 취할때 그 목적이 확실해야 한다고 생각합니다. 먹기위해 잡는 것이죠. 손맛을 즐기시는 고귀한분들 덕분에 요즘 설렁설렁해도 마무리할때 풍성한 조과가 보장되기도 하",
+   "url": "https://cafe.naver.com/pondsmelts/149270?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBvbmRzbWVsdHMiLCJhcnRpY2xlSWQiOjE0OTI3MCwiaXNzdWVkQXQiOjE3OTgxMDU2ODk2NTZ9.zx2OUzrpbx5AhVWczTgwNqY0tTuHg4QW3G8AiG0fPgI&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "안녕하세요 강화 장흥2낚시터지기 지순맘입니다. 그간 잔교며 그물작업이며 잠수부투입이며 , 빙어방류며 완벽하게 하려고 노력 많이 했습니다. 인제군 청정지역 빙어 많이 방류 하였습니다. 가족, 친구, 지인 동호회 모두모두 오셔서, 빙어 많이많이 손맛보시고 즐빙하시기 바랍니다. 항상 많은 관심에 감사드립니다~꾸뻑",
+   "url": "https://cafe.naver.com/pondsmelts/149267?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBvbmRzbWVsdHMiLCJhcnRpY2xlSWQiOjE0OTI2NywiaXNzdWVkQXQiOjE3OTgxMDU2ODk2NTZ9.at8K6DsGyANJGh_YMPFTukpmYT7sw-dNaZbEFp31Kc8&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "수도권에서 멀지 않은 곳으로 신나는 겨울 눈썰매와 얼음낚시 나들이를 떠나고 싶은 분들께 반가운 소식이 있습니다. 바로 오늘 24일 문을 열어 내년 2월 9일까지 이어지는 포천 백운계곡 동장군축제 개막 일정이에요. 맑고 깨끗한 백운계곡의 설경을 배경으로 눈과 얼음 위에서 즐기는 다채로운 야외 체험과 어린이 놀이시설, 따뜻한 실내 프로그램까지 골고루 갖추어 겨",
+   "url": "https://cafe.naver.com/reddoozf/469?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJlZGRvb3pmIiwiYXJ0aWNsZUlkIjo0NjksImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU2fQ.rP08VsRP82BmPW7ThYFBk6N4E6r6WDA4Fzzd1q8UmTg&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "지난겨울 백운계곡 동장군축제/출처:대한민국 구석구석 어린이 전용 썰매장: 키가 작거나 어린아이들도 안전하고 신나게 눈썰매를 탈 수 있도록 분리된 공간으로, 어린 자녀를 동반한 가족에게 가장... 현재 기온 영향으로 송어낚시터, 얼음썰매, 팽이치기 등 얼음 위에서 진행되는 체험 프로그램은 잠정 운영 중단된 상태이며, 추후 기온이 충분히 떨어지면 재개 일정이 ",
+   "url": "https://cafe.naver.com/guitar708050/11425?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imd1aXRhcjcwODA1MCIsImFydGljbGVJZCI6MTE0MjUsImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU2fQ.oVzLCXs7wPtii6IHZm9a-k5WqXw5XJvYwn7-xLKWAxY&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "2027년 화천 산천어축제에 방문하실 분은 예약낚시터와 현장낚시터의 이용 조건을, 가족 체험을 찾으시는 분은 영양 꽁꽁겨울축제의 체험 종류와 이용요금을 비교해 보세요. 아이와 함께 얼음낚시할 때 필요한 안전수칙 아이와 얼음낚시를 하실 때는 구명조끼를 몸에 맞게 고정하고 미끄럼 방지 기능이 있는 신발을 신어 주세요. 어린이가 보호자와 떨어져 혼자 이동하지 않",
+   "url": "https://cafe.naver.com/allinfonews/8532?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjo4NTMyLCJpc3N1ZWRBdCI6MTc5ODEwNTY4OTY1Nn0.2HyOsekesAmEP8kjScrkbC3whXWzK4QJg8LmeXSxyCY&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "겨울철 아이와 함께 가기 좋은 무료 나들이 코스 ⛄충북 제천 의림지 빙어낚시나 청주 눈썰매장처럼 비용 부담 없는 곳들이 인기가 많더라고 전체 내용은 여기서 확인하세요https://finance.2days.kr/%ec%96%b4%eb%a6%b0%ec%9d%b4%ec%b2%b4%ed%97%98-%ec%b6%94%ec%b2%9c-%ec%9e%a5%ec%86%8c",
+   "url": "https://cafe.naver.com/2dayskr/42539?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjJkYXlza3IiLCJhcnRpY2xlSWQiOjQyNTM5LCJpc3N1ZWRBdCI6MTc5ODEwNTY4OTY1Nn0.FY8GhaaYpA9y4sPtKzS1kIYWmTyADpH05YB1T8oPQBA&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "세 시설 모두 무료로 관람할 수 있어 가족 단위 방문객이 일정과 관심 분야에 맞춰 코스를 구성하기 좋다. 충북 아쿠아리움의 겨울 전시 첫 번째 코스로 살펴볼 충북 아쿠아리움은 2층 규모의 시설이다.... 체험관에는 낚시놀이와 퀴즈를 즐기는 어린이 놀이터가 조성돼 있다. 다양한 그림책을 갖춘 작은 도서관도 마련됐다. 수조를 보는 데 그치지 않고 놀이와 독서,",
+   "url": "https://cafe.naver.com/chungbukzine/1432?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNodW5nYnVremluZSIsImFydGljbGVJZCI6MTQzMiwiaXNzdWVkQXQiOjE3OTgxMDU2ODk2NTZ9.68qSsvjS8Fg4hMVnHwWAEG4PDiLV6w8qjJFYDCEf8Dc&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "- 낚시공원내에서는 일체의 취사행위를 할수 없습니다. - 보호자가 없는 10세 미만의 어린이와 거동이 불편한 노약자 및 만취자는 입장을 제한합니다. - 태풍 등 기상특보 발효시와 시설의 안전에... 먼저 보시고, 전날 안내소에 전화해 문이 열리는지 확인한 뒤 길을 나서십시오. #가족여행 #낚시체험 #레포츠 #전라권 #정남진 #정남진해양낚시공원 이 좌대 상세",
+   "url": "https://cafe.naver.com/badapoint/247?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJhZGFwb2ludCIsImFydGljbGVJZCI6MjQ3LCJpc3N1ZWRBdCI6MTc5ODEwNTY4OTY1Nn0.ouNU81Dkyd8rH351X6cJg5Psp_aCIN3fpSDxAwy8f9Q&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "선셋은 오후에 출발해 올랑고 스노클링과 낚시를 하는 코스입니다. 오전을 숙소에서 보내고 가족끼리 늦게 나가고 싶은 날에 맞춰 볼 수 있어요. 선셋에도 물에 들어가는 시간이 있으니, 입수 없이 배에 있고... 블루웨이브 오전·선셋 어린이와 성인 안내 블루웨이브 선셋 호핑 선착장으로 가는 방법 ▶ 세부일정 무료분석 게시판 바로가기 ▶ 카카오톡 채널 문의 ━━━",
+   "url": "https://cafe.naver.com/freetourincebu/2115?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZyZWV0b3VyaW5jZWJ1IiwiYXJ0aWNsZUlkIjoyMTE1LCJpc3N1ZWRBdCI6MTc5ODEwNTY4OTY1Nn0.yZJqyBk_M_-egBEEwmPKSPeBIAFtz0kTZgx6lVVQQBw&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "이용요금 참고하세요~ 입장료 3000원 입장 시 2000원 상품권 제공 튜브 눈썰매 15000원 어린이 눈썰매 12000원 회전썰매 10000원 눈썰매 세트 25000원 종합이용권 45000원 실내 송어낚시 30000원 실내 빙어낚시 15000원 송어 얼음낚시 성인 30000원 초등학생 15000원 체험권은 별도 구매이며 당일 이용 기준이에요. 올해 방문 ",
+   "url": "https://cafe.naver.com/ungsangjang/893662?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM2NjIsImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU2fQ.VBBU24SokovfUx8QHzr3RwFAOxuy5o0-VP1Uy6T3iVw&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "제주시내권 낚시체험 ━━━━━━━━━━━━━━━━━━ ① 이호체험배낚시 주소 : 제주시 테우해안로 174 전화 : 010-****-**** 주요 프로그램 초보자 체험 배낚시 가족 및 어린이 낚시체험 방파제 낚시장비 관련 상담 대여 및 체험가격 : 전화문의 오리온호 등 체험낚시 선박을 운영하는 업체로 소개되고 있습니다. 제주공항과 이호테우해변 인근으로 여행 ",
+   "url": "https://cafe.naver.com/jejusch/160663?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplanVzY2giLCJhcnRpY2xlSWQiOjE2MDY2MywiaXNzdWVkQXQiOjE3OTgxMDU2ODk2NTZ9.AL4L2zJjtwHUnb6KaMNBGD-Lcw3a7B1woDCl4kV9USk&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "제주도 아웃도어본부 서귀포점 ━━━━━━━━━━━━━━━━━━ 주소 : 서귀포시 대정읍 중산간서로 2934 지번 : 무릉리 778-5 전화 : 064-794-0102 휴대전화 : 010-****-**** 운영 안내시간 : 05:00~22:00 ● 주요 대여품목 소형 및 대형 텐트 가족용 캠핑텐트 타프 및 그늘막 침낭 및 매트 야전침대 캠핑테이블 및 의자 아",
+   "url": "https://cafe.naver.com/jejusch/160661?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplanVzY2giLCJhcnRpY2xlSWQiOjE2MDY2MSwiaXNzdWVkQXQiOjE3OTgxMDU2ODk2NTZ9.v9uHX7bUwhCvonarHFT5146Ee9X4XIyB_U1MirjUChc&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "충남 서산시에 겨울철 가족 나들이 장소로 인기 있는 서산시 겨울테마파크가 2026년 12월 25일 개장해요! ⛸️ 아이스링크부터 아이스 튜브 슬라이드, 빙어체험까지 즐길 수 있어 초등학생 아이들과... 놀이 - 어린이들이 특히 좋아할 만한 시설 - 36개월 미만 이용 제 ③ 빙어체험 - 겨울철 인기 체험 프로그램 - 아이들과 함께 겨울 분위기를 느끼기 좋은",
+   "url": "https://cafe.naver.com/ungsangjang/893619?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM2MTksImlzc3VlZEF0IjoxNzk4MTA1Njg5NjU2fQ.iIM8zPgjpjY1p5QYSr2MJ9hqQo5bxgTuTrtVdVv39Ck&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "15,000원 - 어린이 눈썰매 12,000원 - 회전썰매 10,000원 - 썰매 3종 세트 25,000원 - 종합이용권 45,000원 방문 전 꼭 확인하세요 따뜻한 날씨의 영향으로 송어 얼음낚시터와 얼음썰매, 팽이치기는 잠정 운영 중단 상태라고 해요. 전체 축제가 취소된 것은 아니지만 다른... 공식 홈페이지 : https://dongjangkun.com",
+   "url": "https://cafe.naver.com/gunamsamo/1568?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imd1bmFtc2FtbyIsImFydGljbGVJZCI6MTU2OCwiaXNzdWVkQXQiOjE3OTgxMDU2ODk2NTZ9._TgxN2ko2TXmPCFJ0L8YtQkhS9IRs7EQSk9EAwyl1WE&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "※ 범퍼보트는 안전을 위해 체중 40kg 이하 어린이만 이용할 수 있습니다. 어린이 닥터피쉬 발 체험 | 국내 키즈카페 최초 & 유일 국내 키즈카페 최초이자 유일한 어린이 닥터피쉬 발 체험입니다. 물속에 발을... 그 밖의 체험 콘텐츠 바닷속 테마의 낚시 미션 등 온 가족이 함께 즐길 수 있는 체험 콘텐츠가 곳곳에 준비되어 있습니다. 수유실 영유아를 동반한",
+   "url": "https://cafe.naver.com/mohaengstory/109002?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vaGFlbmdzdG9yeSIsImFydGljbGVJZCI6MTA5MDAyLCJpc3N1ZWRBdCI6MTc5ODEwNTY4OTY1Nn0.XqMiulXwi5mBJoeuwzShy2KGDiPcmURTW7UJzACtj9g&q=%eb%b9%99%ec%96%b4%eb%82%9a%ec%8b%9c%20%ec%96%b4%eb%a6%b0%ec%9d%b4%20%ea%b0%80%ec%a1%b1&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "이번 시즌 공식 안내 다섯 살 막내와 간다면 뜰채 시간부터 고르세요 어린이 뜰채는 주말·공휴일 하루 세 번 진행합니다. 운영처 안내에 따르면 보호자가 아이와 함께 빙어통을 들고 체험 장소로 가면 됩니다. 평일에도 일반 낚시는 할 수 있지만, 막내가 뜰채를 기대한다면 주말이나 공휴일을 고르는 편이 좋습니다. 뜰채 시작 우리 가족이라면 오전 11시 30분 10",
+   "url": "https://blog.naver.com/aidaddy50/224503021102",
+   "engine": "naver_all",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "어린이는 보호자가 꼭 같이 있어야 해요. 04 맞는 사람, 다시 생각할 사람 ✔ 서울 서쪽·인천에서 가까운 빙어낚시를 찾는 가족 → 강화도가 동선이 짧아요 ✔ 아이 요금을 따로 받는 곳을 찾는 집 → 초등학생 이하 아동 요금이 있습니다 ✔ 크리스마스 전에 가고 싶은 사람 → 예약 화면의 첫 회차가 12월 25일이라 맞지 않아요 ✔ 장비까지 다 포함된 패키지",
+   "url": "https://blog.naver.com/master_1203/224510957291",
+   "engine": "naver_all",
+   "query": "빙어낚시 어린이 가족",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "겨울에만 즐길 수 있는 얼음축제 소식이에요~ 경북 안동의 대표적인 겨울 축제인 안동 암산얼음축제가 2027년 1월 23일부터 31일까지 열릴 예정이라고 해요~ 겨울방에 아이들과 함께... 지난 축제 당시 입장료 무료 빙어낚시 15000원 1인용 얼음썰매 10000원 2~3인용 썰매 15000원 축제 일정 및 장소 기간 2027년 1월 23일 토요일 ~ 1월",
+   "url": "https://cafe.naver.com/ungsangjang/893710?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM3MTAsImlzc3VlZEF0IjoxNzk4MTA1ODQzNDc0fQ.CZavjr18gONvMSo6f4pwnEHEirs9FQHwJrBl_OCVGnk",
+   "engine": "naver_all",
+   "query": "안동 암산얼음축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "■ 2027 안동 암산얼음축제 일정 및 기본정보 축제명 : 안동암산얼음축제 개최 시기 : 2027년 1월 중순 예상 (미확정) 장소 : 경북 안동시 남후면 암산유원지 일원 주소 : 경북 안동시 남후면 암산1길 59 입장료 : 이전 축제 기준 무료 체험 프로그램 및 장비 대여 별도 요금 안동은 봄에는 벚꽃축제, 여름에는 월영야행, 가을에는 안동국제탈춤페스티벌",
+   "url": "https://cafe.naver.com/7dutyfree/65853?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjdkdXR5ZnJlZSIsImFydGljbGVJZCI6NjU4NTMsImlzc3VlZEF0IjoxNzk4MTA1ODQzNDc0fQ.5DvRwczT_O2vYvEob_mXeNxusoogrhVLpiK0NisfZEY",
+   "engine": "naver_all",
+   "query": "안동 암산얼음축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "✅️안동암산얼음축제 안동을 대표하는 겨울 축제입니다. - 개최 시기: 2027년 1월 개최 예정 - 장소: 경북 안동시 남후면 암산유원지 - 주요 프로그램 - 얼음썰매 - 스케이트 - 빙어낚시 - 송어잡이 - 얼음조각 및 얼음빙벽 전시 - 미니컬링 현재 2027년 정확한 개최 날짜는 발표되지 않았어요. 얼음 결빙 상태에 따라 개최 여부가 달라질 수 있으니 ",
+   "url": "https://cafe.naver.com/ungsangjang/891743?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTE3NDMsImlzc3VlZEF0IjoxNzk4MTA1ODQzNDc0fQ.5dsFnsd_X9bApPp67t5hAtDq8rnKIxVWHwzIocJgGRM",
+   "engine": "naver_all",
+   "query": "안동 암산얼음축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "이번 축제는 총 17일간 진행될 예정이며, 홍천강변을 중심으로 다양한 겨울 체험 공간이 마련됩니다. 펌 ✔️ 홍천강 꽁꽁축제에서 즐길 거리 1. 얼음낚시 홍천강 꽁꽁축제의 대표 프로그램은 역시 얼음낚시입니다. 꽁꽁 언 강 위에 마련된 낚시터에서 얼음구멍 사이로 낚싯대를 드리우고 송어를 기다리는 재미가 있는데요. 직접 송어를 낚는 경험은 평소 쉽게 해보기..",
+   "url": "https://cafe.naver.com/ungsangjang/892419?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTI0MTksImlzc3VlZEF0IjoxNzk4MTA2MjUwMzExfQ.exSHmFEz5yx9XNTAYQUsrMyDCyJjwfBpsZ-KLi4mGUQ",
+   "engine": "naver_all",
+   "query": "홍천강 꽁꽁축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "#강원도홍천겨울축제 #홍천겨울축제 #2027겨울축제 #홍천강꽁꽁축제 #홍천강얼음축제 #홍천송어축제 #홍천얼음낚시 #홍천송어잡기 #홍천가볼만한곳 #홍천여행 #강원도겨울축제 #강원도가볼만한곳 #비발디파크 #스노위랜드 #홍천눈썰매장 #겨울방학가볼만한곳 #아이와가볼만한곳 #가족여행추천 #겨울여행추천 #국내겨울축제새 창 열림",
+   "url": "https://cafe.naver.com/ungsangjang/892221?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTIyMjEsImlzc3VlZEF0IjoxNzk4MTA2MjUwMzExfQ.H_SV3_yMVDT30rWww-E0WBcnnL2KFnIf1bXh-uV-mnQ",
+   "engine": "naver_all",
+   "query": "홍천강 꽁꽁축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
+  {
+   "title": "축제위원회는 12월 18일 공지에서 이 날짜도 개장 예정일이고 기후에 따라 바뀔 수 있다고 했으니 출발 전에 공지 한 번 더 확인하세요. 문의는 033-336-4000입니다. 2. 홍천강 꽁꽁축제도 1월 8일 개막 제15회 홍천강 꽁꽁축제가 1월 8일~24일까지 17일간 홍천강변주차장 일원에서 열립니다. 홍천 6년근 인삼 농축액으로 키운 인삼송어가 특징이고",
+   "url": "https://cafe.naver.com/smart7/3307?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNtYXJ0NyIsImFydGljbGVJZCI6MzMwNywiaXNzdWVkQXQiOjE3OTgxMDYyNTAzMTF9.YHaOK2fMe6Y144JFbUhoC-VLbCgaqG3bhuI0lgnRHPM",
+   "engine": "naver_all",
+   "query": "홍천강 꽁꽁축제",
+   "first_seen": "2026-12-24T18:08:11+09:00"
+  },
   {
    "title": "“얼어붙은 강 위에서 산천어를 낚는다”… 1월 9일 문 여는 화천의 겨울왕국 - 여행레저신문",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pZUZmb21pQjl1X2lBeU84dVNBY0ZTR3NoWEw5RU1tR2FkeldJMXpCbzkwZmE2b3hjNmIwbEhtbVBsdlloNXZENVd4ckgyUVNuT2c2V0p1Q0ttblZRd0M0QmhzNTNITFE5ZEJQNHpZSkdtaEdYVjhUa1pBcURUX1k?oc=5",
@@ -20126,1030 +21124,29 @@
    "engine": "naver_cafe",
    "query": "빙어 얼음낚시 체험 마을",
    "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "안녕하세요! 자녀가 학년이 올라갈수록 공부해야 하는 과목도 많아지고 학습 난이도도 높아지면서 어떻게 공부를 시켜야 할지 고민하는 학부모님들이 많으실 텐데요. 특히 초등학교에서 중학교로, 중학교에서 고등학교로 진학하는 시기에는 기존의 공부 방법을 그대로 유지해도 괜찮을지 걱정이 되기도 합니다. 오늘은 초중고 내신교육을 알아보고 계시는 학부모님들을 위해 학년별",
-   "url": "https://cafe.naver.com/qkffla/10?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InFrZmZsYSIsImFydGljbGVJZCI6MTAsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDExfQ.unQf_1fCqWxGa2tI8-0UILSzYeigoQ8ob06qCeVK5X4&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "안녕하세요! 서울 전역 신속 출동 · 평균 30분 도착, 막히고 새는 배관 문제를 시원하게 뚫어드리는 술술배관입니다. 싱크대 물이 안 내려가거나, 화장실 하수구가 역류하고, 갑자기 천장에서 물이 떨어질 때… 어디에 맡겨야 바가지 없이 깔끔하게 해결될지 고민되시죠? 술술배관은 단순 임시방편이 아니라 배관 내시경·고압세척·정밀 누수탐지 장비로 원인을 정확히 찾",
-   "url": "https://cafe.naver.com/seocheonmom/106521?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlb2NoZW9ubW9tIiwiYXJ0aWNsZUlkIjoxMDY1MjEsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDExfQ.3NcjSH-sYxmUCBzxawrXZ7m00TimXqABDqRnQ205Xek&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "- 장작불이나 연탄불에 군밤 굽기 - 가래떡 구워 먹기 - 옥수수 굽기 - 달고나 만들기 옛날 겨울 시골 풍경을 느낄 수 있는 체험입니다. ⑤ 전통 민속놀이 - 널뛰기 - 어린이 줄타기 - 얼음판 팽이치기 일부 전통 민속놀이는 무료로 즐길 수 있습니다. 3. 먹거리 축제장에서 겨울철 먹거리도 즐길 수 있습니다. - 빙어튀김 - 닭칼국수 - 어묵 - 떡볶이 ",
-   "url": "https://cafe.naver.com/ungsangjang/893552?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM1NTIsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDExfQ.1oujedjloExQ2YR55ReTZCT1aM2XmT09tWpfJyiuG7s&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "별도 체험비를 남겨두세요. 예산 ② 청양 알프스마을에서 셋 다 썰매 타기 제19회 칠갑산 얼음분수축제 공지 기준 일반 입장... 덕바위마을에서 만난 은빛 겨울, 아이와 함께 떠난 눈꽃 여행〉 · 2026.01.27 공개 · 공공누리 제1유형 출처 기사 · 사진 원본 보기 빙어... 좋은 겨울 실내 여행지 7곳｜과학관부터 별을 보는 극장까지 얼음낚시부터 송어",
-   "url": "https://cafe.naver.com/unidailo/165?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuaWRhaWxvIiwiYXJ0aWNsZUlkIjoxNjUsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDExfQ.1Z_RTjrXUKLhQ_WDwY0b5TLHAhrR3arZeYINExbhMUY&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "만한 마을 추천 · 화천산천어축제〉 · 2025.01.14 공개 · 공공누리 제1유형 출처 기사 · 사진 원본 보기 얼어붙은 화천천에 겨울 체험장이... 주말 얼음낚시 시작 시각인 오전 8시 30분에 맞추기는 어려워요. 사진 출처 · 한국농어촌공사 웰촌 〈설 연휴 가볼 만한 마을 추천 · 화천산천어축제〉 · 2025.01.14 공개 · 공공누리 제1유형 출",
-   "url": "https://cafe.naver.com/unidailo/163?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuaWRhaWxvIiwiYXJ0aWNsZUlkIjoxNjMsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDExfQ.BNQTu4pIZ_ogGPNbg2kI1H4cTVR2nbD06K0fYj4EjNU&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "제19회 칠갑산 얼음분수축제 본행사는 2027년 1월 1일부터 2월 14일까지예요. 임시개장 때 원하는 썰매장이나 체험이 운영되는지는 출발 전에 마을 사무실(041-942-0797)로 확인하세요. 목적지는 충남 청양군... 청양 알프스마을 공지사항과 오시는 길 웰촌에서 칠갑타워와 청양 실내 여행지 함께 보기 함께 읽기 좋은 카페 글 2026~2027 전국 ",
-   "url": "https://cafe.naver.com/unidailo/161?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuaWRhaWxvIiwiYXJ0aWNsZUlkIjoxNjEsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDExfQ.qkqu84PsEcgapVWpEpfOy7EV7u3DzfT8hzY2QzIn0c8&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "만한 마을 추천 · 화천산천어축제〉 · 2025.01.14 공개 · 공공누리 제1유형 출처 기사 · 사진 원본 보기 얼음 구멍 앞에 놓인 작은... 14 공개 · 공공누리 제1유형 출처 기사 · 사진 원본 보기 낚시를 일찍 마쳤다면 눈조각을 둘러보며 사진을 남겨도 좋아요. 함께 읽기 좋은 카페 글 2026~2027 전국 겨울축제 일정 총정리｜12월 불빛 산",
-   "url": "https://cafe.naver.com/unidailo/160?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuaWRhaWxvIiwiYXJ0aWNsZUlkIjoxNjAsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDExfQ.c8lUXYDSFUkSxvDPy6gzLQ2kBu-YT19ShtyQZGbkJBM&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "구분 | 내용 시설 | 돔형 아이스링크, 아이스 튜브 슬라이드, 빙어낚시 체험장, 쉼카페, 매점, 주차장 300면 요금 | 입장 무료 / 링크·튜브 슬라이드 각 2,000원 / 피겨스케이트 대여 4,000원 / 개인... 전국 65개 기초지자체가 126건을 냈고, 서산시는 '마을 공동체 인형극 서산 박첨지놀이' 보존·전승 사례로 수상했습니다. ▶ 왜 중요할",
-   "url": "https://cafe.naver.com/dj114/921591?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRqMTE0IiwiYXJ0aWNsZUlkIjo5MjE1OTEsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDExfQ.inpjsr4ruy-H8eI0FPwrTlQfYNsK2oaaDelNzkTTIno&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "빙어 얼음낚시 직접 미끼를 끼우고 얼음 구멍에 낚싯줄을 내려 빙어를 잡아보는 체험이에요. 낚시가 처음이어도 현장에서 기본 방법을 안내받을 수 있다고 해요. 빙어 뜰채 체험 낚시가 아직 어려운 어린아이들도 뜰채로 빙어를 잡아볼 수 있어요. 얼음썰매 겨울철 얼음 위에서 즐기는 추억의 썰매 체험도 준비되어 있어요~ 잡은 빙어는 가져갈 수 있고 매점에서 튀김으로 ",
-   "url": "https://cafe.naver.com/ungsangjang/893513?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM1MTMsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDExfQ.YuvCricHld9Hzq08cnRVOaWqcqq3czRluTk6v2q-2kY&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "첨부파일 [다비엘놀이터]빙어낚시만들기.pptx 자료를 받으시면, 딱 이 두 가지만 꼭 부탁드릴게요! 1️⃣ '좋아요' 한 번 꾹 눌러주기 2️⃣ 댓글 한마디 남겨주기 (거창할 필요 없어요!) #다비엘놀이터 #빙어낚시 #빙어낚시만들기 #자석낚시놀이 #얼음낚시 #겨울체험놀이 #겨울놀이자료 #빙어축제 #유치원놀이 #어린이집놀이",
-   "url": "https://cafe.naver.com/daviel/3898?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRhdmllbCIsImFydGljbGVJZCI6Mzg5OCwiaXNzdWVkQXQiOjE3OTgwMjY1ODY0MTF9.lVEeo2Y9e-aiYAGed94STgV5_upqcBEGJAY4ItH1R4M&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "❄️ “충남에 이런 겨울왕국이?” 청양 알프스마을 얼음분수축제 24일 개장! 겨울에 아이들과 어디 갈지 고민이시라면 청양 알프스마을 칠갑산 얼음분수축제 어떠세요?ㅎㅎ 거대한 얼음분수와... 눈썰매·회전썰매·얼음봅슬레이: 썰매 이용권 필요 군밤 굽기·달고나 만들기: 별도 체험비 빙어낚시·짚트랙: 별도 체험비 사진만 찍고 구경해도 좋지만, 아이들과 간다면 썰매",
-   "url": "https://cafe.naver.com/purplejuwr6/390?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InB1cnBsZWp1d3I2IiwiYXJ0aWNsZUlkIjozOTAsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDExfQ.8o5lv6SE4igRLK-I9IbQNvW-wxbXcwqzJsnt7yvysqo&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "오감으로 만나는 신나는 겨울 이야기! ⛄ 빙어 낚시부터 소복소복 눈놀이, 얼음 블록 쌓기, 신나는 스키 체험과 조물조물 요리 놀이까지! 우리 아이들이 직접 만지고, 느끼고, 경험하며 겨울의 즐거움을 마음껏 누려보았답니다. 즐거운 놀이 속에서 호기심과 상상력이 쑥쑥 자라나는 우리 신난이들! 오늘도 행복한 웃음으로 가득한 하루였습니다.",
-   "url": "https://cafe.naver.com/bori0100/1256?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJvcmkwMTAwIiwiYXJ0aWNsZUlkIjoxMjU2LCJpc3N1ZWRBdCI6MTc5ODAyNjU4NjQxMX0.gaC70MtLi8REdCDUmFK7jvbtGbsGA74F1nPgLioUQU4&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "옛날 시골 겨울 풍경을 느끼면서 아이들과 신나게 놀기 좋은 축제랍니다~ 2026 무주 초리 꽁꽁놀이 축제 일정 기간 2026년 12월 25일 금요일~2027년 2월 9일 화요일 장소 전북특별자치도 무주군 적상면 초리길 5 초리마을 운영시간 오전 10시부터 오후 5시 주요 체험 프로그램 눈썰매, 얼음썰매, 빙어 뜰채잡기, 깡통기차, 얼음기차, 군밤 굽기, 떡",
-   "url": "https://cafe.naver.com/ungsangjang/893482?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM0ODIsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDExfQ.PvhXTf1o8YqZsgWgSrHiVyWXD8FUwOv8qHoaOQnCvmc&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "텐트 내부 공간 활용 낚시 의자 배치 미니 테이블 설치 빙어 살림통 자리 확보 조명 설치 및 장비 배치 실제 낚시할 때 동선 확인 생각보다 이것저것 많이 들어가네요. ㅎㅎ 아직은 실내 시뮬레이션 단계지만, 빙판 위에서 썰매로 이동하고 바로 펼쳐서 낚시할 수 있는 공간을 만드는 게 목표입니다. 앞으로 보완할 부분도 많겠지만 하나씩 만들어가는 재미가 있네요! ",
-   "url": "https://cafe.naver.com/pondsmelts/149189?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBvbmRzbWVsdHMiLCJhcnRpY2xlSWQiOjE0OTE4OSwiaXNzdWVkQXQiOjE3OTgwMjY1ODY0MTJ9.CDSKhoFKctslcQXKfzFdnI6KMjs3pkcegGY4BsVCbaQ&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "양평 빙송어축제 경기도 양평군 곱다니길 55-2, 수미마을 일원 2026년 12월 5일 ~ 2027년 3월 7일 양평은 빙어와 송어 체험을 중심으로 하는... 양평 빙송어축제 포천 동장군축제 중심으로 볼 것 빙어·송어 체험 낚시와 겨울 놀이 빙어 체험 뜰채 체험, 낚시 패키지 빙어 뜰채낚시... 두 축제 모두 날씨와 현장 상황에 따라 체험이 바뀔 수 있어요",
-   "url": "https://cafe.naver.com/chaejipso/642?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNoYWVqaXBzbyIsImFydGljbGVJZCI6NjQyLCJpc3N1ZWRBdCI6MTc5ODAyNjU4NjQxMn0.8qzGuLgTurm9suk11wprdNQbcVsrPdBh9XrEVa13LZ4&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "⛄❤️ 2026. 12. 25.(금) ~ 2027. 2. 9.(화) 무주군 적상면 초리마을 일원 눈썰매·얼음썰매 타기 깡통기차 · 바이킹 타기 빙어뜰채뜨기 체험 군밤·떡·옥수수 굽기 체험 ✅ 무료체험 널뛰기 · 어린이 줄타기 · 얼음판 팽이치기 닭칼국수, 어묵, 떡볶이, 빙어튀김 등 먹거리도 준비! *음식 쿠폰은 운영사무실에서 구입 010-****-****",
-   "url": "https://cafe.naver.com/kjkidstudy/389643?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imtqa2lkc3R1ZHkiLCJhcnRpY2xlSWQiOjM4OTY0MywiaXNzdWVkQXQiOjE3OTgwMjY1ODY0MTJ9.hnDHBlryEArCOgQo7pUad6LTnrgbCiPYHsrjg_AL3Ok&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "(16:05~16:30) 제천예술의전당 ‘시크릿 윈터랜드’ (평일 13~19시, 주말 13~20시) 겨울왕국 성, 얼음조각 전시, 얼음컵만들기, 양 체험, 구이화로체험 원도심 ‘온도심’ (평일 17시~21시, 주말13~21시) 온기노래방, 한파 스트리트 푸드, 주말 동미자전거음악단 의림지 겨울놀이터 (10~16시) 얼음ᄊᅠᆯ매, 어린이 빙어낚시, 옛날 골목",
-   "url": "https://cafe.naver.com/eomimo/739532?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImVvbWltbyIsImFydGljbGVJZCI6NzM5NTMyLCJpc3N1ZWRBdCI6MTc5ODAyNjU4NjQxMn0.TM74_ri4Pe6IwTEKSHFjhooLUnTKhPi8GGzQuVxCgzk&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "기간: 2026년 12월 25일(금)~2027년 2월 9일(화) 장소: 무주군 적상면 초리마을 일원 프로그램: 눈썰매, 얼음썰매, 깡통기차, 바이킹, 빙어뜰채뜨기, 군밤·떡·옥수수 굽기 ✅ 무료 체험: 널뛰기, 어린이 줄타기, 얼음판 팽이치기 먹거리: 닭칼국수 8,000원, 어묵·떡볶이·배추전/무전 각 5,000원, 컵라면 3,000원, 빙어튀김 10,00",
-   "url": "https://cafe.naver.com/ijeonju/78995?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImlqZW9uanUiLCJhcnRpY2xlSWQiOjc4OTk1LCJpc3N1ZWRBdCI6MTc5ODAyNjU4NjQxMn0.jbwl_NwirZ2tZDBzn8JS0VMmVfDTqe3flQhc5rafWOA&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "장생포옛마을 인공눈 (남구) 장생포옛마을 골목에 하얀 눈이 내려요 - 일시 : 12월 25일(금) 성탄절, 26일(토), 27일(일) 오후 2시와 4시, 20분씩 - 장소 : 남구 장생포옛마을 청해루와 고고장 사이 골목... 아래 대곡이와 기념사진 일부 만들기 체험은 재료가 떨어지면 마감돼요 문의는 052-229-4787이에요 아이와 함께 - 얼음공주의 겨",
-   "url": "https://cafe.naver.com/catharsiszero/335?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNhdGhhcnNpc3plcm8iLCJhcnRpY2xlSWQiOjMzNSwiaXNzdWVkQXQiOjE3OTgwMjY1ODY0MTJ9.btaitxaBLEFC3DWf_O53K3RGcgX12a9B4feY9b9c1JU&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "마치 겨울왕국에 들어온 듯한 아름다운 얼음조각부터 눈썰매, 얼음봅슬레이, 빙어낚시와 다양한 겨울 먹거리까지 만나볼 수 있는데요. 크리스마스 나들이부터 겨울방학 가족 여행까지 즐기기 좋은 청양 칠갑산 얼음분수축제를 소개해 드릴게요! 겨울왕국으로 변신한 청양 알프스마을 칠갑산 얼음분수축제는 충남 청양군 정산면에 위치한 알프스마을에서 개최되는 대표적인 겨울 체험",
-   "url": "https://cafe.naver.com/foodtruckh/187?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZvb2R0cnVja2giLCJhcnRpY2xlSWQiOjE4NywiaXNzdWVkQXQiOjE3OTgwMjY1ODY0MTJ9.khxnHaPdEUlZzZCJrFrUMeGkBUT-eit2Jddck_CddNE&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "아름다운 백운계곡의 설경을 배경으로 눈썰매, 얼음낚시, 전통놀이 등 다양한 겨울 체험을 즐길 수 있는데요. 아이들과 함께하는 겨울방학 여행지로 추천합니다. 축제 정보 축제명 : 포천백운계곡... php 체험 프로그램 낚시 체험 송어낚시 빙어 뜰채낚시 실내 빙어 낚시 실내 송어 낚시 겨울 썰매 체험 튜브 눈썰매 어린이 눈썰매 회전썰매 전통썰매 어린이 놀이시설",
-   "url": "https://cafe.naver.com/cj24maket/14729?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNqMjRtYWtldCIsImFydGljbGVJZCI6MTQ3MjksImlzc3VlZEF0IjoxNzk4MDI2NTg2NDEyfQ.8vj-8OFZQJe1irYESJtz38w6KshGEcLs3CBUD1smKwo&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "송어 얼음낚시 및 실내 낚시 체험 야외 송어 얼음낚시는 주 행사장에서 약 2km 떨어진 백운낚시터에서 진행되며, 이용권은 낚시터 현장에서 구매하셔야 합니다. 야외 송어 얼음낚시 요금은 성인 30,000원, 초등학생 15,000원이며 초등학생 미만은 무료입니다. 실내 송어낚시는 30,000원, 실내 빙어낚시는 15,000원으로, 야외 낚시의 초등학생 미만 무",
-   "url": "https://cafe.naver.com/allinfonews/7719?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjo3NzE5LCJpc3N1ZWRBdCI6MTc5ODAyNjU4NjQxMn0.TGDul1ng-0A4-Q8ON5R9cb7a8ZY-NpV6R5YVov5rFBA&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "위치와 문의 - 노원구육아종합지원센터: 노원구 덕릉로 859 상계3·4동 공공복합청사 4층 - 문의: 02-930-1944(겨울마을 체험실 내선 1008) 일정과 정원은 센터 사정에 따라 바뀔 수 있으니 방문 전에 신청 화면을 한 번 더 확인해 주세요. 아이와 겨울마을 체험실에 간다면 이글루 놀이와 얼음낚시 가운데 어느 쪽을 더 좋아할지 댓글로 나눠 주세요",
-   "url": "https://cafe.naver.com/blue6vcou/113?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJsdWU2dmNvdSIsImFydGljbGVJZCI6MTEzLCJpc3N1ZWRBdCI6MTc5ODAyNjU4NjQxMn0.SiqwXjGg0dWS5-NPIG-8MTqiVmCUcAi7J8UQ9N65rtU&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "오늘은 신나는 겨울 놀이, 얼음낚시 체험을 해보았어요! 먼저 블록을 하나씩 쌓아 나만의 낚시터와 편안한 의자까지 뚝딱 만들어 보았답니다. 얼음 속에 꼭꼭 숨어 있는 빙어를 발견하고는 낚싯대를 들고 조심조심~ 쏙! 낚아 올려 보았어요. \"잡았다~!\" 하는 기쁨에 얼굴에는 함박웃음이 가득! 작은 손으로 낚싯대를 움직이며 빙어 잡기에 푹 빠진 우리 친구들! 오늘",
-   "url": "https://cafe.naver.com/kidsnotegenius/24935?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtpZHNub3RlZ2VuaXVzIiwiYXJ0aWNsZUlkIjoyNDkzNSwiaXNzdWVkQXQiOjE3OTgwMjY1ODY0MTJ9._opn9C83FM5XxKeLAYbf__1vqu24WKtlKjrgWNGDxuU&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "■ 청양 알프스마을 주요 체험 프로그램 겨울철 알프스마을에서는 얼음분수 관람과 눈썰매 외에도 다양한 체험을 즐길 수 있습니다. 군밤 굽기 빙어 체험 인절미 만들기 마시멜로 굽기 가래떡 굽기 짚트랙 동물 먹이주기 깡통열차 체험 프로그램은 시즌과 현장 상황에 따라 운영 여부가 달라질 수 있으며 별도 체험료가 발생할 수 있습니다. 체험권 발권은 오후 4시 30분",
-   "url": "https://cafe.naver.com/govern1004/11972?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdvdmVybjEwMDQiLCJhcnRpY2xlSWQiOjExOTcyLCJpc3N1ZWRBdCI6MTc5ODAyNjU4NjQxMn0.iZbx8uj1tIFNveHQcDkbW96s-2tqz_34cQWEf5b-oGI&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "주변 함께 가볼 만한 곳 화랑대 철도공원 노원기차마을 경춘선숲길 태릉 서울생활사박물관 겨울에는 눈썰매장만 다녀와도 좋지만 빙어잡기나 군밤 굽기처럼 체험할 거리까지 있으면 아이들과 보내는 시간이 더 알차겠죠~ 겨울방학 시작하고 아이들과 서울에서 가볍게 즐길 만한 곳 찾으신다면 화랑대 철도공원도 참고하세요!",
-   "url": "https://cafe.naver.com/ungsangjang/893244?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTMyNDQsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDEyfQ.N18_qrAZneNro61ERVT4fu7QsbLYXCgAYhGwGqZIMhQ&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "빙어 뜰채 잡기와 송어 맨손잡기, 빙어·송어 낚시를 비롯해 눈썰매와 피자·찐빵 만들기까지 다양한 프로그램을 즐길 수 있는 겨울 체험 축제입니다. 아이들에게는 색다른 경험을, 가족에게는 즐거운 겨울 추억을 선물해 줄 나들이 장소예요. 수미마을 공식 홈페이지... 눈썰매와 얼음낚시, 얼음 트리 등 겨울에만 경험할 수 있는 다양한 프로그램을 만나볼 수 있는 축제",
-   "url": "https://cafe.naver.com/byungs94/7874914?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJ5dW5nczk0IiwiYXJ0aWNsZUlkIjo3ODc0OTE0LCJpc3N1ZWRBdCI6MTc5ODAyNjU4NjQxMn0.pI4U7y3eRwHiGfoF0mF2MZfD1kc_IwtrpEPfXFGixEw&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "서울랜드 스노우펀랜드 겨울 체험 서울랜드 겨울 체험 중 눈길을 끄는 것은 빙어 뜰채낚시입니다. 얼음 위에서 낚싯대를 사용하는 방식이 아니라, 물속에서 헤엄치는 빙어를 뜰채로 잡아보는 체험입니다. 낚시를 처음 해보는 어린이도 비교적 쉽게 도전할 수 있다는 점이 매력적이에요. 체험명: 스노우펀랜드 도시빙어 운영 시작: 2026년 12월 5일 이용요금: 1인 6",
-   "url": "https://cafe.naver.com/ungsangjang/893170?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTMxNzAsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDEyfQ.Q_G_izP7tbHfn39AnXnFLd1NOUwPDuwxyoSrqg1zVP4&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "체험 ▪️얼음봅슬레이 얼음 위를 빠르게 내려오는 체험 ▪️빙어낚시 겨울철 빙어잡기 ▪️짚트랙 짜릿한 야외 체험 ▪️깡통열차 마을을 달리는 열차 ▪️군밤 굽기 겨울철 먹거리 체험 ▪️달고나 만들기 추억의 간식 만들기 ✅️입장료 및 이용요금 2026~2027년 시즌 요금은 공식 홈페이지에서 추후 공지로 안내하고 있어요. 참고로 지난 시즌 요금은 다음과 같아요.",
-   "url": "https://cafe.naver.com/ungsangjang/893164?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTMxNjQsImlzc3VlZEF0IjoxNzk4MDI2NTg2NDEyfQ.4_c0-W4mNlS5dJ2G3oyn4Ncvspio8hJE5ZS9vyg6D5s&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ec%b2%b4%ed%97%98%20%eb%a7%88%ec%9d%84&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 체험 마을",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "실제로 인제 빙어축제는 소양호 수위 상승과 이상고온에 따른 결빙 부진으로 올해뿐만 아니라 최근 수년간 연속으로 취소되는 초유의 사태를 겪었다. 화천 산천어축제와 평창 송어축제 역시 강물이 안전 기준인 최소 25~30cm 이상 단단하게 얼어붙어야 개막할 수 있지만, 밤낮없는 겨울비 탓에 얼음 두께를... 새 창 열림",
-   "url": "https://cooknchefnews.com/news/view/1065620819939697",
-   "engine": "naver_news",
-   "query": "인제 빙어축제",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "utm_source=cafe_wnara&utm_medium=bot 강원 인제군 · 재단법인 인제군 문화재단 · 접수마감 2026. 12. 28. ━━━━━━━━━━━━━━━━━━━━━━ 접수마감 12. 28.(월) 15:00 | 21명 이상 | 평가위원회 2027. 1. 5.(화) 14:00 | 축제·관광·행사기획 연출 ■ 사업 개요 · 사업명: 2027 ",
-   "url": "https://cafe.naver.com/wiwonnara/3202?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Indpd29ubmFyYSIsImFydGljbGVJZCI6MzIwMiwiaXNzdWVkQXQiOjE3OTgwMjY4NDM3NDR9.fSuW9qaba7wgGfd2xVVjRD4bfr55ZHRwkuusuqnGvj8&q=%ec%9d%b8%ec%a0%9c%20%eb%b9%99%ec%96%b4%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "인제 빙어축제",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "홍천강꽁꽁축제도 1월 8일 문을 열 예정이라 같은 날 시작합니다. 인제빙어축제는 1월 23일부터 30일까지 열 계획이지만 얼음 상태를 보고 최종 결정해요. 이것만 기억하세요 ✔ 평창 송어축제 개막은 1월 8일로 미뤄졌어요. ✔ 기간은 2월 9일 오후 2시까지입니다. ✔ 온라인 예약은 텐트낚시만 가능해요. ✔ 얼음낚시는 어른 2만5천 원, 현장 발권입니다. ",
-   "url": "https://cafe.naver.com/24hourmadine114/21645?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjI0aG91cm1hZGluZTExNCIsImFydGljbGVJZCI6MjE2NDUsImlzc3VlZEF0IjoxNzk4MDI2ODQzNzQ0fQ.1-vCbfZyMpbLktbNfE98M_esmh67JWEp4bvypGQ9fQA&q=%ec%9d%b8%ec%a0%9c%20%eb%b9%99%ec%96%b4%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "인제 빙어축제",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "평창송어축제가 개막을 미뤘고, 인제 빙어축제는 올해도 개최 일정을 잡지 못하는 등 차질이 빚어지고 있습니다. * to secure enough ice : 충분한 얼음을 확보하다 * put a damper on : ~에 찬물을 끼얹다, ~의 흥을 깨다 News ③ Amid the rapid spread of AI, growing anxiety over hum",
-   "url": "https://cafe.naver.com/engvirus/184347?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImVuZ3ZpcnVzIiwiYXJ0aWNsZUlkIjoxODQzNDcsImlzc3VlZEF0IjoxNzk4MDI2ODQzNzQ0fQ.nUJKQwGSlLMen64ZVMtcWgVfwDGw5dEZaRqcDFinYr8&q=%ec%9d%b8%ec%a0%9c%20%eb%b9%99%ec%96%b4%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "인제 빙어축제",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "ㅠ. ㅠ. 평창송어축제 1월 8일로 연기.. 화천산천어는 9일 개막, 인제 빙어는 아직 미정",
-   "url": "https://cafe.naver.com/icefishingclub/23932?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImljZWZpc2hpbmdjbHViIiwiYXJ0aWNsZUlkIjoyMzkzMiwiaXNzdWVkQXQiOjE3OTgwMjY4NDM3NDR9.jjhYVfhL7mU4eVNi7krhrOCZIUNw-ZRqMt_TbCluNuc&q=%ec%9d%b8%ec%a0%9c%20%eb%b9%99%ec%96%b4%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "인제 빙어축제",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "비오는 날 첨부파일 인제빙어축제.png 첨부파일 winter_video2.mp4",
-   "url": "https://cafe.naver.com/creatorapp/55?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNyZWF0b3JhcHAiLCJhcnRpY2xlSWQiOjU1LCJpc3N1ZWRBdCI6MTc5ODAyNjg0Mzc0NH0.3PMMOMIxPSbymTakBYuM4nUlyucnTnAc0855ULFVWFE&q=%ec%9d%b8%ec%a0%9c%20%eb%b9%99%ec%96%b4%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "인제 빙어축제",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "비오는날 첨부파일 인제빙어축제_캐릭터.png 첨부파일 눈이만들어지는과정.mp4",
-   "url": "https://cafe.naver.com/creatorapp/51?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNyZWF0b3JhcHAiLCJhcnRpY2xlSWQiOjUxLCJpc3N1ZWRBdCI6MTc5ODAyNjg0Mzc0NH0.zrceeyVTfeuzHdhRwLnUaBHyzn2fDakJ2W8eikDDUqQ&q=%ec%9d%b8%ec%a0%9c%20%eb%b9%99%ec%96%b4%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "인제 빙어축제",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "평창송어축제: 일주일 늦춰 1월 8일 개막 홍천강꽁꽁축제: 1월 8일 예정, 실내·부교 낚시터 확대 화천산천어축제: 1월 9일 예정, 날씨 지켜보는 중 인제빙어축제: 아직 일정을 정하지 못했습니다. 포천 백운계곡 동장군축제: 24일 개막하지만 얼음낚시는 1월 중순쯤 가능할 전망 엘리시안강촌과 비발디파크: 15일 보도 기준 초급자 슬로프만 운영 스키장 이용객",
-   "url": "https://cafe.naver.com/bukhu/35133?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJ1a2h1IiwiYXJ0aWNsZUlkIjozNTEzMywiaXNzdWVkQXQiOjE3OTgwMjY4NDM3NDR9.Bl9hjmzsk6Pz0TSwoZGT0KhWD1fOLV1rAFyMUfJ2cOg&q=%ec%9d%b8%ec%a0%9c%20%eb%b9%99%ec%96%b4%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "인제 빙어축제",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "✅️2026~2027 강원 인제군 겨울축제 및 겨울여행 ▪️인제빙어축제 인제군의 대표적인 겨울 축제예요. 빙어호 일대에서 얼음낚시와 겨울 놀이를 즐기는 축제로 유명하답니다. ▪️주요 프로그램 - 빙어 얼음낚시 - 빙어 맨손잡기 - 얼음썰매 - 눈놀이 체험 - 빙어튀김 등 겨울 먹거리 ▪️축제 장소 - 강원특별자치도 인제군 남면 부평리 빙어호 일원 ▪️202",
-   "url": "https://cafe.naver.com/ungsangjang/892296?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTIyOTYsImlzc3VlZEF0IjoxNzk4MDI2ODQzNzQ0fQ.esYZok7CWk0TDjajOelpO0lM2wW9UguA4ZqHC_vTqIo&q=%ec%9d%b8%ec%a0%9c%20%eb%b9%99%ec%96%b4%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "인제 빙어축제",
-   "first_seen": "2026-12-23T20:07:59+09:00"
-  },
-  {
-   "title": "[주말여행가이드] 국내 겨울여행 추천 3선…양평 빙송어축제·제주 성산일출·영양 꽁꽁겨울축제 - 강릉뉴스",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIM1dUTFJyM2czYnhIQ0pEdVRyRl9DTlRUN1hPQUVkU0M2SkxnWnBMWndfbUN3elNneXdDM2FOVzdhamtHVzQ3aHdGSWNuVzVMdzBpano2emVwa2lVb2p5QXJPd2lqYzNyTUtTMFRPYw?oc=5",
-   "pub": "Tue, 22 Dec 2026 03:00:31 GMT",
-   "engine": "gnews",
-   "query": "영양 꽁꽁 겨울축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "[기자수첩] 영양 꽁꽁겨울축제, 예산 투명성 확보해야 - 데일리한국",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54djdHZnhTZTFYbWRNRVY2R1pScXBrUjcxeXo1NERQaXBkYkVfWC1PZXNsME8yczRnS0hpcXlMZkdEOWhTZTdZZnJOeUFkT0dDZWFnREFJVjgzOXZhek1BVXlZZWl3ZXpVb2d1VWUzUdIBc0FVX3lxTE1wWFZkVkZ6SjhlYzhMZGhobkdhQ1pwV2lFS3JVcWZEdzRoYlhrYXMtQnZhRXRFZ1V2cFNYVlhaSnY4RXdNN1h6OTh5aW1xdThSdEM5OHkzVHhhY1JEQWZvRjk3dzlEQmZLZHo4dmlZWVVTN0k?oc=5",
-   "pub": "Wed, 23 Dec 2026 01:50:00 GMT",
-   "engine": "gnews",
-   "query": "영양 꽁꽁 겨울축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "[죽기 전에 꼭] 걸어봐야 할 대한민국 겨울 눈꽃길 5선...태백산·덕유산·소백산·한라산·선자령 - 강릉뉴스",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JMXhVTnhFcW5vQWdiS2JyellfU3k1NFlaYTNZQ0pmQVJuNXVfX1g2SGhpaEVNcG9lRjZPd2NwVGxpUDBoM2dWSTgxNkVtV2hmQ2lpQ3QyVENhZkJyc2NmemtCWmU4akV3ekpnVE9PWQ?oc=5",
-   "pub": "Sun, 20 Dec 2026 10:37:23 GMT",
-   "engine": "gnews",
-   "query": "영양 꽁꽁 겨울축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "사이에 두고 마시멜로와 소시지를 구워 먹을 수 있다. 빙어 자석 낚시와 달고나 만들기 등 겨울철 놀이도 즐길 수 있다. 메타프로방스...함께한 성탄절의 추억을 간직할 수 있다. 함평 겨울밤 빛축제겨울밤을 아름다움 빛으로 물들인 전남 함평의 '겨울밤 빛축제'를...",
-   "url": "http://v.daum.net/v/20261223181816031",
-   "engine": "daum_news",
-   "query": "빙어낚시 축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "얼음꽃 만발한 산골… 추위마저 즐겁다 [팔도 핫플에이스] - 대전일보",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRzUtNTQ4bWlCZ2dHelhQUktyM3Vqdl8yNHNKZHZiYVdha0tjS2dkNXRUNF90akRYbHIxMXR0b3l1RmNWa3phdXBiYmNzUnhPRFRtbWttSDNoWFVpNUhXU0N3cDRsanc5M0RuQ3gwUdIBc0FVX3lxTE84bmxLWVlPU1JLOEJ1N1g1VFRQNVVMdGFjRmFCeFFZdnYtUXZaSm5fcWdTR0haVjVRMFlRMVV4RjF2dzA1YU5LUE5MMTRIU3lIb0RwZk5mUVVBMi10LW91bzlTak1tM1NQN1poSkxKUmVxd0k?oc=5",
-   "pub": "Wed, 23 Dec 2026 09:00:00 GMT",
-   "engine": "gnews",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "눈 소식이 있으면 체인이나 겨울용 타이어를 챙기세요. 주말 오전에는 주차장이 붐빌 수 있어요. 개장 시간에 맞춰 도착하면 대기가 덜해요. 영양꽁꽁겨울축제 근처 숙소 영양은 숙소가 많지 않은 편이라 날짜가 정해지면 빨리 잡는 게 좋아요. 축제장과 가까운 곳을 원하면 영양 안에서, 온천과 리조트 시설을 원하면 이웃 청송까지 넓혀서 보는 방법이 있어요.... 새",
-   "url": "https://blog.naver.com/wcaon/224527033844",
-   "engine": "naver_all",
-   "query": "영양 꽁꽁 겨울축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "거대한 얼음분수와 눈 조각, 눈썰매와 얼음썰매, 모닥불 군밤체험이 있기 때문이죠. 오늘은 곧 시작될 제 19회 칠갑산 얼음분수축제의 일정과 이용요금, 주차정보, 꿀팁 등을... 14.(일) 운영 시간 평일 9:30-19:00(18:00 마감) 금토일, 공휴일 9:00-20:00 (19:00 매표 마감) 체험존 17:00 마감 주차 무료 올해로 19번째를 맞",
-   "url": "https://blog.naver.com/wanny999/224528281692",
-   "engine": "naver_all",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "#청양알프스마을 #청양알프스마을겨울축제 #칠갑산얼음분수축제 #청양얼음분수축제 #청양겨울축제 #충남겨울축제 #2027겨울축제 #겨울축제추천 #겨울방학가볼만한곳 #아이와가볼만한곳 #아이와겨울여행 #가족여행추천 #눈썰매장추천 #얼음썰매 #빙어낚시 #충남가볼만한곳 #청양가볼만한곳 #겨울여행추천새 창 열림",
-   "url": "https://cafe.naver.com/ungsangjang/893164?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTMxNjQsImlzc3VlZEF0IjoxNzk4MDIwNjY3Nzg5fQ.mK0ZUHOEx94JOnFv_jtBSAnkT6XBgmOJzN-PZPx0A7A",
-   "engine": "naver_all",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "겨울에 아이들과 어디 갈지 고민이시라면 청양 알프스마을 칠갑산 얼음분수축제 어떠세요?ㅎㅎ 거대한 얼음분수와 얼음조각이 가득해서 마치 겨울왕국에 온 것 같은 분위기인데요. 눈썰매부터 얼음썰매, 빙어낚시, 군밤 굽기까지 즐길 거리가 정말 많다고 해요. 특히 밤에는 얼음조각에 조명이 들어와 낮과는 또 다른 분위기를 즐길 수 있답니다. 축제 일정... 새 창 열림",
-   "url": "https://cafe.naver.com/purplejuwr6/390?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InB1cnBsZWp1d3I2IiwiYXJ0aWNsZUlkIjozOTAsImlzc3VlZEF0IjoxNzk4MDIwNjY3Nzg5fQ.WBRCYobMJcVLX5u0Y_fezFWcsb7AJaVjaFSAzWAQxWo",
-   "engine": "naver_all",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "마치 겨울왕국에 들어온 듯한 풍경을 만날 수 있는 곳이 바로 충남 청양 알프스마을입니다. 매년 겨울 많은 사람들이 찾는 칠갑산 얼음분수축제가 올해도 돌아오는데요. 이번에는 정식 축제에 앞서 12월 24일부터 임시 개장을 시작한다고 해요. 제19회 칠갑산 얼음분수축제 펌 - 임시 개장 : 2026년 12월 24일 ~ 12월 31일 - 정식 축제 : 2027년",
-   "url": "https://cafe.naver.com/ungsangjang/891739?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTE3MzksImlzc3VlZEF0IjoxNzk4MDIwNjY3Nzg5fQ.e4lOUKoxMyooYZVSt-MTPCraGdyQwQjCexcWswy1KtA",
-   "engine": "naver_all",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "청양 알프스 마을 얼음분수 축제 일정 제19회 칠갑산 얼음분수 축제 임시 개장 : 2026년 12월 24일~12월 31일 본 축제 : 2027년 1월 1일~2월 14일 장소 : 충남 청양군 정산면 천장호길 223-35 문의 : 041-942-0797 운영시간 구분 운영시간 평일 09:30~19:00 주말·공휴일 09:00~20:00 평일에는 시설 점검이나 ",
-   "url": "https://blog.naver.com/dailygoal/224527703008",
-   "engine": "naver_all",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "철원군,화천군,양구군,인제군,고성군,양양군,충청북도,천안시,공주시,보령시,아산시,서산시,논산시,금산군,부여군,맑을현,서천군,청양군,홍성군,예산군,태안군,당진군,전라북도,전주시,군산시,익산시,정읍시,남원시,김제시,완주군,진안군,무주군,수군,임실군,순청군,고창군,부안군,전라남도,목포시,여수시,순천시,나주시,광양시,딩양군,곡성군,구례군,고흥군,보성군,화순군,장흥",
-   "url": "https://cafe.naver.com/qkffla/10?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InFrZmZsYSIsImFydGljbGVJZCI6MTAsImlzc3VlZEF0IjoxNzk4MDIwNzE3NTk0fQ.fiPVDAvpJamVyGONfX1pZ0exVzntCs9tbWXz4H6Nx48&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "화천 산천어 축제 https://www.narafestival.com/01_icenara/ 2. 평창 송어 축제 https://festival700.or.kr/ 3. 포천 백운계곡 동장군 축제 https://dongjangkun.com/index.php 4. 대관령 눈꽃... 홍천강 꽁꽁 축제 https://xn--9y5b95fmvab9w.kr/Home/H",
-   "url": "https://cafe.naver.com/koreaadoptionmisson/5700?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtvcmVhYWRvcHRpb25taXNzb24iLCJhcnRpY2xlSWQiOjU3MDAsImlzc3VlZEF0IjoxNzk4MDIwNzE3NTk1fQ.I9v6ulB6f9Fi35eljdJWd-ySVvKHAMLIHUPsHp9QdLQ&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "얼음나라화천 산천어축제",
-   "url": "https://cafe.naver.com/tourexpert/11954?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRvdXJleHBlcnQiLCJhcnRpY2xlSWQiOjExOTU0LCJpc3N1ZWRBdCI6MTc5ODAyMDcxNzU5NX0.QU6XV8lMEJbpLjCurAukL1MTW3P-mdnfVYDH04EliR0&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "얼음 위에서 산천어를 낚는 재미에 매년 사람이 몰리는데요. 일정, 예약 방법, 입장료, 주차까지 가기 전에 알아야 할 정보를 정리했습니다. 축제 일정 구분 일정 본 축제 2027년 1월 9일(토) ~ 1월 31일(일), 23일간 선등거리 점등식 2026년 12월 26일(토) 오후 6시 장소 강원특별자치도 화천군 화천읍 화천천 일원 얼음낚시 운영 시간 낮 낚",
-   "url": "https://cafe.naver.com/moneyinformation1/76?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vbmV5aW5mb3JtYXRpb24xIiwiYXJ0aWNsZUlkIjo3NiwiaXNzdWVkQXQiOjE3OTgwMjA3MTc1OTV9.hicrvsPzykea9sLerdSk_ntg7TAyifWplTKuJAM_fGE&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "대상 산천어 예약접수 얼음낚시 ■ 축제 예정 기간 2027년 1월 9일 토요일부터 1월 31일 일요일까지 총 23일간 ■ 행사 장소 강원특별자치도 화천군 화천읍 화천천 일대 주최 측은 최근 높은 기온과 비로 인해 축제장 얼음이 어는 상황을 살피고 있다고 밝혔습니다. 예매... 온라인으로 예약하면 낚시터에 바로 들어갈 수 있을까요? 온라인으로 예매한 뒤에도 ",
-   "url": "https://cafe.naver.com/redekpvg/1333?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJlZGVrcHZnIiwiYXJ0aWNsZUlkIjoxMzMzLCJpc3N1ZWRBdCI6MTc5ODAyMDcxNzU5NX0.I6KVmiOYB5JtXx9xib5vtp8VkiYAxk5zHeLtfJzQK0w&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "철원군,화천군,양구군,인제군,고성군,양양군,충청북도,천안시,공주시,보령시,아산시,서산시,논산시,금산군,부여군,맑을현,서천군,청양군,홍성군,예산군,태안군,당진군,전라북도,전주시,군산시,익산시,정읍시,남원시,김제시,완주군,진안군,무주군,수군,임실군,순청군,고창군,부안군,전라남도,목포시,여수시,순천시,나주시,광양시,딩양군,곡성군,구례군,고흥군,보성군,화순군,장흥",
-   "url": "https://cafe.naver.com/seocheonmom/106521?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlb2NoZW9ubW9tIiwiYXJ0aWNsZUlkIjoxMDY1MjEsImlzc3VlZEF0IjoxNzk4MDIwNzE3NTk1fQ.G5C85Y3_5HHt23r5VErCyI6uIMRD-KGDS83OLzKAaY0&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "2027 화천 산천어축제는 1월 9일부터 31일까지 강원 화천군 화천읍 산천어길 137, 화천천 일원에서 열립니다. ✔ 운영시간 · 오전 9시~오후 6시, 주말 낚시는 오전 8시 30분 시작 ✔ 요금 · 축제장 관람... 축제에 앞서 12월 26일 오후 5시 30분에 첫선을 보입니다. 축제 프로그램은 날씨와 얼음 상태에 따라 달라질 수 있습니다. #2027",
-   "url": "https://cafe.naver.com/hangshoww/519?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhbmdzaG93dyIsImFydGljbGVJZCI6NTE5LCJpc3N1ZWRBdCI6MTc5ODAyMDcxNzU5NX0.Y0DDbssFLiQiMQFJQwa_Rzwdah7BwW-MGhCWVIJhbPI&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "주말 얼음낚시 시작 시각인 오전 8시 30분에 맞추기는 어려워요. 사진 출처 · 한국농어촌공사 웰촌 〈설 연휴 가볼 만한 마을 추천 · 화천산천어축제〉 · 2025.01.14 공개 · 공공누리 제1유형 출처 기사 · 사진 원본 보기 낚시까지 할 생각이라면 도착 후에 장비를 챙기고... 추천 · 화천산천어축제〉 · 2025.01.14 공개 · 공공누리 제1유",
-   "url": "https://cafe.naver.com/unidailo/163?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuaWRhaWxvIiwiYXJ0aWNsZUlkIjoxNjMsImlzc3VlZEF0IjoxNzk4MDIwNzE3NTk1fQ.tJo2tgw6iRrjCAbHAi21RK51A8b2ETvGVFXnyYTi3tI&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "화천에서 얼음낚시를 해보고 싶다면 달력에 두 날짜를 따로 적어두세요. 온라인 예매는 2026년 12월 31일 목요일 오후 3시, 축제는 2027년... 낚시터와 위치가 달라요. 재단법인 나라 12월 21일 온라인 예매 공지 투더문 홈페이지에서 예매 준비하기 사진 출처 · 한국농어촌공사 웰촌 〈설 연휴 가볼 만한 마을 추천 · 화천산천어축제〉 · 2025.0",
-   "url": "https://cafe.naver.com/unidailo/160?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuaWRhaWxvIiwiYXJ0aWNsZUlkIjoxNjAsImlzc3VlZEF0IjoxNzk4MDIwNzE3NTk1fQ.vjbbjpT2j1RCzuX6KrNONg_EDm-9NHyMNnCmpsHKsVY&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "■ [한 줄 요약] 2027년 1월, 강원에서 겨울축제 5곳이 잇달아 열립니다. 화천 산천어축제는 1월 9일, 평창송어축제와 홍천강... 홍천 얼음·부교낚시 20,000원 ➜ 홍천사랑상품권 10,000원 제공 · 태백산 눈축제 입장 무료, 대관령눈꽃축제는 2026년 기준 10,000원 ■ [예약·발권] · 화천 예약 얼음낚시 ➜ 12월 31일 오후 3시, ",
-   "url": "https://cafe.naver.com/tigglego/66?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRpZ2dsZWdvIiwiYXJ0aWNsZUlkIjo2NiwiaXNzdWVkQXQiOjE3OTgwMjA3MTc1OTV9.wwVSbRaNV9CNsCTx8RBVBz2VGDmDhGNEFOpfrOhP1qc&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "또한 강원도 화천에서는 화천산천어축제가 2027년1월9일~ 1월 31일까지 23일간 화천천과 화천읍일대에서 열린다고 합니다. 저희 리치부동산공인중개사사무소에서는 강동투사 (강원도 동해안에 투자하는 사람들) 유튜브를 운영하고 있습니다. 아래의 영상링크를 클릭하셔서 방문하시면 드론으로 촬영한 멋진 동해바다 전망이 나오는 부동산 매물 시골땅 시골집 등 다양한 매",
-   "url": "https://cafe.naver.com/gangdongtoosa/767?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdhbmdkb25ndG9vc2EiLCJhcnRpY2xlSWQiOjc2NywiaXNzdWVkQXQiOjE3OTgwMjA3MTc1OTV9.dUOhHRshmElkKBCYbufc9k1yMm1kaKp1Ed1PuApcazw&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "2027 얼음나라화천 산천어축제가 1월 9일부터 31일까지 23일간 강원 화천천 일원에서 열려요. 올해는 얼음낚시 입장료가 25,000원으로 오르고 15,000원 상품권·농특산물 교환권을 돌려줍니다. 12월 26일에는 선등거리 점등식과 실내 얼음조각광장도 먼저 열려요. 출처: 강원일보 (화천산천어축제 현장 사진) ------------------------",
-   "url": "https://cafe.naver.com/dugoroom/542?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImR1Z29yb29tIiwiYXJ0aWNsZUlkIjo1NDIsImlzc3VlZEF0IjoxNzk4MDIwNzE3NTk1fQ.m4P8_6gEIy4XViA_Ks6Xob-p7fg-kkyROqHWGJQvFaM&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "다음 달 축제 개막을 앞두고 얼음은 더 두껍게 얼 것으로 보입니다.] 매년 12월 중순이면 사람이 올라가도 될 정도로 얼어붙었던 얼음낚시 축제장. 올해는 사정이 다릅니다. 축제장 만드는 공사만 한창이고, 두꺼운 얼음판은 보이지 않습니다. 다음 달 9일 개막을 앞둔 화천 산천어축제장입니다. 최근 기온이 떨어지면서 이렇게 살얼음이 얼었지만, 축제 개막까지 얼음",
-   "url": "https://cafe.naver.com/jmsong0829/78084?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imptc29uZzA4MjkiLCJhcnRpY2xlSWQiOjc4MDg0LCJpc3N1ZWRBdCI6MTc5ODAyMDcxNzU5NX0.3kvdRiXmit_7XMEiHWMiX423kEvJrEj8XOFaWtONkWY&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "https://cafe.naver.com/jesty3978/29878 & ✔️제공 원고료 15만원 ✔️블로그1건 13만원 ✔️블캠 카페게시글 2만원(사진10장이상 글자수 700자이상) ✔️블로그만 원하는분들은 블로그1건 13만원 카페글은 따로 섭외가능 ✔️무료제공품목 바베큐세트 조식 사우나 탕수육 불멍장작 입니다 풀폐키지로 준비해드려요 조식은 짜장면, 짬뽕",
-   "url": "https://cafe.naver.com/jesty3978/31826?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Implc3R5Mzk3OCIsImFydGljbGVJZCI6MzE4MjYsImlzc3VlZEF0IjoxNzk4MDIwNzE3NTk1fQ.FEoiCi3TrYDgQyjKxQvtcSGKm6VeRaapgJ5qeK8tMjA&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "강원도 겨울축제의 본격적인 막이 올라요 화천군은 26일 오후 6시 화천읍 중앙로 일대에서 선등거리 점등식을 개최되요. 화천산천어축제 시작에 앞서 축제 열기를 끌어 올리고자 여는 행사래요 선등거리는 지난 1년간 화천지역 어르신들이 정성껏 손수 제작한 형형색색의 산천어 한지등과 화려한 LED 루미나리에 조명이 설치됐데요",
-   "url": "https://cafe.naver.com/marverlove/380723?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1hcnZlcmxvdmUiLCJhcnRpY2xlSWQiOjM4MDcyMywiaXNzdWVkQXQiOjE3OTgwMjA3MTc1OTV9.gz7rV7AaGxZV_NMMQ20ApFiUAGwae84YXRHJx3shSq8&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "화천군 화천읍 산천어길 79 화천천 일대 ■ 운영시간 오전 9시 ~ 오후 6시 밤낚시는 오후 6시 ~ 오후 9시 ■ 주요 체험 프로그램 산천어 얼음낚시 산천어 맨손잡기 루어낚시 눈썰매와 얼음썰매 피겨스케이트 얼음축구와 얼음볼링 이번 축제에서는 핀란드 사우나와 산천어 코타 등 북유럽 분위기의 새로운 체험도 선보인다고 합니다 ■ 함께 즐길 만한 볼거리 2026",
-   "url": "https://cafe.naver.com/cyphersmemoria/8950?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImN5cGhlcnNtZW1vcmlhIiwiYXJ0aWNsZUlkIjo4OTUwLCJpc3N1ZWRBdCI6MTc5ODAyMDcxNzU5NX0.bIVecicOcj99QcNVgkYDYlsgZKSWzhEcRxqN_oMwvL8&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "얼음낚시 예약은 언제 축제의 핵심인 얼음낚시 체험은 축제장 전체가 다 예약제는 아니고, 예약 전용 낚시터에 한해 사전 예약이 필요하다는 안내가 있어요. 정확한 예약 오픈 시점은 공식 홈페이지 공지로 확정되니, '얼음나라 화천산천어축제' 공식 홈페이지나 네이버에 축제명을 검색해 최신 공지를 꼭 확인하시길 권해드려요. 저도 아이랑 가려고 알아보다가 느낀 건데,",
-   "url": "https://cafe.naver.com/goodinfo53/3286?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imdvb2RpbmZvNTMiLCJhcnRpY2xlSWQiOjMyODYsImlzc3VlZEF0IjoxNzk4MDIwNzE3NTk1fQ._mzKTmu4UngIP9mSg0JdIQCECgntyd6AXjXyCj6YmZM&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "① 2027 화천 산천어축제 일정 기간 : 2027년 1월 9일~1월 31일 (23일간) 장소 : 강원도 화천군 화천읍 산천어길 79 일원 문의 : 1688-3005 본격적인 축제에 앞서 12월 26일부터 선등거리와 실내 얼음조각광장도 만나볼 수 있다고 합니다. ② 산천어 얼음낚시 체험료 일반 : 25,000원 초등학생 및 우대 대상 : 20,000원 미취",
-   "url": "https://cafe.naver.com/orangemwtgz/382?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im9yYW5nZW13dGd6IiwiYXJ0aWNsZUlkIjozODIsImlzc3VlZEF0IjoxNzk4MDIwNzE3NTk1fQ.GQ5mjdTJA4u2DsMIC2XJnVkfAuRSGBj4YaZFzXtO5rg&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "1월에 열리는 산천어축제 올해는 꼭 가보려고 숙소부터 알아보고 있어요 얼음낚시 처음인데 뭘 챙겨가야 할까요",
-   "url": "https://cafe.naver.com/adlatte11002800/1496?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFkbGF0dGUxMTAwMjgwMCIsImFydGljbGVJZCI6MTQ5NiwiaXNzdWVkQXQiOjE3OTgwMjA3MTc1OTV9.V-neECyOCSYmZwgBjI07RobbUdWPvd1ny1AYXPLSqf0&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "2027 화천 산천어축제를 앞두고 실내 얼음조각광장이 12월 26일 개장! 이번에 중국 하얼빈의 얼음조각 기술진 31명이 참여해 작품을 만들었다고 하는데요. 얼음으로 재현하는 작품이 정말 기대되는데요~ 경복궁 향원정과 창덕궁 애련정, 파키스탄 바드샤히 모스크, 오스트리아 글로리에테 등 국내외 유명 건축물을 얼음조각 재현! 우리나라 궁 넘 멋져요~｡·͜·｡ ",
-   "url": "https://cafe.naver.com/ungsangjang/893266?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTMyNjYsImlzc3VlZEF0IjoxNzk4MDIwNzE3NTk1fQ._QkrhKKiUlxlHwnoZIYixvMdfIWMGSwBWKNPXYozfts&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "화천 산천어축제 내년 1월9일 개최...",
-   "url": "https://cafe.naver.com/rchuncheonmaemulnara/99890?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJjaHVuY2hlb25tYWVtdWxuYXJhIiwiYXJ0aWNsZUlkIjo5OTg5MCwiaXNzdWVkQXQiOjE3OTgwMjA3MTc1OTV9.nmYLLoq4r8npvmzl7TIvYz3WQDc4kstJ8VTBiugxDlM&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "1. 2027시즌 전국 얼음낚시 축제 산천어 송어 축제 총정리 ~!! https://blog.naver.com/guisin73/224515602905 2. 2027 화천 산천어축제 총정리! 일정·이용요금·얼음낚시 예약방법 및 꿀팁! https://blog.naver.com/guisin73/224524933832 3. 2027 평창송어축제 총정리! 일정·텐트",
-   "url": "https://cafe.naver.com/camfam1/24470?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNhbWZhbTEiLCJhcnRpY2xlSWQiOjI0NDcwLCJpc3N1ZWRBdCI6MTc5ODAyMDcxNzU5NX0.c1uSiiIBnVWe7xredZNG_IipWrWauYNfro-NqxpVfiM&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "화천에서 겨울 얼음낚시 손님들한테 뜰채, 얼음 뚫는 전동 드릴, 썰매를 빌려주는 대여소를 해요. 지난주 아침에 나와 보니 컨테이너 옆에 세워 둔 전동 드릴 두 대랑 썰 매 여섯 개가 없어져 있었어요. 축제 철이라 손님이 몰리는 때인데 장비가 모자라서 몇 팀은 얼음 구멍을 손으로 깨느라 한참 걸리셨어요. 대여소는 저 혼자 낮에만 지키고, 밤엔 읍내 집으로 들",
-   "url": "https://cafe.naver.com/hackseason1/54232?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhY2tzZWFzb24xIiwiYXJ0aWNsZUlkIjo1NDIzMiwiaXNzdWVkQXQiOjE3OTgwMjA3MTc1OTV9.t-QazVuY7VHs7KrH55-67sLDimqM_2g8Ja9_7d5rNR0&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "화천 가볼만한곳 화천산천어축제 얼음낚시 예매 화천 맛집 숙소 카페 추천 화천 가볼만한곳으로 겨울 대표 행사인 화천산천어축제와... 23일간 화천천 얼음 위에서 펼쳐지는 이번 축제는 평소보다 많은 방문객이 몰릴 것으로 예상됩니다. 현장에서는 다양한 낚시 체험과... #화천가볼만한곳 #강원도화천가볼만한곳 #얼음나라화천산천어축제 #화천산천어축제 #화천축제 #강원",
-   "url": "https://cafe.naver.com/seogwipoguesthouse2/681786?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlb2d3aXBvZ3Vlc3Rob3VzZTIiLCJhcnRpY2xlSWQiOjY4MTc4NiwiaXNzdWVkQXQiOjE3OTgwMjA3MTc1OTV9.8ZLY2OJzvxO9sNmEDjzf6He3BQTY3_jlIsAD_FJnEwY&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "화천 가볼만한곳 화천산천어축제 얼음낚시 예매 화천 맛집 숙소 카페 추천 2. 평창 대관령 눈꽃축제 2026 기본정보 대관령 양떼목장 겨울 날씨 대비 3. 강원도 철원 가볼만한곳 한탄강 지질공원 한탄강 물윗길 얼음트레킹축제 반값여행 카페.맛집 4. 평창 용평리조트 렌탈샵 모나 용평리조트 렌탈 리프트권 할인 스키장 추천 #화천가볼만한곳 #강원도화천가볼만한곳 #",
-   "url": "https://cafe.naver.com/jaegebal/6572181?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImphZWdlYmFsIiwiYXJ0aWNsZUlkIjo2NTcyMTgxLCJpc3N1ZWRBdCI6MTc5ODAyMDcxNzU5NX0.I7dmQIdRDXXzaPYVdUHsigKOlc0V99ED6Wkq93U69gY&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "아들이 낚시에 흥미를 가져서 가끔 체험하는 초보입니다 ^^ 얼낚은 화천 산천어, 홍천 송어만 해봤는데 카페 분위기를 보면 항상 평창송어축제가 인기가 많아보이더라구요~~ 서울 강북구에서 이동하다보니 화천도 멀지만 산천어라는점에서 일부러 찾아갔고 홍천은 가까워서 + 초딩 맨손잡기체험 때문에 가봤어요 회원분들 글을 보면 일반적으로 평창을 메인무대삼으시는듯 한데 ",
-   "url": "https://cafe.naver.com/teamjobfishing/20863?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRlYW1qb2JmaXNoaW5nIiwiYXJ0aWNsZUlkIjoyMDg2MywiaXNzdWVkQXQiOjE3OTgwMjA3MTc1OTV9.SsLs0S-BS5jA6qCvLHqE--GTAcRbQ-vQaXZZ-QSreIc&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "화천산천어축제 금반지가 사라졌네요",
-   "url": "https://cafe.naver.com/teamjobfishing/20861?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRlYW1qb2JmaXNoaW5nIiwiYXJ0aWNsZUlkIjoyMDg2MSwiaXNzdWVkQXQiOjE3OTgwMjA3MTc1OTV9.DVXWagTTAi2ipJrMWhYgxJxeBTql1pUGHU_GLmAukEE&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "안녕하세요 꽝글러입니다! 드디어 기다리고 기다리던(?) 산천어 예약 공지가 떳네요 12월 31일까지 얼음을 얼려보고 축제 기간을 조정하려는것 같네요. 이상입니다!",
-   "url": "https://cafe.naver.com/teamjobfishing/20860?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRlYW1qb2JmaXNoaW5nIiwiYXJ0aWNsZUlkIjoyMDg2MCwiaXNzdWVkQXQiOjE3OTgwMjA3MTc1OTV9.LOaBhlzoHUxdJbbYMfnPn39IRKb6fb1ysXTy5cpPLe0&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "화천군은 딴산 일대를 여름에는 캠핑·물놀이, 겨울에는 얼음낚시 명소로 안내합니다. 다만 겨울에는 유원지 화장실이 동파로 문을 닫았던 사례가 있어 주의가 필요합니다. 이 글은 2026년 12월 21일 화천군 화천관광 공식 안내, 한국관광공사 대한민국 구석구석 안내, 화천군 시설 안내(TMAP), Apple Weather를 대조해 정리했습니다. ■ 한눈에 체크",
-   "url": "https://cafe.naver.com/campinghills/71756?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNhbXBpbmdoaWxscyIsImFydGljbGVJZCI6NzE3NTYsImlzc3VlZEF0IjoxNzk4MDIwNzE3NTk1fQ.D105IJKqbv0vQqbYqWk8jKS4ELYOiHixk5vWWQcKXm8&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "화천 산천어축제 강원도를 대표하는 겨울축제로 얼음 위에서 직접 산천어를 잡는 특별한 경험을 할 수 있는 곳입니다. 얼음낚시부터 산천어 맨손잡기, 눈썰매 등 다양한 겨울 체험을 즐길 수 있는데요. 직접... 홍천강 꽁꽁축제 홍천의 인삼송어를 직접 잡아볼 수 있는 대표적인 겨울축제입니다. 얼음낚시와 맨손잡기, 가족 실내낚시 등 다양한 체험을 즐길 수 있어 아이",
-   "url": "https://cafe.naver.com/ourtownnamyangju00/1558?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im91cnRvd25uYW15YW5nanUwMCIsImFydGljbGVJZCI6MTU1OCwiaXNzdWVkQXQiOjE3OTgwMjA3MTc1OTV9.OyqlKUfJFS9onJpHPNcprN4rGiS85iz-ljvMr77Qsy8&q=%ed%99%94%ec%b2%9c%20%ec%82%b0%ec%b2%9c%ec%96%b4%ec%b6%95%ec%a0%9c%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "화천 산천어축제 얼음낚시",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "청양 알프스마을에서 눈썰매 타는 날 얼음분수 앞에서 사진 한 장 찍고 출발할 생각이었다가 아이들이 썰매장 보고 발길을 안 뗄 수도 있겠어요ㅎㅎ 입장만 할 때랑 썰매까지 탈 때 표가 어떻게 다른지, 방문일에 열리는 시설은 뭔지 축제 공지에서 확인해 보세요. 제주 위미리에는 빨간 동백이 있어요 눈길 운전이 마음에 걸리면 아예 제주 남쪽으로 방향을 돌려보는 건 ",
-   "url": "https://cafe.naver.com/jennyshomejeju/1694?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Implbm55c2hvbWVqZWp1IiwiYXJ0aWNsZUlkIjoxNjk0LCJpc3N1ZWRBdCI6MTc5ODAyMDcyNjE2MX0.Es312kzBun2BVaXB7L6X2cEN3wMthw-mbQqT3UmG61k&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "청양 알프스마을 얼음 분수 축제 입장료 할인 정보",
-   "url": "https://cafe.naver.com/dfan/37999?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRmYW4iLCJhcnRpY2xlSWQiOjM3OTk5LCJpc3N1ZWRBdCI6MTc5ODAyMDcyNjE2MX0.Ld9l6sLkVWya1xAuGeXmSLgsV0_Q9Rr16G2lPCyzTsM&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "날씨는 춥지만 요즘 어디론가 여행 가고 싶네요ㅎㅎ 겨울 바다도 좋고 눈 쌓인 풍경을 보는 것도 좋을 것 같아요. 겨울에 다녀오셨던 국내 여행지 중에 기억에 남거나 다시 가고 싶은 곳 있으신가요? 대전에서 출발해서 1박 2일 ~ 2박 3일 정도로 다녀오기 좋은 곳이면 더 좋을 것 같아요! 맛집이나 예쁜 카페도 함께 추천해 주시면 감사하겠습니다☺️",
-   "url": "https://cafe.naver.com/ksn82599/384797?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtzbjgyNTk5IiwiYXJ0aWNsZUlkIjozODQ3OTcsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ.sjaSg7IOrxUIh9-oqnMWS9E5NmRwHLRfm6lXI4eEvP4&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "예산 ② 청양 알프스마을에서 셋 다 썰매 타기 제19회 칠갑산 얼음분수축제 공지 기준 일반 입장·썰매권은 현장에서 한 명당 34,000원이에요. 세 명이면 현장 일반권 102,000원, 주말 인터넷 예매 91,800원, 주중 인터넷 예매 81,600원이에요. 썰매장 안은 썰매이용권이 있어야 들어갈 수 있어서 보호자도 함께 들어갈지 정해두세요. 사진 출처 ·",
-   "url": "https://cafe.naver.com/unidailo/165?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuaWRhaWxvIiwiYXJ0aWNsZUlkIjoxNjUsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ._GxBCrqQ-lJj43q2xFZFOBGiXsrgB_QSyAcfg6K3Z7k&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "제19회 칠갑산 얼음분수축제 본행사는 2027년 1월 1일부터 2월 14일까지예요. 임시개장 때 원하는 썰매장이나 체험이 운영되는지는 출발 전에 마을 사무실(041-942-0797)로 확인하세요. 목적지는 충남 청양군 정산면 천장호길 223-35예요. 알프스마을 제19회 축제 일정·이용금액 원문 보기 사진 출처 · 한국농어촌공사 웰촌 〈아이와 함께 뛰놀고 ",
-   "url": "https://cafe.naver.com/unidailo/161?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuaWRhaWxvIiwiYXJ0aWNsZUlkIjoxNjEsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ.EXGhKHStaT0vMhp0RAP-us1_O8I_IDaLUWsUX6448oY&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "❄️ “충남에 이런 겨울왕국이?” 청양 알프스마을 얼음분수축제 24일 개장! 겨울에 아이들과 어디 갈지 고민이시라면 청양 알프스마을 칠갑산 얼음분수축제 어떠세요?ㅎㅎ 거대한 얼음분수와 얼음조각이 가득해서 마치 겨울왕국에 온 것 같은 분위기인데요. 눈썰매부터 얼음썰매, 빙어낚시, 군밤 굽기까지 즐길 거리가 정말 많다고 해요. 특히 밤에는 얼음조각에 조명이 들",
-   "url": "https://cafe.naver.com/purplejuwr6/390?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InB1cnBsZWp1d3I2IiwiYXJ0aWNsZUlkIjozOTAsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ.cZw9cDneq9r-S5RdLTq14ejArTIAe2ba_Xi0rrmljOM&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "https://blog.naver.com/rlagudghks0105-/224526283614",
-   "url": "https://cafe.naver.com/moonblog/3845?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vb25ibG9nIiwiYXJ0aWNsZUlkIjozODQ1LCJpc3N1ZWRBdCI6MTc5ODAyMDcyNjE2MX0.iLzQai-KkYHbr1iMVh4KEeBedMgFXB8xjjCTI_xE1D0&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "작년 겨울 청양 알프스마을에 다녀왔어요. 올해도 또 방문할 예정입니다! 눈앞에 펼쳐진 웅장한 얼음분수와 다양한 얼음 조각들이 정말 멋지고 사진 찍기에도 너무 좋았어요. 아이들이 좋아하는 눈썰매와 얼음썰매 등 즐길 거리도 다양해서 시간 가는 줄 모르고 놀았답니다. 군밤과 군고구마까지 겨울 간식도 즐기니 더욱 행복한 시간! 추운 날씨도 잊을 만큼 볼거리와 놀거",
-   "url": "https://cafe.naver.com/zzop/4400803?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Inp6b3AiLCJhcnRpY2xlSWQiOjQ0MDA4MDMsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ.yoEy7NBJdFAS-A4438CnVxWXHwADb6TpSr8O_Fn4OlU&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "겨울왕국으로 변신한 청양 알프스마을 칠갑산 얼음분수축제는 충남 청양군 정산면에 위치한 알프스마을에서 개최되는 대표적인 겨울 체험 축제입니다. 겨울철 아름다운 자연경관을 배경으로 거대한 얼음분수와 다양한 눈·얼음조각이 조성되는데요. 평소 쉽게 만나볼 수 없는 이색적인 겨울 풍경을 감상할 수 있다는 점이 매력입니다. [주요 겨울 볼거리] 대형 얼음분수 다양한 ",
-   "url": "https://cafe.naver.com/foodtruckh/187?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZvb2R0cnVja2giLCJhcnRpY2xlSWQiOjE4NywiaXNzdWVkQXQiOjE3OTgwMjA3MjYxNjF9.4kE6rPJ7NHl5Y39gj1fMS2gpTg_GW9yqU-4W_etIP-o&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "겨울에 떠나는 여행 청양 알프스 마을 얼음분수 환상적인 모습 청양 알프스 마을 얼음축제 겨울 가족여행 다녀오면 어떻가요? 아이들과 함께 즐거운 시간을 보낼수 있고 주변 환경이 너무 조용해요 청양 알프스마을과 얼음분수가 만드는 포포존 너무좋아요 주말에 다녀오시면 좋을것 같네요 입장료 일반 12,000원 경로 8,000원 축제장 바닥이 미끄러우니 아이젠 착용하",
-   "url": "https://cafe.naver.com/bluegraynmsvc/670?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJsdWVncmF5bm1zdmMiLCJhcnRpY2xlSWQiOjY3MCwiaXNzdWVkQXQiOjE3OTgwMjA3MjYxNjF9.wfTVihgsVHbdyW9ftb8t2R6lOYdELR7keuuWMRWesB0&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "■ 2026~2027 청양 알프스마을 얼음분수축제 일정 구분 내용 축제명 제19회 칠갑산 얼음분수축제 임시개장 2026.12.24~12.31 정식개장 2027.01.01~02.14 정식 행사 기간 45일 행사 장소 청양 알프스마을 주소 충남 청양군 정산면 천장호길 223-35 입장료 12,000원 주차장 무료 주차장 문의전화 041-942-0797 크리스마",
-   "url": "https://cafe.naver.com/govern1004/11972?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdvdmVybjEwMDQiLCJhcnRpY2xlSWQiOjExOTcyLCJpc3N1ZWRBdCI6MTc5ODAyMDcyNjE2MX0.dhbQyOwOmslpFcDuwcDiDeawBS0nPB2jsVvXxZlBJaM&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "24(목)~27(일) 13:00~20:00(일 ~15시), 머드광장 (26일 21시 불꽃쇼·27일 키즈데이) - [청양] 칠갑산 얼음분수축제 임시개장: 12.24(목)~31(목), 청양 알프스마을 (1.1~2.14 정식 개장) - [임실] 2026 임실 산타축제: 12.25(금)~27(일), 임실치즈테마파크 [상시·전시] - 국립생태원 에코리움 '실감미디어",
-   "url": "https://cafe.naver.com/seocheon2026/203?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlb2NoZW9uMjAyNiIsImFydGljbGVJZCI6MjAzLCJpc3N1ZWRBdCI6MTc5ODAyMDcyNjE2MX0.OHn8U5VinIKiHVvyVe1mUuN1VrpVHOJ53rmWBWY6M_A&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "✅️제19회 청양 알프스마을 얼음분수축제 ▪️축제 기본정보 - 축제명 : 제19회 칠갑산 얼음분수축제 - 장소 : 충남 청양군 정산면 천장호길 223-35 - 임시 개장 : 2026년 12월 24일 ~ 12월 31일 - 정식 축제 : 2027년 1월 1일 ~ 2월 14일 ▪️운영시간 - 평일 : 09:30 ~ 19:00 - 주말·공휴일 : 09:00 ~ 2",
-   "url": "https://cafe.naver.com/ungsangjang/893164?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTMxNjQsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ.cZT9Xf_dTOC_P7kkH1_XidEECEbjsnprNT_ZaJymeq4&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "충남 청양 알프스마을의 칠갑산 얼음분수축제는 거대한 얼음분수와 눈조각, 다양한 겨울 체험을 즐길 수 있는 겨울 여행지입니다. 하지만 4인 가족이 방문한다면 입장료뿐 아니라 썰매 이용권과 별도 체험비까지 고려해야 합니다. ✔ 일반 입장권과 썰매 통합권의 차이 ✔ 평일과 주말 온라인 예매 가격 ✔ 가족 인원에 따른 전체 이용 비용 ✔ 방문 전 확인해야 할 운영",
-   "url": "https://cafe.naver.com/lifepicklounge/396?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImxpZmVwaWNrbG91bmdlIiwiYXJ0aWNsZUlkIjozOTYsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ.2gUBYXkAvBRQEjIVXeE72qAWAkok4CdaRS0f7uQ_XUQ&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "잔여 수량 확인하세요 #청양가볼만한곳 #청양알프스마을 #칠갑산얼음분수축제 #청양투어패스 #겨울축제 #청양여행 #썰매장 #국내겨울여행 ---------- \"같은 숙소, 같은 일정인데 옆 방보다 10만 원 더 비싸게 결제하셨나요?\" 입장권 제값 다 내고.. 렌터카 할인 놓치면 여행 전부터 속 쓰리잖아요. 발품 손품 팔 시간 없으신 회원님들을 위해 \"기간 한정\"",
-   "url": "https://cafe.naver.com/everytravel/653?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImV2ZXJ5dHJhdmVsIiwiYXJ0aWNsZUlkIjo2NTMsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ.4knytpOv0O6Ydx_Nw4X-IHliVijt3aksisvsL01KUns&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "청양 알프스마을 얼음분수축제 이용정보 위치 : 충남 청양군 정산면 천장호길 223-35 임시 개장 : 2026년 12월 24일~31일 정식 개장 : 2027년 1월 1일~2월 14일 평일 운영시간 : 오전 9시 30분~오후 7시 금·토·일·공휴일 : 오전 9시~오후 8시 주차 : 무료주차장 이용 문의 : 041-942-0797 임시 개장 기간에는 운영시간이",
-   "url": "https://cafe.naver.com/chaejipso/611?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNoYWVqaXBzbyIsImFydGljbGVJZCI6NjExLCJpc3N1ZWRBdCI6MTc5ODAyMDcyNjE2MX0.CCMKRjFT-MDaBIaxrYMWiYE0ffwkGZq_8b-9yQf4yvc&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "오픈런 해야 할 정도로 일찍 가야 하는지, 아이랑 가기 괜찮은지 솔직한 팁 좀 나눠주시면 감사하겠습니다 ^^ #청양알프스마을 #청양가볼만한곳 #겨울여행 #얼음분수축제 #아이랑갈만한곳 #주말나들이 #겨울체험 ---------- \"같은 숙소, 같은 일정인데 옆 방보다 10만 원 더 비싸게 결제하셨나요?\" 입장권 제값 다 내고.. 렌터카 할인 놓치면 여행 전부터",
-   "url": "https://cafe.naver.com/everytravel/646?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImV2ZXJ5dHJhdmVsIiwiYXJ0aWNsZUlkIjo2NDYsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ.NKyMFMNbk5BNo-C2gvocxZvOxZauLxK3TO-CGxJU4YY&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "12월 24일(목)부터 31일(목)까지 임시개장하고, 정식 축제는 1월 1일부터 2월 14일까지 이어집니다. 임시개장 때는 얼음분수와 눈·얼음 조각 위주로 둘러보고, 썰매와 체험은 정식 개막 뒤에 맞추는 편이 안전합니다. 현장 요금은 입장 12,000원, 입장에 썰매까지 묶으면 34,000원이고 인터넷 예매는 주중 27,200원·주말 30,600원입니다. ",
-   "url": "https://cafe.naver.com/allinformoa/759?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9ybW9hIiwiYXJ0aWNsZUlkIjo3NTksImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ.AXl-nCjG1nVukZrNfkhsslQmJqIqkIlAcF3d3TiiYWA&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "나뭇가지마다 하얗게 피어난 눈꽃, 끝없이 펼쳐지는 설원, 거대한 얼음 폭포와 차가운 공기 속에서 즐기는 따뜻한 온천까지. 겨울은 다른 계절과는 또 다른 매력을 느낄 수 있는 여행의 계절인데요. 12월부터... 눈이 내린 대관령 양떼목장은 유럽의 시골 마을을 연상시키는 이국적인 풍경을 보여줍니다. 겨울철에는 양들이 주로 축사에서 생활하기 때문에 초원 위의 양",
-   "url": "https://cafe.naver.com/7dutyfree/65445?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjdkdXR5ZnJlZSIsImFydGljbGVJZCI6NjU0NDUsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ.4m0WXLt-A63KrNFVc5tQVXws5nIj9DhxFKp1CAItY2E&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "체험존 장작불 화로에서 직접 구워 먹는 따끈한 청양 알밤 군밤이 진짜 별미예요! 솔직히 1월 정식 개장 주말에는 주차 줄만 한 시간 넘게 서는 편이라, 임시 개장 기간에 오전 9시쯤 미리 도착하는 게 시간이랑 체력 아끼는 찐 꿀팁일 듯해요. 올겨울 눈썰매장 어디로 가실 계획이세요?? (사진 출처: 부산일보·농민신문 / 청양 알프스마을 얼음분수축제 실사)",
-   "url": "https://cafe.naver.com/visitingnearby/332?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InZpc2l0aW5nbmVhcmJ5IiwiYXJ0aWNsZUlkIjozMzIsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ.lHk_cEH0-hOeyVpJVdgb2kTEeL3sBBBFvlf26ivJjRY&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "온 가족이 함께 즐기는 겨울 체험 1순위로 꼽히는 제19회 칠갑산얼음분수축제가 2026년 12월 24일부터 31일까지 임시 개장으로 먼저 문을 연다. 이어 2027년 1월 1일부터 2월 14일까지 본행사를 치르며, 조용한 산골 마을인 청양군 정산면 알프스마을 일원을 통째로 화려한 겨울 정원이자 놀이터로 바꾼다. 축제가 열리는 곳은 충청남도 청양군 정산면 천",
-   "url": "https://cafe.naver.com/jejudoonemonth/19914?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplanVkb29uZW1vbnRoIiwiYXJ0aWNsZUlkIjoxOTkxNCwiaXNzdWVkQXQiOjE3OTgwMjA3MjYxNjF9.sFRziT0pl_Z3VN0rNaeQK0YC78n2rN2gs0Jj7QU0VrY&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "알프스소식. 알프스마을. (n.d.). 얼음분수축제 소개. 청양군. (n.d.). 칠갑산얼음분수축제. 청양나드리. 한국농어촌공사. (2026. 2. 5.). 아이와 함께 뛰놀고 겨울왕국의 설렘을 오감으로 느끼다, 청양 알프스마을. 웰촌. #창체청양 #청양알프스마을 #칠갑산얼음분수축제 #청양여행 #충남가볼만한곳 #농촌체험마을 #겨울방학체험 #현장체험학습 #가",
-   "url": "https://cafe.naver.com/etranpino/42881?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImV0cmFucGlubyIsImFydGljbGVJZCI6NDI4ODEsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYxfQ.87CSvv8AOh4wR6XYA7BVvmjNrS1KpS65qmsD4niBFDw&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "천장호출렁다리 → 청양목재문화자연사체험관 → 칠갑타워 → 백제문화체험박물관 → 농가의빵집 → 들숨 올겨울 이렇게 같이 놀 친구 소환! 겨울여행 계획 세우기 전 아묻따 저장 #청양여행 #겨울여행 #국내겨울여행 #칠갑타워 #알프스마을 #칠갑산얼음분수축제 #국내여행추천 #빵빵놀이터 출처 Bohyun kim 청양여행 겨울여행 국내겨울여행 칠갑타워 알프스마을 칠갑산",
-   "url": "https://cafe.naver.com/00auto/18342?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IjAwYXV0byIsImFydGljbGVJZCI6MTgzNDIsImlzc3VlZEF0IjoxNzk4MDIwNzI2MTYyfQ.gtor-YFRyk3K8uurNPE_sPGlT1YcQMXJApEJxZ73Gp8&q=%ec%b2%ad%ec%96%91%20%ec%95%8c%ed%94%84%ec%8a%a4%eb%a7%88%ec%9d%84%20%ec%96%bc%ec%9d%8c%eb%b6%84%ec%88%98%ec%b6%95%ec%a0%9c&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "청양 알프스마을 얼음분수축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "me/GB3w1lRF 더기마을 소개 링크 입니다. 때빼고, 더기마을 외에도 빙어관련 신박하고, 유용한 용품들이 많으니 구경한번 가보세요.^^ 얼음 이제 얼마 안 남았습니다. 조급해 하지 마시고 안전하게 즐거운 빙어낚시 함께해요~~~^^ ★ 성숙한 낚시문화 함께 만들어 가요~ ★ ★ 마무리는 항상 아니온듯 깔끔하게~ ★ ★ 쓰레기는 모아 놓지 말고 집으로 되",
-   "url": "https://cafe.naver.com/pondsmelts/149242?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBvbmRzbWVsdHMiLCJhcnRpY2xlSWQiOjE0OTI0MiwiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzF9.O5gSxTHQiE6hEc_fthEGRCvRomE2EpcHUphrhBTmkQ4&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "이번 시즌도 빙어낚시 준비를 했지만, 금전적인 부분에 타격이 와서 이번시즌은 내려 놓아야 될거 같아요 기계식 주차장 이용후 타이어 터지기 일보직전 입니다 내년에 회복 이후 시즌준비 다시 해아 될듯 합니다 올해는 역대급 엘리뇨 현상 때문에 춘천지역 외에는 얼음낚시 불가 한듯 싶습니다 남은 시즌 잘 준비 하셔서 즐거운 시즌 되시기 바랍니다 ㅎㅎ ★ 성숙한 낚시",
-   "url": "https://cafe.naver.com/pondsmelts/149241?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBvbmRzbWVsdHMiLCJhcnRpY2xlSWQiOjE0OTI0MSwiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzF9.Igx_PcKNOfpe8OP0MRQLszvj5t8q90ioStDyg_Ch7uQ&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "살얼음 (건너뛸 수 있어요) - 펜타걸이 순간을 엽서로 남기기 - 처음 오신 분은 손가락 힌트만 따라 하면 첫 빙어까지 - 상점 정리: 미끼와 집어제는 '장비 → 낚시'로 옮겼어요 ■ 알려드려요 - 장비와 꾸미기 가격을 전체적으로 올렸습니다. 이미 사신 물건은 그대로 쓰시면 됩니다 - 크리스마스 한정 옷(산타 모자·산타 패딩·트리 목도리·눈사람 장갑)은 1",
-   "url": "https://cafe.naver.com/pondsmelts/149239?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBvbmRzbWVsdHMiLCJhcnRpY2xlSWQiOjE0OTIzOSwiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzF9.kMmyHdlaetjFXQu8eLwQJPICHi6kt69zxG-2KhSJbGg&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "유호정은 얼음이 얼지않으면 잔교에서만 낚시가 가능한 거 같은데 1. 잔교 외에 (장계지처럼 하우스?같은) 빙어낚시 가능한 곳이 있나요? 2. 잔교 길이가 긴가요? 사람이 많으면 오밀조밀 앉아서 하는건가요? 3. 밤에도 가능하다면 잔교에서 낚시하는건가요? 우목지를 자주갔는데 이번에 아들데리고 가보려고 하는데 몇 가지 궁금해서 글 남깁니다 아시는분 답변 부탁드",
-   "url": "https://cafe.naver.com/pondsmelts/149234?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBvbmRzbWVsdHMiLCJhcnRpY2xlSWQiOjE0OTIzNCwiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzF9.OdY6Vs4dXEl2qNCCNw17l4VGDBqz3wyOuThn8jOT1yw&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "12월 25일 오후 2시 30분 개장행사가 예정되어 있습니다. 2. 어떤 시설을 즐길 수 있을까? ① 돔형 아이스링크 - 실내 돔 형태의 아이스링크 - 스케이트 체험 가능 - 눈이나 비가 오는 날에도 이용 가능 - 초보자용 펭귄·돌고래 보행기 대여 가능 ② 아이스 튜브 슬라이드 - 튜브를 타고 얼음 슬로프를 내려오는 겨울 놀이 - 어린이들이 특히 좋아할 만",
-   "url": "https://cafe.naver.com/ungsangjang/893619?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM2MTksImlzc3VlZEF0IjoxNzk4MDIwODUwNDMxfQ.nQcsh1kmacBwu39kGYHrcVxoPrQmi35GJHOCnoapVQw&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "#견지낚시 #낚시 #피싱 #견지대 #수제견지대 #목연견지낚시 #빙어낚시 #베스낚시 #쏘가리낚시 #바다낚시 #민물낚시 #플라이낚시 #목연 #견지대 #섭대 #목연수제견지대 #목연견지대 #견지키트 #행사이벤트... 루어낚시 #쭈꾸미낚시 #캠핑 #차박 #차박캠핑 #축제 #얼음낚시 #송어낚시 #섭대 #견지키트조립 #유튜브 #드론 #영상 #사진 #여행 #도루묵 #도루",
-   "url": "https://cafe.naver.com/greenug5ph/11542?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVudWc1cGgiLCJhcnRpY2xlSWQiOjExNTQyLCJpc3N1ZWRBdCI6MTc5ODAyMDg1MDQzMX0.-bENZYiOdbZ8sjWOj-Uqajg2I64-Qcv6vI84NRGZjss&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "올해 겨울이 따뜻하다고 해 좀더 잔교에서도 낚시가 가능하게 빙어장을 세팅했는데요, 역시나 아쉽게도 오픈일에는 얼음이 잡히지 않았습니다 ㅠㅠ 다음주나 되야 얼음이 좀 잡힐거 같은데 사람이 올라갈만한 두께는 또 다른지라 얼음위에서 낚시가 가능하면 추후 공지 하겠습니다! 매점에서는 컵라면, 핫바, 오뎅탕 등 간단하게 전자레인지 조리 가능한 정도의 음식들 판매합니",
-   "url": "https://cafe.naver.com/baekhakjeosuji/643?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJhZWtoYWtqZW9zdWppIiwiYXJ0aWNsZUlkIjo2NDMsImlzc3VlZEF0IjoxNzk4MDIwODUwNDMyfQ.wj985ZLICe3-oZ_7z0Viwkm0UMafD3gNLv75CKZtvn4&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "물낚시가 종료일정이 나오고... 이번 물낚은 활인권을 다 쓰고 모자랄 정도로 많이 갔네요~ 그어느 해보다 조항도 좋았고(전에는 꽝칠때도 많았음 ㅋㅋ) 옆 조사님들도 많이 알려주시고~~ 얼음낚시가 빨리 개장했으면 좋겠네요~~ 준비 사진찍으려고 웜 꺼내다 보니 이것저것 좋다는거 진짜 많이 샀네요~ 실력은 제자리인데... 웜은 계속 늘어나는.. ㅋㅋ 이름은 모르",
-   "url": "https://cafe.naver.com/backfishing/14233?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJhY2tmaXNoaW5nIiwiYXJ0aWNsZUlkIjoxNDIzMywiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzJ9.9pMmN1usa90FOKcGGP9nCUZXeG0dblbJ6G5iNsRy8dc&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "포천 백운계곡 동장군 축제 내일 개장인데 송어얼음낚시도 같이 하는 건가요?",
-   "url": "https://cafe.naver.com/teamjobfishing/20917?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRlYW1qb2JmaXNoaW5nIiwiYXJ0aWNsZUlkIjoyMDkxNywiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzJ9.lZ1tDx5Kq5OsqlvEyl66EnIjk0vudwq0Rqa65yUBlEY&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "#견지낚시 #낚시 #피싱 #견지대 #수제견지대 #목연견지낚시 #빙어낚시 #베스낚시 #쏘가리낚시 #바다낚시 #민물낚시 #플라이낚시 #목연 #견지대 #섭대 #목연수제견지대 #목연견지대 #견지키트 #행사이벤트... 루어낚시 #쭈꾸미낚시 #캠핑 #차박 #차박캠핑 #축제 #얼음낚시 #송어낚시 #섭대 #견지키트조립 #유튜브 #드론 #영상 #사진 #여행 #도루묵 #도루",
-   "url": "https://cafe.naver.com/greenug5ph/11541?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVudWc1cGgiLCJhcnRpY2xlSWQiOjExNTQxLCJpc3N1ZWRBdCI6MTc5ODAyMDg1MDQzMn0.WDiQ9fwZ0ILfj9tqMt7xhM5PBdkn84WLP6h-dn-EM5w&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "날씨에 따라 개장일이 바뀔 수 있어요. 오전 9시부터 오후 5시까지 운영하고 낮 12시부터 1시까지는 노면 정비로 슬로프를 이용할 수... 예산 ② 청양 알프스마을에서 셋 다 썰매 타기 제19회 칠갑산 얼음분수축제 공지 기준 일반 입장·썰매권은 현장에서 한 명당 34... 좋은 겨울 실내 여행지 7곳｜과학관부터 별을 보는 극장까지 얼음낚시부터 송어잡이까지 ",
-   "url": "https://cafe.naver.com/unidailo/165?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuaWRhaWxvIiwiYXJ0aWNsZUlkIjoxNjUsImlzc3VlZEF0IjoxNzk4MDIwODUwNDMyfQ.MIjOc5STfH-VQREIVkPyKMCK0GrpRCIaROrSW9mQ1do&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "마을에서 안내한 임시개장 기간은 2026년 12월 24일부터 31일까지예요. 제19회 칠갑산 얼음분수축제 본행사는 2027년 1월 1일부터 2월 14일까지예요. 임시개장 때 원하는 썰매장이나 체험이 운영되는지는... 청양 알프스마을 공지사항과 오시는 길 웰촌에서 칠갑타워와 청양 실내 여행지 함께 보기 함께 읽기 좋은 카페 글 2026~2027 전국 겨울축제",
-   "url": "https://cafe.naver.com/unidailo/161?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuaWRhaWxvIiwiYXJ0aWNsZUlkIjoxNjEsImlzc3VlZEF0IjoxNzk4MDIwODUwNDMyfQ.JGjAPpjfeIcV-xj2sut53j9JD4K8bTUnmIBY4zcn5Rc&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "RE송어 루어랑 송어, 빙어 얼음 낚시 가는데... 올해는 얼음이 얼지를 않아서 얼음 낚시는 1월을 훌쩍 넘어야 가능하지 않을까 싶네요 ㅠ",
-   "url": "https://cafe.naver.com/badajd/902263?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJhZGFqZCIsImFydGljbGVJZCI6OTAyMjYzLCJpc3N1ZWRBdCI6MTc5ODAyMDg1MDQzMn0.AeFj3CCnAFcPwrpu76-wlU4WgqGNu_mkiOISeaGneQM&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "예약 얼음낚시 ➜ 12월 31일 오후 3시, 우리은행 투더문에서 온라인 예매 · 평창 ➜ 현장 발권 중심, 온라인 예약은 텐트낚시만 · 홍천 ➜ 온라인 예약 없이 현장 발권만 · 화천은 12월 26일 선등거리 점등식, 실내얼음조각광장 개장 당일 무료 ■ [주의할 점] · 화천은 얼음 두께 25cm가 필요해 결빙 상황에 따라 일정이 바뀔 수 있습니다 · 평창",
-   "url": "https://cafe.naver.com/tigglego/66?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRpZ2dsZWdvIiwiYXJ0aWNsZUlkIjo2NiwiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzJ9.-qSgPuAzH8XuJEvUyUFtgsl84_tPkJIGEBreqTaQA5w&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "그러다 폐장1주일쯤 남겨두곤 진짜 실력과 패턴찾기에 들어가야하죠. 그래도 평창은 다른 축제나 얼음낚시터보난 쉬운 곳 같습니다. 작년 동장군 생각하면 워... 그래서 가족끼리 가실분들은 오픈하고 1주일정도가 좋습니다. 그래야 즐겁게 추억만들기 좋다고 봐요 그나저나 왜이리 군대말년 병장마냥 시간이 안가는지 무늬졸업이후 낚시한번도 안갔더니 기다리기 지루해 미치겄",
-   "url": "https://cafe.naver.com/teamjobfishing/20911?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRlYW1qb2JmaXNoaW5nIiwiYXJ0aWNsZUlkIjoyMDkxMSwiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzJ9.z2VTuxwes_YLHIc3s6VMLd1V1DR082roXh9qyb3BsC8&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "#견지낚시 #낚시 #피싱 #견지대 #수제견지대 #목연견지낚시 #빙어낚시 #베스낚시 #쏘가리낚시 #바다낚시 #민물낚시 #플라이낚시 #목연 #견지대 #섭대 #목연수제견지대 #목연견지대 #견지키트 #행사이벤트... 루어낚시 #쭈꾸미낚시 #캠핑 #차박 #차박캠핑 #축제 #얼음낚시 #송어낚시 #섭대 #견지키트조립 #유튜브 #드론 #영상 #사진 #여행 #도루묵 #도루",
-   "url": "https://cafe.naver.com/greenug5ph/11540?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImdyZWVudWc1cGgiLCJhcnRpY2xlSWQiOjExNTQwLCJpc3N1ZWRBdCI6MTc5ODAyMDg1MDQzMn0.qt_mREBJr_qjAQEZwUg2yTwLFkzGZoHm-nBV2YAsIzg&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "서산 겨울 테마파크, 25일 개장 성연면 왕정리 687번지 일원에서 12월 25일부터 내년 2월 14일까지 운영합니다. 구분 | 내용 시설 | 돔형 아이스링크, 아이스 튜브 슬라이드, 빙어낚시 체험장, 쉼카페, 매점, 주차장 300면 요금 | 입장 무료 / 링크·튜브 슬라이드 각 2,000원 / 피겨스케이트 대여 4,000원 / 개인 장비 지참 시 링크 1",
-   "url": "https://cafe.naver.com/dj114/921591?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRqMTE0IiwiYXJ0aWNsZUlkIjo5MjE1OTEsImlzc3VlZEF0IjoxNzk4MDIwODUwNDMyfQ.1Ao1rlqgiNjXS1A-8S8wAf9z1YioH5DyrsR6_4-aSbc&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "빙어 얼음낚시 직접 미끼를 끼우고 얼음 구멍에 낚싯줄을 내려 빙어를 잡아보는 체험이에요. 낚시가 처음이어도 현장에서 기본 방법을 안내받을 수 있다고 해요. 빙어 뜰채 체험 낚시가 아직 어려운... 직접 빙어도 잡고 얼음썰매까지 즐길 수 있는 강화 양오 빙어축제! 겨울방학에 아이들과 색다른 체험을 찾고 계셨다면 일정에 참고하세요~~ 2026년 12월 25일 ",
-   "url": "https://cafe.naver.com/ungsangjang/893513?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM1MTMsImlzc3VlZEF0IjoxNzk4MDIwODUwNDMyfQ.vTvw_G5xpa411sO5JHngBe6DBDs7ALu6K5-SNRQwGbY&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "첨부파일 [다비엘놀이터]빙어낚시만들기.pptx 자료를 받으시면, 딱 이 두 가지만 꼭 부탁드릴게요! 1️⃣ '좋아요' 한 번 꾹 눌러주기 2️⃣ 댓글 한마디 남겨주기 (거창할 필요 없어요!) #다비엘놀이터 #빙어낚시 #빙어낚시만들기 #자석낚시놀이 #얼음낚시 #겨울체험놀이 #겨울놀이자료 #빙어축제 #유치원놀이 #어린이집놀이",
-   "url": "https://cafe.naver.com/daviel/3898?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRhdmllbCIsImFydGljbGVJZCI6Mzg5OCwiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzJ9.EkYU6XRGh9huCUSKQUSc6zQGeptIJ4hsz64NSj3MhU4&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "눈썰매부터 얼음썰매, 빙어낚시, 군밤 굽기까지 즐길 거리가 정말 많다고 해요. 특히 밤에는 얼음조각에 조명이 들어와 낮과는 또 다른 분위기를 즐길 수 있답니다. 축제 일정 및 장소 임시 개장: 2026년 12월 24일 ~ 12월 31일 정식 축제: 2027년 1월 1일 ~ 2월 14일 위치: 충남 청양군 정산면 천장호길 223-35 운영시간: 평일 09:3",
-   "url": "https://cafe.naver.com/purplejuwr6/390?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InB1cnBsZWp1d3I2IiwiYXJ0aWNsZUlkIjozOTAsImlzc3VlZEF0IjoxNzk4MDIwODUwNDMyfQ.jt5MhNI3wtYr54Ngfv-L7gsRDxSAB7cesZCYUmP23TQ&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "그동안 빙어 방생한 포인트 올해 잘사는지 확인하러 들어가보지도 못할판. 어지간한 경북권은 1월 중순도 어렵지 않나 싶고요. 혹여나 어디 얼음소식 들려도 사고나기 딱 좋은 날씨가 될것 같아~ 이런저런 걱정부터 들기 시작합니다. 요즘 민물이고 ~ 짠물이고 여기저기... 오래오래 이취미 즐기고 싶은데, 우울해집니다 ㅠㅠ ★ 성숙한 낚시문화 함께 만들어 가요~ ★",
-   "url": "https://cafe.naver.com/pondsmelts/149197?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBvbmRzbWVsdHMiLCJhcnRpY2xlSWQiOjE0OTE5NywiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzJ9.8FjcslI3Y7xWegG9h2uOmcqFQJw_gnyLZl42RxrvA70&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "오감으로 만나는 신나는 겨울 이야기! ⛄ 빙어 낚시부터 소복소복 눈놀이, 얼음 블록 쌓기, 신나는 스키 체험과 조물조물 요리 놀이까지! 우리 아이들이 직접 만지고, 느끼고, 경험하며 겨울의 즐거움을 마음껏 누려보았답니다. 즐거운 놀이 속에서 호기심과 상상력이 쑥쑥 자라나는 우리 신난이들! 오늘도 행복한 웃음으로 가득한 하루였습니다.",
-   "url": "https://cafe.naver.com/bori0100/1256?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJvcmkwMTAwIiwiYXJ0aWNsZUlkIjoxMjU2LCJpc3N1ZWRBdCI6MTc5ODAyMDg1MDQzMn0.ezKs5VU_k3dcQMlJmcQ6g8Dx1nLux1wzcmLTYU4z0Yo&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "옛날 시골 겨울 풍경을 느끼면서 아이들과 신나게 놀기 좋은 축제랍니다~ 2026 무주 초리 꽁꽁놀이 축제 일정 기간 2026년 12월 25일 금요일~2027년 2월 9일 화요일 장소 전북특별자치도 무주군 적상면 초리길 5 초리마을 운영시간 오전 10시부터 오후 5시 주요 체험 프로그램 눈썰매, 얼음썰매, 빙어 뜰채잡기, 깡통기차, 얼음기차, 군밤 굽기, 떡",
-   "url": "https://cafe.naver.com/ungsangjang/893482?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4OTM0ODIsImlzc3VlZEF0IjoxNzk4MDIwODUwNDMyfQ.DWovYNrOkakRuKaPgd3ubwwPrgTbYSqXpQ9xoxlFo2U&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "장비 및 채비 ㉠ 낚시대(모델명/호수) : DIF 랜덤기3 (2.25~530) ㉡ 릴(모델명/호수) : 은성 이큐시마 4,000번 ㉢ 원줄(모델명/호수) : 8합사 3호 ㉣ 목줄(모델명/호수) : 3호 ㉤ 찌(모델명/호수) : 토탈피싱 저부력막대찌 1호 ㉥ 바늘(모델명/호수) : 7호 3. 미끼 : 빙어, 빨간오징어... 곧 독도미니 개장 소식이 전해질 것",
-   "url": "https://cafe.naver.com/jangsanfc/57915?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImphbmdzYW5mYyIsImFydGljbGVJZCI6NTc5MTUsImlzc3VlZEF0IjoxNzk4MDIwODUwNDMyfQ.kF9lcnlby0Io-NrErVUhNNh5QMXZQfQGLUfXMrP40oI&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "텐트 내부 공간 활용 낚시 의자 배치 미니 테이블 설치 빙어 살림통 자리 확보 조명 설치 및 장비 배치 실제 낚시할 때 동선 확인 생각보다 이것저것 많이 들어가네요. ㅎㅎ 아직은 실내 시뮬레이션 단계지만, 빙판 위에서 썰매로 이동하고 바로 펼쳐서 낚시할 수 있는 공간을 만드는 게 목표입니다. 앞으로 보완할 부분도 많겠지만 하나씩 만들어가는 재미가 있네요! ",
-   "url": "https://cafe.naver.com/pondsmelts/149189?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBvbmRzbWVsdHMiLCJhcnRpY2xlSWQiOjE0OTE4OSwiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzJ9.5TY2ye20L7jxS8VnxCMza_dDZbcjm-wIjIXufKeycYo&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "빙어낚시 시즌이 다가와서 준비중인데 항상 같이 댕기는 동생이 있는데 이번에 신상텐트 같은거 사서 바닥 자리 다시 만들기로 했는데 혼자 다 만들어줌 ㅋㅋ 차에 실어서 집 고고했음 크 길다 길어 ㅋㅋ 깔끔하게 잘 만들었네 얼음아 이제 얼어라!!!",
-   "url": "https://cafe.naver.com/sugyeongfarm/20569?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InN1Z3llb25nZmFybSIsImFydGljbGVJZCI6MjA1NjksImlzc3VlZEF0IjoxNzk4MDIwODUwNDMyfQ.bchxrrApM45VUGJ2IXaCFKeLh6bmQyVdkqR9RPrLdXc&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "빙어를 뜰채로 잡는 체험도 있고, 빙어낚시나 송어 맨손잡기 체험도 안내돼 있어요. 눈썰매와 피자·찐빵 만들기 같은 프로그램도 있고요. 한국관광공사에 안내된 가격은 다음과 같아요. 돔빙어패키지: 19... 특히 얼음낚시는 결빙 상태가 중요하니 출발 전에 원하는 체험의 운영 여부와 예약 조건을 확인하고 가세요! 아이랑 두 곳 중에 다녀와 보신 분 계실까요? 처",
-   "url": "https://cafe.naver.com/chaejipso/642?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNoYWVqaXBzbyIsImFydGljbGVJZCI6NjQyLCJpc3N1ZWRBdCI6MTc5ODAyMDg1MDQzMn0.-TJ98GUHXYJytkEG_CDxev63Qf8pSo77gFlJc0-AnU4&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "축제위원회는 12월 18일 공지에서 이 날짜도 개장 예정일이고 기후에 따라 바뀔 수 있다고 했으니 출발 전에 공지 한 번 더 확인하세요. 문의는 033-336-4000입니다. 2. 홍천강 꽁꽁축제도 1월 8일 개막... 얼음·부교 낚시터는 초등학생 이상 20,000원(홍천사랑상품권 10,000원 제공), 우대자·30인 이상 단체는 15,000원, 미취학은 ",
-   "url": "https://cafe.naver.com/smart7/3307?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNtYXJ0NyIsImFydGljbGVJZCI6MzMwNywiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzJ9.ptIcZFo5X0hiZocyC0PRIDgT_EaWzzY3jJWqlgJiuK8&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "(16:05~16:30) 제천예술의전당 ‘시크릿 윈터랜드’ (평일 13~19시, 주말 13~20시) 겨울왕국 성, 얼음조각 전시, 얼음컵만들기, 양 체험, 구이화로체험 원도심 ‘온도심’ (평일 17시~21시, 주말13~21시) 온기노래방, 한파 스트리트 푸드, 주말 동미자전거음악단 의림지 겨울놀이터 (10~16시) 얼음ᄊᅠᆯ매, 어린이 빙어낚시, 옛날 골목",
-   "url": "https://cafe.naver.com/eomimo/739532?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImVvbWltbyIsImFydGljbGVJZCI6NzM5NTMyLCJpc3N1ZWRBdCI6MTc5ODAyMDg1MDQzMn0.Nz1reAZPaDRc49XWQK6BvzbLUFTLUOOPvnLlxy2HpIQ&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "★ 즐빙에는 엄청난 정보와 자료가 있습니다. ★ ★ 질문을 올리기 전에 즐빙에서 검색하시면 ★ ★ 신속히 결과를 보실 수 있을 것입니다. ★ 올겨울 춘천/군축교 빙어 얼음낚시 가능할까요?",
-   "url": "https://cafe.naver.com/pondsmelts/149164?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBvbmRzbWVsdHMiLCJhcnRpY2xlSWQiOjE0OTE2NCwiaXNzdWVkQXQiOjE3OTgwMjA4NTA0MzJ9.5T8YOlQTOxvYLuQnJdCcojHVFc3bPKMY8_Uuj7c3Cag&q=%eb%b9%99%ec%96%b4%20%ec%96%bc%ec%9d%8c%eb%82%9a%ec%8b%9c%20%ea%b0%9c%ec%9e%a5&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "빙어 얼음낚시 개장",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "어른 1만 원, 초등학생 5천 원이며 얼음낚시가 목적이라면 출발 전 결빙 상태부터 확인하세요. 개장일에 얼음 구멍으로 낚시할 수 있을까요? 얼음 위에서 낚싯줄을 내릴 수 있는 날은 저수지의 얼음 상태에 따라 달라져요. 양오낚시터에 전화할 때는 “오늘 얼음에 올라가 빙어낚시를 할 수 있나요?”라고 물어보세요. 아이에게 얼음썰매를 약속했다면 썰매장 운영... ",
-   "url": "https://blog.naver.com/trip_our/224528048170",
-   "engine": "naver_web",
-   "query": "얼음낚시터 개장 저수지",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "꽁꽁 얼어붙은 강과 저수지 위에서 작은 얼음구멍을 통해 산천어, 송어, 빙어를 낚는 얼음낚시 시즌입니다. 얼음낚시는 전문적인 낚시 장비나 경험이 없어도 비교적 쉽게 즐길... 접속하여 얼음낚시 예약 안내를 확인합니다. 예약 낚시터와 현장 접수 낚시터의 운영 여부를 구분하여 원하는 날짜를 선택하면 됩니다. 주말에는 많은 방문객이 몰릴 수 있으므로... 새 창",
-   "url": "https://blog.naver.com/oil7455/224528281195",
-   "engine": "naver_web",
-   "query": "얼음낚시터 개장 저수지",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "모든 낚시터에 통하는 시간표는 아니에요. 1. 탁한 유료 저수지와 지하수터｜성호지에선 아침장이었어요... 실내 하우스｜개장 직후와 오후 3시 이후를 본 사례 낚시사랑 예담의 2026년 2월 6일 하우스 취재에선 실내가... 낚시터 강승률 사장·성제현 대표 발언 http://fishingseasons.co.kr/contents_view_detail.asp?b",
-   "url": "https://blog.naver.com/jjiorim/224528219283",
-   "engine": "naver_web",
-   "query": "얼음낚시터 개장 저수지",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "빙어낚시도 여기저기 많이 하는 것 같아요~ 인천 강화도에서 겨울철 가족 나들이 장소로 알려진 강화 양오빙어축제가 올해도 개장 소식을 알렸더라고요~ 꽁꽁 언 저수지에서 직접 빙어를 잡아보고 얼음썰매와 뜰채 체험까지 즐길 수 있어... 의자 대여는 3000원이에요.(의자 가져가면 안 되나요?ㅎㅎ) 강화 양오빙어축제 체험 빙어 얼음낚시 겨울 축제의 대표... 새",
-   "url": "https://cafe.naver.com/ungsangjang/889829?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVuZ3NhbmdqYW5nIiwiYXJ0aWNsZUlkIjo4ODk4MjksImlzc3VlZEF0IjoxNzk4MDIxMzc5NjE4fQ.eoFniva3zFfuSzZkr5NgPhvkKPtGvgyNpQFYcMyDjsA",
-   "engine": "naver_web",
-   "query": "얼음낚시터 개장 저수지",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "저는 겨울이 되면 얼음 위에 작은 구멍을 뚫고 낚싯대를 드리운 채 물고기를 기다리는 얼음낚시가 생각나요. 가족이나 친구들과 나란히 앉아 있다가 산천어나 송어가 낚싯줄에 걸리는... 얼음에 금이 가거나 물이 올라오는 모습을 발견했다면 즉시 낚시를 멈추고 안전요원의 안내에 따라 이동해야 해요. 얼음 두께를 직접 확인하려고 위험한 구역에 들어가거나 다른... 새",
-   "url": "https://blog.naver.com/seojooy55/224526096605",
-   "engine": "naver_all",
-   "query": "얼음낚시 취소 얼음 두께",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "특히 겨울철이나 찬 바람이 불 때, 손의 피부가 수분을 잃기 쉽습니다. 때때로 잦은 손 씻기나 세정제 사용 또한 피부의 유수분을 잃게 만들어 거스러미를 유발할 수 있습니다. 2. 환경적... 할로윈, 크리스마스와 같은 축제로 인해 일시적으로 손을 자주 사용하게 되면, 손가락 주변의 피부가 자극받고 손상될 확률이 높아집니다. 3. 영양 부족 필요한 영양소가 ",
-   "url": "https://blog.naver.com/scarablx47/224528293465",
-   "engine": "naver_blog",
-   "query": "영양 꽁꽁 겨울축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "벚꽃 축제도 했다는데 못 가봤지만 정말 사진 찍기 좋았을 듯 년수랑 같이 피티를 했는데 이때까지도 했구나 이 사진은 피티쌤이 적어준 기구 이름들! 이번에 운동을 아주 잘 배워서... 함께 토마토 맥주를 먹는 년수 이때 셋로그도 유행이었다 영양사3+탈영양사1 셋로그 차이봐ㅜ 이때부터 지금까지 탈영하고 싶다는 생각은 변함이 없음 꼭 성공해야지 탈영 마지막은 출",
-   "url": "https://blog.naver.com/wls6507/224528276011",
-   "engine": "naver_blog",
-   "query": "영양 꽁꽁 겨울축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "영양·주의할 점 10. 구룡포 과메기 야채세트 정보 11. FAQ ⚡ 1. 3초 요약 질문 답 과메기가 뭐야? 꽁치·청어를 겨울 바닷바람에 얼렸다 녹였다 반복해 말린 것 원조는? 청어 (꽁치는 청어 대체로 시작) 초보는? 꽁치 과메기 (담백, 비린 맛 적음) 제철은? 11월~1월 초가 가장 맛있고, 피크는 12~1월 대표 산지? 포항 구룡포 (포항이 전국 ",
-   "url": "https://blog.naver.com/fatcatlibrary/224528121148",
-   "engine": "naver_blog",
-   "query": "영양 꽁꽁 겨울축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
-  },
-  {
-   "title": "대표 메뉴 및 등대정식 가격 • 등대정식 : 1인 35,000원 • 굴찜 : 50,000원 • 굴구이 : 55,000원 • 굴전 : 20,000원 • 굴튀김 : 20,000원 • 굴무침 : 25,000원 • 돌솥영양굴밥 : 13,000원... 등대정식 #천북굴단지등대굴집 #보령맛집 #보령굴맛집 #천북맛집 #충남맛집 #굴찜맛집 #굴구이 #굴튀김 #굴무침 #굴",
-   "url": "https://blog.naver.com/bini_life_story/224528183842",
-   "engine": "naver_blog",
-   "query": "영양 꽁꽁 겨울축제",
-   "first_seen": "2026-12-23T19:07:55+09:00"
   }
  ],
  "errors": [
-  "daum_news '서산 겨울 테마파크 빙어': <urlopen error timed out>",
-  "daum_blog '빙어축제 결빙 연기': <urlopen error timed out>",
-  "daum_news '안동 암산얼음축제': <urlopen error timed out>",
-  "daum_news '청양 알프스마을 얼음분수축제': <urlopen error timed out>",
-  "daum_blog '포천 동장군축제': <urlopen error timed out>",
-  "daum_cafe '얼음낚시터 개장 저수지': <urlopen error timed out>",
-  "daum_web '빙어낚시 어린이 가족': <urlopen error timed out>",
-  "daum_blog '얼음낚시 축제 개막': <urlopen error timed out>",
-  "daum_blog '빙어낚시 어린이 가족': <urlopen error timed out>",
-  "daum_web '안동 암산얼음축제': <urlopen error timed out>",
-  "daum_web '영양 꽁꽁 겨울축제': <urlopen error timed out>",
-  "daum_blog '빙어낚시 축제': <urlopen error timed out>",
-  "daum_news '홍천강 꽁꽁축제': <urlopen error timed out>",
-  "daum_news '강화 양오 빙어축제': <urlopen error timed out>",
-  "daum_cafe '빙어 얼음낚시 체험 마을': <urlopen error timed out>",
-  "daum_news '인제 빙어축제': <urlopen error timed out>",
   "daum_cafe '포천 동장군축제': <urlopen error timed out>",
-  "daum_news '빙어 얼음낚시 체험 마을': <urlopen error timed out>",
-  "daum_news '빙어낚시 어린이 가족': <urlopen error timed out>",
+  "daum_news '강화 양오 빙어축제': <urlopen error timed out>",
+  "daum_cafe '안성 동막골 빙어축제': <urlopen error timed out>",
+  "daum_web '서산 겨울 테마파크 빙어': <urlopen error timed out>",
+  "daum_cafe '빙어낚시 어린이 가족': <urlopen error timed out>",
+  "daum_news '빙어낚시 축제': <urlopen error timed out>",
   "daum_news '얼음낚시 취소 얼음 두께': <urlopen error timed out>",
-  "daum_web '빙어낚시 축제': <urlopen error timed out>",
   "daum_web '빙어 얼음낚시 개장': <urlopen error timed out>",
-  "daum_cafe '서산 겨울 테마파크 빙어': <urlopen error timed out>",
-  "daum_blog '평창 송어축제': <urlopen error timed out>",
-  "daum_cafe '인제 빙어축제': <urlopen error timed out>",
-  "daum_web '빙어 얼음낚시 체험 마을': <urlopen error timed out>",
-  "daum_web '얼음낚시 축제 개막': <urlopen error timed out>",
-  "daum_cafe '화천 산천어축제 얼음낚시': <urlopen error timed out>",
-  "daum_web '빙어축제 결빙 연기': <urlopen error timed out>",
-  "daum_cafe '평창 송어축제': <urlopen error timed out>"
+  "daum_cafe '청양 알프스마을 얼음분수축제': <urlopen error timed out>",
+  "daum_web '얼음낚시터 개장 저수지': <urlopen error timed out>",
+  "daum_cafe '빙어 얼음낚시 개장': <urlopen error timed out>",
+  "daum_cafe '얼음낚시 취소 얼음 두께': <urlopen error timed out>",
+  "daum_web '얼음낚시 취소 얼음 두께': <urlopen error timed out>",
+  "daum_blog '서산 겨울 테마파크 빙어': <urlopen error timed out>",
+  "daum_news '빙어축제 결빙 연기': <urlopen error timed out>",
+  "daum_web '강화 양오 빙어축제': <urlopen error timed out>",
+  "daum_news '포천 동장군축제': <urlopen error timed out>",
+  "daum_cafe '강화 양오 빙어축제': <urlopen error timed out>",
+  "daum_news '청양 알프스마을 얼음분수축제': <urlopen error timed out>",
+  "daum_blog '빙어축제 결빙 연기': <urlopen error timed out>"
  ],
- "skipped_for_time": 60
+ "skipped_for_time": 87
 }
