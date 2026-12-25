@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T03:29:41+09:00",
+ "updated": "2026-12-26T04:07:53+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 4,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "서울경찰청 교통정보센터(SPATIC) 「12월 24일 (목) 행사 및 집회」·「12월 24일 (목) 서울시내 도로공사」(07:45·07:48 게시) · SPATIC 오늘 '행사 및 집회'에는 ① 08:00~18:00 국립고궁박물관 남측↔청와대 사랑채 동측 건너편(인도, 행진 1.6km) ② 12:40~13:00 한국은행 앞(1개차로) ③ 14:00~14:5",
@@ -20300,12 +20300,11 @@
   }
  ],
  "errors": [
-  "gnews 'site:aircanada.com ICN DEN June 2027 sale': HTTP Error 429: Too Many Requests",
-  "gnews '에어프레미아 신한카드 할인 이벤트': HTTP Error 429: Too Many Requests",
-  "gnews '델타항공 프로모션 코드 한국': HTTP Error 503: Service Unavailable",
-  "gnews 'Air Canada promo code Seoul': HTTP Error 503: Service Unavailable",
-  "gnews '에어캐나다 프로모션 코드': HTTP Error 503: Service Unavailable",
-  "gnews '유나이티드항공 할인코드 인천': HTTP Error 503: Service Unavailable"
+  "gnews '에어캐나다 카드 할인 이벤트 현대카드 신한카드 삼성카드': HTTP Error 503: Service Unavailable",
+  "gnews '아시아나 인기 노선 특가 탑승기간': HTTP Error 503: Service Unavailable",
+  "gnews '파라타항공 미주 프로모션': HTTP Error 503: Service Unavailable",
+  "gnews '에어프레미아 신한카드 할인 이벤트': HTTP Error 503: Service Unavailable",
+  "gnews '에어캐나다 한국 출발 미국 할인코드 2027 6월': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
