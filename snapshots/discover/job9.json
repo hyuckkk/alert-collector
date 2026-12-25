@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T09:41:27+09:00",
+ "updated": "2026-12-25T10:32:35+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 3,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "우리나라의 수자원 시설 ·······················88 • 우리나라의 하천 • 권역별 현황 및 특성 • 하천 유량변동계수 비교 • 세계의 댐, 총 저수 용량 순서(베스트 10) • 우리나라의 댐 현황 • 다목적댐 현황 • 건설중인 댐 현황 • 기존댐 재개발 • 다기능보 현황 • 청정 에너지원으로서의 수력발전 • 다목적댐 건설의 필요성... 새",
@@ -2560,8 +2560,6 @@
    "first_seen": "2026-12-18T10:54:48+09:00"
   }
  ],
- "errors": [
-  "gnews 'site:kwater.or.kr 대청댐 수문 개방': HTTP Error 503: Service Unavailable"
- ],
- "skipped_for_time": 8
+ "errors": [],
+ "skipped_for_time": 4
 }
