@@ -3921,9 +3921,82 @@
   "render": true,
   "note": "세종시교육청평생교육원(이도마루) 행사·공연 목록 — 무료 가족 공연·전시 (JOB10) | 2026-12-23 추가"
  },
- {"id": "blog-happy-yc-224528363395", "url": "https://m.blog.naver.com/happy-yc/224528363395", "note": "JOB10 유성구청소년수련관 어반스케치 전시회 기간·장소·관람 대상 확인용", "render": true},
- {"id": "blog-hamkke-224516920302", "url": "https://m.blog.naver.com/hamkke_walk_mom/224516920302", "note": "JOB7 국립부산과학관 천문우주 가족캠프(2027년 1월) 일정·참가비·접수 상태 확인용", "render": true},
- {"id": "sciport-camp-list", "url": "https://www.sciport.or.kr/kor/CMS/EduMgr/CampList.do?mCode=MN194", "note": "JOB7 국립부산과학관 가족과학캠프 목록 — 월별 모집 공지·접수 시작·잔여 확인(2월분 1/7 공지·1/14 14시 접수 예정) | 2026-12-25 추가", "render": true},
- {"id": "chungbuk-picturebook-view-103", "url": "https://picturebookgarden1937.chungbuk.go.kr/home/sub.php?menukey=3729&mod=view&no=103&listCnt=20", "note": "JOB7 그림책정원1937 프로그램 상세(no=103, 목록 links.json 첫 항목 — 주말 가족 종이의 마법정원 1~2월 회차 추정) 요일·시각·신청 인원 확인용 | 2026-12-25 추가"},
- {"id": "epost-shopping-blog-rss", "url": "https://rss.blog.naver.com/wcgsp.xml", "note": "우체국쇼핑 공식 블로그 RSS — 수산대전 차수 쿠폰·연말 할인전 공지가 먼저 게시됨 (JOB8) | 2026-12-24 추가"}
+ {
+  "id": "blog-happy-yc-224528363395",
+  "url": "https://m.blog.naver.com/happy-yc/224528363395",
+  "note": "JOB10 유성구청소년수련관 어반스케치 전시회 기간·장소·관람 대상 확인용",
+  "render": true
+ },
+ {
+  "id": "blog-hamkke-224516920302",
+  "url": "https://m.blog.naver.com/hamkke_walk_mom/224516920302",
+  "note": "JOB7 국립부산과학관 천문우주 가족캠프(2027년 1월) 일정·참가비·접수 상태 확인용",
+  "render": true
+ },
+ {
+  "id": "sciport-camp-list",
+  "url": "https://www.sciport.or.kr/kor/CMS/EduMgr/CampList.do?mCode=MN194",
+  "note": "JOB7 국립부산과학관 가족과학캠프 목록 — 월별 모집 공지·접수 시작·잔여 확인(2월분 1/7 공지·1/14 14시 접수 예정) | 2026-12-25 추가",
+  "render": true
+ },
+ {
+  "id": "chungbuk-picturebook-view-103",
+  "url": "https://picturebookgarden1937.chungbuk.go.kr/home/sub.php?menukey=3729&mod=view&no=103&listCnt=20",
+  "note": "JOB7 그림책정원1937 프로그램 상세(no=103, 목록 links.json 첫 항목 — 주말 가족 종이의 마법정원 1~2월 회차 추정) 요일·시각·신청 인원 확인용 | 2026-12-25 추가"
+ },
+ {
+  "id": "epost-shopping-blog-rss",
+  "url": "https://rss.blog.naver.com/wcgsp.xml",
+  "note": "우체국쇼핑 공식 블로그 RSS — 수산대전 차수 쿠폰·연말 할인전 공지가 먼저 게시됨 (JOB8) | 2026-12-24 추가"
+ },
+ {
+  "id": "origindoor-blog-rss",
+  "url": "https://rss.blog.naver.com/origindoor_.xml",
+  "note": "JOB3 김포 오리진도어 공연장 공식 블로그 RSS — 브랜든 최 1/23 공연 예매처·연령 확인"
+ },
+ {
+  "id": "leis-tide-boryeong-2027-02",
+  "url": "https://www.badatime.com/127/daily/2027-02-01",
+  "note": "JOB18 갯벌 물때 보령(127) 월간 물때표. 세션 네트워크 차단 대비 스냅샷 수집."
+ },
+ {
+  "id": "leis-tide-jebudo-2027-02",
+  "url": "https://www.badatime.com/150/daily/2027-02-01",
+  "note": "JOB18 갯벌 물때 제부도(화성)(150) 월간 물때표. 지점번호는 메뉴 순서 대응값 — 스냅샷 머리글 지점명으로 확인. 세션에서 badatime 차단이라 스냅샷 수집."
+ },
+ {
+  "id": "leis-tide-yeongheungdo-2027-02",
+  "url": "https://www.badatime.com/151/daily/2027-02-01",
+  "note": "JOB18 갯벌 물때 영흥도(옹진)(151) 월간 물때표. 지점번호는 메뉴 순서 대응값 — 스냅샷 머리글 지점명으로 확인. 세션에서 badatime 차단이라 스냅샷 수집."
+ },
+ {
+  "id": "leis-tide-bunori-2027-02",
+  "url": "https://www.badatime.com/604/daily/2027-02-01",
+  "note": "JOB18 갯벌 물때 분오리항(강화 동막 인근)(604) 월간 물때표. 지점번호는 메뉴 순서 대응값 — 스냅샷 머리글 지점명으로 확인. 세션에서 badatime 차단이라 스냅샷 수집."
+ },
+ {
+  "id": "leis-tide-gunsan-2027-02",
+  "url": "https://www.badatime.com/120/daily/2027-02-01",
+  "note": "JOB18 갯벌 물때 군산(변산·하섬 쪽 참고)(120) 월간 물때표. 지점번호는 메뉴 순서 대응값 — 스냅샷 머리글 지점명으로 확인. 세션에서 badatime 차단이라 스냅샷 수집."
+ },
+ {
+  "id": "leis-tide-anheung-2027-02",
+  "url": "https://www.badatime.com/132/daily/2027-02-01",
+  "note": "JOB18 갯벌 물때 안흥신진도(태안)(132) 월간 물때표. 지점번호는 메뉴 순서 대응값 — 스냅샷 머리글 지점명으로 확인. 세션에서 badatime 차단이라 스냅샷 수집."
+ },
+ {
+  "id": "leis-tide-gusipo-2027-02",
+  "url": "https://www.badatime.com/343/daily/2027-02-01",
+  "note": "JOB18 갯벌 물때 구시포항(고창)(343) 월간 물때표. 지점번호는 메뉴 순서 대응값 — 스냅샷 머리글 지점명으로 확인. 세션에서 badatime 차단이라 스냅샷 수집."
+ },
+ {
+  "id": "leis-tide-holtong-2027-02",
+  "url": "https://www.badatime.com/335/daily/2027-02-01",
+  "note": "JOB18 갯벌 물때 홀통(무안)(335) 월간 물때표. 지점번호는 메뉴 순서 대응값 — 스냅샷 머리글 지점명으로 확인. 세션에서 badatime 차단이라 스냅샷 수집."
+ },
+ {
+  "id": "leis-tide-jeungdo-2027-02",
+  "url": "https://www.badatime.com/336/daily/2027-02-01",
+  "note": "JOB18 갯벌 물때 증도(신안)(336) 월간 물때표. 지점번호는 메뉴 순서 대응값 — 스냅샷 머리글 지점명으로 확인. 세션에서 badatime 차단이라 스냅샷 수집."
+ }
 ]
