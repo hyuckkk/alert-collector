@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T18:07:54+09:00",
+ "updated": "2026-12-25T19:07:54+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 2,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "그대로 방류·역류하게 됨. 도심지의 아스팔트·시멘트 등 불투수면 비율 확대는 빗물의 자연 침투를 차단하고 배수계통으로의... 1.2 강우 패턴 변화와 침수 피해의 정량적 추이 기후변화에 따른 강우량 상승과 재난 피해 규모의 팽창은 국내외 통계에서 뚜렷하게... 공기주입식 댐, 자동 수문 관망 내 여유 저장·이송 용량을 실시간 파악해 유량을 분산·최적화 기존",
@@ -2621,17 +2621,10 @@
    "engine": "naver_all",
    "query": "대청댐 여수로 방류 예정 변경 취소",
    "first_seen": "2026-12-18T20:07:56+09:00"
-  },
-  {
-   "title": "특보 지점좌안우안주의보장수군(운곡교)4.9852.5무주군(취수장)8.6894.0금산군(제원대교)10.427.65.0새 창 열림",
-   "url": "https://www.geumriver.go.kr/html/flood/floodPopup.jsp",
-   "engine": "naver_all",
-   "query": "대청댐 수문",
-   "first_seen": "2026-12-18T19:07:53+09:00"
   }
  ],
  "errors": [
-  "gnews 'site:geumriver.go.kr 대청댐 방류 승인': HTTP Error 503: Service Unavailable"
+  "gnews 'site:geumriver.go.kr 대청댐 방류 승인': HTTP Error 429: Too Many Requests"
  ],
  "skipped_for_time": 6
 }
