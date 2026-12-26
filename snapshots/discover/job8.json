@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-26T15:07:55+09:00",
+ "updated": "2026-12-26T16:07:56+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 4,
+ "new_this_run": 2,
  "hits": [
+  {
+   "title": "참여 업체별 행사 일정과 세부 할인 품목은 대한민국 수산대전 공식 누리집에 모여 있습니다. 업체마다 기간을 나눠 차수로 진행하는 곳도 있어서, 장 보러 가기 전에 한 번 보고... 앱에서 수산대전 표시가 있는 국산 상품을 담아 결제합니다 온라인몰은 행사 상품 페이지에 쿠폰이나 할인가가 따로 붙는 경우가 많습니다. 쿠폰을 받아야 할인이 들어가는 곳도 있으니.",
+   "url": "https://blog.naver.com/byheesoe/224480241910",
+   "engine": "naver_web",
+   "query": "수산대전 온라인몰 차수 쿠폰",
+   "first_seen": "2026-12-26T16:07:56+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/082/0001365207?sid=101",
+   "engine": "naver_web",
+   "query": "수산대전 온라인몰 차수 쿠폰",
+   "first_seen": "2026-12-26T16:07:56+09:00"
+  },
   {
    "title": "민생회복 소비쿠폰 또 지급할까…민생지원금 검색 급증, 2027년 지원 정책은 - 톱스타뉴스",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JTVZaZjFwQ0lHMk1Ud0J2TUtQRnNfRnBPYXpKeUl0WlZfaURPSC1QdFctZlZtMlU0Q2lkRl9FWlR4ZXM2aFBuOFBtWW9VOUlqdk5NMDlwYXVwbXNTNlJlYnRPaW5WOE85M0E1VkNFeVlzQQ?oc=5",
@@ -21072,15 +21086,24 @@
   }
  ],
  "errors": [
-  "gnews '우체국쇼핑 수산대전 할인쿠폰': HTTP Error 503: Service Unavailable",
-  "gnews '수산대전 오아시스 컬리 쿠팡 쿠폰 기간': HTTP Error 503: Service Unavailable",
+  "gnews '제로페이 수산 이벤트': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전 연말 굴 숭어 할인': HTTP Error 503: Service Unavailable",
+  "gnews '수산물 소비촉진 이벤트 응모': HTTP Error 503: Service Unavailable",
   "gnews '디지털 온누리 특별할인 캐시백 한도': HTTP Error 503: Service Unavailable",
-  "gnews '온라인몰 농할쿠폰 농축산물 20% 할인 기간': HTTP Error 503: Service Unavailable",
-  "gnews '수산대전 참여 온라인몰 할인쿠폰 주차': HTTP Error 503: Service Unavailable",
+  "gnews '수산대전 고등어 마른김 특별전': HTTP Error 503: Service Unavailable",
+  "gnews '김장철 수산물 온누리상품권 환급 전통시장': HTTP Error 503: Service Unavailable",
+  "gnews 'site:fsale.kr 환급 참여시장': HTTP Error 503: Service Unavailable",
+  "gnews '설맞이 수산물 온누리상품권 환급 2027': HTTP Error 503: Service Unavailable",
   "gnews '온누리상품권 할인율': HTTP Error 503: Service Unavailable",
+  "gnews '전통시장 수산물 환급': HTTP Error 429: Too Many Requests",
+  "gnews '우체국쇼핑 주년 감사 이벤트 쿠폰': HTTP Error 503: Service Unavailable",
+  "gnews '온라인몰 농할쿠폰 농축산물 20% 할인 기간': HTTP Error 503: Service Unavailable",
+  "gnews '농할 할인 연장 온라인몰': HTTP Error 503: Service Unavailable",
   "gnews '수산대전 참여 쇼핑몰 기획전 시작': HTTP Error 503: Service Unavailable",
-  "gnews '우체국쇼핑 농할 20% 할인': HTTP Error 503: Service Unavailable",
-  "gnews 'site:fsale.kr 환급 참여시장': HTTP Error 503: Service Unavailable"
+  "gnews '수산대전 오아시스 컬리 쿠팡 쿠폰 기간': HTTP Error 503: Service Unavailable",
+  "gnews '온누리상품권 페이백 재가동 군': HTTP Error 503: Service Unavailable",
+  "gnews '11월 수산물 온누리상품권 환급행사 시장': HTTP Error 503: Service Unavailable",
+  "gnews '대형마트 수산대전 연장 행사 12월': HTTP Error 503: Service Unavailable"
  ],
  "skipped_for_time": 0
 }
