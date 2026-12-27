@@ -1,58 +1,41 @@
-[nol-product-26018033] rendered 1751 chars CHANGED
-[sje-life-program-list] rendered 8342 chars CHANGED
-[blog-happy-yc-224528363395] rendered 11173 chars CHANGED
-[blog-hamkke-224516920302] rendered 13085 chars CHANGED
-[woosongart-schedule] rendered 599 chars CHANGED
-[kopis-daejeon-kids] rendered 31449 chars same
-[pyoungsong-event-piglets] rendered 484 chars same
-[pyoungsong-event-sandmagic] rendered 498 chars same
-[pyoungsong-event-stonesoup] rendered 335 chars same
-[donghae-dhdmo-program] rendered 275 chars same
-[nol-notice-10111] rendered 10691 chars CHANGED
-[naver-entertain-018-0006379428] rendered 45493 chars CHANGED
-[interpark-artist-leejuck] rendered 10133 chars CHANGED
-[mokwon-general-notice] rendered 819 chars same
-[templestay-main] rendered 2620 chars CHANGED
-[hwadong-main] rendered 9210 chars CHANGED
-[mokpo-harborfestival-main] rendered 8982 chars CHANGED
-[nol-product-26012487] rendered 1753 chars CHANGED
-[kopis-place-pyoungsong-small] rendered 9919 chars same
-[bok-press-list] rendered 720 chars CHANGED
-[blog-seogu-artfest-fringe-cvovz] rendered 5365 chars CHANGED
-[blog-seogu-artfest-blu2sky7] rendered 6459 chars CHANGED
-[kwater-realtime-sumun] rendered 315 chars CHANGED
-[cnu-jsh-schedule-178-2026-11] rendered 2384 chars CHANGED
-[hueandwork-busan-seogu-workation] rendered 9654 chars same
-[pyoungsong] rendered 870 chars same
-[pyeongtaek-main] rendered 21302 chars CHANGED
-[kwater-realtime-multidam] rendered 315 chars CHANGED
-[ticketlink-kids-cat-daejeon] RENDER ERROR Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
-[gongjeon-kids] rendered 594 chars CHANGED
-[navy-visit-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[mommom-sandmagic-a] rendered 95 chars CHANGED
+[visitkorea-travelmonth-local-all] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/local/all-common.do']' timed out after 75 seconds
+[visitkorea-travelmonth-benefit] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/benefit.do']' timed out after 75 seconds
+[foresttrip-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.navy.mil.kr/user/boardList.do?boardId=149&id=navy_030205000000", waiting until "domcontentloaded"
+  - navigating to "https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssList.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&nowPage=1", waiting until "domcontentloaded"
 
-[science-notice-list] rendered 2454 chars CHANGED
-[science-notice-50412] rendered 1814 chars CHANGED
-[seogu-event-list] rendered 2298 chars CHANGED
-[seogu-edu-list] rendered 2043 chars CHANGED
-[daejeon-its-board] rendered 3399 chars CHANGED
-[hanbat-library-culture] rendered 1903 chars CHANGED
-[chuncheon-festival-news-465019] rendered 7986 chars CHANGED
-[melon-artist-songsohee] rendered 2192 chars CHANGED
-[yctf-show] rendered 417 chars CHANGED
-[sejong-notice-science-concert] rendered 1029 chars CHANGED
-[sejong-notice-science-jiphyeonjeon] rendered 1184 chars CHANGED
-[sejong-notice-hangeul-firefly] rendered 1506 chars CHANGED
-[yangyang-cafe-balloon-15331-m] rendered 32064 chars CHANGED
-[hanbat-gongdong-science-form] rendered 711 chars CHANGED
-[daejeon-cafe-dodam-2801968] rendered 7182 chars CHANGED
-[cnu-jsh-schedule-178] rendered 1725 chars CHANGED
-[dmzforest-main] rendered 6274 chars CHANGED
-[sejong-notice-dance-free] rendered 1723 chars CHANGED
-[sejong-notice-family-magic-play] rendered 1928 chars CHANGED
-[melon-christmas-carol-212575] rendered 1837 chars CHANGED
-[woorisb-tok7-product] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[foresttrip-main] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://m.woorisavingsbank.com/product/deposite/view.do?prdSn=325", waiting until "domcontentloaded"
+  - navigating to "https://www.foresttrip.go.kr/main.do?hmpgId=FRIP", waiting until "domcontentloaded"
+
+[cwg-dmz-crane-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.cwg.go.kr/dmzmpt/selectBbsNttList.do?bbsNo=123&key=1242", waiting until "domcontentloaded"
+
+[sejong-notice-yeondong-storyfest] rendered 2179 chars CHANGED
+[djkids-main] rendered 1888 chars CHANGED
+[djkids-program-notice] rendered 1215 chars CHANGED
+[kaist-orchestra-appassionato-booking] rendered 187 chars CHANGED
+[naver-blog-kaist-chorus-39th] rendered 10910 chars CHANGED
+[dmak-main] rendered 533 chars CHANGED
+[vol-djv1365-notice] rendered 1440 chars CHANGED
+[vol-djv1365-notice-411] rendered 673 chars CHANGED
+[yes24-perf-61477] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://ticket.yes24.com/Perf/61477", waiting until "domcontentloaded"
+
+[asiana-event-popular-routes] rendered 107078 chars CHANGED
+[sejong-upcycle-allprogram] rendered 1150 chars CHANGED
+[nol-product-26003896] rendered 1712 chars CHANGED
+[sejong-council-minutes-latest] rendered 1431 chars CHANGED
+[jangdae-youthhouse-program] rendered 829 chars CHANGED
+[djto-expo-notice] rendered 1760 chars CHANGED
+[dcaf-board-374] rendered 1037 chars CHANGED
+[sje-edu-culture-programs] rendered 9539 chars CHANGED
+[mommom-sandmagic-b] rendered 95 chars CHANGED
+[sejong-notice-imnansu-play] rendered 881 chars CHANGED
+[icheon-ricefestival-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.ricefestival.or.kr/program/program.php?sp=schedule", waiting until "domcontentloaded"
 
