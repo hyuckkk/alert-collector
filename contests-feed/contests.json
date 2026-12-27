@@ -18123,7 +18123,7 @@
    "listed": 115,
    "name": "콘테스트코리아",
    "ok": true,
-   "secs": 68,
+   "secs": 51,
    "source": "contestkorea"
   },
   {
@@ -18139,7 +18139,7 @@
    "listed": 293,
    "name": "국악신문 경연 공고",
    "ok": true,
-   "secs": 8,
+   "secs": 10,
    "source": "kukak21"
   },
   {
@@ -18155,7 +18155,7 @@
    "listed": 35,
    "name": "세종시청 공지",
    "ok": true,
-   "secs": 17,
+   "secs": 18,
    "source": "sejong_notice"
   },
   {
@@ -18197,7 +18197,7 @@
    "listed": 11,
    "name": "대전교육청 보도자료",
    "ok": true,
-   "secs": 18,
+   "secs": 17,
    "source": "dje_press"
   },
   {
@@ -18213,7 +18213,7 @@
    "listed": 5,
    "name": "동명중 공지(대전 초등 음악 콩쿠르)",
    "ok": true,
-   "secs": 2,
+   "secs": 1,
    "source": "dongmyung"
   },
   {
@@ -18221,16 +18221,15 @@
    "listed": 11,
    "name": "대전소방본부 공지",
    "ok": true,
-   "secs": 4,
+   "secs": 169,
    "source": "dj_fire"
   },
   {
    "count": 0,
-   "listed": 17,
+   "listed": 0,
    "name": "대전시 보도자료",
-   "note": "목록은 읽었지만 대전·세종 대회 없음",
-   "ok": true,
-   "secs": 14,
+   "note": "목록을 못 읽음: HTTPSConnectionPool(host='www.daejeon.go.kr', port=443): Read timed out. (read t",
+   "ok": false,
    "source": "dj_press"
   },
   {
@@ -18287,7 +18286,7 @@
    "name": "대전예술의전당 오디션",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 1,
+   "secs": 4,
    "source": "djac_audition"
   },
   {
@@ -18348,11 +18347,11 @@
    "source": "dllc"
   },
   {
-   "count": 3,
-   "listed": 8,
+   "count": 0,
+   "listed": 0,
    "name": "대전시립연정국악원 공연 달력",
-   "ok": true,
-   "secs": 19,
+   "note": "목록을 못 읽음: HTTPSConnectionPool(host='www.daejeon.go.kr', port=443): Read timed out. (read t",
+   "ok": false,
    "source": "kmusic"
   },
   {
@@ -18376,7 +18375,7 @@
    "listed": 15,
    "name": "중구·동구·대덕 문화원 행사 달력",
    "ok": true,
-   "secs": 37,
+   "secs": 77,
    "source": "cc_centers"
   },
   {
@@ -18384,7 +18383,7 @@
    "listed": 3,
    "name": "세종 비오케이아트센터",
    "ok": true,
-   "secs": 5,
+   "secs": 4,
    "source": "bok"
   },
   {
@@ -18412,11 +18411,11 @@
    "source": "cnu_hall"
   },
   {
-   "count": 2,
-   "listed": 9,
+   "count": 0,
+   "listed": 0,
    "name": "대전시립미술관 소식",
-   "ok": true,
-   "secs": 3,
+   "note": "목록을 못 읽음: HTTPSConnectionPool(host='www.daejeon.go.kr', port=443): Read timed out. (read t",
+   "ok": false,
    "source": "dma"
   },
   {
@@ -18432,7 +18431,7 @@
    "listed": 18,
    "name": "문화원 공지(중구·동구·대덕·서구·유성)",
    "ok": true,
-   "secs": 7,
+   "secs": 24,
    "source": "cc_notices"
   },
   {
@@ -18515,11 +18514,10 @@
   },
   {
    "count": 0,
-   "listed": 2,
+   "listed": 0,
    "name": "대전시 시정소식",
-   "note": "목록은 읽었지만 대전·세종 대회 없음",
-   "ok": true,
-   "secs": 4,
+   "note": "목록을 못 읽음: HTTPSConnectionPool(host='www.daejeon.go.kr', port=443): Read timed out. (read t",
+   "ok": false,
    "source": "dj_news"
   },
   {
@@ -18528,7 +18526,7 @@
    "name": "위비티(어린이)",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 5,
+   "secs": 6,
    "source": "wevity"
   },
   {
@@ -18544,9 +18542,9 @@
    "listed": 40,
    "name": "금강일보 기사",
    "ok": true,
-   "secs": 7,
+   "secs": 6,
    "source": "ggilbo"
   }
  ],
- "updated": "2026-12-27T17:47:05+09:00"
+ "updated": "2026-12-28T05:47:05+09:00"
 }
