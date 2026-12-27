@@ -1,68 +1,45 @@
-[aircanada-kr-kbcard] rendered 26347 chars CHANGED
-[kmusic-calendar-year] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[kmusic-calendar-year] rendered 6377 chars CHANGED
+[khs-eventinfo] rendered 1144 chars CHANGED
+[djac-perf-5690] rendered 3516 chars CHANGED
+[aircanada-kr-moretotravel] rendered 3437 chars CHANGED
+[nol-product-magickids-daejeon] rendered 2479 chars CHANGED
+[nol-product-bubblemagic-daejeon] rendered 2005 chars CHANGED
+[ticketlink-product-65585] rendered 284297 chars CHANGED
+[yes24-perf-60278] rendered 198 chars CHANGED
+[chuncheon-notice-announcement] rendered 10415 chars CHANGED
+[chuncheon-notice-announcement-76219] rendered 8897 chars CHANGED
+[kopis-pf302030] rendered 7840 chars same
+[blog-gotaekmusicfesta-224428285877] rendered 2910 chars CHANGED
+[blog-gotaekmusicfesta-224426135103] rendered 3636 chars CHANGED
+[vol-djv1365-main] rendered 5260 chars CHANGED
+[leis-cycling-kcf] rendered 2205 chars CHANGED
+[sje-life-events] rendered 43747 chars CHANGED
+[oasis-fsale-coupon] rendered 6344 chars CHANGED
+[nol-product-christmas-film-carol-festa-daejeon] rendered 5585 chars CHANGED
+[nol-product-stagem-christmas-carol-daejeon] rendered 1857 chars CHANGED
+[nol-product-lab-concert-daejeon] rendered 5273 chars CHANGED
+[djac-performance-2026-12-p2] rendered 6295 chars CHANGED
+[nol-product-melon-disney-ghibli-christmas-daejeon] rendered 4330 chars CHANGED
+[usmint-product-schedule-2026] rendered 160 chars CHANGED
+[djbea-biz-pbnc] rendered 2233 chars CHANGED
+[chungbuk-picturebookgarden-programs] rendered 1471 chars CHANGED
+[koreanair-promo-2610prg] rendered 53490 chars CHANGED
+[koreanair-promo-list] rendered 58615 chars CHANGED
+[ticketlink-product-64315] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/product/64315']' timed out after 75 seconds
+[naver-cafe-everandon-main] rendered 495 chars CHANGED
+[naver-cafe-everandon-252] rendered 2777 chars CHANGED
+[naver-cafe-everandon-251] rendered 2831 chars CHANGED
+[jeonju-board-jeollagamyeong] rendered 1839 chars CHANGED
+[onsejong-localo-main] rendered 2512 chars CHANGED
+[onsejong-localo-family] rendered 154 chars CHANGED
+[perthmint-upcoming-releases] rendered 8807 chars CHANGED
+[sooperang-event-board] rendered 1413 chars CHANGED
+[ticketlink-product-64605] rendered 226679 chars CHANGED
+[sslib-sanseong-notice] rendered 1329 chars CHANGED
+[nmcik-reserve-main] rendered 2584 chars CHANGED
+[cheongju-ticket-exprn-key62] rendered 2792 chars CHANGED
+[cheongju-ticket-exprn-key10-svc02] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=10&searchSvcTyCd=EXPSVC02
 Call log:
-  - navigating to "https://www.daejeon.go.kr/kmusic/kmsPublicPerformanceCalendarYList.do?menuSeq=5309", waiting until "domcontentloaded"
+  - navigating to "https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=10&searchSvcTyCd=EXPSVC02", waiting until "domcontentloaded"
 
-[kopis-pf297232] rendered 7859 chars same
-[dgdr-festival] rendered 203 chars CHANGED
-[blog-gotaekmusicfesta-224426168539] rendered 2670 chars CHANGED
-[ysfesta-main] rendered 133 chars CHANGED
-[khs-main] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.khs.go.kr/", waiting until "domcontentloaded"
-
-[khs-eventinfo] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.khs.go.kr/eventInfo/index.do", waiting until "domcontentloaded"
-
-[oworld-notice-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.oworld.kr/newkfsweb/kfi/kfs/linkage/selectDccoLinkageList.do?mn=KFS_34_01_09_01", waiting until "domcontentloaded"
-
-[nol-product-your-name-film-concert-daejeon-2027] rendered 118 chars CHANGED
-[nol-product-mianhae-appa-daejeon-2027] rendered 118 chars CHANGED
-[hwaseong-hac-main] rendered 1337 chars same
-[miraeasset-kids-economic-class] rendered 102 chars same
-[aircanada-kr-flights-from-korea] rendered 24563 chars CHANGED
-[sslib-sanseong-lecture] rendered 1920 chars CHANGED
-[daejeoni-parent-edu-list] rendered 3189 chars CHANGED
-[ktostay-special-disaster-stay] rendered 212 chars CHANGED
-[kspo-svoucher-notice] rendered 1914 chars CHANGED
-[epost-fsale-coupon] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://mall.epost.go.kr/fo/display/plnbefDspyNewView.do?plnbefId=10027894", waiting until "domcontentloaded"
-
-[sejong-notice-gogohak-festa] rendered 1268 chars CHANGED
-[sejong-notice-gogohak-festa-alt] rendered 1268 chars CHANGED
-[kopis-perf-kids-circus-daejeon-2027] rendered 7787 chars same
-[kaist-orchestra-booking-vercel] rendered 4559 chars CHANGED
-[kywa-camp-reservation-list] rendered 3690 chars same
-[blog-mandoodad-224482518648] rendered 3919 chars CHANGED
-[dosol-youth-program] rendered 1797 chars same
-[galma-youth-program] RENDER ERROR rendered but too little text (76 chars)
-[sejong-math-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://edu.sje.go.kr/math/home/experienceList.do?menu_cd=000018", waiting until "domcontentloaded"
-
-[leis-spectator-wrestling-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://result.sports.or.kr/WR/INF001.do", waiting until "domcontentloaded"
-
-[leis-spectator-jujitsu-domestic] rendered 1527 chars CHANGED
-[mintarchive-komsco-shop-renewal-1214] rendered 2859 chars CHANGED
-[daedeok-ansanlib-learning-board] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?mnucd=MENU0400041", waiting until "domcontentloaded"
-
-[daedeok-ansanlib-winter-special-10605] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?bmode=detail&mnucd=MENU0400041&nttId=10605", waiting until "domcontentloaded"
-
-[daedeok-ansanlib-lecture-list-lib] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://lib.daedeok.go.kr/ansanlib/contents/learning/lib/02/lib.02.001.motion?mnucd=MENU0400030", waiting until "domcontentloaded"
-
-[djac-perf-5690] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5690", waiting until "domcontentloaded"
-
+[wegive-event-801-daejeon-seogu] rendered 5452 chars CHANGED
