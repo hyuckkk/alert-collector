@@ -1,54 +1,66 @@
-[yes24-perf-61477] rendered 198 chars CHANGED
-[asiana-event-popular-routes] rendered 139352 chars CHANGED
-[sejong-upcycle-allprogram] rendered 1150 chars CHANGED
-[nol-product-26003896] rendered 1712 chars CHANGED
-[sejong-council-minutes-latest] rendered 1431 chars CHANGED
-[jangdae-youthhouse-program] rendered 829 chars CHANGED
-[djto-expo-notice] rendered 1760 chars CHANGED
-[dcaf-board-374] rendered 1037 chars CHANGED
-[oworld-notice] rendered 1707 chars CHANGED
-[woosongart-schedule] rendered 599 chars CHANGED
-[pyeongtaek-main] rendered 21302 chars CHANGED
-[kopis-daejeon-kids] rendered 31449 chars CHANGED
-[seogu-event-list] rendered 2298 chars CHANGED
-[seogu-edu-list] rendered 2043 chars CHANGED
-[daejeon-its-board] rendered 3399 chars CHANGED
-[hanbat-library-culture] rendered 1903 chars CHANGED
-[chuncheon-festival-news-465019] rendered 7986 chars CHANGED
-[pyoungsong-event-piglets] rendered 484 chars same
-[pyoungsong-event-sandmagic] rendered 498 chars same
-[pyoungsong-event-stonesoup] rendered 335 chars same
-[donghae-dhdmo-program] rendered 275 chars same
-[nol-notice-10111] rendered 10683 chars CHANGED
-[naver-entertain-018-0006379428] rendered 45477 chars CHANGED
-[melon-artist-songsohee] RENDER ERROR Error: Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://ticket.melon.com/artist/index.htm?artistId=672059
+[leis-spectator-rowing-schedule] rendered 1729 chars CHANGED
+[wegive-event-775-goesan] rendered 5455 chars CHANGED
+[leis-run-seocheon-2027] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://ticket.melon.com/artist/index.htm?artistId=672059", waiting until "domcontentloaded"
+  - navigating to "https://scrun.co.kr/", waiting until "domcontentloaded"
 
-[interpark-artist-leejuck] rendered 10133 chars CHANGED
-[mokwon-general-notice] rendered 819 chars same
-[templestay-main] rendered 2620 chars CHANGED
-[hwadong-main] rendered 9210 chars CHANGED
-[mokpo-harborfestival-main] rendered 8982 chars CHANGED
-[nol-product-26012487] rendered 1753 chars CHANGED
-[kopis-place-pyoungsong-small] rendered 9919 chars same
-[bok-press-list] rendered 720 chars CHANGED
-[blog-seogu-artfest-fringe-cvovz] rendered 5365 chars CHANGED
-[blog-seogu-artfest-blu2sky7] rendered 6643 chars CHANGED
-[kwater-realtime-sumun] rendered 315 chars CHANGED
-[cnu-jsh-schedule-178-2026-11] rendered 2384 chars CHANGED
-[visitkorea-travelmonth-local-all] rendered 30134 chars CHANGED
-[visitkorea-travelmonth-benefit] rendered 30136 chars CHANGED
-[hueandwork-busan-seogu-workation] rendered 9654 chars same
-[foresttrip-notice] rendered 141 chars same
-[foresttrip-main] rendered 7314 chars CHANGED
-[cwg-dmz-crane-notice] rendered 908 chars CHANGED
-[sejong-notice-yeondong-storyfest] rendered 2179 chars CHANGED
-[djkids-main] rendered 1888 chars CHANGED
-[djkids-program-notice] rendered 1215 chars CHANGED
-[kaist-orchestra-appassionato-booking] rendered 187 chars CHANGED
-[naver-blog-kaist-chorus-39th] rendered 10878 chars CHANGED
-[dmak-main] rendered 533 chars CHANGED
-[vol-djv1365-notice] rendered 1440 chars CHANGED
-[vol-djv1365-notice-411] rendered 673 chars CHANGED
-[sje-edu-culture-programs] rendered 9539 chars CHANGED
+[daejeon-its-3999-yearend-events] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/its/ItsdjNormalboardView.do?menuSeq=&boardSeq=3999&boardGubun=itsdj01&pageIndex=1", waiting until "domcontentloaded"
+
+[koreanair-promo-2027kgs] rendered 53555 chars CHANGED
+[pyoungsong] rendered 870 chars same
+[kwater-realtime-multidam] rendered 315 chars CHANGED
+[ticketlink-kids-cat-daejeon] rendered 226679 chars CHANGED
+[gongjeon-kids] rendered 594 chars CHANGED
+[navy-visit-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.navy.mil.kr/user/boardList.do?boardId=149&id=navy_030205000000", waiting until "domcontentloaded"
+
+[science-notice-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.science.go.kr/mps/0/bbs/163/moveBbsNttList.do", waiting until "domcontentloaded"
+
+[science-notice-50412] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.science.go.kr/mps/0/bbs/163/moveBbsNttDetail.do?nttSn=50412", waiting until "domcontentloaded"
+
+[yctf-show] rendered 417 chars CHANGED
+[sejong-notice-science-concert] rendered 1029 chars CHANGED
+[sejong-notice-science-jiphyeonjeon] rendered 1184 chars CHANGED
+[sejong-notice-hangeul-firefly] rendered 1506 chars CHANGED
+[yangyang-cafe-balloon-15331-m] rendered 32390 chars CHANGED
+[hanbat-gongdong-science-form] rendered 711 chars CHANGED
+[daejeon-cafe-dodam-2801968] rendered 6678 chars CHANGED
+[cnu-jsh-schedule-178] rendered 1725 chars CHANGED
+[dmzforest-main] rendered 6274 chars CHANGED
+[sejong-notice-dance-free] rendered 1723 chars CHANGED
+[sejong-notice-family-magic-play] rendered 1928 chars CHANGED
+[melon-christmas-carol-212575] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://ticket.melon.com/performance/index.htm?prodId=212575", waiting until "domcontentloaded"
+
+[woorisb-tok7-product] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://m.woorisavingsbank.com/product/deposite/view.do?prdSn=325", waiting until "domcontentloaded"
+
+[mommom-sandmagic-a] rendered 95 chars CHANGED
+[mommom-sandmagic-b] rendered 95 chars CHANGED
+[sejong-notice-imnansu-play] rendered 881 chars CHANGED
+[icheon-ricefestival-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.ricefestival.or.kr/program/program.php?sp=schedule", waiting until "domcontentloaded"
+
+[nol-product-kongsuni-daejeon] rendered 2557 chars CHANGED
+[andong-halftour] rendered 2560 chars CHANGED
+[kfe-main] rendered 7234 chars CHANGED
+[blog-tjrudska82-224434527430] rendered 4644 chars CHANGED
+[hanbat-library-media-friend] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/hanbatlibrary/board/boardNormalView.do?boardId=normal_1020&menuSeq=6242&ntatcSeq=1522905385", waiting until "domcontentloaded"
+
+[cnu-jsh-schedule-178-2026-12] rendered 1725 chars CHANGED
+[royalmint-lotr] rendered 5144 chars CHANGED
+[sejong-youth-prog-list] rendered 3088 chars CHANGED
+[ssg-fsale-coupon] rendered 3109 chars CHANGED
+[nol-product-26011246] rendered 2052 chars CHANGED
