@@ -1,41 +1,64 @@
-[mommom-sandmagic-a] rendered 95 chars CHANGED
-[visitkorea-travelmonth-local-all] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/local/all-common.do']' timed out after 75 seconds
-[visitkorea-travelmonth-benefit] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://korean.visitkorea.or.kr/travelmonth/benefit.do']' timed out after 75 seconds
-[foresttrip-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[nol-product-kongsuni-daejeon] rendered 2557 chars CHANGED
+[andong-halftour] rendered 2560 chars CHANGED
+[kfe-main] rendered 7199 chars CHANGED
+[blog-tjrudska82-224434527430] rendered 4668 chars CHANGED
+[blog-dooglami-224434696671] rendered 4857 chars CHANGED
+[dsecc-programs-p2] rendered 2110 chars CHANGED
+[dsecc-programs-p3] rendered 2110 chars CHANGED
+[mommom-place-6a868bff] rendered 95 chars CHANGED
+[mommom-place-6a2b946b] rendered 95 chars CHANGED
+[mommom-place-6a2b94f5] rendered 95 chars CHANGED
+[mommom-place-6a2b9455] rendered 95 chars CHANGED
+[nol-product-phantom-40th] rendered 8516 chars CHANGED
+[daejeontour-bread-festival] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssList.do?bbrssMsterId=BBRSSMSTER_00000001&hmpgId=FRIP&nowPage=1", waiting until "domcontentloaded"
+  - navigating to "https://daejeontour.co.kr/festival_djt/46", waiting until "domcontentloaded"
 
-[foresttrip-main] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[visitisland-main] rendered 917 chars CHANGED
+[visitkorea-tour50-notice] rendered 628 chars CHANGED
+[mommom-place-6a7d51b7] rendered 95 chars CHANGED
+[blog-first_seogu-224428074790] rendered 3285 chars CHANGED
+[blog-dooglami-224433357728] rendered 5475 chars CHANGED
+[yes24-genre-children] rendered 196 chars CHANGED
+[hanbat-library-media-friend] rendered 506 chars CHANGED
+[cnu-jsh-schedule-178-2026-12] rendered 1725 chars CHANGED
+[royalmint-lotr] rendered 5144 chars CHANGED
+[sejong-youth-prog-list] rendered 3092 chars CHANGED
+[ssg-fsale-coupon] rendered 3109 chars CHANGED
+[nol-product-26011246] rendered 2052 chars CHANGED
+[naver-booking-joyculture-daejeon] rendered 4091 chars CHANGED
+[namwon-missiontour] rendered 809 chars CHANGED
+[donggu-yeyak-exprn-list] rendered 1003 chars CHANGED
+[djac-perf-5603] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.foresttrip.go.kr/main.do?hmpgId=FRIP", waiting until "domcontentloaded"
+  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5603&yyyymm=202701&type=image&listCondition=&pageIndex=1", waiting until "domcontentloaded"
 
-[cwg-dmz-crane-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[djac-perf-5606] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.cwg.go.kr/dmzmpt/selectBbsNttList.do?bbsNo=123&key=1242", waiting until "domcontentloaded"
+  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5606&yyyymm=202701&type=image&listCondition=&pageIndex=1", waiting until "domcontentloaded"
 
-[sejong-notice-yeondong-storyfest] rendered 2179 chars CHANGED
-[djkids-main] rendered 1888 chars CHANGED
-[djkids-program-notice] rendered 1215 chars CHANGED
-[kaist-orchestra-appassionato-booking] rendered 187 chars CHANGED
-[naver-blog-kaist-chorus-39th] rendered 10910 chars CHANGED
-[dmak-main] rendered 533 chars CHANGED
-[vol-djv1365-notice] rendered 1440 chars CHANGED
-[vol-djv1365-notice-411] rendered 673 chars CHANGED
-[yes24-perf-61477] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[djac-perf-5441] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://ticket.yes24.com/Perf/61477", waiting until "domcontentloaded"
+  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5441&yyyymm=202612&type=image&listCondition=&pageIndex=1", waiting until "domcontentloaded"
 
-[asiana-event-popular-routes] rendered 107078 chars CHANGED
-[sejong-upcycle-allprogram] rendered 1150 chars CHANGED
-[nol-product-26003896] rendered 1712 chars CHANGED
-[sejong-council-minutes-latest] rendered 1431 chars CHANGED
-[jangdae-youthhouse-program] rendered 829 chars CHANGED
-[djto-expo-notice] rendered 1760 chars CHANGED
-[dcaf-board-374] rendered 1037 chars CHANGED
-[sje-edu-culture-programs] rendered 9539 chars CHANGED
-[mommom-sandmagic-b] rendered 95 chars CHANGED
-[sejong-notice-imnansu-play] rendered 881 chars CHANGED
-[icheon-ricefestival-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[nol-product-ghibli-love-daejeon-2027] rendered 3631 chars CHANGED
+[nol-product-ghibli-disney-daejeon-2027] rendered 3569 chars CHANGED
+[nol-product-dorothy-oz-sejong] rendered 2297 chars CHANGED
+[djac-perf-5487] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.ricefestival.or.kr/program/program.php?sp=schedule", waiting until "domcontentloaded"
+  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5487&yyyymm=202612&type=image&listCondition=&pageIndex=1", waiting until "domcontentloaded"
+
+[vol-djv1365-bongsadan] rendered 877 chars CHANGED
+[yes24-mobile-notice-list] rendered 196 chars CHANGED
+[yes24-notice-18875] rendered 196 chars CHANGED
+[naver-booking-kids-circus-daejeon] rendered 4483 chars CHANGED
+[smart-science-exhibitions-list] RENDER ERROR rendered but too little text (55 chars)
+[leis-cycling-speedagency] rendered 337 chars CHANGED
+[thekpop-illit-schedule] rendered 21298 chars CHANGED
+[thekpop-yena-schedule] rendered 21666 chars CHANGED
+[leis-spectator-rowing-schedule] rendered 1729 chars CHANGED
+[wegive-event-775-goesan] rendered 5458 chars CHANGED
+[leis-run-seocheon-2027] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://scrun.co.kr/", waiting until "domcontentloaded"
 
