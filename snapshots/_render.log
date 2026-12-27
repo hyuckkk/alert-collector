@@ -1,48 +1,42 @@
-[geumriver-dam] rendered 4584 chars CHANGED
-[ticketlink-notice-mobile] rendered 301972 chars CHANGED
-[pyoungsong-event-nunkkot] rendered 454 chars same
-[komsco-shop-medal] RENDER ERROR rendered but too little text (72 chars)
-[komsco-shop-coin] RENDER ERROR rendered but too little text (72 chars)
-[komsco-shop-bar] RENDER ERROR rendered but too little text (72 chars)
-[komsco-shop-card] RENDER ERROR rendered but too little text (72 chars)
-[komsco-shop-currency-set] RENDER ERROR rendered but too little text (72 chars)
-[kmusic-calendar-year] rendered 6377 chars CHANGED
-[ysfesta-main] rendered 133 chars CHANGED
-[khs-main] rendered 1705 chars CHANGED
-[khs-eventinfo] rendered 1144 chars CHANGED
-[oworld-notice-list] rendered 1009 chars CHANGED
-[nol-product-your-name-film-concert-daejeon-2027] rendered 3267 chars CHANGED
-[nol-product-mianhae-appa-daejeon-2027] rendered 2298 chars CHANGED
-[hwaseong-hac-main] rendered 1257 chars CHANGED
-[miraeasset-kids-economic-class] rendered 102 chars same
-[aircanada-kr-flights-from-korea] rendered 24405 chars CHANGED
-[sslib-sanseong-lecture] rendered 1920 chars CHANGED
-[daejeoni-parent-edu-list] rendered 3186 chars CHANGED
-[ktostay-special-disaster-stay] rendered 212 chars CHANGED
-[kspo-svoucher-notice] rendered 1914 chars CHANGED
-[oasis-fsale-coupon] rendered 6327 chars CHANGED
-[nol-product-christmas-film-carol-festa-daejeon] rendered 5585 chars CHANGED
-[nol-product-stagem-christmas-carol-daejeon] rendered 1857 chars CHANGED
-[nol-product-lab-concert-daejeon] rendered 5273 chars CHANGED
-[djac-performance-2026-12-p2] rendered 6066 chars CHANGED
-[nmcik-reserve-main] rendered 2701 chars CHANGED
-[bscc-perf-2027-04] rendered 1515 chars CHANGED
-[leis-runningon-musimcheon-noeul-2027] rendered 3402 chars CHANGED
-[djsiseol-sajeong-inline-class-list] rendered 10502 chars CHANGED
-[wegive-event-835-wanju] rendered 5457 chars CHANGED
-[wegive-event-841] rendered 5457 chars CHANGED
-[shshopping-main] rendered 121 chars CHANGED
-[dmcc-notice-1653] rendered 979 chars CHANGED
-[dmcc-notice-1307982] rendered 435 chars CHANGED
-[dmcc-reserve-41393] rendered 448 chars CHANGED
-[egnmall-main] RENDER ERROR rendered but too little text (63 chars)
-[sejong-notice-climbing-free] rendered 1405 chars CHANGED
-[djto-press] rendered 1563 chars CHANGED
-[nol-product-26017821] rendered 2137 chars CHANGED
-[kma-daejeon-edu-popup] RENDER ERROR rendered but too little text (0 chars)
-[cnu-jsh-schedule] rendered 632 chars same
-[bok-commemorative-coin-news] rendered 634 chars CHANGED
-[daejeon-cafe-100papa-40250] rendered 5409 chars CHANGED
-[sejong-notice-hangeulday-book] rendered 1182 chars CHANGED
-[aircanada-kr-so-hub] rendered 2991 chars CHANGED
-[aircanada-kr-kbcard] rendered 26297 chars CHANGED
+[aircanada-kr-moretotravel] rendered 3432 chars CHANGED
+[nol-product-magickids-daejeon] rendered 2479 chars CHANGED
+[nol-product-bubblemagic-daejeon] rendered 2005 chars CHANGED
+[ticketlink-product-65585] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/product/65585']' timed out after 75 seconds
+[yes24-perf-60278] rendered 198 chars CHANGED
+[chuncheon-notice-announcement] rendered 10440 chars CHANGED
+[chuncheon-notice-announcement-76219] rendered 8897 chars CHANGED
+[kopis-pf302030] rendered 7840 chars same
+[blog-gotaekmusicfesta-224428285877] rendered 2911 chars CHANGED
+[blog-gotaekmusicfesta-224426135103] rendered 3637 chars CHANGED
+[vol-djv1365-main] rendered 9011 chars CHANGED
+[leis-cycling-kcf] rendered 2205 chars CHANGED
+[sje-life-events] rendered 43751 chars CHANGED
+[nol-product-melon-disney-ghibli-christmas-daejeon] rendered 4337 chars CHANGED
+[usmint-product-schedule-2026] rendered 160 chars CHANGED
+[djbea-biz-pbnc] rendered 2233 chars CHANGED
+[chungbuk-picturebookgarden-programs] rendered 1471 chars CHANGED
+[koreanair-promo-2610prg] rendered 53695 chars CHANGED
+[koreanair-promo-list] rendered 58820 chars CHANGED
+[naver-cafe-everandon-main] rendered 495 chars CHANGED
+[naver-cafe-everandon-252] rendered 2777 chars CHANGED
+[naver-cafe-everandon-251] rendered 2831 chars CHANGED
+[jeonju-board-jeollagamyeong] rendered 1839 chars CHANGED
+[onsejong-localo-main] rendered 2512 chars CHANGED
+[onsejong-localo-family] rendered 154 chars CHANGED
+[perthmint-upcoming-releases] rendered 8807 chars CHANGED
+[sooperang-event-board] rendered 1413 chars CHANGED
+[ticketlink-product-64605] rendered 301941 chars CHANGED
+[sslib-sanseong-notice] rendered 1329 chars CHANGED
+[cheongju-ticket-exprn-key62] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=62&pageIndex=1&pageUnit=8&searchCnd=all&viewMode=list", waiting until "domcontentloaded"
+
+[cheongju-ticket-exprn-key10-svc02] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=10&searchSvcTyCd=EXPSVC02", waiting until "domcontentloaded"
+
+[cheongju-ticket-exprn-key9-svc01] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=9&searchSvcTyCd=EXPSVC01", waiting until "domcontentloaded"
+
+[oworld-event-list] rendered 1055 chars CHANGED
