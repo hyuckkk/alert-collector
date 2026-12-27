@@ -1,42 +1,56 @@
-[aircanada-kr-moretotravel] rendered 3432 chars CHANGED
-[nol-product-magickids-daejeon] rendered 2479 chars CHANGED
-[nol-product-bubblemagic-daejeon] rendered 2005 chars CHANGED
-[ticketlink-product-65585] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://www.ticketlink.co.kr/product/65585']' timed out after 75 seconds
-[yes24-perf-60278] rendered 198 chars CHANGED
-[chuncheon-notice-announcement] rendered 10440 chars CHANGED
-[chuncheon-notice-announcement-76219] rendered 8897 chars CHANGED
-[kopis-pf302030] rendered 7840 chars same
-[blog-gotaekmusicfesta-224428285877] rendered 2911 chars CHANGED
-[blog-gotaekmusicfesta-224426135103] rendered 3637 chars CHANGED
-[vol-djv1365-main] rendered 9011 chars CHANGED
-[leis-cycling-kcf] rendered 2205 chars CHANGED
-[sje-life-events] rendered 43751 chars CHANGED
-[nol-product-melon-disney-ghibli-christmas-daejeon] rendered 4337 chars CHANGED
-[usmint-product-schedule-2026] rendered 160 chars CHANGED
-[djbea-biz-pbnc] rendered 2233 chars CHANGED
-[chungbuk-picturebookgarden-programs] rendered 1471 chars CHANGED
-[koreanair-promo-2610prg] rendered 53695 chars CHANGED
-[koreanair-promo-list] rendered 58820 chars CHANGED
-[naver-cafe-everandon-main] rendered 495 chars CHANGED
-[naver-cafe-everandon-252] rendered 2777 chars CHANGED
-[naver-cafe-everandon-251] rendered 2831 chars CHANGED
-[jeonju-board-jeollagamyeong] rendered 1839 chars CHANGED
-[onsejong-localo-main] rendered 2512 chars CHANGED
-[onsejong-localo-family] rendered 154 chars CHANGED
-[perthmint-upcoming-releases] rendered 8807 chars CHANGED
-[sooperang-event-board] rendered 1413 chars CHANGED
-[ticketlink-product-64605] rendered 301941 chars CHANGED
-[sslib-sanseong-notice] rendered 1329 chars CHANGED
-[cheongju-ticket-exprn-key62] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=62&pageIndex=1&pageUnit=8&searchCnd=all&viewMode=list", waiting until "domcontentloaded"
-
-[cheongju-ticket-exprn-key10-svc02] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=10&searchSvcTyCd=EXPSVC02", waiting until "domcontentloaded"
-
-[cheongju-ticket-exprn-key9-svc01] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://ticket.cheongju.go.kr/www/selectExprnWebList.do?key=9&searchSvcTyCd=EXPSVC01", waiting until "domcontentloaded"
-
-[oworld-event-list] rendered 1055 chars CHANGED
+[mnd-main] rendered 16724 chars CHANGED
+[djsiseol-gujeuk-class-list] rendered 11057 chars CHANGED
+[tnc-korea-notices] rendered 8453 chars CHANGED
+[naver-booking-1771764] rendered 3174 chars CHANGED
+[perthmint-live-aid-2oz-pt] rendered 6160 chars CHANGED
+[ticketlink-facility-product-67360] rendered 202824 chars CHANGED
+[ticketlink-facility-product-67083] rendered 202195 chars CHANGED
+[blog-nanviolet-info-224501555398] rendered 4762 chars CHANGED
+[yonseinmall-notice] rendered 3178 chars CHANGED
+[sejong-council-mnts-6938] RENDER ERROR rendered but too little text (60 chars)
+[leis-run-asanhope-2027] rendered 1254 chars CHANGED
+[sejong-council-mnts-6939] rendered 140268 chars CHANGED
+[nol-product-26018033] rendered 1751 chars CHANGED
+[sje-life-program-list] rendered 8342 chars CHANGED
+[blog-happy-yc-224528363395] rendered 11258 chars CHANGED
+[blog-hamkke-224516920302] rendered 15900 chars CHANGED
+[nol-nutcracker-daejeon] rendered 7644 chars CHANGED
+[clipservice-dad-and-me-daejeon] RENDER ERROR rendered but too little text (0 chars)
+[mara1080-goldrun-geumsan] rendered 4301 chars CHANGED
+[runningon-schedule-open] rendered 11069 chars CHANGED
+[leis-ski-snowon] rendered 2240 chars CHANGED
+[leis-ski-snowon-notices] rendered 1022 chars CHANGED
+[leis-ski-snowon-youth] rendered 766 chars CHANGED
+[leis-ski-muju-school] rendered 1394 chars CHANGED
+[leis-ski-mentor-lessons] rendered 4747 chars CHANGED
+[leis-ski-jb-sports] rendered 1223 chars CHANGED
+[leis-ski-sejong-sports] rendered 771 chars CHANGED
+[leis-ski-snowon-lifestyle] rendered 909 chars CHANGED
+[leis-spectator-archery] rendered 3992 chars CHANGED
+[leis-spectator-archery-current] rendered 8340 chars CHANGED
+[sslib-sanseong-lect-list] rendered 2113 chars CHANGED
+[belift-illit-schedule] rendered 8797 chars CHANGED
+[leis-runningon-jeonmahyeop-newyear-free-10k-2027] rendered 3101 chars CHANGED
+[blog-candleyh-224501729472] rendered 6383 chars CHANGED
+[blog-cnos-224498272322] rendered 1302 chars CHANGED
+[blog-five95-ak-sejong-fireworks] rendered 5269 chars CHANGED
+[blog-ymillall-wyd-concert-the-way] rendered 5372 chars CHANGED
+[oworld-performance] rendered 426 chars CHANGED
+[naver-booking-jt-science-magic] rendered 11488 chars CHANGED
+[leis-xcworks-race-view-20] rendered 7207 chars CHANGED
+[leis-xcworks-race-list] rendered 1082 chars CHANGED
+[blog-oh_sis-224503798348] rendered 4500 chars CHANGED
+[blog-leeseojae1-224497311286] rendered 6040 chars CHANGED
+[blog-gh_o_1230-224503954894] rendered 5064 chars CHANGED
+[yuseong-youthcenter-program] rendered 634 chars CHANGED
+[yuseong-youthcenter-program-dearu-postbox] rendered 831 chars CHANGED
+[sejong-council-mnts-6941] rendered 4444 chars CHANGED
+[sejong-council-mnts-6942] rendered 151877 chars CHANGED
+[sejong-council-mnts-6943] rendered 197086 chars CHANGED
+[sejong-council-mnts-6944] rendered 1009 chars CHANGED
+[sejong-council-mnts-6945] rendered 4830 chars CHANGED
+[sejong-council-mnts-6946] rendered 178306 chars CHANGED
+[blog-sleebi-sejong-math-224506392664] rendered 1961 chars CHANGED
+[donggu-lib-contents-651] rendered 909 chars CHANGED
+[miryang-park-program-board] rendered 2166 chars CHANGED
+[oworld-notice] rendered 1707 chars CHANGED
