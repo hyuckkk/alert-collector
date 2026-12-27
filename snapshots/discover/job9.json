@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T12:24:12+09:00",
+ "updated": "2026-12-27T13:15:14+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 8,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "지자체 재난 문자 및 방송 상시 주시: 홍수경보나 주의보가 발령된 지역의 주민들은 스마트폰 긴급재난문자(CBS)와 마을 방송, 이·통장의 안내에 귀를 기울이셔야 합니다. 대피 명령이... 태그: #도암교홍수경보 #용수천 #논산천홍수주의보 #미호강홍수주의보 #대청댐방류 #세종폭우 #충남폭우 #청주폭우 #기상특보 #긴급재난속보 #하천범람 #주민대피령 #안전수칙",
@@ -2267,9 +2267,11 @@
   }
  ],
  "errors": [
-  "gnews '대청댐 홍수방류 재난문자': HTTP Error 503: Service Unavailable",
+  "gnews '대청댐 방류': HTTP Error 429: Too Many Requests",
+  "gnews 'site:kwater.or.kr 대청댐 수문 개방': HTTP Error 503: Service Unavailable",
   "gnews 'site:geumriver.go.kr 대청댐 방류 승인': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 방류': HTTP Error 503: Service Unavailable"
+  "gnews '대청댐 홍수방류 재난문자': HTTP Error 503: Service Unavailable",
+  "gnews '대청댐 홍수조절': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 6
+ "skipped_for_time": 4
 }
