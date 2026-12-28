@@ -1,6 +1,6 @@
 {
  "schema": "kr-sports-feed/1",
- "updated": "2026-12-28T06:41+09:00",
+ "updated": "2026-12-29T06:45+09:00",
  "range": [
   "2026-12-01",
   "2027-07-01"
@@ -49,9 +49,9 @@
   },
   {
    "source": "kbsa",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "note": "ConnectionError: HTTPSConnectionPool(host='www.korea-baseball.com', port=443): Read timed out.",
+   "note": "https://www.korea-baseball.com/game/game_list?season=Y&kind_cd=11/21/31/41&lig_idx=… 리그 62개 확인; 2027 시즌 목록 없음(kind 11), 2027 시즌 목록 없음(kind 21), 2027 시즌 목록 없음(ki",
    "name": "대한야구소프트볼협회 일정"
   },
   {
@@ -79,7 +79,7 @@
    "source": "mcst",
    "ok": true,
    "count": 0,
-   "note": "월별 전체 목록에서 장소로 거름 2026-12:전체46, 2027-01:전체0, 2027-02:전체0, 2027-03:전체0, 2027-04:전체0, 2027-05:전체0, 2027-06:전체0 (https://www.mcst.go.kr/site/s_culture/sports/sport",
+   "note": "월별 전체 목록에서 장소로 거름 2026-12:전체47, 2027-01:전체0, 2027-02:전체0, 2027-03:전체0, 2027-04:전체0, 2027-05:전체0, 2027-06:전체0 (https://www.mcst.go.kr/site/s_culture/sports/sport",
    "name": "문화체육관광부 체육행사일정"
   },
   {
