@@ -1,74 +1,57 @@
-[pyeongtaek-festival-alrimi] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[geumriver-dam] rendered 4584 chars CHANGED
+[ticketlink-notice-mobile] rendered 262076 chars CHANGED
+[pyoungsong-event-nunkkot] RENDER ERROR rendered but too little text (19 chars)
+[komsco-shop-medal] RENDER ERROR rendered but too little text (72 chars)
+[komsco-shop-coin] RENDER ERROR rendered but too little text (72 chars)
+[komsco-shop-bar] RENDER ERROR rendered but too little text (72 chars)
+[komsco-shop-card] RENDER ERROR rendered but too little text (72 chars)
+[komsco-shop-currency-set] RENDER ERROR rendered but too little text (72 chars)
+[cnu-jsh-schedule] rendered 632 chars same
+[bok-commemorative-coin-news] rendered 634 chars CHANGED
+[daejeon-cafe-100papa-40250] rendered 5423 chars CHANGED
+[sejong-notice-hangeulday-book] rendered 1182 chars CHANGED
+[aircanada-kr-so-hub] rendered 2996 chars CHANGED
+[englishegg-eggshow] RENDER ERROR rendered but too little text (13 chars)
+[pyoungsong-tribe-events-api-p2] RENDER ERROR rendered but too little text (19 chars)
+[leis-cbsports-notice-view-12315] RENDER ERROR Error: Page.goto: net::ERR_CERT_DATE_INVALID at https://www.cbsports.or.kr/sub.php?menukey=96&mod=view&no=12315&page=1
 Call log:
-  - navigating to "https://www.pyeongtaek.go.kr/alrimi/festival/list.do?mid=0101000000", waiting until "domcontentloaded"
+  - navigating to "https://www.cbsports.or.kr/sub.php?menukey=96&mod=view&no=12315&page=1", waiting until "domcontentloaded"
 
-[pyeongtaek-gosi] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.pyeongtaek.go.kr/pyeongtaek/saeol/gosi/list.do?mid=0401020100", waiting until "domcontentloaded"
-
-[daejeon-okr-edu] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.daejeon.go.kr/okr2019/OkrExpList.do?menuSeq=8201", waiting until "domcontentloaded"
-
-[daejeon-okr-hanbatlib] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.daejeon.go.kr/okr2019/OkrEduList.do?menuSeq=8101", waiting until "domcontentloaded"
-
-[science-edu-reservation] rendered 2223 chars CHANGED
-[sejong-notice] rendered 2125 chars CHANGED
-[sejong-notice-greenfamily] rendered 1811 chars CHANGED
-[sejong-notice-birdwatch] rendered 1351 chars CHANGED
-[yangyang-cafe-balloon-15331] rendered 5447 chars CHANGED
-[royal-khs-notice] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?schBcid=notice01", waiting until "domcontentloaded"
-
-[mcst-culture-71983] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=71983", waiting until "domcontentloaded"
-
-[chuncheon-municipal-news] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.chuncheon.go.kr/cityhall/administrative-info/notice-info/municipal-news", waiting until "domcontentloaded"
-
-[kmusic-calendar-2026-11] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.daejeon.go.kr/kmusic/kmsPublicPerformanceCalendarMList.do?menuSeq=5308&searchYearMonth=2026-11", waiting until "domcontentloaded"
-
-[kmusic-calendar-2026-12] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.daejeon.go.kr/kmusic/kmsPublicPerformanceCalendarMList.do?menuSeq=5308&searchYearMonth=2026-12", waiting until "domcontentloaded"
-
-[nol-product-26001112] rendered 3831 chars CHANGED
-[blog-daedeokgu-224432911721] rendered 2673 chars CHANGED
-[blog-namuac21-224424725714] rendered 4605 chars CHANGED
-[blog-youneed4613-224436099074] rendered 4594 chars CHANGED
-[nol-product-26008375] rendered 2078 chars CHANGED
-[nol-product-26015783] rendered 3019 chars CHANGED
-[nol-product-26016080] rendered 2945 chars CHANGED
-[leis-cycling-cbsports-list] RENDER ERROR Error: Page.goto: net::ERR_CERT_DATE_INVALID at https://www.cbsports.or.kr/sub.php?menukey=157&mod=list&page=1
-Call log:
-  - navigating to "https://www.cbsports.or.kr/sub.php?menukey=157&mod=list&page=1", waiting until "domcontentloaded"
-
-[swissmint-25-franc-gold-coin] rendered 2965 chars CHANGED
-[swissmintshop-25-franc-proof] rendered 706 chars same
-[ulibrary-event-list] rendered 1563 chars CHANGED
-[ticketlink-facility-notice] rendered 35122 chars CHANGED
-[swissmintshop-gold-coins] rendered 668 chars same
-[swissmint-latest-news] rendered 1420 chars CHANGED
-[vol-commonz042-notice] rendered 1232 chars CHANGED
-[leis-cbsports-notice] RENDER ERROR Error: Page.goto: net::ERR_CERT_DATE_INVALID at https://www.cbsports.or.kr/sub.php?menukey=96&mod=list&page=1
-Call log:
-  - navigating to "https://www.cbsports.or.kr/sub.php?menukey=96&mod=list&page=1", waiting until "domcontentloaded"
-
-[djac-perf-5653] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5653&yyyymm=202612&type=image&listCondition=&pageIndex=2", waiting until "domcontentloaded"
-
-[leis-ski-kssa-notices] RENDER ERROR rendered but too little text (76 chars)
-[leis-ski-kssa-season-class-580] RENDER ERROR rendered but too little text (76 chars)
-[leis-runningon-justrun10-sejong-2027] rendered 2973 chars CHANGED
-[leis-run-runten-main] rendered 6268 chars CHANGED
-[sejong-council-mnts-6936] rendered 111710 chars CHANGED
-[sejong-council-mnts-6937] rendered 101263 chars CHANGED
-[mintarchive-komsco-order-cutoff-1222] rendered 2660 chars CHANGED
+[leis-run-runten-justrun10-sejong-2027] rendered 928 chars CHANGED
+[taean-halftour-notice] rendered 761 chars CHANGED
+[bac-perf-253034] rendered 1770 chars CHANGED
+[ticketlink-facility-product-67375] RENDER ERROR TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/alert-collector/alert-collector/scripts/render_pages.py', '--one', 'https://facility.ticketlink.co.kr/product/67375']' timed out after 75 seconds
+[djsiseol-sajeong-inline-kids-class] rendered 1568 chars same
+[emart-event-progress-list] rendered 2623 chars CHANGED
+[blog-nanviolet-info-224496243765] rendered 5043 chars CHANGED
+[leis-ski-areumdree-notices] RENDER ERROR rendered but too little text (59 chars)
+[dmcc-main] rendered 448 chars CHANGED
+[dmcc-notice] rendered 555 chars CHANGED
+[wegive-event-800-daejeon-seogu] rendered 5464 chars CHANGED
+[kgascashback-main] rendered 2058 chars CHANGED
+[sje-math-expr-371] rendered 1231 chars CHANGED
+[sje-math-expr-372] rendered 1227 chars CHANGED
+[mybanhada-event-list] rendered 3245 chars CHANGED
+[blog-042mom-seogu-lib-winter-reading-224512208828] rendered 7067 chars CHANGED
+[seogu-galmalib-main] rendered 1427 chars CHANGED
+[yuseong-youthcenter-notice] rendered 1481 chars CHANGED
+[yuseong-youthcenter-event] rendered 772 chars CHANGED
+[yuseong-youthcenter-lecture] rendered 570 chars CHANGED
+[jangdae-youthhouse-notice] rendered 967 chars CHANGED
+[jangdae-youthhouse-notice-advent-calendar] rendered 927 chars CHANGED
+[jangdae-youthhouse-notice-yearend-party] rendered 759 chars CHANGED
+[jangdae-youthhouse-schedule] rendered 548 chars CHANGED
+[leis-spectator-gymnastics-domestic] rendered 1356 chars CHANGED
+[leis-spectator-archery-schedule] rendered 33047 chars CHANGED
+[sejong-council-mnts-6947] RENDER ERROR rendered but too little text (60 chars)
+[sejong-council-mnts-6948] rendered 2120 chars CHANGED
+[wegive-event-list-local] rendered 5287 chars CHANGED
+[djto-notice] rendered 1957 chars CHANGED
+[kopis-pf309421] rendered 8076 chars same
+[mintarchive-komsco-incense-burner-1222] rendered 2096 chars CHANGED
+[blog-hunhunsusan-224526628406] rendered 2012 chars CHANGED
+[blog-thecrab444-224526743278] RENDER ERROR rendered but too little text (0 chars)
+[leis-ski-playwinter-academy] rendered 9862 chars CHANGED
+[aircanada-kr-kbcard] rendered 26613 chars CHANGED
+[kopis-pf297232] rendered 7859 chars same
+[dgdr-festival] rendered 203 chars CHANGED
