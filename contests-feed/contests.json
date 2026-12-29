@@ -10606,6 +10606,73 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202604010001"
   },
   {
+   "apply_end": "2026-04-07T10:05",
+   "apply_method": "이응노미술관 홈페이지 신청 후 작품 우편 제출",
+   "apply_start": "2026-04-01T10:00",
+   "audience": null,
+   "cond": {
+    "ages": null,
+    "birth": null,
+    "gender": "any",
+    "grades": {
+     "from": "초1",
+     "to": "초6",
+     "year": null
+    },
+    "none": false,
+    "residence": [],
+    "unclear": null
+   },
+   "fee": null,
+   "fields": [
+    "그리기·사생"
+   ],
+   "first_seen": "2026-12-12",
+   "format": "출품",
+   "host": "대전고암미술문화재단",
+   "id": "leeungno:award_apply:0",
+   "kids_ok": true,
+   "note": "당초 신청 마감은 4월 24일 18:00이었으나 4월 7일 10:05에 선착순 마감됐으며, 작품 1점은 미술관에서 보낸 용지에 그려 5월 19일 18:00까지 우편으로 도착해야 합니다(우편료 개별 부담).",
+   "prize": "대상 문화체육관광부 장관상",
+   "region": "대전",
+   "result_date": "2026-05-26",
+   "rounds": [
+    {
+     "address": null,
+     "city": null,
+     "end": "2026-05-22",
+     "label": "심사",
+     "place": null,
+     "start": "2026-05-22"
+    },
+    {
+     "address": "대전광역시 서구 둔산대로 157",
+     "city": "대전",
+     "end": "2026-05-29",
+     "label": "시상식",
+     "lat": 36.364803,
+     "lng": 127.372582,
+     "place": "미술관 야외",
+     "start": "2026-05-29"
+    },
+    {
+     "address": null,
+     "city": "대전",
+     "end": "2026-05-31",
+     "label": "전시",
+     "lat": 36.349701,
+     "lng": 127.384902,
+     "place": "M2",
+     "start": "2026-05-29"
+    }
+   ],
+   "source": "leeungno",
+   "source_name": "이응노미술관",
+   "target_text": "전국 초등학생 누구나(1~6학년)",
+   "title": "제13회 이응노미술대회 그림 공모전",
+   "url": "https://www.leeungnomuseum.or.kr/bbs/applyWrite.do?bbsId=award_apply"
+  },
+  {
    "apply_end": "2026-04-10",
    "apply_method": "온라인(박물관 홈페이지 팝업 → 대회신청 바로가기 → 신청 폼 작성 및 제출)",
    "apply_start": "2026-03-16",
@@ -10769,65 +10836,6 @@
    "target_text": "1부 가족 중창, 2부 학생 중창 등 2개 부문으로 나뉘어 진행하며, 유치원생과 초등학생, 가족이 함께 참여",
    "title": "제30회 어울림 동요부르기대회",
    "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=8&boardSeq=3352443&lev=0&m=040201&s=dje"
-  },
-  {
-   "apply_end": "2026-05-19T18:00",
-   "apply_method": "이응노미술관 홈페이지 참가신청 후 작품 우편 제출",
-   "apply_start": "2026-04-01T10:00",
-   "audience": null,
-   "cond": {
-    "ages": null,
-    "birth": null,
-    "gender": "any",
-    "grades": {
-     "from": "초1",
-     "to": "초6",
-     "year": null
-    },
-    "none": false,
-    "residence": [],
-    "unclear": null
-   },
-   "fee": null,
-   "fields": [
-    "그리기·사생"
-   ],
-   "first_seen": "2026-12-12",
-   "format": "출품",
-   "host": "대전고암미술문화재단",
-   "id": "leeungno:award_apply:0",
-   "kids_ok": true,
-   "note": "참가신청은 당초 4월 24일 18:00까지였으나 4월 7일 10:05에 선착순 마감됐습니다. 대회 도장이 찍힌 4절 도화지 또는 한지에 1점을 그려 5월 19일 18:00까지 우편으로 도착해야 하며, 우편료는 개별 부담입니다. 시상식은 예정이며 대상·최우수상·우수상 수상자만 참석합니다.",
-   "prize": "대상 문화체육관광부 장관상",
-   "region": "대전",
-   "result_date": "2026-05-26",
-   "rounds": [
-    {
-     "address": null,
-     "city": "대전",
-     "end": "2026-05-31",
-     "label": "전시",
-     "lat": 36.349701,
-     "lng": 127.384902,
-     "place": "M2",
-     "start": "2026-05-29"
-    },
-    {
-     "address": "대전광역시 서구 둔산대로 157",
-     "city": "대전",
-     "end": "2026-05-29",
-     "label": "시상식",
-     "lat": 36.364803,
-     "lng": 127.372582,
-     "place": "미술관 야외",
-     "start": "2026-05-29"
-    }
-   ],
-   "source": "leeungno",
-   "source_name": "이응노미술관",
-   "target_text": "전국 초등학생 누구나(1~6학년)",
-   "title": "제13회 이응노미술대회 어린이 그림 공모전",
-   "url": "https://www.leeungnomuseum.or.kr/bbs/applyWrite.do?bbsId=award_apply"
   },
   {
    "apply_end": null,
@@ -17219,6 +17227,51 @@
    "url": "http://www.bokartcenter.co.kr/perform_view.php?b_index=762"
   },
   {
+   "apply_end": "2027-01-03T23:59",
+   "apply_method": "공모전 접수페이지 온라인 접수",
+   "apply_start": "2026-11-30",
+   "audience": null,
+   "cond": {
+    "ages": null,
+    "birth": null,
+    "gender": "any",
+    "grades": null,
+    "none": false,
+    "residence": [
+     "세종"
+    ],
+    "unclear": null
+   },
+   "fee": "무료",
+   "fields": [
+    "포스터·만화"
+   ],
+   "first_seen": "2026-12-29",
+   "format": "출품",
+   "host": "고려대학교 세종앵커사업단",
+   "id": "contestkorea:202612280032:0",
+   "kids_ok": true,
+   "note": "마스코트 기본형 1종과 작품 설명을 A2 한 장에 담아 JPG 또는 PDF로 제출하며, 발표 심사는 예정입니다.",
+   "prize": "대상 세종앵커센터장상 및 상금 300만 원",
+   "region": "세종",
+   "result_date": null,
+   "rounds": [
+    {
+     "address": null,
+     "city": null,
+     "end": "2027-01-13",
+     "label": "발표 심사",
+     "place": null,
+     "start": "2027-01-13"
+    }
+   ],
+   "source": "contestkorea",
+   "source_name": "콘테스트코리아",
+   "target_text": "- 세종시 거주 시민 누구나\n- 세종한두리캠퍼스 참여 대학 학생 (재학생, 휴학생, 대학원생 포함)\n* 고려대학교 세종캠퍼스, 홍익대학교 세종캠퍼스, 한국영상대학교,\n국립한밭대학교 인공지능소프트웨어학과(세종공동캠퍼스), 충북대학교 수의학과(세종공동캠퍼스)\n※ 개인 또는 팀(3인 이내) 참여 가능",
+   "title": "세종한두리캠퍼스 브랜드 디자인 공모전",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612280032"
+  },
+  {
    "apply_end": null,
    "apply_method": null,
    "apply_start": null,
@@ -18115,15 +18168,15 @@
    "listed": 584,
    "name": "콘테스트(contest.co.kr)",
    "ok": true,
-   "secs": 14,
+   "secs": 15,
    "source": "contest_co"
   },
   {
-   "count": 79,
-   "listed": 115,
+   "count": 80,
+   "listed": 116,
    "name": "콘테스트코리아",
    "ok": true,
-   "secs": 48,
+   "secs": 47,
    "source": "contestkorea"
   },
   {
@@ -18136,10 +18189,10 @@
   },
   {
    "count": 4,
-   "listed": 295,
+   "listed": 297,
    "name": "국악신문 경연 공고",
    "ok": true,
-   "secs": 8,
+   "secs": 9,
    "source": "kukak21"
   },
   {
@@ -18171,7 +18224,7 @@
    "listed": 15,
    "name": "유성구청 공지",
    "ok": true,
-   "secs": 17,
+   "secs": 18,
    "source": "yuseong"
   },
   {
@@ -18180,7 +18233,7 @@
    "name": "서구청 공지",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 10,
+   "secs": 11,
    "source": "seogu"
   },
   {
@@ -18197,7 +18250,7 @@
    "listed": 11,
    "name": "대전교육청 보도자료",
    "ok": true,
-   "secs": 16,
+   "secs": 18,
    "source": "dje_press"
   },
   {
@@ -18311,7 +18364,7 @@
    "listed": 9,
    "name": "목원대·배재대 공지",
    "ok": true,
-   "secs": 3,
+   "secs": 2,
    "source": "univ"
   },
   {
@@ -18352,7 +18405,7 @@
    "listed": 8,
    "name": "대전시립연정국악원 공연 달력",
    "ok": true,
-   "secs": 18,
+   "secs": 19,
    "source": "kmusic"
   },
   {
@@ -18376,7 +18429,7 @@
    "listed": 15,
    "name": "중구·동구·대덕 문화원 행사 달력",
    "ok": true,
-   "secs": 44,
+   "secs": 45,
    "source": "cc_centers"
   },
   {
@@ -18384,7 +18437,7 @@
    "listed": 3,
    "name": "세종 비오케이아트센터",
    "ok": true,
-   "secs": 4,
+   "secs": 5,
    "source": "bok"
   },
   {
@@ -18392,7 +18445,7 @@
    "listed": 4,
    "name": "세종시 행사 달력",
    "ok": true,
-   "secs": 18,
+   "secs": 19,
    "source": "sejong_cal"
   },
   {
@@ -18408,7 +18461,7 @@
    "listed": 2,
    "name": "충남대 정심화홀 일정",
    "ok": true,
-   "secs": 48,
+   "secs": 34,
    "source": "cnu_hall"
   },
   {
@@ -18429,10 +18482,10 @@
   },
   {
    "count": 9,
-   "listed": 18,
+   "listed": 17,
    "name": "문화원 공지(중구·동구·대덕·서구·유성)",
    "ok": true,
-   "secs": 8,
+   "secs": 10,
    "source": "cc_notices"
   },
   {
@@ -18493,7 +18546,7 @@
    "listed": 38,
    "name": "대전 초등학교 게시판(표본 2곳)",
    "ok": true,
-   "secs": 10,
+   "secs": 11,
    "source": "schools"
   },
   {
@@ -18502,7 +18555,7 @@
    "name": "유성구 보도자료",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 8,
+   "secs": 10,
    "source": "yuseong_press"
   },
   {
@@ -18524,7 +18577,7 @@
   },
   {
    "count": 0,
-   "listed": 9,
+   "listed": 10,
    "name": "위비티(어린이)",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
@@ -18548,5 +18601,5 @@
    "source": "ggilbo"
   }
  ],
- "updated": "2026-12-29T05:47:03+09:00"
+ "updated": "2026-12-29T17:47:05+09:00"
 }
