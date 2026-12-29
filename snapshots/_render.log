@@ -1,51 +1,64 @@
-[mnd-main] rendered 16860 chars CHANGED
-[ticketlink-notice-mobile] rendered 281869 chars CHANGED
-[kopis-time-beyond-daejeon] rendered 8087 chars same
-[wegive-event-835-wanju] rendered 5417 chars CHANGED
-[wegive-event-841] rendered 5417 chars CHANGED
-[shshopping-main] rendered 120 chars CHANGED
-[dmcc-notice-1653] rendered 979 chars CHANGED
-[dmcc-notice-1307982] rendered 435 chars CHANGED
-[dmcc-reserve-41393] rendered 448 chars CHANGED
-[egnmall-main] RENDER ERROR rendered but too little text (63 chars)
-[sejong-notice-climbing-free] rendered 1405 chars CHANGED
-[oworld-event-list] rendered 1055 chars CHANGED
-[djsiseol-gujeuk-class-list] rendered 11082 chars CHANGED
-[tnc-korea-notices] rendered 8447 chars CHANGED
-[naver-booking-1771764] rendered 3174 chars CHANGED
-[perthmint-live-aid-2oz-pt] rendered 6160 chars CHANGED
-[ticketlink-facility-product-67360] rendered 222174 chars same
-[ticketlink-facility-product-67083] rendered 182224 chars CHANGED
-[blog-nanviolet-info-224501555398] rendered 5211 chars CHANGED
-[dosol-youth-program] rendered 259 chars same
-[galma-youth-program] RENDER ERROR rendered but too little text (76 chars)
-[sejong-math-list] rendered 5614 chars CHANGED
-[leis-spectator-wrestling-schedule] rendered 1326 chars CHANGED
-[komsco-museum-notice-list] rendered 6429 chars CHANGED
-[komsco-museum-education-events] rendered 3728 chars CHANGED
-[science-reservation] rendered 528 chars CHANGED
-[khs-notice] rendered 309 chars same
-[royal-khs-events] rendered 1216 chars same
-[nol-upcoming-notice] rendered 14291 chars CHANGED
-[nol-notice-kotgumeong-daejeon] rendered 14311 chars CHANGED
-[pyoungsong-performance] rendered 1250 chars same
-[dsecc-programs] rendered 2110 chars CHANGED
-[seogu-exprn-list] rendered 799 chars CHANGED
-[zeropay-events] rendered 590 chars CHANGED
-[chuncheon-festival-news] rendered 7634 chars CHANGED
-[chuncheon-festival-news-459539] rendered 7562 chars CHANGED
-[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[sejong-notice-birdwatch] rendered 1351 chars CHANGED
+[yangyang-cafe-balloon-15331] rendered 5265 chars CHANGED
+[mommom-sandmagic-a] rendered 95 chars CHANGED
+[mommom-sandmagic-b] rendered 95 chars CHANGED
+[sejong-notice-imnansu-play] rendered 881 chars CHANGED
+[icheon-ricefestival-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
+  - navigating to "https://www.ricefestival.or.kr/program/program.php?sp=schedule", waiting until "domcontentloaded"
 
-[chuncheon-festival-news-464131] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view
+[nol-product-kongsuni-daejeon] rendered 2557 chars CHANGED
+[andong-halftour] rendered 2560 chars CHANGED
+[kfe-main] rendered 7259 chars CHANGED
+[blog-tjrudska82-224434527430] rendered 4641 chars CHANGED
+[blog-dooglami-224434696671] rendered 4830 chars CHANGED
+[dsecc-programs-p2] rendered 2110 chars CHANGED
+[dsecc-programs-p3] rendered 2110 chars CHANGED
+[mommom-place-6a868bff] rendered 95 chars CHANGED
+[mommom-place-6a2b946b] rendered 95 chars CHANGED
+[mommom-place-6a2b94f5] rendered 95 chars CHANGED
+[mommom-place-6a2b9455] rendered 95 chars CHANGED
+[nol-product-phantom-40th] rendered 8323 chars CHANGED
+[daejeontour-bread-festival] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view", waiting until "
-[pyeongtaek-news-board] rendered 3098 chars CHANGED
-[pyeongtaek-festival-alrimi] rendered 2029 chars CHANGED
-[pyeongtaek-gosi] rendered 1682 chars CHANGED
-[daejeon-okr-edu] rendered 1509 chars same
-[daejeon-okr-hanbatlib] rendered 1751 chars same
-[science-edu-reservation] rendered 2267 chars CHANGED
-[sejong-notice] rendered 2228 chars CHANGED
-[sejong-notice-greenfamily] rendered 1811 chars CHANGED
+  - navigating to "https://daejeontour.co.kr/festival_djt/46", waiting until "domcontentloaded"
+
+[visitisland-main] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.visitisland.kr/", waiting until "domcontentloaded"
+
+[blog-candleyh-224501729472] rendered 6399 chars CHANGED
+[blog-cnos-224498272322] rendered 1303 chars CHANGED
+[leis-spectator-jujitsu-domestic] rendered 1527 chars CHANGED
+[mintarchive-komsco-shop-renewal-1214] rendered 2860 chars CHANGED
+[daedeok-ansanlib-learning-board] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?mnucd=MENU0400041", waiting until "domcontentloaded"
+
+[daedeok-ansanlib-winter-special-10605] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://stlib.daedeok.go.kr/ansanlib/contents/learning/board/09/board.09.001.motion?bmode=detail&mnucd=MENU0400041&nttId=10605", waiting until "domcontentloaded"
+
+[daedeok-ansanlib-lecture-list-lib] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://lib.daedeok.go.kr/ansanlib/contents/learning/lib/02/lib.02.001.motion?mnucd=MENU0400030", waiting until "domcontentloaded"
+
+[nol-product-26017503] rendered 3554 chars CHANGED
+[nol-product-26017578] rendered 2336 chars CHANGED
+[blog-k1020taijiwx2-dawards-incheon] rendered 4883 chars CHANGED
+[nol-product-26016153] rendered 3359 chars CHANGED
+[instiz-yearend] rendered 5733 chars CHANGED
+[nol-product-26017823] rendered 2777 chars CHANGED
+[djac-perf-5690] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5690", waiting until "domcontentloaded"
+
+[djac-perf-5612] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5612", waiting until "domcontentloaded"
+
+[geumriver-dam] rendered 4584 chars CHANGED
+[pyoungsong-event-nunkkot] rendered 454 chars same
+[komsco-shop-medal] rendered 1925 chars CHANGED
+[komsco-shop-coin] rendered 2262 chars CHANGED
+[komsco-shop-bar] rendered 2480 chars CHANGED
