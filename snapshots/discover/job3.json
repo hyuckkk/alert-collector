@@ -1,8 +1,980 @@
 {
- "updated": "2026-12-31T07:35:54+09:00",
+ "updated": "2026-12-31T08:27:12+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 494,
+ "new_this_run": 133,
  "hits": [
+  {
+   "title": "'MBC연예대상' 오늘 개최 - 톱스타뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56dmEweVQzRVozTkFDN3RNcmJGcTBLTHQ1RmI1bHRrTlR6aF9fNUJiMy1yYnJ3NC1lMmlaMHVad1c0VG1wY09lVFBrZkU2QUx1Z1E1bnhFUF9nYWNDdHFUOWk1Mi01SS1LQ2YtblRieV9OUQ?oc=5",
+   "pub": "Tue, 29 Dec 2026 09:53:06 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2026 SBS 연기대상 축하무대 라인업 - bnt뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vaDFReWhBdDRIQjdtaHdUUFVmdm5qTVplMVloRDd5NHNuX2FXQjQ0VTlwd0xUUzc3azh1ZzFXSHFzMXB2alJST2VmQ2RnaGV0RmtIV0ZKemZ3aDhTUU41MF82Wkc?oc=5",
+   "pub": "Mon, 28 Dec 2026 19:15:19 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "MBC 방송연예대상, 대상·방송시간·라인업 - bnt뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aU1dqXzh1a2FoVldxUGJ4aWtuMW9VcXhJSTRDSHZIQXBqbHRmSFJaZ1Zzalp5aGxHdXZwZkRQMkpuaVpRLWN0T0VNQ2JDU0J0NHo0N3U0aEo2ZURfajJpdkZFY2o?oc=5",
+   "pub": "Mon, 28 Dec 2026 23:31:29 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "[#AAA2026] AhnHyoSeop(안효섭)| Backstage Interview - 스타뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uYUFhNWVWRERvNml1cW9mZXRLb3EtYkFReXg0aGo1Q1lVSWZmUGxKSEdaNE5EbkNDeFFrYmpud0ZkelcwS0NjRkI4bTdiM2FaUW82YVlzQkQwR1k?oc=5",
+   "pub": "Sat, 26 Dec 2026 23:13:29 GMT",
+   "engine": "gnews",
+   "query": "ITZY 팬미팅",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "‘MZ 아이콘’ 최예나, ‘캐치캐치’부터 ‘사쿠란보’ 까지..2026년 꽉 채웠다 - OSEN",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9USnNEZFdScy1sU1VqZlFqV2pUaUQyXzUzclNZRDJMb1NUYVdCc2Z2emRmeTRZNTVadmNiZXU4SDhkOWs0MEw3d2NINHlTWEZsamsxQQ?oc=5",
+   "pub": "Wed, 30 Dec 2026 01:31:00 GMT",
+   "engine": "gnews",
+   "query": "최예나 행사",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "[전문가 칼럼] A2O, 모두가 짧아질 때, 이수만은 다시 길어졌다 - 조세금융신문",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVTmp1RTJCZUhsWnFCbTJsVzdRNEVDQ2FBZ0JucjNWcXhWTjZ1dnduM25RZkppMDBpUFl6VzA0cUNPUXcwdGtDVkNfZUNGSC1XdnRUXzZJUllubENPMk1mUQ?oc=5",
+   "pub": "Mon, 28 Dec 2026 00:09:52 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "SM 떠난 74세 이수만, 두 달 만에 일냈다…하이브 시대에 던진 새로운 도전장 - 데일리25",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xelNwMEpaQUtvTElsUzNJWWtnNFVKeGxEQ2szOVVfejd1QVpiY0ZZOE1CTmZFekZLMUZJaXViVVBXby1LbklaXzZ5T2lXcGt3bTFQVmpxbnZMVGpoaENJcDQxT0RSN2ZMdWhwblNR?oc=5",
+   "pub": "Thu, 24 Dec 2026 08:00:00 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "A2O LITE, 데뷔 2개월 만에 유재석도 기립박수 - 앳스타일",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56TG5JXzItUXRLVW5jcXZFVmpsam1qdmhGR1J4MGFhRlhxTjBRcV8xdHZXdGdGN1Boa291RFFkWTB1d2JKSFBSSVp4V1FpSjFSdTB2R0wwUG41cGhaaml1Zk5TUmxZWnJha1Fn0gFuQVVfeXFMTXJabXRGeUtudDJocFd0dTdPbnJMVDRtRWRZMk11LVJIZElOa3JqeEVoQ19SQ1FxX3hod2hDNFNjanp4RnRhX3FNTkZ3aEhLOGVyNFRnYVFYWm9kcXNsaXVIWmtQVHozOTdFZTJCZGc?oc=5",
+   "pub": "Wed, 30 Dec 2026 07:15:26 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "\"연예인도 신기해 할 정도\"…A2O LITE, 연예대상 장악 - 데일리스포츠한국",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3NE1GLWQxQVgteUVraVpMNUFqaU53emctalpwTzhWNkw4V1ZuenJJVUZhNnI0bTZWQkJseEZ5S2FKNldlS0R6empQSnB4TGFvOTdXR013WUNuNjhNeXVTZlN4QlhEcU5rc0hsMjlyRDdrR2EzVmFubVdma9IBf0FVX3lxTFAxWXBEWmNmY1FSQjdHZFMycFF0NDFwRU5UN2FjdGdtdXV3MzBZWU5ibjRKVEwzTEJ2SWJZa3RHRkRub2xWb0pkLU5RSHlWUHJJRmVSekludktLRWRrVDFfY09hd2l3SWlFRnluQVd2YjNLTVU4djlMSFFJSXUzOHc?oc=5",
+   "pub": "Wed, 30 Dec 2026 07:17:37 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "강승윤, 턱 빠진다..이수만 新걸그룹 'A2O LITE' 무대에 입이 떡 [순간포착] - 조선일보",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPakR2SHFpYXZuNk8wbDJLaGF6aWpERUU3ZUtPNlh0U3FsWUpNTFQ4RWxvTC0wQ0pGMVQwVmQ5Q1FfeWZxWkpJbXNBTjUwLWhpMHNYc3otMkZIcHlDLWpEbFo4LW9aNHhuYnNmSHNXUEU1WjZnRnpEWFpQMmZMVTUtVHZOZl9NR2MzX0tmeFItUQ?oc=5",
+   "pub": "Tue, 29 Dec 2026 12:54:00 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "[사진]A2O LITE '행복한 미소' - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQamlFSlZQZ1A4WTZIWTFZRWUyVVowWXpwbHp0TGJqdW54VUlFMEdha3BLTENHUkVLZEIzUzgzeGM5R3FLZ1FxcU93eGs4aDAzWUhkUm1ydGhFVzJRUnJ4Rkc1REw2Mk8xTGxQMXJsWEFpUEptTDdCbFdsSzdrRnNUUnRUVkxzejZxclNUbDI3RE1ncWRmVkJIb2dBQdIBrwFBVV95cUxNc1RVVWYyVC1ob3JndEJYWmFIVXlwTkJBLUlnWjctRndpbWJpb2NTM1ZIalEyZG8wNE9KbG4wMmpIbUF2UzVXdXFLU3NuZlBteWRybGk2V20zelg2SmhUdV83YWJJM1VPTHQzUm9SVEhjaW5pNmEwcERvXy1Qa0Itd01JSXNNbjNvc2g4bVo1X0ZZS2ZlMWtOYVQ2OGN3a1lWWlVIekJ1NUxkSWJaVDNV?oc=5",
+   "pub": "Fri, 25 Dec 2026 09:22:00 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "김연아부터 인순이까지…WYD 특집 콘서트 성탄절 안방 찾는다 - 주간한국",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14MjhKaXZKZXptcF8zY1NWaWdBWFFMYkYwaFhoVi1XLXVibkl6Y0dhUkJiRVhDb0E3TDVIM0ZvNWw0dHdERmNfMVd2ZVRzTU1RUHB3TXc1WUstN1lCd0NRSzRiOFF4VFNUcGVZRWZGTFrSAXRBVV95cUxQVFc4bmZJVXBibDc3OXBzQnU4WWdTZDh3NDBQNVBnMEVFUWJWNDRTM2hnOHRWQkVIbEhwSkU3bVhVR1ZZdm9NLUhZbnVyOXBMcnhXR0xOMzRON2hkVFdGay00bVBFRDBRVy1zVVVUdWJzZU1udA?oc=5",
+   "pub": "Thu, 24 Dec 2026 09:51:17 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "[포토S] A2O LITE 라다, '깜찍한 미모' - SPOTV NEWS",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHUXM4Y2ZCMDBXUS1FVGt4X0xPVFByRXhCcFYtUWdmcE91c2N4aVdFRDZhMHZPX0NyQTVrdUtKWDJSYy1xcmM3TV9vdlptRmtNcGxybEVwNHNnWjVvaF9UWll2RDBjMVUtTUhNODhVTGo?oc=5",
+   "pub": "Fri, 25 Dec 2026 05:39:56 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "SBS 가요대전 2026: 성현 코르티스, 부상으로 절뚝거리는 모습 보여줘… A2O 라이트 너무 귀엽다. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLWRtSzgzeGUyZnBZVTdqbElqcTJuOVZGRXNsaUU0YkpaRlB1Y01QbERxRGVETEIyLXJtMWtjX2J1RU1MZU01bEV2LXFsQUlUTV9acjgxOXlXYXVQdWRqWExibE1VaDE5LVhjNmhaaUM3WG02MGkyR0RFNjgxYjcxTXA2TmtUTmluRDJJWUlkN2lrbkRpNGx3RjdzSjlsXzVONTNTLUlRdEM?oc=5",
+   "pub": "Fri, 25 Dec 2026 09:33:33 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2026 SBS 연기대상 축하무대 라인업 - 톱스타뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jOVI1MEdPVlZfNGE5ZGlQei1KUDFNalNjMUFrRkNqcUNRdzNyaVVDck15UzN1TVgyT214aEpQTnVzdk92WG9LT2RWbUNwYW1Wd0hoeXpNVURMUHBFUFh0bEVPNDVDSFNINFh1TUJCcndYZw?oc=5",
+   "pub": "Mon, 28 Dec 2026 16:31:28 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "튜이드·강지원·맘브림즈·염소의 뿔 개의 심장…내년 기대되는 아티스트 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iMzJFSG53NVNUQXBVUG80bUFEUi1rSi1HWXVYM3hlVnkyaVZTRkhBVk91UTVhdi1ubWRMSzVGTDV3eW5tOVFQODdMSTNXcUxQNmVoaGNUYnUyazRzcE5OOdIBeEFVX3lxTE1rNmJPbVh1djh6WFNBZ0dGd0hndEsweWYzVy1xcFByOTRuOEtJdkZHNDMxMDE0ZFJxb2tqeG9abEVfVk85RmozYnp0ZXpHX0E2TmxyeEdONHFzUkZ2R052cUdySTdxWGZlY1I4V1pvT3VPcDA5QTZjcg?oc=5",
+   "pub": "Sun, 27 Dec 2026 19:00:00 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "유노윤호·나연, '2027 쇼! 음악중심 in JAPAN' MC…日 현지 반응 뜨겁다 - iMBC 연예",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYNFd5OE9Dcm9ka0JRaUFhd3UwbW5jN3FJV3lBSVZGSmVZRlpqV3h1cW90NG9QbWx1MENPeENMR2VQM1ZSZWdJSHFUanZBby1nUVh4ag?oc=5",
+   "pub": "Thu, 24 Dec 2026 01:59:00 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "‘“유노윤호·나연, 2027 일본 ‘쇼! 음악중심’ MC 확정… 이틀간 레전드 조합” - 스포츠경향",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RbmRVOENaNGxUdUU5Y0EyMC1rQ0tGd1hlZ2I2aXhkRHJFdTFlNHdvT1JVdzgxcTlESEpiVllaZkxBcllObEFYWmQ4ZXJCZk5VY3FWbWlwQVFkNVdra0HSAWNBVV95cUxQcDl0ZTg4YzRydnlzc0xna09rSlEtQVNOY2kxbS02RHZzQjBnWU8xR1VMVFlUQXJEcENhQ0lFYWhydXRqUzVzU3BXMVZGWDdMM0YtVlktRUE0R2FGRG5LaG5FSXc?oc=5",
+   "pub": "Thu, 24 Dec 2026 02:32:00 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "‘쇼! 음악중심 in JAPAN’, 심상찮은 흥행 기세…양일권부터 응모 쇄도 - 앳스타일",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RN1U3MVNESy1qR3l0QWZKdzYxRzVpNktfVjg3Rmt4MEVEZmlzcTNtanVLYWR2NWdWNkR6RWFsVzNueHVZZ0ltRk1ScWE5MnZHR0pfTUQzblNKU3JKVUlka0hBYkNhc3ZYRVHSAW5BVV95cUxNcl9wQkVqWmhwdmNLVXFCbGJ4M3dxLWtBaF9aV1N2WGNZckNiZ1hSeC0ycGdBZnRsV1lyZTUxZkZDN0hRaXZ3bGNfUU5UMWM1VlRISkxyQkFTajh3SUNrM1dyWFdGdmlVZlFkZGI3Zw?oc=5",
+   "pub": "Mon, 28 Dec 2026 00:17:06 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "MBC 쇼! 음악중심 in JAPAN, 1차 선예매 오늘 정오 시작 - 스페셜타임스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FVlpMMHZDdEJoMTNuNUhxczVIa0VhMXRNaHFqYTJoYUZEV2FmUGJiUzFoQl93akJ5c0VfemtnSzQzZ19IdjdLLXZ0c2czUmpGZ1JWY2E1RGNxOTJIYkhxdFJyUGltZ0dCZmplekxHa0V4QW8?oc=5",
+   "pub": "Sat, 26 Dec 2026 01:03:39 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "A2O LITE, ‘2026 MBC 방송연예대상’ 축하무대 화제…전현무 “연예인도 신기해하는 연예인” - RNX뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xR2VwMzZOdWRXWm5NYWxaZndjZXNWRTd1djBWQVVwaHJPQXdMRXRpTWM4eXVxZnZud09ERnlRZWFCVkNGU0J1YzQzRlI3c0hWTF9CWVlBQ1pBVHQ1N3Znc3djcw?oc=5",
+   "pub": "Wed, 30 Dec 2026 05:14:35 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "김연경, ‘신인감독 김연경2’ 대상…올해의 프로그램상까지 휩쓸어 (‘2026 MBC 방송연예대상’) - MHN스포츠",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BaEhBb25maEMxVEYyOWpMRkNCRU1oQTBiMldQQzVPSkhJMHFfTEtnWXpwVVNhcHlodTVZOUo3U0Q2NTM2U2pfYTh0UDdXMVp3YkFzaTFmN1Z1WDc1dU1sV3lHTQ?oc=5",
+   "pub": "Tue, 29 Dec 2026 23:20:54 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "유노윤호·나연, ‘음중 in JAPAN’ 양일 MC 확정…日 열도 들썩 - 뉴스엔",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TQndPRFpxajFxUENfQ01Mc0pmS0VQOUxsbThsNzgtXzVVdXpIekJTNzY4WmJLdGozYkRzY0xlS2RhR0d0MTBoOFdiWW56OG1CSnNPZXdsaE9TOVNZZC1SQklOVnhZOGo4?oc=5",
+   "pub": "Thu, 24 Dec 2026 01:39:52 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "이영현, 서울 콘서트 성료…김아연·여동생 지원사격 - bnt뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GdG9Vb1Y5YWw0bWx0aXl3aGZIdU95ajc4MllyeGdFdmJpN2xqdDd4VVUxaF9DeEhVbU5hMi1FRWNUS0NqOGdZMmZBQkJRVDJ3dGlpYnBMa1BITjFBWkRub1lyYjA?oc=5",
+   "pub": "Mon, 28 Dec 2026 00:22:21 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "[영웅시대] 벌금형 받고도 또 성적 모욕…빌리프랩, 아일릿 딥페이크·신변 위협에 \"선처·합의 없다\" - 뉴스스페이스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qQUhPSUV1cVVVN1k3WHQ3U29OWDlnNWtLLVRibU9LNUN3anZ5WUVvUjVQVXJGZjdqUmJDQ3dfYnNRczBpZE1pd2xBMHlxQVcxYVJfajViYnM2RzQ?oc=5",
+   "pub": "Wed, 30 Dec 2026 01:46:54 GMT",
+   "engine": "gnews",
+   "query": "빌리프랩 아일릿 출연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "꿈꾸던 어른이 되었다요'라는 제목의 영상이 게시됐다. 이날 과거 티빙 예능 프로그램 '여고추리반'에서 합을 맞췄던 재재와 최예나가 출연해 장도연과 이야기를 나눴다. 출처:채널 '테오' 이날 장도연은 '데블스 플랜'에서 항상 웃던 재재의 모습을 언급하며 \"\"사회...",
+   "url": "http://v.daum.net/v/20261230191645762",
+   "engine": "daum_news",
+   "query": "최예나 출연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "해 맹활약하며 화려하게 빛냈다. 최예나는 올해 앨범 활동을 비롯해 콘서트, 뮤직 페스티벌, 방송, 화보까지 다양한 분야에서 존재감...많은 사랑을 받고 있다. '사쿠란보' 뮤직비디오는 공개 한 달 만에 600만 조회수를 돌파했고, 멜론 TOP100 차트에 진입하며...",
+   "url": "http://v.daum.net/v/20261230170037019",
+   "engine": "daum_news",
+   "query": "최예나 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "유노윤호와 재회한 모습이 담겼다. 최근 새 소속사로 이적한 보아는 유노윤호 등 SM엔터테인먼트 소속 아티스트들과 여전히 끈끈한...가요대전'에 복귀했다. 'Better'(베러)로 이날 공연의 포문을 연 보아는 이번 공연에서 'Crazier'(크레이저) 무대를 방송 최초로...",
+   "url": "http://v.daum.net/v/20261231081032713",
+   "engine": "daum_news",
+   "query": "이적 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "발탁, 지식재산권(IP) 활용 콘텐츠 출시 등으로 활동 영역을 넓히고 있다고 28일 소속사 측이 전했다. 도경수는 지난 10월 서울 공연을 시작으로 '2026-2027 도경수 콘서트 투어 [데이 오프](DAY OFF)'를 이어가고 있다. 서울에 이어 마카오, 방콕, 자카르타, 가오슝...",
+   "url": "http://v.daum.net/v/20261228113332653",
+   "engine": "daum_news",
+   "query": "이적 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "포문을 열었고, 하반기에는 강렬한 퍼포먼스로 시선을 끈 에이투오 라이트(A2O LITE)와 완성도 높은 음악의 힘을 각인시킨 튜이드...셀러를 달성했다. 정식 데뷔 전임에도 일본 요코하마 팬 콘서트 3회(2만 5000여 석)를 전석 매진시키며 현지 인기를 확인한 이들은...",
+   "url": "http://v.daum.net/v/20261231070210570",
+   "engine": "daum_news",
+   "query": "에이투오 라이트 콘서트",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2026 MBC 방송연예대상'에서는 신인 걸그룹 A2O LITE(에이투오 라이트·이하 에투라)가 첫 번째 축하 무대를 꾸몄다. 이날 데뷔곡...출연진은 휴대전화를 꺼내 직접 무대를 촬영하는 등 마치 아이돌 콘서트를 찾은 팬들을 연상케 하는 모습으로 눈길을 끌었다. 무대...",
+   "url": "http://v.daum.net/v/20261230082401650",
+   "engine": "daum_news",
+   "query": "에이투오 라이트 콘서트",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "이선민, 유영우는 오프닝 축하 무대를 선보이며 시상식의 화려한 포문을 열었다. 세 사람은 그룹 리센느의 '러브 어택(LOVE ATTACK...올 한 해 시청자들의 큰 사랑을 받았다. 사진=MBC 김원훈은 \"내년에는 셀 수 없는 만큼 출연하면서 MBC에 기여하겠다\"고 밝혔다...",
+   "url": "http://v.daum.net/v/20261230180209833",
+   "engine": "daum_news",
+   "query": "아일릿 시상식 출연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "연말 시상식과 경쟁 프로그램이 몰린 시기에 거둔 성적이라 의미가 더 크다. 출처:SBS '틈만나면,' ▲'도장 알까기' 3단계 성공…'불어~팬'은 3단계 벽에 막혀 2026년 대미를 장식한 이번 방송에서 2MC는 '틈친구' 김원희, 허경환과 함께 여의도 곳곳을 누볐다...",
+   "url": "http://v.daum.net/v/20261230180104769",
+   "engine": "daum_news",
+   "query": "아일릿 시상식 출연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "줬다. 정호영, 샘킴 등 스타 셰프부터 유노윤호, 강재준, 그룹 아일릿까지 다양한 분야의 인물들이 '1박 2일'을 찾았다. 지난 27일...브랜드평판지수는 전월 대비 57.48% 상승했다. 연말 시상식에서도 네 명의 멤버가 수상의 영예를 안았다. '2026 KBS 연예대상...",
+   "url": "http://v.daum.net/v/20261230163142707",
+   "engine": "daum_news",
+   "query": "아일릿 시상식 출연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "[OSEN=김채연 기자] 그룹 A2O LITE가 대한민국 대표 예능인들의 기립박수를 받았다. 29일 서울 마포구 상암동 MBC 미디어센터 공개홀에서 생방송으로 진행된 ‘2026 MBC 방송연예대상’에 참석한 A2O LITE는 데뷔곡 ‘NEON’(니온)을 선보였다. 이날 축하무대에 앞서...",
+   "url": "http://v.daum.net/v/20261230181132122",
+   "engine": "daum_news",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "체포하겠어’, ‘BAD’ 등 인기 K팝 곡으로 무대를 꾸몄다. A2O LITE(에이투오 라이트)는 ‘NEON’ 무대를 선보여 참석자들의 기립...예비 신부의 임신 소식을 전한 허경환은 ‘있는데’로 축하 공연에 나섰으며, 아이들(i-dle) 소연과 기안84의 퍼포먼스가 담긴...",
+   "url": "http://v.daum.net/v/20261230083308900",
+   "engine": "daum_news",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "재미 요소가 가득해 눈을 뗄 수 없게 만들었다. 오프닝 축하 공연에는 곽범, 이선민, 유영우가 'LOVE ATTACK', 'REDRED', '체포하겠어...즐거움을 안겼다. 여기에 2026년 최고의 신인 A2O LITE가 'NEON' 무대로 현장의 기립 박수를 받았다. 결혼과 임신 겹경사 소식...",
+   "url": "http://v.daum.net/v/20261230081438452",
+   "engine": "daum_news",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "수상 소감에 자신의 유행어를 더해 웃음을 안겼다. 축하 공연도 이어진 가운데 곽범, 이선민, 유영우는 오프닝 무대에서 'LOVE ATTACK...BAD'(베드) 등 인기 K팝 곡을 선보였다. 신인 그룹 A2O LITE(에이투오 라이트)는 'NEON'(니온) 무대로 현장의 기립 박수를...",
+   "url": "http://v.daum.net/v/20261230081049369",
+   "engine": "daum_news",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "아일릿(빌리프랩)이다. 아일릿은 미니 4집 타이틀곡 ‘It’s Me’로 ‘우수작품상’을 받으며 K팝 그룹 최초 ‘일본 레코드 대상’ 3년 연속 수상이라는 이정표를 세웠다. 지난 28일 NTV ‘연간 뮤직 어워드 2026’에 이어 30일 ‘일본 레코드 대상’, 31일 ‘제77회...",
+   "url": "http://v.daum.net/v/20261230073002580",
+   "engine": "daum_news",
+   "query": "빌리프랩 아일릿 출연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "다양한 아티스트들의 공연과 함께 시민들이 새해를 맞이하는 행사다. 올해 솔로 데뷔 5주년을 맞은 권은비는 지난 9월 디지털 싱글...대축제에서는 솔로 무대와 함께 그룹 아이즈원으로 활동했던 최예나와 특별한 컬래버레이션 무대를 선보였다. 권은비는 이번...",
+   "url": "http://v.daum.net/v/20261231075242322",
+   "engine": "daum_news",
+   "query": "최예나 행사",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "대성당의 종지기 콰지모도를, 파리 오페라 발레단 에투알(수석 무용수) 박세은이 에스메랄다 역을 연기한다. 유니버설발레단은 10월 29~31일 서울 예술의전당 오페라극장에서 드라마 발레 ‘오네긴’을 5년 만에 공연한다. 최한종/이해원 기자 onebell@hankyung.com",
+   "url": "http://v.daum.net/v/20261230180235854",
+   "engine": "daum_news",
+   "query": "이해원 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "올해 신곡들과 함께 순위권에 자리했다. 연말 시상식 무대 영상에서도 높은 조회 수를 기록했다. 지난 29일 기준 아일릿의 '2026 멜론뮤직어워드'(MMA2026)와 '2026 마마 어워즈' 공연 영상은 각 시상식 공식 유튜브 채널에 올라온 올해 출연진의 무대 영상 가운데...",
+   "url": "http://v.daum.net/v/20261230085238526",
+   "engine": "daum_news",
+   "query": "아일릿 MMA",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "잇츠 미', '체포하겠어' 등 신곡과 기존 발표곡이 함께 이름을 올렸다. 연말 시상식에서도 존재감을 드러냈다. 아일릿은 '2026 멜론뮤직어워드(MMA2026)'와 '2026 마마 어워즈(MAMA AWARDS)'에서 특유의 엉뚱하고 발랄한 감성을 담은 '아일릿 코어'를 선보였다. 지난...",
+   "url": "http://v.daum.net/v/20261230073838728",
+   "engine": "daum_news",
+   "query": "아일릿 MMA",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "공연시설명 : 예나아트홀, 개관연도 : 2023년, 시설특성 : 민간(대학로 외), 객석수 : 총 80석, 공연장 수 : 1개, 홈페이지 : https://blog.naver.com/yena_arthall새 창 열림",
+   "url": "https://kopis.or.kr/por/db/prfplc/prfplcView.do?menuId=MNU_00021&mt10Id=FC003982",
+   "engine": "naver_all",
+   "query": "YENA festival",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "장소 선정의 아쉬움과 실내 환경 관리라는 현실적인 한계는 뚜렷했지만, 아티스트가 보여준 압도적인 무대만큼은 진한 기억으로 남은 관람이었습니다. #입크페스티벌 #킨텍스공연 #입크페스티벌후기 #예나라이브 #실내페스티벌 #뮤직페스티벌 #킨텍스1전시장 #공연장후기 #페스티벌솔직후기새 창 열림",
+   "url": "https://blog.naver.com/simpoori/224431452051",
+   "engine": "naver_all",
+   "query": "YENA festival",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2026 ATA 페스티벌 9/20 후기 - 예나, 잔나비, 이무진 외 (Asia Top Artist Festival, 아타페스티벌, 아탑페) 9월 20일, 난지한강공원에서 열린 2026 Asia Top Artist Festival(아시아 탑 아티스트... 혼자서도 무대 꽉채우고 휘어잡는 매력 2026아탑페 TOP2를 꼽으라면 그 중의 하나는 역시 예나 캐치",
+   "url": "https://blog.naver.com/siruluna/224419245325",
+   "engine": "naver_all",
+   "query": "YENA festival",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "부산 GT오토모티브 페스티벌 ▲레이싱모델 윤설화-송수빈-예나가 포즈를 취하고 있다.(부산 GT오토모티브 페스티벌) / 양용은 기자 *********@naver.com 모델 윤설화-송수빈-예나가 멋진 포즈를 취하고 있다. 5일(금) 부산광역시 강서구 소재 지티오토모티브에서 퍼니지컴퍼니(대표 연규삼) 주최, 주관으로 ‘부산 GT오토모티브 페스티벌’ 행사가 열렸",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=229797",
+   "engine": "naver_all",
+   "query": "YENA festival",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "행사명 : 2026 SBS RUN & MUSIC FESTIVAL in 안동 행사일 : 2026년 10월 24일 토요일 K-스타런 : HALF · 10km K-스타런 집결 : 안동탈춤공원 월영가람길 레일워크 : 임청각 일원 SBS 뮤직페스타 : 안동시민운동장 1차 라인업 : YB, 10CM, BTOB, YENA 프로그램 : K-스타런... 그 모습을 지켜보던",
+   "url": "https://blog.naver.com/news9kr/224391181913",
+   "engine": "naver_all",
+   "query": "YENA festival",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "예나 앵콜 콘서트 [네모로부터 시작된, 잡힐 듯 말 듯 한 이세계 : 극장판]의 깜짝 게스트로 등장한 조유리, 폴킴, 나우아임영! 관객석에서는 아이즈원 조합 김민주와 댄서 리정도 볼 수 있었는데요. ‘이세계’ 콘을 다시 열고 나와 시작한 캐치캐치 오프닝부터 디제잉으로 말아주는 무한 네모네모까지… 이대로 이세계 예나 못 보냅니다 🥹 Editor Kim Jie",
+   "url": "https://hweek.kr/article/4432",
+   "engine": "naver_all",
+   "query": "YENA festival",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "\"비밀창고랑 가격 비교불가\" 2년만에 전국 100원 창고로 100억 번 100억 남 ; 중년이라면 무.조.건 드세요 당뇨랑 혈관 질환 한 번에 잡는 당근 주스 200% 효과 보는 법 | 더 바디 지니어스 12회 [영어단어] 암기하지 않아도 암기되는 역대급 단어 2,000개 모음 | 필수 영단어 빨리 외우기 (※수시로 틀어놓으세요!)새 창 열림",
+   "url": "http://www.artruth.com/news/articleView.html?idxno=253072",
+   "engine": "naver_all",
+   "query": "YENA festival",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "티켓 가격은 얼마인가요? 예나아트홀은 어디에 있나요? 클래식 공연의 관람 팁이 있나요? 연주회 관람 시 복장 규정이 있나요? 공연 시작 몇 분 전에 도착해야 하나요?새 창 열림",
+   "url": "https://obri.co.kr/events/111505",
+   "engine": "naver_all",
+   "query": "YENA festival",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "느낀 콘서트 1위 투어 시작콘이엇어서 셋리를 전혀 모르는 상태로 입장했는데 ㄹㅇ 선녀곡들만 가져와서 곡 공개할 때마다 엔진 전원 0.3초 공중부양 함 기억을 지우지... 05/15/2026 아일릿 The 4th EP [MAMIHLAPINATAPAI] 공개 대면 팬사인회 with 인혜 아일릿 실물 처음 본 날!! 자리 있음 010 XXXX 3925 스케치북 ",
+   "url": "https://blog.naver.com/stelbohx/224537584639",
+   "engine": "naver_blog",
+   "query": "아일릿 팬콘서트",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "재수하지말고제발한번에따자 10월 뭐아일릿콘서트가고 사녹다니고..이랫어요별일없엇어 아!!! 한능검!!! 92점으로땃어유ㅠㅠ 전날리쿠오빠보러갓는데92점받은거기특하죠? 아 또!! 투어스가 작년옵드때개콘에나와서 혹~시나 개콘에나올까봐계속넣엇는데 어 안나오더라 한3번갓는데 너 개콘팬이냐고 개그맨팬으로갈아탓냐고 이질문500번받음진심... 새 창 열림",
+   "url": "https://blog.naver.com/woosimee/224537066658",
+   "engine": "naver_blog",
+   "query": "아일릿 팬콘서트",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "진짜 노래도 표정도 너무 잘하시더라\" 2026년 1월 1일, 아이유가 팬 커뮤니티에 남긴 댓글이에요. 전날 자신의 노래 '좋은 날'을 부른 아일릿 원희를 두고 한 말이었어요.... 손가락 하트를 하는 아이유 · 2026년 9월 20일 '아이유 콘서트: 더 위닝' 무대인사, 방송 장면 아님 (사진: 톱스타뉴스) 12월 29일 방송 끝, 예고에 나온 두 사람 ",
+   "url": "https://blog.naver.com/todayspickpick/224536692541",
+   "engine": "naver_blog",
+   "query": "아일릿 팬콘서트",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "■ 일정·티켓 정보 2026 연세대 축제 아카라카 티켓 가격은 1매당 39,000원이며, 연세인몰 단독 판매로만 구매할 수 있습니다. 티켓은 ID당 1종류 1매 제한이며 양도는 절대... 티켓 구매 자격은 연세 동문·동문 가족(중학생 이상)·대학원생·교직원으로 제한되며, 연세인몰 등급 인증을 완료한 사람만 예매가 가능합니다. 등급 심사도 게시글 작성 시간.",
+   "url": "https://cafe.naver.com/uccplus/2386332?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVjY3BsdXMiLCJhcnRpY2xlSWQiOjIzODYzMzIsImlzc3VlZEF0IjoxNzk4NjczNTk0OTQyfQ.oLUPsVD4mQ3EBx8hFHzmidYSX5UfixGA3BLZ0C8eEvk",
+   "engine": "naver_all",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "그리고 브랜든 최! 1년 전 중랑구청 대강당에서 처음 연주를 듣고, 6월에 영산아트홀과 마포아트홀 맥에서 연주를 들었다. 9월엔 영상으로 고잉 홈 프로젝트에서 보고 반가워했었던 얼굴이다. 이 4번이 모두 내가 무료로 본 공연이었다. 재즈 피아니스트 조윤성은 12월 초에 서울문화 예술교육센터 양천에서 멋진 연주를 해주셨고, 그것도 무료였다. 디토 오케스트라는",
+   "url": "https://blog.naver.com/wordland/224530593068",
+   "engine": "naver_blog",
+   "query": "브랜든 최 12월 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "연말, 오랜만에 만난 고요 12월 23일, 롯데콘서트홀에서 열린 김주환 교수님의 명상 콘서트에 다녀왔다. 오랜만에 반가운 도반님들과 음악으로 명상하는 시간이 참 좋았다. 음악으로... 함께 듣고 싶은 연주 오늘 공연 영상은 아니지만, 지난 내면소통 명상 콘서트에서 브랜든 최님이 연주한 영상 한 편도 함께 남겨본다. 브랜든 최 색소폰 연주 | 내면소통 명상 ",
+   "url": "https://blog.naver.com/tnrdud230517/224528633413",
+   "engine": "naver_blog",
+   "query": "브랜든 최 12월 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "당첨의 행운보다 더 특별했던 하루, 신세계면세점 초청 콘서트 오늘 신세계면세점에서 초청한 특별한 콘서트에 다녀왔습니다. VIP 고객 대상으로 추첨을 통해 초청하는 행사였지만... 작은 공연장이라 더 좋았던 공연!! 신동엽님 MC로 시작된 박정현님이 1부 이적님 2부 무대 이적님 너무너무 좋았어요. 다들 한마음으로 앵콜을 외친!!! 마지막으로 에코백에 담아주",
+   "url": "https://cafe.naver.com/hexenyang/77349?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhleGVueWFuZyIsImFydGljbGVJZCI6NzczNDksImlzc3VlZEF0IjoxNzk4NjczNzk2NTAzfQ.lX8NPqWLGg2lFjosszJNOA9XO7nSmrSmItsmXctOaiw",
+   "engine": "naver_web",
+   "query": "이적 공연",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "아일릿(ILLIT)-Lucky Girl Syndrome https://youtu.be/X-Zrfx-nW34?si=hRmKMWSIZEqbWbpb 앙냥하세여 곧 고2가 되는 ㅈㅈㅅ 입니더 사실 이거... 12/23 축제 끝나고 녹초 돼서 쓰러져 잤다가 김밥에 라면 떵개 햇슴다 12/23 아이거개웃기네 자만추(?) 12/24 학원 가기... 우형민님이랑 대학생 ",
+   "url": "https://blog.naver.com/jxxisio_/224537356742",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "는 축제날이었어요 덕티스트가 제일 잘했다 덕티스트가 제일 멋있다 덕티스트가 제일 알찼다 덕티스트가 제일 재밌었다 이게 뭐냐면… 리락쿠마야… 아무도…. 몰랐을까 혹시..? 미안해 아가야 체포하겠어 체포하겠어 아일릿(ILLIT)... 누구는 대학 가고 누구는 재수하고 누구는 다른 시험 준비하고 누구는 취업하고 뭐 그런다고 들은 것 같아 나는... 사실 어떻게 ",
+   "url": "https://blog.naver.com/geegeegeegee_baby/224537255464",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "연예인 37명이 다닥다닥 붙어 앉아 편안한 분위기 속에서 서로 어울리는 모습은 마치 대학생들의 엠티(MT)를 연상케 했다.... 작은 공간에서 펼쳐진 진정성 있는 축제는 모두에게 잊지 못할 연말을 선사했다. 궁금해하실 만한 점들 Q.'핑계고' 시상식에서 배우들이 춘 춤은 어떤 곡인가요? A.배우 심은경, 안은진, 이상이는 K팝 그룹 에이투오 라이트의 '네온",
+   "url": "https://blog.naver.com/nowmoon101/224537062706",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "걸그룹 아일릿의 노래 '체포하겠어(You're Under Arrest)'는 'OO하겠어' 시리즈로 변형되었어요. \"수능만점받겠어\", \"주식오르겠어\", \"건물주되겠어\"처럼 재치 있는 목표 선언문으로 사랑받았죠. 대학 축제에서 멤버 원희가 이를 '취뽀하겠어'로 개사해 부르며 큰 호응을 얻기도 했답니다. 블랙핑크 지수 역시 솔로 무대에서 팬들의 함성을 유도하며 ",
+   "url": "https://blog.naver.com/seosoju4/224536553362",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "얻었습니다 아일릿이 실제 대학 축제 무대에서도 해당 표현을 활용하면서 더욱 화제가 됐습니다 ⑭ 산타 카리나 테스트 연말 SNS를 뜨겁게 달군 밈입니다 에스파 카리나의 산타 복장 무대 영상이 화제가 되면서 연인이나 배우자에게 해당 영상을 봤는지 물어보고 반응을 살펴보는 콘텐츠가 유행했습니다 정작 재미있는 부분은 질문을 받은 사람들의 순발력이었습니다 ⑮... ",
+   "url": "https://blog.naver.com/todayissuenote_/224536455474",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "우선, 헬스를 시작했어요 목표는 대학 입학 전까지 -10kg를 목표로 하나씩.. 결과는? ㅎㅎ 물어보는거 아니에요 (수험생 할인이 있었지만 그래도 엄마 미안^^;) 이 사진은 첫날인데 운동하고 있는데 PT쌤이 “어머 윤정님 오셨네요.” “네 열심히 하려고요” “좋아요 오늘처럼 내일도 나오는거예요!” (PT쌤하곤 일주일에 한번씩 5회하고 나머진 내가 알아서 ",
+   "url": "https://blog.naver.com/yunjong2967/224534958265",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "투자하는 행복 유튜브 : https://youtube.com/@twohang 투행의 주식/부동산 자료창고 텔레그램 : https://t.me/happyinvestrichproject 투행의 주식/부동산 블로그 : https://blog.naver.com/timulys 투행의 주식/부동산 스터디 오픈채팅(참여코드 0103) : https://open.kaka",
+   "url": "https://blog.naver.com/timulys/224534956088",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "▣ 슬로우레터 ▣ 국회주요일정 ▣ 오늘의 주요일정 ▣ 매경이 전하는 세상의 지식 ▣ 신문을 통해 알게 된 것들 ▣ 신문을 통해 알게 된 이야기들 ▣ 출근길 뉴스브리핑 ▣ 간추린아침뉴스 ▣ 주요신문헤드라인 ▣ 정치관련 주요기사 ▣ 요일 아침뉴스 ▣ 간추린숏뉴스 ▣ 헤드라인 뉴스 ▣ 간추린 아침세상소식 ▣ 오늘 개장전 꼭 알아야할 5가지... 새 창 열림",
+   "url": "https://blog.naver.com/cutie_twins/224534853296",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "체포하겠어 노래아일릿(ILLIT)2026.10.26. 20261222 오늘은 다시 경사 걷기를 했다. 고기를 어제 저만큼 때려먹었으니 어쩔수없다.... 학교 축제에서 어쩌다보니 우리 부스에 남아 와플 굽기를 오후까지 했다.. 주변 선생님들이랑 후배들이 나보고 와플 굽기에 재능이 있는 것 같다고 했다. (와플대학알바생기원1일차) 어쩌다 보니 방송제까지 보고 ",
+   "url": "https://blog.naver.com/funfunminjae/224533084444",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "*모든 번역은 GPT가 했습니다. 검수 안했어요(당당) 《Englishwoman’s Domestic Magazine》 Vol. I May 1852 - April 1853 《The Englishwoman’s Domestic Magazine》 ━━━━━━━━━━━━━━━━━━ 재봉사와 드레스를 입는 여자 (THE DRESS-MAKER AND THE DRESS-",
+   "url": "https://blog.naver.com/horororoll/224532973614",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "*모든 번역은 GPT가 했습니다. 검수 안했어요(당당) 《Englishwoman’s Domestic Magazine》 Vol. I May 1852 - April 1853 《The Englishwoman’s Domestic Magazine》 ━━━━━━━━━━━━━━━━━━ 우리의 창간사(OUR ADDRESS) ━━━━━━━━━━━━━━━━━━ 우리의 작은 ",
+   "url": "https://blog.naver.com/horororoll/224532704651",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "12월 20일 2026 챔피언 결정전에 아일릿 원희·민주와 함께 손님으로 나섰고, 27일 방송에서는 장윤정의 냉장고 5대와... 가족이 함께 안정적으로 생활하기 어려울 정도로 형편이 좋지 않았고, 대학에 진학한 뒤에도 등록금과 생활비를 마련하는... 전국 축제와 행사 무대를 누비며 '행사의 여왕'이라는 별명도 얻었습니다. 전성기에는 하루 10회가 넘는 행사",
+   "url": "https://blog.naver.com/shcomms01/224532143128",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "유 시 앰 전도부스에 유씨엠이 참여를 했어요 ??: 기가 좋아보이세요~(되도않는 영어로) 시온이가 아일릿 코어라고 레전드 돌렸던 날 함께 힘쓸 수 있어서 감사했다 여기는 내가 세브... 대학생이다 대학생.. 로렌지색 옷 잡도리 잡도리 세상에서 제일 떨리는 시간 화목축제 너무 더웠는데 다들 보고싶다 1학기 신실 끝 ! 근데 왜 찬우는 2학기 신실을 한번도 안",
+   "url": "https://blog.naver.com/hyun_mini_/224532051606",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "1월: 두쫀쿠, 박성진 생카, 북악산 등산 2월: 경주 여행 3월: 대전 여행 (대전 전투), 드림쇼 4 앙콘 4월: 너무 힘들었음 (사유, 케이팝) 5월: 뷰민라 6월: 퐁피두센터 한화, 호암미술관 7월: 장례식 8월: 여름 방학 9월: 전시, 영화 10월: 부국제, 데이식스 팬미팅, 하현상 콘서트 11월: 겨울 탐 12월: 중드, 실바니안 한 해, 한 ",
+   "url": "https://blog.naver.com/saela30720/224531808752",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "미녀셋~ㅎㅎ그녀들 옆에있으면 내가 아일릿하투하에스파다 이여자들을 만나고 자존감 Maxㅠㅠ 자꾸 옆에서 우린미녀니깡... 그리구 축제시즌에! 여러 음식트럭들이 많이 왔더라구요 유근이랑 축제때 케밥을 먹어봤는데 맛있더라구요? 이때도 질질... (시골ㅎㅎ) 그래서 이미 너무너무 친한친구들이있기 때문에 대학에서 얘네만큼 친해질 수 있을까? 사실 걱정 했거든요...",
+   "url": "https://blog.naver.com/bomha2007/224531030514",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "아일릿은 일본의 연말 음악방송과 시상식 다섯 무대에 이름을 올렸고, 태연은 4년 9개월 만의 정규앨범으로 '가장... 한눈에 보기 1 / 아이돌 / 아일릿, 일본 연말 음악방송·시상식 5개 무대 접수 / 12.28·12.30·12.31 2 / 아이돌 / 슈퍼주니어... 286점·2위 아일릿 5 / 영화 / '어벤져스: 둠스데이', 예매율 66.2%·94만 ",
+   "url": "https://blog.naver.com/pyramid1644/224529924056",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "아일릿과 아이브의 노래에 맞춰 춤추는 배우들을 보고 있으니 괜히 대학 축제 보는 기분이었어요. 아이돌처럼 완벽한 무대를 보여주는 것과는 또 다른 재미! 무엇보다 본인들이 즐거워 보이는 게 너무 좋더라고요ㅎㅎ 안은진은 볼수록 매력 있네요 안은진은 이번 핑계고 시상식에서 인기스타상까지 받았는데요. 작품에서는 그렇게 진지하게 감정 연기를 보여주는 사람이... 새",
+   "url": "https://blog.naver.com/sss241020/224528708060",
+   "engine": "naver_blog",
+   "query": "아일릿 대학축제",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "A2O LITE도 축하 공연에 합류해 연말 시상식에 활기를 더한다. 11. SBS 드라마 유니버스 올해 시상식의 콘셉트는 'SBS 드라마 유니버스'다. 서로 다른 작품 속 인물들이 한 무대에 모여 2026년 SBS 드라마의 성과를 돌아본다. 2027년 방송 예정인... 2026년 마지막 대상 트로피의 주인공은 오늘 밤 공개된다. 대상 및 주요 부문 수상 결",
+   "url": "https://blog.naver.com/hl4gpi/224537622409",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "축하 무대는 댄스 크루 베베, 데이식스 영케이, 신인 그룹 A2O LITE가 꾸밉니다. 영케이는 '멋진 신세계' OST를 들려줄 예정이에요. 참고로 수목드라마 '나인 투 식스'는 이번 주 쉬어 갑니다. 11회는 1월 6일, 마지막 회는 1월 7일에 방송된다고 하니 본방 사수하던 분들은 기억해 두세요. (여기에 직접 경험 한 줄: 올해 가장 재미있게 본 드라",
+   "url": "https://blog.naver.com/storm088/224537621150",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2위 베스티 ‘연애의 조건(Love Options)’, 3위 아일릿 ‘체포하겠어’, 4위 A2O·A2O LITE ‘NEON’, 5위 리센느 ‘With’가... 챌린지가 공개됐습니다. 컴백을 앞두고 작은 해프닝도 있었습니다. KBS 가요심의에서 타이틀곡 ‘Good girl recipe’가 욕설·비속어·저속한 표현을 이유로 방송 부적격 판정을 받았고, 소속사 ",
+   "url": "https://blog.naver.com/jang_dr/224537619305",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "SBS의 12월 28일 공식 방송 안내에는 영케이, A2O LITE, 베베의 축하 무대가 포함됐습니다. SBS의 부별 시작 시간은 12월 31일 공개된 편성 관련 기사 기준입니다. MBC 가요대제전은 자정 이후에도 하나요? 2026 MBC 가요대제전은 오후 8시 50분에 1부를 시작해 자정을 넘긴 1월 1일 오전 1시 20분까지 방송될 예정입니다. 오후 1",
+   "url": "https://blog.naver.com/eunzzing17/224537616100",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2026 MBC 가요대제전은 12월 31일(목) 밤 8시 50분 MBC TV에서 생방송됩니다. 올해 부제는 ‘샤라웃(SHOUT OUT)’, 출연진은 37팀입니다. 진행은 샤이니 민호, 에스파 카리나... 출연진 37팀 — 스트레이 키즈·에스파·아이브 12월 14일 공개된 37팀입니다. MBC가 밝힌 순서(ABC·가나다순) 그대로 정리했습니다. 구분 출연진 ",
+   "url": "https://blog.naver.com/ggomapd772/224531352224",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "12월 31일(목) 밤 8시 50분 · SBS 생방송 · 상암 SBS 프리즘타워 12월 31일 기준으로 정리했어요. 오늘 밤 일정부터... 대상 발표 시각은 따로 공개된 게 없어요. 대상은 보통 맨 끝에 발표하니 밤늦게까지 여유를 두세요. 후보 4인 성적표... 10월에 데뷔한 A2O LITE도 무대에 올라요. 이런 분께 맞아요 숫자로 승부를 보는 분은 소",
+   "url": "https://blog.naver.com/opuee/224537396821",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "12월 30일 서울 상암 MBC 미디어센터 공개홀에서 열린 ‘2026 MBC 연기대상’에서 지성은 〈판사 이한영〉으로 대상을 품에... 베베가 오프닝을 장식하고, 데이식스 영케이와 A2O LITE가 무대를 꾸밉니다. 표 2. 오늘 밤 KBS·SBS 연기대상 일정·후보 한눈에 비교 구분 2026 KBS 연기대상 2026 SBS 연기대상 방송 시간 1부 19:",
+   "url": "https://blog.naver.com/land20_/224537609495",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "최초 37팀 발표 이후 베스티 등이 추가됐으며 현진·쇼타로, 안유진·우찬 등 특별 합동무대 11개가 공개됐습니다. 민호... 민호·카리나·도훈 방송 채널 MBC 주제 샤라웃(SHOUT OUT) 자정에는 롯데월드타워의 새해 카운트다운 현장도 연결됩니다. 2. 가요대제전 출연진 라인업 12월 14일 최초 발표 37팀 A2O LITE, A2O SOUL, 에스파,",
+   "url": "https://blog.naver.com/99sonicd/224537607745",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "bnt뉴스에 따르면 BEBE가 오프닝을 열고, DAY6 영케이와 A2O LITE가 축하 무대에 선다. 어제 열린 SBS 연예대상은 오늘 오후 5시 10분과 6시 30분에 1·2부가 다시 방송된다. 4. 오늘 결방하거나 시간이 바뀐 드라마는 무엇일까? 프레임리스는 SBS 연말 시상식 편성 때문에 나인 투 식스가 30일과 31일 결방한다고 전했다. 11회는 2",
+   "url": "https://blog.naver.com/moviekids33891/224537172257",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "대상 후보 4인 공개! 1. 임지연 – 멋진 신세계 드라마 '멋진 신세계'에서 현대에 빙의한 조선시대 인물의 이야기를 연기하며 색다른 매력을 보여줬어요. 강렬한 캐릭터와 개성... 시상식 방송 정보 - 날짜: 2026년 12월 31일 - 시간: 밤 8시 50분 - 방송: SBS 생방송 - MC: 신동엽, 표지훈, 전소영 축하 무대에는 베베, 영케이, A2O",
+   "url": "https://blog.naver.com/youngshinsucculent/224537604291",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "축하무대는 데이식스 영케이, 베베, A2O LITE가 준비한 것으로 알려졌어요. 오늘 밤 시청 체크리스트 ✔ 방송: 오늘 2026년 12월 31일 밤 8시 50분 SBS 생방송 ✔ 대상 후보: 임지연·소지섭·김지원·장나라 ✔ MC: 신동엽·표지훈·전소영 ✔ 축하무대: 영케이·베베·A2O LITE ✔ 같은 시간 MBC 가요대제전과 동시 시작 주의할 점은요? ",
+   "url": "https://blog.naver.com/lovemint_5777/224537602274",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "신인 그룹 A2O LITE도 축하 무대에 이름을 올렸다. 그런데 이 이름을 MBC 출연진 목록에서도 봤다면 잘못 본 게 아니다. 양쪽에서 공개한 명단에 모두 들어 있다. 양쪽 다 찾아보게 될 이유가 하나 더 생겼다. 같은 팀도 어디에 서느냐에 따라 무대 분위기가 꽤 다르다. 드라마 축하 무대에서 처음 보는 관객에게 건네는 인사와 연말 가요 무대에서 팬들에게",
+   "url": "https://blog.naver.com/hwang_cap/224537416075",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "밴드 데이식스의 영케이는 '멋진 신세계' OST '다시 돌아온 계절'과 '예뻤어', '한 페이지가 될 수 있게'를 부르고, 신인 그룹 A2O LITE도 출격합니다. 방송은 자정을 넘겨 3부까지... 방청은 일산 MBC 드림센터 공개홀에서 진행됩니다. 출처: KBS '2027 카운트다운 쇼 Light Now' 티저, 서울시 '2026 제야의 종 타종행사' 공",
+   "url": "https://blog.naver.com/real48679/224536467805",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "'2026 MBC 가요대제전: 샤라웃'은 12월 31일(목) 밤 8시 50분 MBC에서 생방송되는데요. 출연진은 38팀, MC는 샤이니 민호... 출연진 38팀 전체 명단 12월 14일 공개된 1차 라인업은 37팀이었습니다. 여기에 12월 27일 역주행으로 재조명된 그룹 베스티(혜연·유지·다혜·해령)가 합류하면서 38팀이 됐습니다. 영문 팀명은 A2O LI",
+   "url": "https://blog.naver.com/nottu2/224537333438",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "영케이와 A2O LITE, BEBE 축하무대 방송사 보도에 따르면 데이식스 영케이와 A2O LITE, 댄스 크루 BEBE가 축하무대를 꾸밉니다. 올해 드라마와 관련된 음악을 라이브로 다시 듣는 부분과 오프닝 퍼포먼스도 예고됐습니다. 출처: SBS연예뉴스 축하무대 공식 안내 화면 캡처 전체 프로그램의 시간표에서 무대의 정확한 등장 시각을 확인하기 어려울 수 ",
+   "url": "https://blog.naver.com/maverick1291/224537497150",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "여기에 음악방송 진행 경험을 갖춘 도훈까지 합류하면서 세 사람의 새로운 조합에도 관심이 집중되고 있습니다. 2026 MBC 가요대제전 출연진 총정리 MBC가 처음 공개한 라인업에는 총 37팀의 아티스트가 포함됐습니다. 걸그룹 출연진 에스파, 아이브, 있지, 엔믹스, 프로미스나인, 빌리, 트리플에스, 리센느, 하츠투하츠, 이즈나, 키키, 미야오, 튜이드, A",
+   "url": "https://blog.naver.com/kws7587/224536030999",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "iMBC 연예+1 화제의 축하 공연 직접 보기 A2O LITE - NEON 2026 MBC 방송연예대상 공식 영상 유튜브 공연 영상 보기 이번 무대는 신인 걸그룹의 퍼포먼스가 연예계 선배들과 시청자들에게도 강한 인상을 남긴 순간이었다. 유재석과 김연경까지 자리에서 일어나게 만든 A2O LITE. 2027년에는 어떤 활약을 보여줄지 기대된다. 한파 보온 덕다",
+   "url": "https://blog.naver.com/ph205658/224537596529",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2026 SBS 연기대상 방송 정보 - 방송일 : 2026년 12월 31일 목요일 - 방송시간 : 오후 8시 50분 - 진행 : 신동엽, 표지훈, 전소영 - 장소 : 서울 상암 SBS 프리즘타워 올해 시상식은 SBS 드라마 유니버스를 주제로 진행됩니다. 축하 무대에는 DAY6 영케이, 댄스 크루 베베(BEBE), A2O LITE가 출연할 예정이라고 합니다.",
+   "url": "https://blog.naver.com/282cej/224537595193",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "공개 코미디가 예전만큼 주목받지 못했던 시기를 생각하면 개그맨 후배들에게도 꽤 뭉클한 순간이었겠어요. ■ MBC 연예대상 김연경, 이쯤 되면 못하는 게 뭘까? 배구도 세계... SBS 연기대상 방송시간 2026년 12월 31일 오후 8시 50분, SBS MC : 신동엽, 표지훈, 전소영 축하공연 : 베베, 데이식스 영케이, A2O LITE ■ 오늘 저녁 리",
+   "url": "https://blog.naver.com/comehong79/224537584951",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "그 뒤부터는 두 방송이 겹쳐요. 밤 8시 50분엔 베베부터 베베가 K팝 메들리로 SBS 연기대상 문을 열어요. 베베를 기다린다면 시작부터 보세요. ‘멋진 신세계’를 보셨다면 영케이... A2O LITE도 축하 무대에 올라요. 진행은 신동엽, 표지훈, 전소영이 맡아요. 두 번째 티저엔 임지연과 소지섭, 김지원과 장나라가 나란히 등장하죠. 네 사람이 다 오는지",
+   "url": "https://blog.naver.com/watcherobserver/224537216719",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2026 SBS 연기대상이 12월 31일 오후 8시 50분 생방송됩니다. 소지섭, 김지원, 임지연, 장나라가 공식 대상 후보에 오른 가운데 치열한 4파전이 펼쳐질 전망입니다. 2026 SBS 연기대상... 베베(BEBE) : K팝 메들리 및 '김부장' OST 퍼포먼스 DAY6 영케이 : '멋진 신세계' OST '다시 돌아온 계절'과 데이식스 대표곡 A2O ",
+   "url": "https://blog.naver.com/kws7587/224536025611",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "에이투오라이트(A2O LITE), 댄스 크루 베베(BEBE)의 축하 공연도 예정돼 있습니다. 7. 2026 MBC 가요대제전 오늘 밤 8시 50분…에스파·아이브·스트레이 키즈 등 37팀 출연 '2026 MBC 가요대제전: 샤라웃(SHOUT OUT)'이 오늘 밤 8시 50분부터 생방송됩니... 제작진은 30일 메인 포스터와 예고편을 공개하며 본격적인 개봉 준",
+   "url": "https://blog.naver.com/hwarang3721/224537578189",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "12월 31일 목요일 오후 8시 50분부터 MBC 가요대제전이 방송됩니다. 올해의 주제는 샤라웃(SHOUT OUT)으로, 좋아하는 음악과 아티스트에게 애정을 전하는 무대입니다. 2026 MBC... 이후 추가 출연 소식도 공개됐습니다. • A2O LITE, A2O SOUL, aespa, ALLDAY PROJECT, ALPHA DRIVE ONE, AND2BL",
+   "url": "https://blog.naver.com/metcajp/224537577650",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "MC 명단은 12월 8일 공개됐다. 같은 날 편성도 빼곡하다. KBS 연기대상이 저녁 7시 15분에 먼저 시작하고, MBC 가요대제전도 같은 날 편성돼 있다. 이틀 연속 SBS 시상식이 잡히면서... Q. MC와 축하공연은? A. MC는 신동엽·표지훈·전소영이 맡고, 축하공연은 베베, 영케이, A2O LITE가 꾸밉니다. Q. 대상은 언제 발표되나요? A.",
+   "url": "https://blog.naver.com/zjzjwjw2/224537571131",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2026 SBS 연기대상은 오늘 31일(목) 밤 8시 50분, SBS에서 생방송해요. 3부까지 이어져 편성표 기준 1월 1일(금) 0시 40분에 끝나요. MC는 신동엽, 표지훈, 전소영이고 장소는 서울... 10월 데뷔한 A2O LITE도 출연해요. 부를 곡은 아직 공개되지 않았어요. **시청자 투표 결과는 언제 나오나요?** 오늘 밤 시상식에서 공개돼요.",
+   "url": "https://blog.naver.com/yyeon203/224537178244",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "결혼 18년 차인 두 사람의 일상도 함께 공개된 이날 방송에서, 이지혜 모녀는 리센느의 '프리티걸' 안무를 배우는 모습을 보여 줬습니다. 이지혜는 방송에서 \"지금 리센느가 굉장히... 제이블랙은 방탄소년단, A2O 라이트 등 대형 그룹의 안무를 담당한 안무가로 '댄싱9' '스트릿 맨 파이터' 등에 출연해 얼굴을 알렸습니다. 그런 그에게 직접 레슨을 받고, ",
+   "url": "https://blog.naver.com/khp-ent/224537561744",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "방송은 세 토막으로 나뉘어요. 1부는 밤 10시까지, 2부는 11시 10분까지예요. 3부는 12시 40분쯤 끝날 예정이고요. 생방송이라 끝나는 시각은 조금 밀릴 수 있어요. 큰 상은 뒤쪽에 몰려... 축하무대에는 댄스팀 베베와 데이식스 영케이, A2O LITE가 서요. 진행은 신동엽이 표지훈, 전소영과 함께 해요. 표지훈은 「굿파트너2」에 나온 배우라, 장",
+   "url": "https://blog.naver.com/ys04hj/224537559043",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "8시 50분 SBS 연기대상 축하무대, 12월 31일 영케이·베베·A2O LITE 12월 31일 밤 8시 50분 생방송이고, 무대는 DAY6 영케이와 댄스 크루 베베, 신인 그룹 A2O LITE가 꾸며요. 출처... GO!' DAY6 영케이 '멋진 신세계' OST '다시 돌아온 계절', DAY6 곡 2곡 A2O LITE 곡목 미공개 무대 사이사이 대상 후보",
+   "url": "https://blog.naver.com/moneylabblog/224537557402",
+   "engine": "naver_blog",
+   "query": "A2O LITE 공개방송",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "화성시에서 1월 공연 일정을 미리 알려줬어요. 새해 나들이 계획 세우실 때 참고하세요. 1월 16일 토요일 오후 4시, 화성예술의전당 동탄아트홀에서 새해맞이 열린 음악회 'SHINE 2027'이 열립니다. 김윤아... 송소희가 함께하는 신년음악회 '우리의 새날'이 열립니다. 세 공연 모두 8세 이상 관람 가능하고 예매는 화성시 공연장 홈페이지와 NOL 티켓",
+   "url": "https://cafe.naver.com/bongmammamia/668178?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImJvbmdtYW1tYW1pYSIsImFydGljbGVJZCI6NjY4MTc4LCJpc3N1ZWRBdCI6MTc5ODY3NDAwMzA0MH0.drSJO0NkjCQy45OZySD0omjEZr2RuYty6tVJvxFTqis&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "전체 34건 · 한국시간 ▌ 오전 9시 ️ 지브리 재즈나잇 09:00 · toping 선예매 · NOL 티켓 ️ 지브리 재즈나잇 09:00 · TOPING 선예매 · NOL 티켓 ▌ 오전 10시 ️ 2026 가족뮤지컬 <엄마까투리 - 유치원도, 도시도 처음이야> - 인천 10:00 · 예매 오픈 · 티켓링크 ️ 2027 소통왕 말자쇼! - 인천 10:00 ",
+   "url": "https://cafe.naver.com/ofad/3595140?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im9mYWQiLCJhcnRpY2xlSWQiOjM1OTUxNDAsImlzc3VlZEF0IjoxNzk4Njc0MDAzMDQwfQ.XQ-Tmj89ujHRTUHl9NAYu1moVz7PRgzPoQz9mgDY50k&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "naver.com/worldtravelcafe/489636 가장 안전한 공식 유니버셜 재팬 티켓구매 : https://cafe.naver.com/worldtravelcafe/502172 아고다, 트립닷컴 호텔 최대 80% 할인+항공 3% 할인: https://cafe.naver.com/worldtravelcafe/961389 : 27. 02. 09 ~ 02",
+   "url": "https://cafe.naver.com/worldtravelcafe/1179509?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndvcmxkdHJhdmVsY2FmZSIsImFydGljbGVJZCI6MTE3OTUwOSwiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDB9.lmdbq3xZf9xjQ5oN2mcCrH5pcnit7mkblE4PqXciV7Y&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2027 미연 팬콘 티켓팅 일정 팬클럽 선예매는 2027년 1월 5일 오후 8시부터 오후 11시 59분까지 진행되며 일반예매는 다음 날 오후 8시에 시작됩니다. 12월 19일은 티켓 판매가 시작된 날짜가 아니라 예매 일정이 발표된 날짜입니다. 3. 미연 팬콘 팬클럽 선예매 인증 방법 팬클럽 선예매는 공식 팬클럽 네버랜드(NEVERLAND) 회원 중 이번 공",
+   "url": "https://cafe.naver.com/allinfonews/10734?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjoxMDczNCwiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDB9.rHtGih22ZzvkpLgubVZb4bz7fkNf6RwgHV9Hkn5cqVc&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "최초 예매 일정은 멜론티켓 최초 티켓 오픈 공지에서 확인할 수 있어요. 3. 결속밴드 추가 좌석 구매 가능 매수 추가 예매는 기존 구매분을 합산해 회원당 최대 3매까지만 가능합니다. 최초 티켓팅에 성공한 회원에게 새로운 구매 한도가 부여되는 것은 아닙니다. 4. 결속밴드 내한공연 티켓 가격과 S석 특전 결속밴드 내한공연 티켓 가격은 S석 165,000원, ",
+   "url": "https://cafe.naver.com/allinfonews/10723?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjoxMDcyMywiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDB9.VAoOe0dhbKOdma_CeH74HxxEXdGg9aTku9YxScN0Fag&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2027 예성 10주년 앵콜 콘서트 티켓팅 일정 티켓팅은 국내 팬클럽 선예매, 글로벌 팬클럽 선예매, 일반예매 순서로 진행됩니다. 12월 31일 현재는 팬클럽 사전 인증 기간으로 실제 티켓 구매가 시작된 것은 아닙니다. 3. 예성 콘서트 엘프 멤버십 선예매 인증 방법 팬클럽 선예매는 슈퍼주니어 공식 팬클럽 E.L.F. Membership(GL) 회원 중 예",
+   "url": "https://cafe.naver.com/allinfonews/10716?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjoxMDcxNiwiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDB9.hPiwiBvzoLT7UXAT5-8NlTtf0qIwZW5ktQ0FG3Vphek&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "추천 관람 대상 자녀와 함께 특별한 공연을 보고 싶은 가족 음악과 댄스에 관심이 많은 분 영어 대사가 중심이 아닌 공연을 선호하는 분 기존 뮤지컬과 다른 독창적인 무대를 경험하고 싶은 분 공식 티켓 예매 Ensemble Arts Philly STOMP 공식 예매 STOMP 공식 북미 투어 일정 주의사항: 당초 관광청 자료에는 12월 28일 시작으로 표시됐으",
+   "url": "https://cafe.naver.com/klinkusa/1133?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtsaW5rdXNhIiwiYXJ0aWNsZUlkIjoxMTMzLCJpc3N1ZWRBdCI6MTc5ODY3NDAwMzA0MH0.x2cT5YAE7iXrxCwgAC_EeNbrP4oAbZW1MqPXWWE6Vhg&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "날짜: 2027년 3월 10일(수) 입장 오후 6시 30분 / 공연 오후 7시 30분 장소: The Town Hall, 123 W 43rd St, New York, NY 10036 티켓: 예매처 조회 기준 약 $45~$159(변동 가능) 공식 공연 및 예매 안내 주의사항: 모든 시간은 뉴욕 현지 시간입니다. 공연 일정, 가격, 수수료, 잔여 좌석은 변경될 ",
+   "url": "https://cafe.naver.com/klinkusa/1132?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtsaW5rdXNhIiwiYXJ0aWNsZUlkIjoxMTMyLCJpc3N1ZWRBdCI6MTc5ODY3NDAwMzA0MH0.A7qZilZ5F-iQoTPStQ87wz3qipycabs0PzfSEkvEKv8&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "김성규 15주년 콘서트 티켓팅 일정 12월 31일 현재 선예매 사전 인증이 진행 중이며, 실제 티켓 구매는 2027년 1월 4일부터 가능합니다. 인증 시작일과 티켓 판매 시작일이 다르므로 팬클럽 회원은 미리 인증을 완료하는 것이 좋아요. 3. 김성규 콘서트 성규특별시 5기 선예매 인증 방법 팬클럽 선예매 인증은 성규특별시 5기 가입 당시 등록한 생년월일 8",
+   "url": "https://cafe.naver.com/allinfonews/10700?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjoxMDcwMCwiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDB9.0Kqou6tkK4-SVA8FMo9t__VNVXhfDDUrghs2zC3C5no&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2027 임지수 단독 콘서트 티켓팅 및 공연 일정 티켓 오픈 공지는 2026년 12월 28일에 등록됐으며, 실제 예매는 12월 31일 오후 8시에 시작됩니다. 공연일은 새해인 2027년 1월 22일과 23일입니다. 3. 임지수 단독 콘서트 멜론티켓 예매 방법 임지수 콘서트는 인증예매가 적용되므로 티켓팅 전에 멜론티켓 계정의 인증 상태를 확인해야 해요. 별도",
+   "url": "https://cafe.naver.com/allinfonews/10693?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjoxMDY5MywiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDB9.F7zRzhM--GB7hsiX_IPLqAZhqTW-jucxzpIcMNLq07k&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2027 케이 서울 팬미팅 발표 및 티켓팅 일정 러블리즈 출신 가수 케이의 서울 단독 팬미팅 소식은 2026년 12월 30일 보도됐으며, 일반예매 개시일은 12월 31일입니다. 실제 공연은 약 한 달 뒤인 2027년 1월 30일에 진행됩니다. 3. 케이 팬미팅 티켓링크 예매 방법 티켓링크에 로그인한 뒤 LITTLE PLANET 공연을 선택하고 원하는 회차의",
+   "url": "https://cafe.naver.com/allinfonews/10689?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjoxMDY4OSwiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDB9.TNGz6zxlNgBbtMpQrag1TTriJGAqyIE0_Mm9pJVVIEo&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "45일을 초과해 머물 일정이라면 출국 전 반드시 전자비자(E-Visa)를 사전에 발급받아야 합니다. 4. 리턴 티켓 편도 항공권만 예매해 출국할 경우, 국내 출국 수속이나 호치민 현지 입국 심사에서 귀국 항공권 또는 제3국 출국 항공권 증빙을 요구받을 수 있습니다. 무비자 체류 기간 내 출국 예정임을 증명할 수 있도록 리턴 티켓을 미리 준비해 바로 보여줄 ",
+   "url": "https://cafe.naver.com/cafec/451899?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNhZmVjIiwiYXJ0aWNsZUlkIjo0NTE4OTksImlzc3VlZEF0IjoxNzk4Njc0MDAzMDQwfQ.HgU9C74ciOsq0b6JsvekZ6RdMH5yds_h7JajcRGo920&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "경기 일정과 입장 시간 Climate Pledge Arena · 334 1st Ave N, Seattle, WA 98109 시애틀 현지시간 기준입니다. 경기명을 누르면 공식 예매 안내가 열립니다. 날짜 경기 입장 시작 12/31(목) Seattle Torrent... 공개 판매 경기 티켓에는 대중교통 패스가 포함됩니다. 입장 개시 2시간 전부터 경기 종료 ",
+   "url": "https://cafe.naver.com/klinkusa/1131?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtsaW5rdXNhIiwiYXJ0aWNsZUlkIjoxMTMxLCJpc3N1ZWRBdCI6MTc5ODY3NDAwMzA0MH0.eZgS0xH17EGGhE9PSu_AeetlgZOGHzheTOqBjcNBwiI&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "방문 전 주의사항: 행사 일정, 운영 시간, 입장료, 대여 비용 및 기상 상황에 따른 변경 사항을 공식 홈페이지에서 최종 확인하세요. 야외 관람에는 방한복과 편안한 신발을 준비하고 인기 날짜의 티켓은 미리 예매하시기 바랍니다. Klinkphilly.com | 필라델피아 AI 추천 데이트 정보",
+   "url": "https://cafe.naver.com/klinkusa/1125?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtsaW5rdXNhIiwiYXJ0aWNsZUlkIjoxMTI1LCJpc3N1ZWRBdCI6MTc5ODY3NDAwMzA0MH0.5rrmKR6gJe-AIdbisia370CaSZQBV1JMUbwUqjmMZIo&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "성인 티켓 1인 $35~$56(수수료 포함, 세금 별도) 예매 온라인 사전 구입 필수, 현장 매표소 없음 발레파킹 사전 온라인 구매 $49(수수료 포함, 세금 별도) 무료 주차 및 셔틀 AdventHealth Imaging... 공식 정보: Dazzling Nights Orlando | 티켓 및 운영 일정 | 주차·입장 규정 및 FAQ 주의: 전자 티켓만 ",
+   "url": "https://cafe.naver.com/klinkusa/1112?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtsaW5rdXNhIiwiYXJ0aWNsZUlkIjoxMTEyLCJpc3N1ZWRBdCI6MTc5ODY3NDAwMzA0MH0.TPwNx-EHDgoOmsHCXf7Ha37qUj5Qs1-OeNXLNYXSdGI&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "할인 팁: 공식 발표에는 비회원 티켓에 한하여 COMEDLIGHTS2026 코드로 $5 할인(제한 수량, 최대 4장)이 안내되어 있습니다. 결제 전 적용 여부를 확인하세요. 공식 정보: Illumination 공식 일정·예매 | 2026 입장료 및 프로모션 안내 주의: 야간 야외 산책 행사이며 입장권은 환불 불가입니다. 일정 변경은 원래 예약 시간 전에 잔",
+   "url": "https://cafe.naver.com/klinkusa/1099?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtsaW5rdXNhIiwiYXJ0aWNsZUlkIjoxMDk5LCJpc3N1ZWRBdCI6MTc5ODY3NDAwMzA0MH0.rStzAXTXCUrEKf8GBj46_UZBYlwStb3rhGI95UWrYB4&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "마지막 입장 오후 8시, 소등 오후 8시 30분 주차 식물원 주차 차량 1대 $5, Wilburton Hill Park 무료 주차 가능 예매 날짜·시간 지정 온라인 구매 필수, 현장 판매 없음 추천 동선: 오후 5시... 방문 전 주의사항: 운항 일정과 출발지, 행사 운영 시간, 티켓 가격 및 주차 조건은 변경될 수 있습니다. 예약 전 공식 홈페이지에서 최",
+   "url": "https://cafe.naver.com/klinkusa/1086?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtsaW5rdXNhIiwiYXJ0aWNsZUlkIjoxMDg2LCJpc3N1ZWRBdCI6MTc5ODY3NDAwMzA0MH0.ZBXhq3qIwoXZRBkiKDnQkWzEwZre5vEctQ1oXilqKLw&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "졸업콘서트라는 이름 자체가 많은 경쟁률이 있었지만, 다행히 저는 1차 선예매에서 무난하게 당첨이 되었더라고요. 물론 좌석은 4층 맨 앞자리, 서서 볼 수 없는 착석 지정석에 당첨되어서 서서 보게되는 재미를 느끼지 못해서 아쉽지만, 그래도 이 자리에 함께 있다는 것과 우메자와 미나미의 마지막 모습을 볼 수 있음에 감사함을 느끼며 관람하였습니다. 처음으로 노기",
+   "url": "https://cafe.naver.com/nogizaka46/212128?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im5vZ2l6YWthNDYiLCJhcnRpY2xlSWQiOjIxMjEyOCwiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDB9.RSDbf0SLgU5RT9nhCkDhD1yblHr5o4rSk1X3aTaDONI&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "2월초 리스본을 2박3일 일정으로 다녀오려고 합니다. 벨렝탑과 수도원을 미리 예약해야한다고 해서 하려는데, 궁금한점은, - 리스보아 카드를 사용하면 무료입장이 가능한 곳인데, 미리 사이트에서 예약을 해야하면 다시 돈이 들어가서 이중으로 들게되는 것이 아닌가 싶은데,, 혹시 리스보아 카드를 현장에서 수령전에 이런 관광지를 어떤 방법으로 예약하는게 나을지 팁을",
+   "url": "https://cafe.naver.com/momsolleh/940005?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vbXNvbGxlaCIsImFydGljbGVJZCI6OTQwMDA1LCJpc3N1ZWRBdCI6MTc5ODY3NDAwMzA0MH0.o0-bT6HclZdUSVxDzG_weremxWDrZv_l5UCuHP5oal8&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "안녕하세요 여러분 팬미팅 티켓 예매 일정이 조금 헷갈리는 분들이 많아서 다시 정리해 봤어요 팬클럽 인증은 12월 30일부터 1월 11일까지 진행되고 선예매는 1월 8일부터 1월 11일까지 일반 예매는 1월 14일부터 1월 21일까지라고 합니다 인증 정보는 멜론티켓 회원정보와 꼭 일치해야 하니 미리 확인하시면 좋을 것 같아요 모두 좋은 자리 예매하시길 바랄게",
+   "url": "https://cafe.naver.com/nubul/24364?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im51YnVsIiwiYXJ0aWNsZUlkIjoyNDM2NCwiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDB9.ez7ztWN7iDTzUFE4BAesxypiu9OsHaKkVEoteCF_kew&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "서울 콘서트 — 1월 9일, 10일 공연 시간 1월 9일(토) 오후 6시 1월 10일(일) 오후 4시 공연 장소 올림픽공원 올림픽홀 티켓 가격 VIP석 165,000원 R석 143,000원 S석 121,000원 일반예매 시작 2026년 11월 23일 오후 7시 공식 예매처 NOL 티켓 / 티켓링크 예매 문의 1544-1555 (NOL 티켓, 09:00~18",
+   "url": "https://cafe.naver.com/senioron/24?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlbmlvcm9uIiwiYXJ0aWNsZUlkIjoyNCwiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDB9.HPn4ejNJT-9Die5-Sjw0goVbK8aPkgDwRLhVC2_P9Xo&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "부산과 인천은 전국투어 공지의 일정부터 확인해 보세요. 정보 확인일: 2026년 12월 30일 전주 공연 정보 공연명 MY NAME IS SEOJIN:갓 일시 1월 9일(토) 17:00 / 1월 10일(일) 15:00 장소 한국소리문화의전당 모악당(전북 전주) 관람시간 120분, 8세 이상 예매 티켓링크, 회차당 1인 4매 문의 1588-7890 전주 공연",
+   "url": "https://cafe.naver.com/senioron/22?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlbmlvcm9uIiwiYXJ0aWNsZUlkIjoyMiwiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDB9.HyigQ8SFMn_KHuAqNE-aQrZuv4zSSmnk5ZCjkajqJ48&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "너불 팬미팅 〈너불 재롱잔치〉 티켓 예매 안내 안녕하세요, 너불입니다! 팬미팅 예매 페이지가 열려서 일정과 방법을 안내드려요. 팬미팅 정보 일시: 2027년 1월 23일(토) 오후 4시 ~ 오후 9시 장소: 상암 큐브컨벤션 (서울 마포구 상암산로 34) 티켓: 전석 75,000원 / 1인 1매 관람 등급: 16세 이상 예매 페이지: https://ticke",
+   "url": "https://cafe.naver.com/nubul/24357?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im51YnVsIiwiYXJ0aWNsZUlkIjoyNDM1NywiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDB9.nFu0fEhdqOitp9t5RRTfw5i_owsuDjicVVtqSiwz9nU&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "어른부터 아이까지 모두 즐길 거리가 많을 것 같아 바나힐을 일정에 넣었답니다. 출발 전 미리 준비하기 -> 티켓: 공식 Sun Paradise Land 앱에서 예매해 약 5% 할인을 받았어요. 추가로 궁금한 점이 있으면 카카오톡으로 문의할 수도 있어요. -> 어린이 요금은 나이가 아닌 키 기준: 키 1m 미만은 무료이고, 1m 이상 1.4m 미만은 어린이 ",
+   "url": "https://cafe.naver.com/happyibook/6402895?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhcHB5aWJvb2siLCJhcnRpY2xlSWQiOjY0MDI4OTUsImlzc3VlZEF0IjoxNzk4Njc0MDAzMDQwfQ.D_rYtYXCyuWyl6fsvO7QfiTIof7iABODzVvfnx3q8Vs&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "예매 일정 • 예매 오픈일: 2026년12월30일(수) • 티켓 가격: 예매 55,000원 • 청소년(중,고등학생) 50% 예매처: 멜론 티켓 예매 https://ticket.melon.com/performance/index.htm?prodId=214591 ⚠️ •관람등급 : 전체 관람가 • 현장 티켓 판매는공연 2시간 전, 입장은 공연 1시간 전부터 입장",
+   "url": "https://cafe.naver.com/justmusicccccccc/5956?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imp1c3RtdXNpY2NjY2NjY2MiLCJhcnRpY2xlSWQiOjU5NTYsImlzc3VlZEF0IjoxNzk4Njc0MDAzMDQwfQ.gBDKXYSGENHOTJBtLwcpJPzX-CODwBv29mX89guF8pw&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "수요일에 주말 공연 일정 보시는 분들, 1월 1일 예매 마감과 아이 연령 증빙부터 챙겨 보세요. ‘지브리와 사랑에 빠지다 : 지브리 영화음악 콘서트 2027 - 대전’은 2027년 1월 2일(토) 15시, 대전예술의전당 앙상블홀에서 열려요. 인터미션 10분을 포함해 90분 공연이에요. [1] 티켓링크 공지상 예매마감은 공연 전일 15시(2027년 1월 1일",
+   "url": "https://cafe.naver.com/freeshb/15641?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZyZWVzaGIiLCJhcnRpY2xlSWQiOjE1NjQxLCJpc3N1ZWRBdCI6MTc5ODY3NDAwMzA0MH0.JiGNxfph2fhp7lab6EVpacYMTTKd3pOD3zel_z_WrVA&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "[트롯플래닛 콘서트 티켓 오픈 일정 확정 안내] 기존 1월 4일로 안내드렸던 트롯플래닛 콘서트 티켓 예매 오픈일이 1월 8일로 확인되어 아래와 같이 정정 안내드립니다. SBS측에서 홍보 미비 등의 사유로 예매 오픈일을 연기한 것으로 보입니다. 일정 안내에 다시 한번 혼선을 드린 점 사과드립니다. - 티켓 오픈일 : 1월 8일(금) 오전 10시부터 - 티켓링",
+   "url": "https://cafe.naver.com/ryuwonjeong/2556?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJ5dXdvbmplb25nIiwiYXJ0aWNsZUlkIjoyNTU2LCJpc3N1ZWRBdCI6MTc5ODY3NDAwMzA0MH0.pwv5oPLfGMupIySZImV97SMVjnvwsKnRhL6zWca25wg&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "예매할 때 먼저 확인할 건 티켓으로 어디까지 갈 수 있는지예요. 공원에서 사원 전경을 감상하는 입장권과 사원 구조물에 올라가는 관람권은 범위가 달라요. 상부 관람이 목적이라면 여행 날짜에 해당하는... 주변 언덕의 일출 전망과 사원 관람은 별개 일정일 수 있습니다. 부모님과 함께라면 계단을 얼마나 걸을 수 있는지, 중간에 쉬실 곳이 필요한지도 알려주세요. ",
+   "url": "https://cafe.naver.com/hanajogja/7?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhhbmFqb2dqYSIsImFydGljbGVJZCI6NywiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDF9.WuAgHLLuXlx-bbUV_SDdJwfNcxl6EPWveF7Ki6l5rYY&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "부모님께 콘서트 티켓을 선물할 땐 적어 둔 부모님 일정부터 꺼내 어느 날 공연에 가실 수 있을지 맞춰 봐요. 갈 만한 날이 정해지면 공식 예매처에서 해당 회차를 열어 보세요. 공연장은 어디에 있는지, 고른 구역의 티켓은 얼마인지 한눈에 볼 수 있어요. 같은 전국투어라고 해서 모든 도시의 예매가 같은 날 열리진 않아요. 좌석표를 비교해 보면 같은 이름의 구역",
+   "url": "https://cafe.naver.com/hotengnet/1055511?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhvdGVuZ25ldCIsImFydGljbGVJZCI6MTA1NTUxMSwiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDF9.g7mdcFReT4o2W_4DX6iroCYx4rtsu5VJWFNZ59mDwNs&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "마음에 드는 구역까지 정해 놓으면 예매 당일엔 그 안에서 자리만 고르면 되겠죠. 전국투어 일정표를 펼치면 어느 도시에서 언제 무대가 열리는지 한눈에 들어와요. 어느 도시로 가면 좋을지 몇 곳을 추린 뒤... 콘서트티켓 대리예매는 선예매와 일반예매뿐 아니라 취소표 예매도 상담 대상이라고 해요. 어느 쪽이든 문의하기 전에 해당 공연에서 허용하는 방식인지 공식 ",
+   "url": "https://cafe.naver.com/hotengnet/1055495?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhvdGVuZ25ldCIsImFydGljbGVJZCI6MTA1NTQ5NSwiaXNzdWVkQXQiOjE3OTg2NzQwMDMwNDF9.uvI1dGT_A-f7jDOQsk1utU7zN-ShK7d6CYSVztlN44I&q=%ec%95%84%ec%b9%b4%eb%9d%bc%ec%b9%b4%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4%20%ec%9d%bc%ec%a0%95&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T08:27:12+09:00"
+  },
+  {
+   "title": "'9인 완전체' 더보이즈, 크리스마스 KSPO돔 달군다…콘서트 개최 - 조이뉴스24",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIZGkzMU55amtaMktCazRMWWFJNFJVanl1b1JMM19lckpqSnFucE8ybFZhcDRxY3hQX2Rwa2ZaSmZCSHdtd0liX0VLQWJVMHc?oc=5",
+   "pub": "Wed, 23 Dec 2026 23:29:00 GMT",
+   "engine": "gnews",
+   "query": "박효신 콘서트",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "유재석·김연경도 기립박수..A2O LITE, 축하공연으로 MBC 뒤집었다 - 조선일보",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0F5bFlVVm40Z1RmNzVEQWxOVEZ0TXlvT3BERmFZdTJScFVPWVd2cWI1Mm5KTVhVa202M3czLW5lZXktUzJOSlYtXzhFUy1BR1lmUm1XQUJWRnZMRW5fSVFyYjB0ZGEzazBUOHF4dkhkeHlrUEhUSEtBZGF0TGlNTnNaMi1NOVRKTkxmLVVIMA?oc=5",
+   "pub": "Wed, 30 Dec 2026 09:12:00 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
   {
    "title": "어반자카파, 크리스마스 콘서트 전석 매진 - bnt뉴스",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90Z2p1dzJqWXowemg0azhYbE9NUDIyY29kWFhQaDhmMzFEQk9OZFEtWE5DTHlEY0k4UHlmRktEOEppclRWTEh2MDV6akVHQzFFalNfSzBQUUNFXzNoWmhxcGJjTEE?oc=5",
@@ -44,20 +1016,11 @@
    "first_seen": "2026-12-31T07:35:54+09:00"
   },
   {
-   "title": "아이브, 日 국립경기장 단독 공연 예고...‘해외 가수 최단기간 입성’ - EPN엔피나우",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iRTBYUXRxY0ZZVVE0TzNsd2dST1p6SlU2Zk9oak5VLWRMU25EMmRmaTJXWVh4cFVSOHpoZlFkTVdfRGpJcG9nb2piX0hvWmVxZ2hvWGpIYUlGZk8yVnVGV0xGcUMwT3Fx0gFsQVVfeXFMTktGdjJLWnVwNnJlR2JvXzdvWl9nMkNic1dyallsSGxmNkUtSi1GYUxVcjN2U3BibmpoSEp1eTR0dXNIZXBTdlNHTU9OZUNlU05tdXJheTF4WFl2V2c2V3YzME11eTV3TnBjWFZY?oc=5",
-   "pub": "Thu, 24 Dec 2026 05:07:51 GMT",
-   "engine": "gnews",
-   "query": "있지 ITZY 공연",
-   "first_seen": "2026-12-31T07:35:54+09:00"
-  },
-  {
-   "title": "'2026 뮤직뱅크 글로벌 페스티벌 인 재팬' 가수 라인업은? - 국제뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WcG5PSGg0T1p4MllwbXdfS3YtdWJUeDRLREhnTUlLRk95T3dTd1lpSDNYQ2EtOGszeXp3b0VZVWFLOFNwaklUQ0VmTU1KWFV2b19Qek5icDI4dkVOdTQ4OTNwRkljRXoyT1hLVWxB?oc=5",
-   "pub": "Tue, 29 Dec 2026 11:00:00 GMT",
-   "engine": "gnews",
-   "query": "있지 ITZY 공연",
-   "first_seen": "2026-12-31T07:35:54+09:00"
+   "title": "공연명: 뮤지컬 <오페라의 유령> 40주년 스페셜 시즌 2. 일시: 2026년 12월 31일(목) 오후 7시 30분 3. 장소: 블루스퀘어 우리은행홀 (6호선 한강진역 연결) 4. 캐스팅: 전동석(유령), 이해원(크리스틴), 김성식(라울), 한보라(칼롯타) 5. 좌석: R석 1층 21열 40번대 (1매) 6. 가격: 100,000원 (정가 160,000원 ",
+   "url": "https://cafe.naver.com/joonggonara/1140258931?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Impvb25nZ29uYXJhIiwiYXJ0aWNsZUlkIjoxMTQwMjU4OTMxLCJpc3N1ZWRBdCI6MTc5ODY2NzE0MTIyM30.0Cle-DkyI7Nw0cq0EKTk0k5BJbcxes8vunVnrALr1rw&q=%ec%9d%b4%ed%95%b4%ec%9b%90%20%ea%b3%b5%ec%97%b0&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "이해원 공연",
+   "first_seen": "2026-12-31T06:44:36+09:00"
   },
   {
    "title": "에일리, 오늘(24일) 최시훈과 이혼 발표 이틀 만에 콘서트…무대도 '집콕' [스타이슈] - 네이트",
@@ -1161,7 +2124,315 @@
   },
   {
    "title": "네이버뉴스새 창 열림",
-   "url": "https://m.entertain.naver.com/article/609/0001201285",
+   "url": "https://m.entertain.naver.com/article/609/0000523051",
+   "engine": "naver_web",
+   "query": "ITZY 사녹",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "1월부터 수도권(서울·인천·경기) 큰 공연·행사 일정을 주별로 정리했어요. 행사 있는 주는 요금 미리미리... (올림픽공원 KSPO DOME) - 1/15~17 이준호 팬콘서트 Twilight (올림픽공원 티켓링크 라이브 아레나) - 1/16 디 어워즈 2027... 매우 높음 - 12/2~12 패노메논(FANOMENON) (창동 서울아레나·킨텍스) 출처:",
+   "url": "https://cafe.naver.com/fillstory1118/140?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZpbGxzdG9yeTExMTgiLCJhcnRpY2xlSWQiOjE0MCwiaXNzdWVkQXQiOjE3OTg2Njc1MDYzNjZ9.w50Fz9UA5XZz6FLxcgzFJnIdZUoRIvtlf_E-lO82aNQ&q=%eb%94%94%20%ec%96%b4%ec%9b%8c%ec%a6%88%202027%20%ec%9d%b8%ec%b2%9c%20%ed%8b%b0%ec%bc%93%20%ec%98%88%eb%a7%a4&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "디 어워즈 2027 인천 티켓 예매",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "다만 선예매 이후 남은 좌석만 판매하므로 일반예매 시작 시 구매할 수 있는 좌석이 없을 수도 있습니다. 6. 김성규 LV5 콘서트 티켓 가격 티켓은 모든 좌석이 1매당 165,000원으로 동일합니다. 공연일이나 좌석 위치에 따른 별도의 가격 차이는 공식 티켓 오픈 공지에 명시되지 않았습니다. #김성규 #15주년 #콘서트 #생활정보 #생활꿀팁 원문 자세히 보",
+   "url": "https://cafe.naver.com/allinfonews/10700?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjoxMDcwMCwiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTZ9.oQ3wOkGySA68THRzpJRN5G0gen3sgUtPkZr1YwyrLHQ&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "별도의 팬클럽 선예매 일정은 공식 오픈 공지에 기재되어 있지 않습니다. 4. 임지수 콘서트 티켓 가격과 관람 인원별 비용 티켓 가격은 금요일과 토요일 모두 1인당 55,000원입니다. 별도의 좌석 등급에 따른 가격 차이는 없습니다. 5. 임지수 단독 콘서트 좌석배치와 공연장 규모 이번 임지수 콘서트의 공식 안내 관객 규모는 회차당 100석입니다. 두 차례 ",
+   "url": "https://cafe.naver.com/allinfonews/10693?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImFsbGluZm9uZXdzIiwiYXJ0aWNsZUlkIjoxMDY5MywiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTZ9.21RyT6vAvXp7K41UTrICZZ48VKQIifD5UHcEKvSzGj8&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "왜 때문인지 갈때는 티켓 구매 없이 들어가라 하시고, 마타로에서 나올때는 티켓 구매 했습니다. 역무원이 그냥 가라고 하시던데.. 왜 때문인지..?? 크리스마스 연휴라 안받는가 ㅎㅎ 쨋든 마타로 첫번째... 박물관등 모두 5시 오픈 ㅎㅎ 덕분에 늦은 시간까지 잘 둘러보고 왔습니다~ R1이 통근열차라고 해요. 퇴근 하시고 다들 모이시는건지 저녁엔 사람이 정말 ",
+   "url": "https://cafe.naver.com/momsolleh/940031?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1vbXNvbGxlaCIsImFydGljbGVJZCI6OTQwMDMxLCJpc3N1ZWRBdCI6MTc5ODY2NzU1ODE5Nn0.bOpMl5jkpnR5I-vh7qkhVfs7R3rOWu3Smj3Dk_vx8ac&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "전 20대 후반이고 또래분들 3-4명 구하면 좋을 것 같아요 블루존 gate 1 티켓 있으신 분들 연락주세욤 카카오톡 오픈채팅을 시작해 보세요. 링크를 선택하면 카카오톡이 실행됩니다. 런던 12/31 https://open.kakao.com/o/sU2ptP3i 1️⃣ 제목에 날짜/장소/동행.모임목적을 꼭 명기해주세요. 유랑 동행 규정 보기 https://n",
+   "url": "https://cafe.naver.com/firenze/9017665?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZpcmVuemUiLCJhcnRpY2xlSWQiOjkwMTc2NjUsImlzc3VlZEF0IjoxNzk4NjY3NTU4MTk3fQ.IshJ_F5f95dnIcgQbVUXOiUS93B4MTnYordBUAh40m4&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "무료권은 관람일 1주일 전 오전 11시(Central Time) 오픈 휴장일 화요일(12월 22·29일 예외), 11월 26일, 12월 24·25일; 특별 행사 일정 별도 주차 Cannon Drive 주차장 유료 및 공간 제한, 대중교통... 공식 정보: Lincoln Park ZooLights 공식 예매·FAQ | 2026 행사 발표 주의: 날짜 지정 티",
+   "url": "https://cafe.naver.com/klinkusa/1099?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImtsaW5rdXNhIiwiYXJ0aWNsZUlkIjoxMDk5LCJpc3N1ZWRBdCI6MTc5ODY2NzU1ODE5N30.6rCdca_XtZ5Po78So0AAI2iBI5D6D-CLW44yO1T62pk&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "오픈런??... 고민을 엄청 많이 했어요. 아직 어리다 판단해서 익스는 다음에 하고, 혹시~ 모르니까 확약권만 사고 갔습니다. 주변에서는 말렸고요, 아님 말고 식으로 갔습니다~ 둘째 날이라 10시 넘어서 천천히... 저희는 얼른 확약권을 보여주고 바로 입장~ 없으신 분들은 옆에 나와 계시더라고요~ 6시쯤 나왔는데 그때까지도 줄이 어마어마했고요, 계속 티켓 ",
+   "url": "https://cafe.naver.com/jpnstory/4486190?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImpwbnN0b3J5IiwiYXJ0aWNsZUlkIjo0NDg2MTkwLCJpc3N1ZWRBdCI6MTc5ODY2NzU1ODE5N30.H9OaDt3cjHboRL2Oqt8Rq2ebBNjP4l32a5ATUT6h-YI&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "디파짓은 갖고 간 한화로 내고 프리룸 받고 이티켓을 데스크에 제출했다. 하루이틀 지나면 이 금액은 돌려받는다. 오링되고 처량한 신세가 되면 이게 밥값은 된다. 캐셔 옆에 있는 반평짜리 환전소에 달러를... 뱅을 오픈시켰는데 4,4였다. 나의 두번째 카드를 쪼니 동그랗게 보였다. 승이었다. 이날 이런 베팅을 두어번 성공하니 어느새 칩이 200으로 불어나 있었",
+   "url": "https://cafe.naver.com/macaunoblesse/248389?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1hY2F1bm9ibGVzc2UiLCJhcnRpY2xlSWQiOjI0ODM4OSwiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9.W6OOy6W-n2Fk4SBXXu8BtIoB8mkA1_PZ7jrZGV6NbdU&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "내일 저녁쯤 만나 St James’s Park Guards Memorial 쪽에서 노티켓으로 불꽃놀이 함께 보실 분 구해요! 20대 여성분이면 좋을 것 같습니다! 오픈채팅 통해 연락 주세요 :) 1️⃣ 제목에 날짜/장소/동행.모임목적을 꼭 명기해주세요. 유랑 동행 규정 보기 https://naver.me/IGs8lkCw 2️⃣ 동행 구하시는 분들은, 최소한",
+   "url": "https://cafe.naver.com/firenze/9017634?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZpcmVuemUiLCJhcnRpY2xlSWQiOjkwMTc2MzQsImlzc3VlZEF0IjoxNzk4NjY3NTU4MTk3fQ.VavL_oL9c3qAx6pSptWuoCOjl2eui1ty--wtHtKcLQ8&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "토리씨는 제가 안써봐서 토리카에코는 개구리티켓(교환권)이 있으면 자신이 중복인 아이템과 원하는 아이템 교환을 올려놓을 수 있으며 없다면 올려져있는 교환대 중 중복이 있는 아이템을 도넛을 사용하여 교환할 수 있는 시스템입니다. 빙글빙글퐁은 중복만 돌릴 수 있는 마항 개념으로 보시면 되는데 비슷한 값어치의 상품으로 주로 나왔기에 저는.. #이용하지않습니다 - ",
+   "url": "https://cafe.naver.com/redkcjvd/2021?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJlZGtjanZkIiwiYXJ0aWNsZUlkIjoyMDIxLCJpc3N1ZWRBdCI6MTc5ODY2NzU1ODE5N30.oRFJ_8bqqJQxyh6BvLqniYtXo1AiSXhm5fJm_OBLzDs&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "오늘 다시 떠올려보니, 미국동생이 사준 티켓, 그것도 맘에 안들었다. 내돈으론 절대 못갈곳이지만, 그래 너가 잘나가서 번 돈으로 그정도 돈 대줄수 있고, 우리 여행비도 거의 부담했지. 넌 회계사로 좋은 커리어를 갖고 있으니 그렇네, 너 잘났다. 너가 예전 미국에서 대학원 등록금 모자라서 엄마아빠가 PC방 하면서 돈대줬지. 나는 그 PC방 오픈할때 돈을 보태",
+   "url": "https://cafe.naver.com/hillmind/2181?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImhpbGxtaW5kIiwiYXJ0aWNsZUlkIjoyMTgxLCJpc3N1ZWRBdCI6MTc5ODY2NzU1ODE5N30.bytMfgss-PJxT2HSiItZyy0jQjDxt_5Fs6qOpNjArIc&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "운포 6 사이즈 S (M까지도 가능해보입니다or사이즈표참고) 구성 가발+상의+하의 가발 셋팅맡기는 중입니다(바보털 2개있음) *1/10(일) 배송 https://open.kakao.com/o/srCbUMSi 문의는 보부상 채팅or오픈채팅",
+   "url": "https://cafe.naver.com/tictoc/6566742?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRpY3RvYyIsImFydGljbGVJZCI6NjU2Njc0MiwiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9.iUGL72WvFMNYDgWf14mLmX3UNfXlMSe8Y_AhRcXnhsQ&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "있는 오픈톡으로 오셔서 편하게 문의 주시기 바랍니다. 서버: 퓨어 바닐라 길드: 칙촉 길드 레벨: 70 명예 레벨: 9 수호의 성전: 1% 티어: 챌린저 3티어 모집자: 7명 유물 레벨 커먼 (평균 17레벨) 레어 (평균... 이번 주는 티켓이 없는데 가입 가능할까요? 가입하시면서 이에 대해 문의해 주시면 해당 주는 토벌이 면제됩니다. 2. 길드에 가입하려",
+   "url": "https://cafe.naver.com/crkingdom/3572216?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNya2luZ2RvbSIsImFydGljbGVJZCI6MzU3MjIxNiwiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9.B-yhSLL6qMBUNQvuOvciYMZPFHRX6BJC7tlEItY5wd4&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "토토 내한공연 티켓예매에 성공했어요.. 기적의 취소표가 제눈앞에 두둥! 진짜 한번은 보고싶었던 라이브여서 매우 기뻐요!! 마이클이랑도 뗄수없는 밴드이고 워낙 좋아하는 밴드 티켓오픈날 실패해서 침울해있었는데 오늘 하루종일 시간날때마다 들락날락한 보람이 있네요!!! 1231!!!! 기대되는 2027년을 생각하며 모두 굿나잇이에요!!!!!!",
+   "url": "https://cafe.naver.com/ranch5225/1543?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJhbmNoNTIyNSIsImFydGljbGVJZCI6MTU0MywiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9.Cmx6h8GjFhWVrxxNrbr8mchsZeA7aaunvb_GoyLQpU4&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "* 개인정보를 공개하지 말아주세요. * 나눔 마감시 [마감], 결과발표시 [결과발표] 말머리 표시를 부탁드립니다. * 카페 채팅이 아닌 오픈톡 방이나 타 연락망을 통해 거래해 주세요.(추후 제재 대상이 되어 카페 채팅 연락망이 막힐 경우를 위한 대비입니다. 지키지 않고 일어난 일은 운영자 측에서 일절 관여하지 않습니다.) * 타 회원의 공구/댈구에 참여하는",
+   "url": "https://cafe.naver.com/chiika/447113?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNoaWlrYSIsImFydGljbGVJZCI6NDQ3MTEzLCJpc3N1ZWRBdCI6MTc5ODY2NzU1ODE5N30.Y-KJ1iGPFTzI4VMoScqcww-5TNX_LTJ3GbbXOnt1oEc&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "(긴글주의) 수화물부치고 종이탑승티켓받아 출국장으로!!!!! 새벽시간엔 4번탑승구(24시간운영)만 열려있어서 한참걸어갔어요. 교통우대출구 만7세미만가능 이용해(내년부턴 못받는혜택인거같아 다써먹기)... 이동 면세점은 탑승동에도있지만, 오픈한곳이 몇군데 안되더라구요. 혹시라도 당일 명품구매 원하시는분들은 새벽뱅기 못타실듯해여~ 새벽엔 담배.주류 뭐그정도?!!",
+   "url": "https://cafe.naver.com/mindy7857/5607594?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im1pbmR5Nzg1NyIsImFydGljbGVJZCI6NTYwNzU5NCwiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9.gmVQNDbGBvyBP2k2-parXf10khWj-OuEoJQMZeVbkfc&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "티켓 및 좌석 안내 멤버십 인증기간 : 2027년 1월 4일(월) 오후 6시~ 2027년 1월 6일(수) 오후 11시 59분 선예매 기간: 2027년 1월 5일(화) 오후 7시 ~ 2027년 1월 6일(수) 오후 11시 59분 일반예매 기간 : 2027년 1월 7일(목) 오후 7시 부터 매수 제한: 선예매 1인 2매 / 일반예매 1인 3매(선예매 포함) 좌",
+   "url": "https://cafe.naver.com/jellytown/1127?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImplbGx5dG93biIsImFydGljbGVJZCI6MTEyNywiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9.ZWAjXGu0N8wlPDpfCN0TZxHn1PyI9aVeuuK05dIx9_Q&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "• 세부 약속 장소나 개인 연락처는 작성자 닉네임을 눌러 '1:1 채팅' 또는 '쪽지'로 주고받으시면 안전하게 조율할 수 있습니다! 안녕하세요 20대 중반 여자입니다 2026 12/31 런던 새해 카운트다운 동행 구합니다 또 블루존 티켓 한장이 남아서 양도합니다 같이들어가요! 카카오톡 오픈채팅을 시작해 보세요. 링크를 선택하면 카카오톡이 실행됩니다. 런던 ",
+   "url": "https://cafe.naver.com/firenze/9017554?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImZpcmVuemUiLCJhcnRpY2xlSWQiOjkwMTc1NTQsImlzc3VlZEF0IjoxNzk4NjY3NTU4MTk3fQ.a-HcgnWziZLv_bR0Z2jxyrgt2CqsjFL8CZljaMH1mfM&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "기획전 티켓·한정판 굿즈 판매 수익 공유 4. 주요 리스크 요인 및 통제 방안 리스크 ① 지구단위계획 변경 지연: 도시지원시설용지 내 판매·문화시설 비율 확대 및 필지 분할을 위한 인천시·LH 간... 결합하면 단순 판매장이 아니라 주말 팝업·코스튬/사진 이벤트·야간 산책을 묶은 체류형 콘텐츠로 포장하기 쉽습니다. 분할·단계화 적합성: 대형 앵커 테넌트 한",
+   "url": "https://cafe.naver.com/citygd2020/21238?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNpdHlnZDIwMjAiLCJhcnRpY2xlSWQiOjIxMjM4LCJpc3N1ZWRBdCI6MTc5ODY2NzU1ODE5N30.KKTC7cRRP58uUt5xc9OAsAyvt5BcJpqUd-LHkY4SPtw&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "신규 지역 [종언의 교회 B1F · B2F] 추가 ▶ 신규 사냥터 [종언의 교회 B1F] · [종언의 교회 B2F]가 오픈됩니다. - 입장 레벨 : Lv. 90이상 - 신규 보스 '성기사' · '헥토르'가 등장하며, 신규 신화 · 전설 장비를... - 매일 기본 이용 시간이 지급되며, 충전 티켓으로 이용 시간을 늘릴 수 있습니다. ※ 정복의 전당 입장권과 ",
+   "url": "https://cafe.naver.com/dragonrajanew/52036?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRyYWdvbnJhamFuZXciLCJhcnRpY2xlSWQiOjUyMDM2LCJpc3N1ZWRBdCI6MTc5ODY2NzU1ODE5N30.HIYgqdgvsc3ZiQYTiwuCyd21x744Wgc8ccF2PNboKTA&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "재오픈! 이벤트 진행 기간: 2026년 12월 30일 점검 후 ~ 2026년 1월 14일 점검 전 경기 규칙 캐릭터가 폭주 레이스 트랙 위를 자동으로 전진하며, 오프라인 상태에서도 계속 이동합니다. 일정 거리를 전진할 때마다 상대 NPC를 만나게 되며, 해당 상대를 이겨야만 계속 진행할 수 있습니다. 초반에는 거리가 짧아 바로 NPC를 만날 수 있지만 높은",
+   "url": "https://cafe.naver.com/rer2beat/17946?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InJlcjJiZWF0IiwiYXJ0aWNsZUlkIjoxNzk0NiwiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9.SoCX2TPjJ4AdOKu9QmR4ESVz20Ry6XqhixRlWTf_dzU&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "https://open.kakao.com/o/sdBCYF8h 카카오페이로돈받음님의 오픈프로필 보부상 닉네임으로 설정후 입장해주세요 open.kakao.com 옾챗 입장시 꼭 보부상 닉네임으로 변경해주세요! (PW: 1111) 니지산지 - 카나에 천사 / 웨딩 신의상 판매합니다. 현재 단종된 제품으로 다른 사이트에서 의상사진 발췌했습니다. 사이즈표를 찾을 수",
+   "url": "https://cafe.naver.com/tictoc/6566222?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRpY3RvYyIsImFydGljbGVJZCI6NjU2NjIyMiwiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9.i21ozN21rLHUJQinFz_NEBgixDMxFaDoY37P6G6ysa0&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "부산 콘서트 — 1월 23일, 24일 공연 시간 1월 23일(토) 오후 5시 1월 24일(일) 오후 3시 공연 장소 소향씨어터 우리은행홀 티켓 가격 R석 165,000원 S석 143,000원 일반예매 시작 2026년 11월 24일 오후 7시 공식 예매처 티켓링크 / YES24 티켓 / 주최사 NOL 연결 공연 문의 1566-5490 (월드쇼마켓) 부산 공연",
+   "url": "https://cafe.naver.com/senioron/24?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlbmlvcm9uIiwiYXJ0aWNsZUlkIjoyNCwiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9.ZHcNvlYmgdGrV_FpwEqkjE7s680lVFu_j_fr-tcl6Hk&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "https://open.kakao.com/o/sdBCYF8h 카카오페이로돈받음님의 오픈프로필 보부상 닉네임으로 설정후 입장해주세요 open.kakao.com 옾챗 입장시 꼭 보부상 닉네임으로 변경해주세요! (PW: 1111) 구성 : 가발 + 의상 (샵에서 보내는 장신구 포함, 첫번째 사진 참고) 사이즈 : 만리사샵 여성 XS사이즈 (사이즈표 첨부) 가격 ",
+   "url": "https://cafe.naver.com/tictoc/6566185?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRpY3RvYyIsImFydGljbGVJZCI6NjU2NjE4NSwiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9._ZuRT3exFOuW6_S_D51eTNrYo9eBZu3ryhezI94QSWw&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "읽지않아 생기는 불이익에 대해서 책임지지 않습니다 연락 : 오픈카톡 (PW : 1111) 카카오톡 오픈채팅을 시작해 보세요. 링크를 선택하면 카카오톡이 실행됩니다. 카카오페이로돈받음 https://open.kakao.com/o/sdBCYF8h 구성 : 타츠미 (과거) 셋팅가발 + 타츠미 (현재) 미셋팅 신품 가발+ 히메루 (카나메) 셋팅가발 + 레이메이 교",
+   "url": "https://cafe.naver.com/tictoc/6566133?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRpY3RvYyIsImFydGljbGVJZCI6NjU2NjEzMywiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9.ED1miOOsgZMp3BzBSeKjUdq0QaR10aQKkDk_DC-rXiU&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "암튼 잘먹고 올라와서 짐도 싸고 ㅋㅋㅋㅋㅋ 캐리어맡기고 다시 파라다이스 시티로 ~~ 원더박스 티켓이 방에 포함이라 가보기로 했다! 원더박스 11시 오픈인데 일찍 도착해서 비누방울 뿜는 나무? 구경했음ㅋㅋㅋㅋ 3. 그리고 어제보다 공간이 익숙해져서 여유로워진 한울이가 누나한테 호의적이라 손잡고 걷자고 해서 사진도 찍어봄ㅋㅋㅋㅋ 아까까진 원더박스 줄이 없더니 ",
+   "url": "https://cafe.naver.com/m0705s2h0417/583?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im0wNzA1czJoMDQxNyIsImFydGljbGVJZCI6NTgzLCJpc3N1ZWRBdCI6MTc5ODY2NzU1ODE5N30.lLcCuBGLQ-_XPP5aVkzJUCBdKospVfsI_8KJoLvDuN4&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "사기꾼들이 쪽지,오픈카톡,일반카톡, 댓글,채팅창 등으로 운영자 사칭하여 접근, 사기 계좌로 입금을 종용합니다. 저는 그 어떤 경우에도 새로운 계좌 정보를 드리지 않고 카페에 공개된 카카오뱅크 (허누리) 계좌 이외는 모두 사기 계좌입니다. 인터파크 등 쇼핑몰 계좌를 이용한 입금도 사기니 반드시 주의하시기 바랍니다. 물품 링크 반드시 복사 (장바구니 복사하시면",
+   "url": "https://cafe.naver.com/hpoet/69499?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imhwb2V0IiwiYXJ0aWNsZUlkIjo2OTQ5OSwiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9.h3uHZFm9ayhWybktK2yij9-jgndUq-Rp7wO3Uykz2-M&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "Since 1973 오전 10시 오픈에 맞춰 도착 하고자 서둘렀건만... 30분 늦었더니 이미 식당 앞은 대기 줄이... 현타가 옵니다. 호텔 조식 빼곤 오전 10시경에 식당에서 아침을 먹어본 적이 없는데, 더군다나 '카레'를... 티켓에 디자인 된 눈사람이 귀엽네요. 주렁주렁. 저 나이 때의 감성이라는게 있죠. 학생.. 내 눈엔 상어인형이 취향저격이야. ",
+   "url": "https://cafe.naver.com/watchholic/864246?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6IndhdGNoaG9saWMiLCJhcnRpY2xlSWQiOjg2NDI0NiwiaXNzdWVkQXQiOjE3OTg2Njc1NTgxOTd9.gvwwL8YGHn9y-yPKZ_WV60_3i2T_1zDNeid2j2yqMEk&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "길드전 티켓 지원 - 대여 창고 지원(모든 레전더리 대여 가능, 매 시즌 대여 티켓 200장 이상 비축) - 게임 소통, 정보 공유를 위한 길드 디스코드 운영 중(가입 자유) 저희 ‘전기장어’ 길드는 여유롭게... 길드에 저를 포함하여 쿠키런에 진심이신 분들 정말 많습니다ㅎㅎ 저희와 같이 오랫동안 쿠키런 즐기실 분은 아래 오픈 채팅으로 문의 주세요 []전기",
+   "url": "https://cafe.naver.com/cookierunofficial/584587?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNvb2tpZXJ1bm9mZmljaWFsIiwiYXJ0aWNsZUlkIjo1ODQ1ODcsImlzc3VlZEF0IjoxNzk4NjY3NTU4MTk3fQ.Tgpw1WpHL4TaZmPlDg6LxWQ18UG6u6Gp8nih6JlOzMA&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "얼리버드 참가비 티켓 오픈: 2026년 12월 28일(월) 오후 6시 싱글: 66,000원 더블: 129,000원 (팀당) ※ 싱글과 더블 합산 선착순 500팀 ※ 얼리버드 마감 시 정상가로 전환됩니다. 4. 대회 상금 각 부문별 1위 상금 1,000,000원 5. 참가 신청 방법 하이브리드 파워게임즈 공식 인스타그램 프로필 링크 접속 사전 회원가입 및 참",
+   "url": "https://cafe.naver.com/cfrooftop/24353?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImNmcm9vZnRvcCIsImFydGljbGVJZCI6MjQzNTMsImlzc3VlZEF0IjoxNzk4NjY3NTU4MTk3fQ.QNogc1ERhMUTB08fdEVDLurSOG4eURJjwDBqLb-kIfQ&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "(인기많음) ⚈쥬만지 오픈월드 CGV롯데메박4천원씩(인기많음) ⚈신병 더 무비 군병원에 귀신이 산다 CGV롯데메박4천원씩(인기많음) ⚈파더랜드 화수목금토일 CGV4천원씩 ⚈미스터리택배 메박2천원씩 ⚈뉘른베르크 메박2천원씩 -매점- ●CGV 콤보(고소팝콘L1+탄산M2) 12500원→8500원(달콤,반반,바질어니언,더블치즈+1천원) ●CGV 콤보3천할인권 30",
+   "url": "https://cafe.naver.com/joonggonara/1140263941?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Impvb25nZ29uYXJhIiwiYXJ0aWNsZUlkIjoxMTQwMjYzOTQxLCJpc3N1ZWRBdCI6MTc5ODY2NzU1ODE5N30.4UvzoqrZLibU4xqTWKDVWeMkHCoFnQLdpnDLUE2yqEs&q=%ec%9e%88%ec%a7%80%20ITZY%20%ed%8b%b0%ec%bc%93%ec%98%a4%ed%94%88&tc=naver_search",
+   "engine": "naver_cafe",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "선행 예매 접수 기간을 놓치지 않도록 미리 공지사항 알림을 켜두는 것이 좋습니다. 만약 현장 관람을 계획하고 계신다면 교통편과 숙소 예약도 일정 발표 직후 빠르게 점검하시는... 미나사나모모 #미사모일본투어 #도쿄돔공연 #교세라돔 #마린멧세후쿠오카 #미사모라이브 #일본콘서트일정 #KPOP해외투어 #미사모팬클럽 #티켓선행예매 #일본돔투어 #음악공연정보새 창 ",
+   "url": "https://blog.naver.com/csylxmw/224537552566",
+   "engine": "naver_blog",
+   "query": "앙코르 콘서트 예매 일정 공지",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "저는 특히 계약이 끝나는 날짜와 엑소 멤버에서 제외되는 날짜를 구분해 공지했다는 부분에 눈길이 갔어요. 앞으로 무엇이 달라지는지 확인된 내용을 중심으로 살펴볼게요. 첸백시... 11월에는 서울 앙코르 콘서트도 개최했어요. 다만 향후 개별 공연의 실제 참여 인원은 활동 일정에 따라 달라질 수 있어요. 첸백시의 향후 활동은 어떻게 될까요? 세 사람은 개인...",
+   "url": "https://blog.naver.com/travel_amour/224537526752",
+   "engine": "naver_blog",
+   "query": "앙코르 콘서트 예매 일정 공지",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "임영웅 2027년 콘서트 일정 12월 30일까지 발표된 임영웅의 새해 콘서트는 없습니다. 예매 날짜라며 도는 글이 있다면 소속사 공지부터 확인하세요. 사진 출처: CJ ENM 가장 최근 단독 콘서트는 9월 4일부터 6일까지 고양종합운동장에서 했습니다. 그 공연을 담은 영화가 11월 18일 CGV에서 개봉해 관객 15만 명을 넘겼어요. 사진 출처: 딩고 뮤직",
+   "url": "https://blog.naver.com/dkftkxkd212/224537497394",
+   "engine": "naver_blog",
+   "query": "앙코르 콘서트 예매 일정 공지",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "콘서트를 기다리는 사람도 마찬가지야. 예매 일정은 공식 공지를 기준으로 보고, 개인 간 양도나 선입금 요청은 조심하는 게 좋아. ▎ 자주 궁금해하는 질문 Q. 마스터 예심 진이 되면 우승이 확정이야? A. 아니야. 예심은 첫 관문이고, 최종 순위는 이후 라운드와 결승을 거쳐 정해져. Q. 김용빈은 왜 눈물을 보인 거야? A. 기사 제목에는 눈물 속에 예심이",
+   "url": "https://blog.naver.com/bbbong1920/224537395056",
+   "engine": "naver_blog",
+   "query": "앙코르 콘서트 예매 일정 공지",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "사전공지 없이 평일 낮???? 개백수인 나에게 굉장히 조은 기회잔앙 개에바;; 사람도 별로 없는데 언니가 안보임 다들... 여기서 콘서트 안가는 선택을 해버려 사유 : 인스파와 나의 물리적&심리적 거리 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ... 선예매 자격이 있다고 했음 근데 티켓 오픈시간 돼서 예매 누르니까 갑자기 나한테 자격이 없다는거임;; 응 나도 너 필",
+   "url": "https://blog.naver.com/nuwoissgosipeo/224537418606",
+   "engine": "naver_blog",
+   "query": "앙코르 콘서트 예매 일정 공지",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "무대인사는 1월 1일부터 3일까지 진행되며 예매는 지난 12월 28일부터 시작됐습니다. 현재 공개된 CGV 무대인사 일정은... 다만 극장별 증정 지점과 지급 조건, 준비된 수량은 다를 수 있으므로 예매 전 해당 극장의 이벤트 공지를 확인하시기... 인공지능 기술로 만들어진 미래 하늘도시 엘리시온입니다. 슈퍼스타 콘서트를 마치고 집으로 돌아가던 뽀로로와 친",
+   "url": "https://blog.naver.com/na871005/224535389156",
+   "engine": "naver_blog",
+   "query": "앙코르 콘서트 예매 일정 공지",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "2027년 1월 주차별 주요 트로트 콘서트 일정 · 장소 · 예매처 2027년 1월은 9일(토)부터 31일(일)까지 주말마다 굵직한 단독 콘서트가 열립니다. 1월 둘째 주말 : 1월 9일(토) ~ 1월... 공식 예매처 공지를 꼭 확인하세요.) 2. 인터넷이 어려운 어르신을 위한 공식 전화 예매 번호 3곳 스마트폰 앱 설치나 회원가입이 번거로우시다면 공식 ",
+   "url": "https://blog.naver.com/guidek_/224537259226",
+   "engine": "naver_blog",
+   "query": "앙코르 콘서트 예매 일정 공지",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "이미 예매는 끝난 뒤였지만 포기하지 않고 들어가 봤다가 기적처럼 취소표를 구해서 바로 다녀왔습니다 :) SUPER!... 라포엠 콘서트 후기 본 공연 중에는 촬영이 금지라 사진은 모두 촬영이 허락된 앙코르 무대에서 찍었어요! 평소... 라포엠 다음 공연 일정 오늘 창원 공연 여운이 너무 커서 바로 다음 공연도 2027년 1월 2일(토) 오후 6시, 1월 3",
+   "url": "https://blog.naver.com/tinytoto_/224537414546",
+   "engine": "naver_blog",
+   "query": "앙코르 콘서트 예매 일정 공지",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "2027년 1월 서울·인천 대형 콘서트는 1월 1일 스트레이 키즈 고척 공연으로 시작해 1월 29~31일 아이브 KSPO DOME 앙코르까... 정리하면 1월 콘서트의 핵심은 날짜보다 매진 여부와 좌석 조건입니다. 가고 싶은 공연이 있다면 공식 예매처에서 잔여석을 확인하고, 매진 공연은 취소표 공지를 기다리는 순서로 보시면 됩니다. #1월콘서트 #콘서트일정",
+   "url": "https://blog.naver.com/issueletter365/224537409267",
+   "engine": "naver_blog",
+   "query": "앙코르 콘서트 예매 일정 공지",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "1분도 안 돼 전석 매진이라니 최근 공연 티켓 예매 창구마다 후기가 쏟아지고 있습니다. 내향인을 위한 콘서트라는 독특한... 예매 일정과 방법, 이렇게 진행됐다 티켓 예매는 지난 2026년 12월 28일 오후 6시, 티켓링크와 네이버 두 곳에서 동시에... 정확한 추가 일정은 공식 채널 공지를 통해 확인하는 것이 가장 안전합니다. 유세윤은 어떤 개그맨일까 ",
+   "url": "https://blog.naver.com/bolegi2/224535839242",
+   "engine": "naver_blog",
+   "query": "앙코르 콘서트 예매 일정 공지",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "'우리들의 발라드2' TOP6 출연진이 2027년 전국투어 콘서트를 개최합니다. 1월 15일 서울을 시작으로 4월 24일 고양까지 전국 12개 도시에서 공연이 열립니다. 티켓 가격은 11만원부터 14만3000원까지인데요. 지역별 공연 일정과 예매 방법을... 오픈 공지 확인 취소표가 풀리는 시간은 결제 방식과 예매처 운영 정책에 따라 달라집니다. 특정 시간",
+   "url": "https://blog.naver.com/joy365__/224537241780",
+   "engine": "naver_blog",
+   "query": "앙코르 콘서트 예매 일정 공지",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "2027 소란 SSCC 콘서트는 2027년 1월 4일 월요일 오후 7시에 NOL 티켓에서 예매가 시작되며, 티켓은 회차당 77,000원입니다. 1월 16일 오후 3시 공연은 2026년 활동을 돌아보고, 오후 7시... 비교하고, 오후 7시 회차 관람 후에도 출차할 수 있는지 확인하세요. 입장 가능 시각, 티켓 수령 방식, 촬영 제한은 예매 이후 추가 공지에",
+   "url": "https://blog.naver.com/eun2tkr/224537301798",
+   "engine": "naver_blog",
+   "query": "앙코르 콘서트 예매 일정 공지",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "장르와 분위기가 서로 다른 아티스트들이 이어지는 만큼 이틀 모두 라인업 구성이 다채로워요. ✔️ 외부인 입장 가능 이번 충남대학교 백마대동제는 외부인 입장이 가능해요. 처음 방문하는 분이라면 입장 과정에서 가장 중요한 것이 입장 팔찌 착용이에요. 대기열로 들어가기 전에 반드시 입장 팔찌를 먼저 착용해야 하니 현장에서 당황하지 않도록 미리 확인해... 새 창",
+   "url": "https://blog.naver.com/ymillall/224425319911",
    "engine": "naver_all",
    "query": "최예나 출연",
    "first_seen": "2026-12-31T07:35:54+09:00"
@@ -1258,7 +2529,315 @@
    "first_seen": "2026-12-31T07:35:54+09:00"
   },
   {
-   "title": "2026년 10월 대전 방문 연예인 총정리｜지역축제·대학축제 초대가수 라인업 10월 대전에서 어떤 가수와 연예인을 만날 수 있을까요? 효문화뿌리축제부터 동구동락축제, 대청호물결축제까지 대형 행사가 이어지고, 대학가에서도 가을축제가 열립니다 같은 주말에도 공연 장소가 여러 곳이라서, 출연진과 날짜를 먼저 확인한 뒤 움직이는 편이 좋아요 결론부터... 새 창 ",
+   "title": "공연 부문에서는 4월 서울에서 시작한 라이브 투어 '잡힐 듯 말 듯 한, 2세계!'를 마카오, 타이베이, 홍콩, 도쿄로 확장했다. 한편 최예나는 31일 대만 카운트다운 행사와 내년 1월 9일 '제41회 골든디스크' 무대에 오르며 2027년 일정을 이어간다.새 창 열림",
+   "url": "https://enter.etoday.co.kr/news/view/307356",
+   "engine": "naver_news",
+   "query": "최예나 공연",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "(사진=YH엔터테인먼트) 가수 최예나(YENA)가 음원과 공연, 시상식을 아우르는 활동으로 2026년 한 해를 강하게 각인시켰다. 최예나는 올해 다섯 번째 미니앨범 'LOVE CATCHER(러브 캐처)' 타이틀곡 '캐치 캐치'를 시작으로 10월 '보기 드문 여자', 11월 '사쿠란보'까지 잇달아 신보를 발표하며 꾸준한 음악 활동을... 새 창 열림",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313399",
+   "engine": "naver_news",
+   "query": "최예나 공연",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "2026 연세대 축제 아카라카는 외부인 자유 입장이 불가합니다. 티켓 구매 자격은 연세 동문·동문 가족(중학생 이상)·대학원생·교직원으로 제한되며, 연세인몰 등급 인증을 완료한 사람만 예매가 가능합니다. 등급 심사도 게시글 작성 시간 순으로 진행되므로 반드시 미리 신청해두셔야 합니다. Q. 2026 연세대 축제 아카라카 스페셜 게스트는... 새 창 열림",
+   "url": "https://cafe.naver.com/uccplus/2386332?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InVjY3BsdXMiLCJhcnRpY2xlSWQiOjIzODYzMzIsImlzc3VlZEF0IjoxNzk4NjY3OTM4MDg1fQ.xwpRb0y4ZAMbBFyZ-SrfMkMrvJ4_NG4BRIlPgh97NhI",
+   "engine": "naver_all",
+   "query": "연세인몰 아카라카 동문 티켓",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "목차 1) 2026 틀카라카 라인업 2) 틀카라카 티켓팅 방법 3) 동문 아카라카 다녀온 후기 4) 틀카라카 입장 시간 꿀팁 1) 2026 틀카라카 라인업 2026 틀카라카는 2026년 5월 17일 일요일 오후... 90년대 이상, 30대 이상 동문들 가슴 한쪽에 있던 MP3 감성 다시 꺼내오는 느낌이었슨... 2) 틀카라카 티켓팅 방법 틀카라카 티켓은 연",
+   "url": "https://blog.naver.com/123goodgood/224276962655",
+   "engine": "naver_all",
+   "query": "연세인몰 아카라카 동문 티켓",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "안녕하세요 이번에 2026 아카라카 스탠딩석 티켓팅에 성공한 기념으로 2차 티켓팅 신청방법에 대해 안내해드리겠습니다. 1. 우선 먼저 연세인몰에 회원가입을 해주셔야 합니다 2. 그 후에는 동문 가족이신 경우에는 위쪽의 개인신청 등업 게시판에서 아래 해당사항에 맞게 첨부파일을 올리시고 동문가족으로 등업을 신청하시면 됩니다 보통 등업은 3시간 4시간 안에 다.",
+   "url": "https://blog.naver.com/ramsesys/224267873994",
+   "engine": "naver_all",
+   "query": "연세인몰 아카라카 동문 티켓",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "구매처: 연세인몰 (yonseinmall.com)- 동문 인증 후 구매 가능 연세여 사랑한다 티켓 구매처 연세대 신촌캠퍼스 학부생만 가능한 일반 아카라카와 달리 동문 아카라카는 구매 가능 대상의 범위가 넓습니다. 구매 가능 대상: 연세 동문 → 휴대폰 인증만 하면 됨 연세 동문 가족 → 연세 가족 인증 게시판에 동문 아이디+성함 기재 후 가족관계증명서 첨부",
+   "url": "https://blog.naver.com/finbri/224295086175",
+   "engine": "naver_all",
+   "query": "연세인몰 아카라카 동문 티켓",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "제2회 졸업생 동문 아카라카 aka 틀카라카에 우리 미동 친구들과 다녀왔다 그 후기를 자세히 남겨본다 틀카라카 아카라카 티켓팅 아카라카 티켓팅은 ‘연세인몰’에서 가능하다(동문 인증 필요한 사이트). 연세대 동문 신용카드인 우리y카드가 있으면 얼리버드로 티켓 2장을 예매할 수 있는데(동문 1인당 1매만 가능하므로 2장 모두 각자 동문 인증을 해야함) 이번에.",
+   "url": "https://blog.naver.com/catolala/223893582430",
+   "engine": "naver_all",
+   "query": "연세인몰 아카라카 동문 티켓",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "그래도 정말 재밌게 놀다 왔답니다 간단히 후기와 꿀팁 알려드릴게요 [동문 아카라카란?] 연세여 사랑한다 ≠ 아카라카를 온누리에 연세여 사랑한다(틀카라카, 동문 아카라카)는 학부생들이 가는 아카라카를 온누리에와는 별개로 열리는 축제로 연세대 동문, 대학원생과 그 직계가족만 참가 가능합니다 (가족관계증명서 필요) 티켓 구매는 연세인몰에서 할 수 있구요... 새",
+   "url": "https://blog.naver.com/99pudding/224290630281",
+   "engine": "naver_all",
+   "query": "연세인몰 아카라카 동문 티켓",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "스페셜 게스트 김남길, 아스트로 엠제이 2026 틀카라카 티켓팅 정보 티켓 가격 : 39,000원 예매처 : 연세인몰 1차 예매와 2차 예매는 각각 4월 23일, 4월 30일에 마감되었지만, 5월 11일... 티켓 취소 수수료 연세대학교 동문 아카라카 축제, 2026 틀카라카 라인업 티켓팅까지 총정리해보았는데요. 일정 : 2026년 5월 17일 오후 2시 ",
+   "url": "https://blog.naver.com/kj_vb/224280236044",
+   "engine": "naver_all",
+   "query": "연세인몰 아카라카 동문 티켓",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "인기 대박 MC 라인업도 추후 공지예정이라 기대되는...★ 티켓 구매는 연세인몰을 통해 구매가 가능합니다! 연세대 축제! 동문 아카라카 연세여 사랑한다 예매방법은 우선 연세대 동문 인증이 완료된 아이디를 보유하고 있어야해요! 본인이 연세대 동문인 경우 가입시 휴대폰 인증만 하면 바로 연세인 등급으로 변경되어 티켓 구매가 가능합니다! 연세 가족인 경우... ",
+   "url": "https://blog.naver.com/cherry_on-top/223879791575",
+   "engine": "naver_all",
+   "query": "연세인몰 아카라카 동문 티켓",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "https://www.yonseinmall.com/ 연세인몰 홈페이지에서 회원가입, 동문 / 가족 인증 후 티켓 구입 가능 연세대 창립 140주년, 연고전 100주년 기념 2025년 6월 8일 오후 3시 연세대학교... 연세대 동문 아카라카 aka. 틀카라카 MC 라인업 미정 출연진 1차 라인업 제로베이스원 (ZEROBASEONE) Mnet의 서바이벌 프로",
+   "url": "https://blog.naver.com/mixedflower/223858867979",
+   "engine": "naver_all",
+   "query": "연세인몰 아카라카 동문 티켓",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "동문 신용카드 Y카드를 소지하신 동문들을 위해 총 1천석의 전용구역 (노천극장 D구역)을 배정했다는 점 ! 연세인몰에 올라온 공지를 보고 바로 카드 발급받았어요 작년에 계단석 티켓... 안할 이유가 없었음 덕분에 너무 편하게 티켓팅하고 입장하고 좋은 자리에서 즐길 수 있었어요 ! 2026 동문 아카라카 연세여 사랑한다 라인업 !!!!!!! 1차 라인업떴을때",
+   "url": "https://blog.naver.com/hdh2205/224317039428",
+   "engine": "naver_all",
+   "query": "연세인몰 아카라카 동문 티켓",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "네이버뉴스새 창 열림",
+   "url": "https://n.news.naver.com/mnews/article/011/0004333978?sid=102",
+   "engine": "naver_all",
+   "query": "연세인몰 아카라카 동문 티켓",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "끝나고 숙소에서 샴페인까지 ㅎㅎㅎ 4월 12일, 코스트코 포켓몬 카드 오픈런... (앞에 3팀 남겨두고 다 품절... 샤갈...) 4월 24일, 메타 코미디 소속 스탠드 업 코미디언 김동하 콘서트 보고 옴!! 4월 29일, 봄 학기 종강하고 빅토리아로 넘어와서 태종이 형, 성민이 형, 그리고 종윤이 형이랑 다 같이 Jam Cafe에서 브런치 먹고, 근처에서",
+   "url": "https://blog.naver.com/yjhq05/224537557107",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "포트스테판 투어 옵션별 구성 상세 보기 함께 비교하면 좋은 투어 함께 비교할 포트스테판 투어 ✔ 대한관광 포트스테판 투어 · 81,377원부터 · 4.9점·후기 2,355개 · 모래썰매·돌고래 크루즈 옵션 · 공항픽업 연계 할인 혜택 대한관광 포트스테판 투어 ✔ 지그재그 뉴 포트스테판 투어 · 80,928원부터 · 5.0점·후기 1,316개 · 동물원 오픈",
+   "url": "https://blog.naver.com/dameuljeju/224537459053",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "근데 결과적으로 시간도 아끼고 편하고 리무진 타기 너무 잘함 (근데 바보같이..ㅠㅠ 2세 아기는 무료인데 성인 티켓을 끊어버렸다.. 하.. 아까워.. 버스 타고 알았음 ㅠㅠ) 아기는... 이게 포시즌스 서울 짓고 그 다음 해엔가 여튼 비슷한 시기에 오픈한 걸로 아는데, 뭔가 좀 더 깨끗해보였달까.. 숙소에서 좀 쉬다가, 우버 불러서 교토역 이세탄 백화점에 ",
+   "url": "https://blog.naver.com/chocho_lic/224537556629",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "티켓가격: 추가 좌석 티켓 오픈 오픈은 1월 4일 월요일 오후 8시, 예매처는 멜론티켓입니다. 이번에 열리는 좌석은 모두 A석이며 선착순으로 판매합니다. A석 138,000원 (추가 오픈) S석 165,000원 (특전 포함) 당일 오후 6시부터 7시 59분까지는 시스템 작업으로 판매가 멈춥니다. 구매는 회원 1인당 3매까지이고 기존에 예매한 매수도 포함됩니",
+   "url": "https://blog.naver.com/s1gong/224537555521",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "티켓은 2027년 1월 6일(수) 오후 2시에 열려요. 12월 29일 기준 아직 예매 전이고, 오픈까지 8일 남았어요. 처음 보는 분도 바로 감이 오게, 어떤 공연인지부터 줄거리, 대표 넘버와 캐스팅, 가격과 할인까지 차례로 풀어볼게요. 1. 뮤지컬 캣츠 부산 한눈에 공연 정보를 한눈에 정리하면 아래와 같아요. 공연 기간은 2027년 2월 5일(금)부터 2",
+   "url": "https://blog.naver.com/daily_mani/224535896018",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "트립닷컴 홍콩 투어·티켓 할인 쿠폰 홍콩 해양공원 당일 여행 전세 차량 예약하기 위 링크를 클릭하면 할인 적용 화면과 현재 예약 가능한 가격을 즉시 확인하실 수 있습니다. 홍콩... Big Bus 투어 홍콩 오픈탑 버스를 타고 홍콩의 야경이나 주요 명소를 자유롭게 둘러볼 수 있는 상품입니다. 해양공원 투어와 달리 도심 중심부를 관통하며 이동하므로 도시 풍경",
+   "url": "https://blog.naver.com/autumnwinter38452/224536125310",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "2월분 오픈: 2027년 1월 6일(수) 오전 11:00 · 회차: 10:00~11:00 / 13:00~14:00 / 14:30~15:30 / 16:00~17:00 (1일 4회) ✔️ 취소: 방문 전날 23:59까지 가능 ✔️ 양도와 방문자 정보 변경은 불가(취소 후 재예약) ✔️ 노쇼: 6개월간 예약 제한 사전 예약은 필수! 저는 취소티켓을 잡아서 갔는데",
+   "url": "https://blog.naver.com/amelalla/224537550986",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "저번 티켓링크 티켓팅에도 1초전에 오픈되었다 소식에 이번에도 그런가해서 재빠르게 새로고침을 1초전에 했구요 저는 7천번대 동생은 9천번대 진입했어요 진입하자마자 보이는 자리 두번 이선좌 당하고 넉넉하겠다싶어서 자리잡은 430번대 연석 2자리.. 안도하며 그렇게 좋아라 기뻐하고 있었는데요??? 기쁨도 잠시.. 어라 ... 근데 뭔가 이상한데 ?????????",
+   "url": "https://blog.naver.com/chong0u0/224537550391",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "30분에 오픈할 예정입니다. 코스 길이는 5.6km, 난이도는 중급입니다. 핑크나 메가그린을 쉬지 않고 내려올 수 있는 분에게 맞고, 스키를 처음 타는 분에게는 아직 이릅니다. 출발 전 핵심 요약 오픈 예정일은 12월 31일 오전 8시 30분입니다.... 모나용평 레인보우 파라다이스 슬로프 표지판 모나용평 레인보우 파라다이스는 언제 오픈할까? 2026년 1",
+   "url": "https://blog.naver.com/blu2sky7/224537088657",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "개의 DMZ' 체험(방학 기간 11:00·15:00, 초등 동반 가족 5팀, 무료·입장권 별도)과 '씨큐리움' 바다거북 전시(~2/28), 1월 무료운영일은 1/2·3·16·17 4. 예약 오픈일·마감일 챙기기 • 1/6(수) 11:00 — Pokémon Team Masters 2027 in SEOUL 일반 관람 예약 오픈 (티켓링크 · ~1/17 · 1인",
+   "url": "https://blog.naver.com/preparefuture-/224537546124",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "티켓 오픈 하자마자 들어갔는데 이선좌의 늪에 빠져 원정석 옆 A2 구역까지 밀렸지만 경기장이랑 관람석이 워낙 가까워서 어느자리든 시야 걱정은 안해도 될 것 같다. 경기 전 연습시간! 코트 코앞부터 관람석이라 날아오는 공 주의 ⚠️ 까딱하면 코피 봄 선수별로 응원가 교육 시간도 있다. 전광판에 가사도 크게 띄워줌 응원 할게요 한다구요..!! 길쭉길쭉한 청년들",
+   "url": "https://blog.naver.com/skydiyital/224537544391",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "티켓 4장 야무지게 받아서 들고 자리에 앉음 ㅎㅎ 내부는 아담한 15석 카운터석 위주라 혼밥하기도 편하고 회전율도 꽤 괜찮은 편임 벽 쪽에 옷걸이도 있어서 겨울 외투 걸어두기 좋고 자리마다 물컵, 앞접시, 올리브 오일, 후추 그라인더까지 깔끔하게 세팅돼 있음 먼저 나온 아사히 슈퍼드라이 병맥주랑 흰밥! 오픈런 웨이팅 끝내고 마시는 낮맥은 못 참지... 새 ",
+   "url": "https://blog.naver.com/zzae_world/224537543230",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "(^^) 이름표(?) 겨우 이 생일 배지를 받으려고 하모니랜드까지 가야 하나라고 생각할 수 있지만, 이것은 오후 2시에 있을 생일자 대상 공연의 티켓으로 생각하면 된다. 캐릭터들의... 하모니 빌리지의 메인 공연들은 30분, 플라자 스테이지의 공연은 15분 정도 소요되기 때문에 놀이기구를 타고 싶으면 오픈런을 하라는 것이다. 11시 첫 공연이 시작되면, 다",
+   "url": "https://blog.naver.com/ksj8406/224537540489",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "*운영시간 : 09시 ~ 18시 (27년 1월 1일부터 10시 오픈) -평일 : 5시간권 / 오후 3시간권 / 종일권 -성수기, 주말, 공휴일 : 5시간권 / 오후권 / 종일권 참고로 12/21 ~ 12/31까지는 성수기... 시설 이용 방법 부산 키자니아 티켓 발권을 마치면 아래와 같은 물품을 받게 된다. *진에어 탑승권 모양의 입장권 *전용 화페 30키",
+   "url": "https://blog.naver.com/rumzoo/224537539625",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": ">>아쿠아리움 체험 프로그램 보러 가기<< QR코드로 바로 입장하는 방법 결제하면 모바일 티켓으로 QR코드가 나와요. 게이트에서 바코드만 보여 주면 바로 들어가면 되는 방식이라... 주말에 체험 프로그램도 같이 돌고 싶다면 오픈 시간에 맞춰 움직이는 게 좋고, 야경까지 보고 올 계획이라면 여유 있는 시간 여유를 두는 게 맞아요. 롯데 아쿠아리움, 서울스카이",
+   "url": "https://blog.naver.com/rouxdiary/224537536915",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "일찍 일어나 6시부터 오픈하는 조식을 먹고 6:50로비에 나가니 클룩으로 예약한 기사가 벌써 기다리고 있다. 한국에서 예약했고, 어제 배정된 기사님과 차량번호를 메일로 받았다. 기사님 영어로 소통이 가능하고 7시에 출발했더니 55분쯤 걸려서 도착했다. 사파리월드는 9시 입장이라 주변을 둘러보며 기다렸다. 우리는 프라이빗 차량을 예약했더니 예약한 티켓을...",
+   "url": "https://blog.naver.com/dcatcher/224537536259",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "한눈에 보기 — 12/31 사전등록 마감과 1/1 탈출전 오픈 • 02. 사전등록 마감 — 지금 챙겨야 할 3단계 보상 • 03. 1월 1일 점검·시범 서비스 일정과 2027 시즌1 • 04. 탈출전이란... 구분 내용 사전등록 기간 2026.12.21(월) 10:00 ~ 2027.1.1(금) 오전 4시 점검 전 사전등록 즉시 보상 이벤트 패스티켓 10개 ",
+   "url": "https://blog.naver.com/zhdkffka/224537206727",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "12월 생일달이다 보니 무료 방탈출 티켓을 받았다 (뉴욕은 참 이벤트가 많어서 좋다 ㅠㅠ ㅋㅋㅋ) 그래서 칭구들 언능 불러서 갔다왔다 ㅋㅋㅋ 이번엔 Cosmic Crisis 테마! 그리구 12월 한달동안만 오픈했던 영국 브랜드 Lapland 여자라면 너무 좋아할 장소. 크리스마스 분위기 제대로 느낄 수 있는 곳. 한시간 있다 나왔다 ㅎㅎ 동화속에 갔다온 것",
+   "url": "https://blog.naver.com/jinny_909/224537532174",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "발이 피로하지 않지만 피로가 풀리는듯한 느낌 ㅋㅋㅋ 족욕 조아여~♨️ 버스티켓은 티켓머신으로 구매 가능!!... 천장에 나무 인테리어가 아주 독특하고 세련됨 웰컴 드링크고 있지만 바빠서 이용은 못해봄...ㅎㅎ 로비에서 무료... 갔는데 오픈시간 2시.. 나는 3시 조금 안돼서 갔는데도 줄이 생각보다 길었다.... 맛집은 맛집인가보당 좌석은 6개정도... 새",
+   "url": "https://blog.naver.com/yucrt/224537532371",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "실내에도 강쥐 동반 가능해서 강쥐님들도 보고.. 12일에는 에이셉라키 콘서트였는데 13일에는 퍼펙트서클 콘서트라고 두 남자는 또 감 ㅋㅋㅋ 큡이 마지막까지 나도 같이 가자고 꼬셨지만 티켓도 비싸고 너무 피곤해서 둘이서 갔다오라고 하고 나는 쉬었다. 그리고 슬슬 자려는데 밤 열두새 창 열림",
+   "url": "https://blog.naver.com/lucielsky/224537530475",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "패키지 티켓도 팔고 뭐 회원권도 있고 다양하더라구요 신기했습니다 왔으면 배팅 해봐야죠 하지만 단 하나두 모르는 나 안내 직원을 붙잡습니다 불쌍한 아저씨 한궈런 하나와... 수기로 작성한 종이를 티켓 부스에 제출하고 얼마 걸건지 말하면 이 종이로 바꿔줘요 나 줄서는거까지 아저씨가 봐줌 ㅋㅋ ㅋ ㅋㅋㅋ 큐 감사합니다 ㅠ 음꺼이 4번 말이 3등내로 들어온다에 5",
+   "url": "https://blog.naver.com/alsco990706/224537526396",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "하지만 얼리버드 티켓이 오픈되면 일단 사고 생각할 것. 동해 삼화사 템플스테이 청춘 어쩌구로 만34세까지 1박 3만원에 템플스테이를 갈 수 있다는거임!! 만 32, 33세 여성은 반드시 이번 기회에 가야만 했음 어느 지역으로 가볼까 고민했는데 바다가 보고싶어서 동해에 위치한 삼화사로 결정 조용해서 차분하게 명상하거나 쉬기 좋았다. 혼자 가기에도 괜찮은듯 다",
+   "url": "https://blog.naver.com/julyy-/224537525669",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "유료 체험 프로그램 예약 · 주중 운영시간 · 이용 요금 입장 후 가장 먼저 할 일은 로비 키오스크에서 유료 체험 티켓을 미리 발권하는 것이다. 1인당 1,000~2,000원이라는 착한 가격에 퀄리티 높은 체험을 즐길 수 있다. 주말엔 방문자가 많아 오픈런이 아니라면 인기 회차가 마감되겠지만, 우리가 방문했던 날 목요일 오전 11시 기준 체험 프로그램을 모",
+   "url": "https://blog.naver.com/youngyoung000/224526585314",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "아사쿠사 선 타고 한참을 쭉 가다가 카나자와 핫케이 역에서 내린 후, '시사이드 라인' 티켓을 새로 발권해야 한다. 기억으로는 2량 정도의 아주 짧은 열차로 내부도 진짜 귀엽게 생김... 후레아이 라군 '아쿠아뮤지엄'에서 약 15분 거리에 있는 '후레아이 라군'은 오픈형 아쿠아리움이다. 메인 건물에서 거리가 상당하므로 공연 시간 확인 후 꼭 일찍 오는 것을",
+   "url": "https://blog.naver.com/okazaki0319/224537515884",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "아침 6시부터 눈 떠져서 조식 오픈런 나 이제 엄마랑 시차 맞아 .. 근데 엄마보다 일찍 자야해 나 열시에 기절 ••• 엄마 열한시 기절 ㅋㅋ 7시간 이상은 자줘야하는 나 .. 특이했던... 버스 티켓은 버스에서 결제했어요 인터라켄 숙소 묵는 분들은 게스트카드 들고 다니면 대중교통 무료로 가능한데 .. 우리는 그린델발트 게스트 카드만 있어서 따로 결제완료 ",
+   "url": "https://blog.naver.com/euj516/224537515514",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "티켓 부스 오픈 전부터 줄을 서서 돌출 2열에 성공했다. 히히 뜨거운 태양 아래, 나의 밴드를 하염없이 기다리는 시간. 한 여름이라 물을 마셔도 마셔도 부족한 느낌이었다. 더위에 지쳐갈 때 쯤, 내 앞에 있던 팬분이 본인의 아티스트 공연이 끝나서 나가시길래 뜻밖의 첫 1열을 쟁취하게 되었다. 콘서트에서 샀던 반다나를 머리에 두르고 있어서 정말 다행이었지..",
+   "url": "https://blog.naver.com/rladmswls317/224537513309",
+   "engine": "naver_blog",
+   "query": "있지 ITZY 티켓오픈",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "다음 주 월요일부터 수요일까지 3일간 2026 국립한밭대학교 백련제:METEOR가 열리는데요 이번 축제는 공개 직후부터 “라인업 미쳤다”, “진짜 학교 축제 맞냐”는 반응이 나올 정도로 화려한 아티스트들이 대거 참여하면서 학우들의 기대감을 끌어올리고 있는데요 저 또한 많은 기대를 품고 있습니다. 이번에 대거 개편되면서 헷갈리실 분들을 위해 제가... 새 창",
+   "url": "https://blog.naver.com/hanbat_national_univ/224286403906",
+   "engine": "naver_all",
+   "query": "한밭대 축제 라인업",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "다음은 아직 가수 라인업이 공개되지 않은 10월 대학별 가을 축제 일정입니다! ✔️ 국립한밭대 10/6 ~ 10/8 ✔️ 광주대 10/6 ✔️ 대전대 9/28 ~ 9/30 ✔️ 부산교대 10/7 ~ 10/8 ✔️ 삼육대 10/6 ✔️ 세종대 9/29 ~ 10/1 ✔️ 아주대 10/7 ~ 10/8 ✔️ 영남대 10/2 ✔️ 을지대 10/1 ✔️ 지스트 10/",
+   "url": "https://blog.naver.com/etooseci247/224418447171",
+   "engine": "naver_all",
+   "query": "한밭대 축제 라인업",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "2026 한밭대 축제 라인업 외부인 입장 METEOR 백련제 타임테이블 총정리 ※ 국립한밭대학교 백련제 METEOR 라인업과 외부인 입장 정보, DAY별 출연진을 한 번에 정리했어요.(권은비/프로미스나인/트리플에스) 안녕하세요~ 영어노트쌤입니다. 요즘 검색 트렌드에서 한밭대학교 축제 키워드가 올라오고 있어요. 권은비, 프로미스나인, QWER 같은 라인업이 ",
+   "url": "https://blog.naver.com/babydreamer5/224289824529",
+   "engine": "naver_all",
+   "query": "한밭대 축제 라인업",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "국립한밭대학교 축제준비위원회 인스타그램 3. 아티스트 라인업 공연 라인업 초대가수 한용희, 송현우, 양홍원 공연 일정 2026년 10월 7일 수요일 대운동장 특설무대 4. 무대 영화 상영 안내 무대 영화 상영 안내 일시 및 장소 2026년 10월 6일 화요일부터 10월 8일 목요일까지 대운동장 무대 상영 일정표 10월 6일 화요일 20:30 비긴 어게인 1",
+   "url": "https://blog.naver.com/dlqms-h/224430983077",
+   "engine": "naver_all",
+   "query": "한밭대 축제 라인업",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "홈페이지 : www.hanbat.ac.kr 주소 : 대전광역시 유성구 동서대로 125 (덕명동, 한밭대학교) (우 : 34158 ) 대표번호 : 042-821-1114 대표팩스 : 042-825-5395 주최: 국립한밭대학교... 대학교, 대학 총학생회, 가을축제, 9.10월 대학대동제, 브랜딩, 라인업,대학축제일정 ( 가야대 ~ 남서울대 ) 2026. 대",
+   "url": "https://blog.naver.com/money1950/224413480716",
+   "engine": "naver_all",
+   "query": "한밭대 축제 라인업",
+   "first_seen": "2026-12-31T06:44:36+09:00"
+  },
+  {
+   "title": "2026년 10월 대전 방문 연예인 총정리｜지역축제·대학축제 초대가수 라인업 10월 대전에서 어떤 가수와 연예인을 만날 수 있을까요? 효문화뿌리축제부터 동구동락축제... 6일~8일｜국립한밭대학교 가을 백련제｜유성덕명캠퍼스｜청하, 래원, 양홍원 10월 9일｜대전 동구동락축제｜소제동·대동천｜존박, HYNN, 싸이버거 10월 10일｜대전 동구동락축제｜소제동·대동",
    "url": "https://blog.naver.com/todaydaejeon/224429726317",
    "engine": "naver_web",
    "query": "대전 대학 축제 라인업",
@@ -3477,6 +5056,134 @@
    "first_seen": "2026-12-31T07:35:54+09:00"
   },
   {
+   "title": "[Cover Story] 찬란한 겨울을 완성시키는 스테이지…‘캘박’해 놓을 연말 공연, 뭐가 있을까? - 매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEd3gzdjV6SnBsUmpvWDdYV3JYNjlCT19GRjRmVTJVM2Y1eXVGWlJ3NGhZSS1qNjNJak1vVHRaRkljVzlELU82N0FVS0NFb3g0U1BpSg?oc=5",
+   "pub": "Thu, 24 Dec 2026 03:00:17 GMT",
+   "engine": "gnews",
+   "query": "이해원 티켓오픈",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "A2O LITE 아이찡, 첫 ‘SBS 가요대전’서도 상큼한 찡긋 미소… “이거 내 이모지양” - MHN스포츠",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Jbmh5QnN5ZmtGR0FkQkdUVjgzdmg4aTZKZEIxWmdib1l2ZXUtTUsxZ0lkeWlmQW90WEhlTlZYNFZ3Vi03YnY5ZWhuRnRvSGhHdGR6ZU1DT1ozcEsySktpMXBKbw?oc=5",
+   "pub": "Fri, 25 Dec 2026 10:17:07 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE concert Korea",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "A2O SOUL-A2O LITE, '2026 SBS 가요대전'서 '잘파 팝' 릴레이 무대 선사 - 스타데일리뉴스",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uMEIxUFdrdGlNT21CTnYyV2J2eGV6dnJyV01WREg5MzExS2dPcHRiMTZ1LUhsNWdwUks3dXlXLUNmODNkMzZxSEJNcWV3WkV3TTJ0Z1UxcmszS2d5MDhpVHdnVVBqdjBwaEhZTDljY2JuN1Fs?oc=5",
+   "pub": "Sat, 26 Dec 2026 01:02:40 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE concert Korea",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "장충체육관에서 컴백쇼 <나우핑클>을 열고 대표곡을 선보인다. 공연 실황은 설날인 2월7일 KBS 2TV에서 방송된다. 유튜브 ‘가족같은...흐름은 새 활동의 계기로도 삼았다. 지난 10월 그룹 A2O LITE의 ‘NEON’과 ‘아브라카다브라’를 결합한 매시업이 화제를...",
+   "url": "http://v.daum.net/v/20261231060231646",
+   "engine": "daum_news",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "포토뉴스 - 화성뉴스",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXRubTI0cHdYa1pmeVdLbHhiYkxiQWxtanpCZHhoMlBlV2U5Z1RMQnZGNTdVZTRnT25lSFd2T3Z1ak1HamJLdmZnOXJjSnl4VFRqel9wdVNMbC15RS03VW1RZkxySEk3VFNMVzBkeTZod1dmZFJJODhTQzhMSlBGSU8yWQ?oc=5",
+   "pub": "Thu, 24 Dec 2026 00:22:53 GMT",
+   "engine": "gnews",
+   "query": "송소희 출연",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "“31일 방 없어요”… 카운트다운도 해돋이도 호텔서 - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR1FSVmVOZDFRUjl4SGJaV0pRRVptdTNRQl9veTFEUllWVDlXQllnYUtxOVhHTWl4TndlV2IyVWI5SGxVbnl0RUdkUGNaMWRXWVFfYzFLNHlJRXVfSlIzR0drTGRhN21NWk1leW5TYnpLcF9GVldZOFBaUnBnTFNjRmlzNDkxbUNaaWfSAZ4BQVVfeXFMUEtzRVBHRUFNM05TUzg3eWpjTDZuc0VHbF9LX29MV2h4VVRyRDNCS1F5RXJzRWFBSWNEejdsRnQ1SUYtcDV1SGVmalV1a1J1bnJfOTFXajRFQnBhbTNIVzduQ0syVm5XZldjdUxJVzZna3FmQUljWDJOVHRjUDJnak5aOU1DZFFCYWhmaGJmblNNa1Z4ell3clhpUzVERXc?oc=5",
+   "pub": "Mon, 28 Dec 2026 21:00:00 GMT",
+   "engine": "gnews",
+   "query": "연말 카운트다운 출연 걸그룹 무료",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "[#AAA2026] YENA(예나)| Backstage Interview - 스타뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OeTBCQ2RKVmpfVlFVSWpZSVJzcjZFY09EWmpxMVE3VW5OSWplV2Q3Z2lFSmdMaXNXaHRHRUN1R1dHVnhUSU1pZll6ajltRTBjVzh2bjFHcGFiTDg?oc=5",
+   "pub": "Sun, 27 Dec 2026 01:00:18 GMT",
+   "engine": "gnews",
+   "query": "YENA concert Korea",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "[포토] A2O LITE 아이찡, 러블리함 가득 - 일간스포츠",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFZGhqRzdaaDNFZUVGbXJpTDBEZ1BYbkJ5V3h4OEt5UFp2OWJsTThaaWYxRnVSNm91Y054SF9vakRHdzlwUkV2SzhlZjVvSTQ0aU51S2ZFNU1iV3c?oc=5",
+   "pub": "Fri, 25 Dec 2026 05:37:00 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "홍이삭, 소극장 콘서트 '결' 성료…9회 전석 매진 - bnt뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2WHFJd21RU0ZBcWxwRFpWaGVWbEhDV0RfNEJlUUxiaE5UZ3hncnNpVGV0ZDFjWnZNU0pNU25sNDl2U3hRcTUyWjBWN1pNblJwVVJRazhYN2s5Ym16UGIxN1hnLXE?oc=5",
+   "pub": "Mon, 28 Dec 2026 00:08:49 GMT",
+   "engine": "gnews",
+   "query": "A2O LITE 공연",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "최소화했고, 올해는 멤버 6명이 함께 케이아이엔터테인먼트로 이적했다. 새 소속사에서 지난 6월 발표한 정규 2집 파트2 ‘온앤오프...공개했고, 내년 1월 9~10일 서울 KBS아레나에서 단독 콘서트를 개최한다. 데뷔 10주년을 앞두고도 성장세가 이어지고 있다. 온앤...",
+   "url": "http://v.daum.net/v/20261231060213611",
+   "engine": "daum_news",
+   "query": "이적 콘서트",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "등의 혜택을 제공한다. 지난 15일에는 서울 중구 신세계남산 트리니티홀에서 VIP 고객을 대상으로 가수 박정현과 이적 등이 출연하는 연말 콘서트를 개최하기도 했다. 신세계면세점은 공항 픽업·샌딩 서비스와 반려견 케어 서비스, VIP 원데이 클래스 등으로도...",
+   "url": "http://v.daum.net/v/20261231060144551",
+   "engine": "daum_news",
+   "query": "이적 콘서트",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "아일릿 원희 향한 잇단 비판…인성 평가로까지 번졌다 - 파이트타임즈",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QNERxYk5sSlRObWpGZUNfWDJJdWZGWXdMWGZXX1dGVFg3Vkp1cll6dVFMekE5U3RjR2hVMEVwaVF3ZExQZ0VpYkFIU29obGpVcWdBRF9oT25wMTI2anQxTjBzVV9iQQ?oc=5",
+   "pub": "Tue, 29 Dec 2026 08:41:23 GMT",
+   "engine": "gnews",
+   "query": "아일릿 MMA",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "티켓링크 일반 예매는 카드 결제만 가능해요. 현장 판매 여부는 확인되지 않아 표 없이 공연장으로 출발하는 일정은 권하기 어려워요. 05 올림픽공원에서 찾아갈 공연장과 입장 조건 목적지는 올림픽공원 안에 있는 티켓링크 라이브 아레나예요. 예전 핸드볼경기장으로 기억하시는 분이라면 그곳이 맞아요. 관람 연령은 8세 이상이고 미취학 아동은 입장할 수... 새 창 ",
+   "url": "https://blog.naver.com/event_day/224533098718",
+   "engine": "naver_blog",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "12월·1월 콘서트 일정표 회차 · 일정 상세 정보 서울 1회차 2026 12/31 (목) • 공연명: 2026-27 엠씨더맥스 이수 콘서트 〈겨울나기〉 [서울] • 시작 시각: 오후 8:00 (KST) • 장소... 및 티켓 예매 페이지 공지를 함께 확인하세요. 지하철: 부산도시철도 2호선 센텀시티역 또는 벡스코역에서 하차 후 도보로 제1전시장 방향 이동",
+   "url": "https://blog.naver.com/chayk3/224537411191",
+   "engine": "naver_blog",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "지난 7월 서울에서 출발해서 아시아 여러 도시를 돌고 다시 서울로 돌아오는 일정이었죠. 앙코르 날짜는 12월 30일 오후 7시. 장소는 고려대학교 화정체육관이었어요. 한여름에... 변우석앙코르 #더시크릿라이브러리 #TheSecretLibrary #통통이 #변우석공항 #바로엔터테인먼트 #고려대학교화정체육관 #서울앙코르 #아시아팬미팅 #팬미팅예매 #팬미팅티켓 ",
+   "url": "https://blog.naver.com/gyes25/224529963918",
+   "engine": "naver_blog",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "투어사에서 검은 성모상 단체 입장권을 일괄 사전 예약해 개인이 입장 시간대를 따로 맞춰 예매할 필요가 없다. 엔터테이너 전문 가이드가 동행 해설을 맡고 무료 무선수신기도 대여한다. 투어 종료 뒤에는 바르셀로나 맛집·쇼핑 정보와 추천 여행팁까지 안내받아 남은 시내 일정을 짜기 편하다. 다만 검은 마리아 단체 입장권 14유로(아동~성인 동일)는 투어 당일...",
+   "url": "https://blog.naver.com/onlyasitis/224535267966",
+   "engine": "naver_blog",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
+   "title": "3차 티켓 오픈 일정 3차 티켓은 2026년 12월 31일(목) 오후 1시에 NOL 티켓과 예술의전당에서 동시에 열려요. 예술의전당 유료회원(골드·블루·그린) 선예매가 12월 30일(수) 오후 1시에 단독으로 먼저 열렸어요. 1차·2차 회차는 남은 좌석만 예매할 수 있어요. 4. 좌석 가격과 할인 좌석 가격은 R석 88,000원, S석 77,000원, A석",
+   "url": "https://blog.naver.com/daily_mani/224537279505",
+   "engine": "naver_blog",
+   "query": "아카라카 티켓 예매 일정",
+   "first_seen": "2026-12-31T05:59:13+09:00"
+  },
+  {
    "title": "SBS '틈만나면,', 2주 연속 시즌 자체 최고 시청률, 다음 주 아이유·아일릿 원희 출연 - https://www.frame-less.co.kr/",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qYTN6MDN1WWxESDE3TC1LTEdPSzRUMHhDY1JYMEhGRk12QXRFUm5kZHBma1p4bFhmYTJ6OXEzUFdMemxLMGVYYWxhN2ZOR2NBRFNZMWNRXzQ5RkhMeVE3MERWdUlsMXJZenMwZU9n?oc=5",
    "pub": "Wed, 30 Dec 2026 19:30:00 GMT",
@@ -3581,65 +5288,11 @@
    "first_seen": "2026-12-31T05:59:13+09:00"
   },
   {
-   "title": "아일릿 원희 향한 잇단 비판…인성 평가로까지 번졌다 - 파이트타임즈",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QNERxYk5sSlRObWpGZUNfWDJJdWZGWXdMWGZXX1dGVFg3Vkp1cll6dVFMekE5U3RjR2hVMEVwaVF3ZExQZ0VpYkFIU29obGpVcWdBRF9oT25wMTI2anQxTjBzVV9iQQ?oc=5",
-   "pub": "Tue, 29 Dec 2026 08:41:23 GMT",
-   "engine": "gnews",
-   "query": "아일릿 MMA",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "A2O LITE 아이찡, 첫 ‘SBS 가요대전’서도 상큼한 찡긋 미소… “이거 내 이모지양” - MHN스포츠",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Jbmh5QnN5ZmtGR0FkQkdUVjgzdmg4aTZKZEIxWmdib1l2ZXUtTUsxZ0lkeWlmQW90WEhlTlZYNFZ3Vi03YnY5ZWhuRnRvSGhHdGR6ZU1DT1ozcEsySktpMXBKbw?oc=5",
-   "pub": "Fri, 25 Dec 2026 10:17:07 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "A2O SOUL-A2O LITE, '2026 SBS 가요대전'서 '잘파 팝' 릴레이 무대 선사 - 스타데일리뉴스",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uMEIxUFdrdGlNT21CTnYyV2J2eGV6dnJyV01WREg5MzExS2dPcHRiMTZ1LUhsNWdwUks3dXlXLUNmODNkMzZxSEJNcWV3WkV3TTJ0Z1UxcmszS2d5MDhpVHdnVVBqdjBwaEhZTDljY2JuN1Fs?oc=5",
-   "pub": "Sat, 26 Dec 2026 01:02:40 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
    "title": "집안 일으킨 최예나, 사촌동생들에 캐리어 잔뜩 선물 플렉스 (살롱드립) - 뉴스엔",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5seXJiMGtCV1RfUXc1amVacnpwb3MxNmQxZzZ4TGJxTlcyWmZlZW1rQXRfemVkU3VkOTUzcFJBQzFnRXFwRzF4OWJUWkRmQkVVdGU4WGdiUDJKdDlHQ0pSUEdlWUVNQWdL?oc=5",
    "pub": "Tue, 29 Dec 2026 21:02:57 GMT",
    "engine": "gnews",
    "query": "최예나 대학축제",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "[#AAA2026] YENA(예나)| Backstage Interview - 스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OeTBCQ2RKVmpfVlFVSWpZSVJzcjZFY09EWmpxMVE3VW5OSWplV2Q3Z2lFSmdMaXNXaHRHRUN1R1dHVnhUSU1pZll6ajltRTBjVzh2bjFHcGFiTDg?oc=5",
-   "pub": "Sun, 27 Dec 2026 01:00:18 GMT",
-   "engine": "gnews",
-   "query": "YENA concert Korea",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "최소화했고, 올해는 멤버 6명이 함께 케이아이엔터테인먼트로 이적했다. 새 소속사에서 지난 6월 발표한 정규 2집 파트2 ‘온앤오프...공개했고, 내년 1월 9~10일 서울 KBS아레나에서 단독 콘서트를 개최한다. 데뷔 10주년을 앞두고도 성장세가 이어지고 있다. 온앤...",
-   "url": "http://v.daum.net/v/20261231060213611",
-   "engine": "daum_news",
-   "query": "이적 콘서트",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "등의 혜택을 제공한다. 지난 15일에는 서울 중구 신세계남산 트리니티홀에서 VIP 고객을 대상으로 가수 박정현과 이적 등이 출연하는 연말 콘서트를 개최하기도 했다. 신세계면세점은 공항 픽업·샌딩 서비스와 반려견 케어 서비스, VIP 원데이 클래스 등으로도...",
-   "url": "http://v.daum.net/v/20261231060144551",
-   "engine": "daum_news",
-   "query": "이적 콘서트",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "“31일 방 없어요”… 카운트다운도 해돋이도 호텔서 - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR1FSVmVOZDFRUjl4SGJaV0pRRVptdTNRQl9veTFEUllWVDlXQllnYUtxOVhHTWl4TndlV2IyVWI5SGxVbnl0RUdkUGNaMWRXWVFfYzFLNHlJRXVfSlIzR0drTGRhN21NWk1leW5TYnpLcF9GVldZOFBaUnBnTFNjRmlzNDkxbUNaaWfSAZ4BQVVfeXFMUEtzRVBHRUFNM05TUzg3eWpjTDZuc0VHbF9LX29MV2h4VVRyRDNCS1F5RXJzRWFBSWNEejdsRnQ1SUYtcDV1SGVmalV1a1J1bnJfOTFXajRFQnBhbTNIVzduQ0syVm5XZldjdUxJVzZna3FmQUljWDJOVHRjUDJnak5aOU1DZFFCYWhmaGJmblNNa1Z4ell3clhpUzVERXc?oc=5",
-   "pub": "Mon, 28 Dec 2026 21:00:00 GMT",
-   "engine": "gnews",
-   "query": "연말 카운트다운 출연 걸그룹 무료",
    "first_seen": "2026-12-31T05:59:13+09:00"
   },
   {
@@ -3704,45 +5357,6 @@
    "pub": "Wed, 30 Dec 2026 06:03:13 GMT",
    "engine": "gnews",
    "query": "최예나 출연",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "[포토] A2O LITE 아이찡, 러블리함 가득 - 일간스포츠",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFZGhqRzdaaDNFZUVGbXJpTDBEZ1BYbkJ5V3h4OEt5UFp2OWJsTThaaWYxRnVSNm91Y054SF9vakRHdzlwUkV2SzhlZjVvSTQ0aU51S2ZFNU1iV3c?oc=5",
-   "pub": "Fri, 25 Dec 2026 05:37:00 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공연",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "홍이삭, 소극장 콘서트 '결' 성료…9회 전석 매진 - bnt뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2WHFJd21RU0ZBcWxwRFpWaGVWbEhDV0RfNEJlUUxiaE5UZ3hncnNpVGV0ZDFjWnZNU0pNU25sNDl2U3hRcTUyWjBWN1pNblJwVVJRazhYN2s5Ym16UGIxN1hnLXE?oc=5",
-   "pub": "Mon, 28 Dec 2026 00:08:49 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공연",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "[Cover Story] 찬란한 겨울을 완성시키는 스테이지…‘캘박’해 놓을 연말 공연, 뭐가 있을까? - 매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEd3gzdjV6SnBsUmpvWDdYV3JYNjlCT19GRjRmVTJVM2Y1eXVGWlJ3NGhZSS1qNjNJak1vVHRaRkljVzlELU82N0FVS0NFb3g0U1BpSg?oc=5",
-   "pub": "Thu, 24 Dec 2026 03:00:17 GMT",
-   "engine": "gnews",
-   "query": "이해원 티켓오픈",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "포토뉴스 - 화성뉴스",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXRubTI0cHdYa1pmeVdLbHhiYkxiQWxtanpCZHhoMlBlV2U5Z1RMQnZGNTdVZTRnT25lSFd2T3Z1ak1HamJLdmZnOXJjSnl4VFRqel9wdVNMbC15RS03VW1RZkxySEk3VFNMVzBkeTZod1dmZFJJODhTQzhMSlBGSU8yWQ?oc=5",
-   "pub": "Thu, 24 Dec 2026 00:22:53 GMT",
-   "engine": "gnews",
-   "query": "송소희 출연",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "장충체육관에서 컴백쇼 <나우핑클>을 열고 대표곡을 선보인다. 공연 실황은 설날인 2월7일 KBS 2TV에서 방송된다. 유튜브 ‘가족같은...흐름은 새 활동의 계기로도 삼았다. 지난 10월 그룹 A2O LITE의 ‘NEON’과 ‘아브라카다브라’를 결합한 매시업이 화제를...",
-   "url": "http://v.daum.net/v/20261231060231646",
-   "engine": "daum_news",
-   "query": "A2O LITE 공연",
    "first_seen": "2026-12-31T05:59:13+09:00"
   },
   {
@@ -5664,20 +7278,6 @@
    "first_seen": "2026-12-31T05:59:13+09:00"
   },
   {
-   "title": "투어사에서 검은 성모상 단체 입장권을 일괄 사전 예약해 개인이 입장 시간대를 따로 맞춰 예매할 필요가 없다. 엔터테이너 전문 가이드가 동행 해설을 맡고 무료 무선수신기도 대여한다. 투어 종료 뒤에는 바르셀로나 맛집·쇼핑 정보와 추천 여행팁까지 안내받아 남은 시내 일정을 짜기 편하다. 다만 검은 마리아 단체 입장권 14유로(아동~성인 동일)는 투어 당일...",
-   "url": "https://blog.naver.com/onlyasitis/224535267966",
-   "engine": "naver_blog",
-   "query": "아카라카 티켓 예매 일정",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "티켓링크 일반 예매는 카드 결제만 가능해요. 현장 판매 여부는 확인되지 않아 표 없이 공연장으로 출발하는 일정은 권하기 어려워요. 05 올림픽공원에서 찾아갈 공연장과 입장 조건 목적지는 올림픽공원 안에 있는 티켓링크 라이브 아레나예요. 예전 핸드볼경기장으로 기억하시는 분이라면 그곳이 맞아요. 관람 연령은 8세 이상이고 미취학 아동은 입장할 수... 새 창 ",
-   "url": "https://blog.naver.com/event_day/224533098718",
-   "engine": "naver_blog",
-   "query": "아카라카 티켓 예매 일정",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
    "title": "ㅎㅎ 저희는 미리 예매했던 모바일 티켓의 QR코드를 보여드리고 입장했답니다. 마이리얼트립에서도 오전과 오후 입장 옵션을 선택해 웨스트민스터 사원 입장권을 예약할 수 있어요.... ▼ 웨스트민스터 사원 한국어 도슨트투어 가격 및 일정 확인하기 (마이리얼트립) ▼ #웨스트민스터사원도슨트 #웨스트민스터사원투어 #런던도슨트투어 #솔앤비투어 #영국런던여행... 새 ",
    "url": "https://blog.naver.com/pharmkim-/224488858396",
    "engine": "naver_blog",
@@ -5687,27 +7287,6 @@
   {
    "title": "영화 티켓 예매 부업의 시작 채용 안내 문자와 메신저를 통해 영화 관람권 예매 및 홍보 업무를 소개하는 유형입니다. 처음에는 소량의 티켓을 예매하면 결제 원금과 수당을 돌려준다는... 공식 영화 예매처의 결제 승인 기록과 상영 일정, 관람권 발급 내역을 별도로 확인해야 합니다. 4. 미션을 그만두려는데 환불 비용을 요구한다면? 다음과 같은 조건이 새롭게 등",
    "url": "https://blog.naver.com/ckguswl589/224536721044",
-   "engine": "naver_blog",
-   "query": "아카라카 티켓 예매 일정",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "3차 티켓 오픈 일정 3차 티켓은 2026년 12월 31일(목) 오후 1시에 NOL 티켓과 예술의전당에서 동시에 열려요. 예술의전당 유료회원(골드·블루·그린) 선예매가 12월 30일(수) 오후 1시에 단독으로 먼저 열렸어요. 1차·2차 회차는 남은 좌석만 예매할 수 있어요. 4. 좌석 가격과 할인 좌석 가격은 R석 88,000원, S석 77,000원, A석",
-   "url": "https://blog.naver.com/daily_mani/224537279505",
-   "engine": "naver_blog",
-   "query": "아카라카 티켓 예매 일정",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "12월·1월 콘서트 일정표 회차 · 일정 상세 정보 서울 1회차 2026 12/31 (목) • 공연명: 2026-27 엠씨더맥스 이수 콘서트 〈겨울나기〉 [서울] • 시작 시각: 오후 8:00 (KST) • 장소... 및 티켓 예매 페이지 공지를 함께 확인하세요. 지하철: 부산도시철도 2호선 센텀시티역 또는 벡스코역에서 하차 후 도보로 제1전시장 방향 이동",
-   "url": "https://blog.naver.com/chayk3/224537411191",
-   "engine": "naver_blog",
-   "query": "아카라카 티켓 예매 일정",
-   "first_seen": "2026-12-31T05:59:13+09:00"
-  },
-  {
-   "title": "지난 7월 서울에서 출발해서 아시아 여러 도시를 돌고 다시 서울로 돌아오는 일정이었죠. 앙코르 날짜는 12월 30일 오후 7시. 장소는 고려대학교 화정체육관이었어요. 한여름에... 변우석앙코르 #더시크릿라이브러리 #TheSecretLibrary #통통이 #변우석공항 #바로엔터테인먼트 #고려대학교화정체육관 #서울앙코르 #아시아팬미팅 #팬미팅예매 #팬미팅티켓 ",
-   "url": "https://blog.naver.com/gyes25/224529963918",
    "engine": "naver_blog",
    "query": "아카라카 티켓 예매 일정",
    "first_seen": "2026-12-31T05:59:13+09:00"
@@ -20365,1044 +21944,39 @@
    "engine": "daum_news",
    "query": "이해원 공연",
    "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "사진)의 ‘퓔사시옹’(24일)·‘티토 황제의 자비’(25일) 등 4회 공연이 전면 취소됐다. 파리 오페라 극장 노동조합 중 하나인 SUD...보상을 요구하고 있다. 반면 극장 경영진은 지난 21일 노조와의 7차 교섭에서도 접점을 찾지 못했다. 이해원 기자 umi@hankyung.com",
-   "url": "http://v.daum.net/v/20261227165523308",
-   "engine": "daum_news",
-   "query": "이해원 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "대표하는 배우 최재림과 전동석, 박강현이 나눠 맡았다. 개막 공연에 나선 최재림은 유령의 양면성을 입체적으로 그려냈다. 크리스틴...드리운 깊은 슬픔까지 섬세하게 드러낸다. 크리스틴 역의 이해원은 뮤지컬 데뷔 무대라는 사실이 무색할 만큼 자연스러운 연기를...",
-   "url": "http://v.daum.net/v/20261227162103587",
-   "engine": "daum_news",
-   "query": "이해원 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "아일릿부터 코르티스까지 '2027 쇼! 음악중심 in JAPAN', 1차 선예매 응모 폭주 - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnhMM3ZiNkpnbEpTaGJSVnZxWWg4VDZuQW5Xcnp4ZElEdmlSdUJOOHRUeVV3b01nMmNHZjUzVXB1ZllJZEhSOU1JSXJ0dzEyeHdoWjBmcDBIM1RVTVRJZGJIZnFfcHBOdk05cFVUemRDdHd5ajJ1YU9WOHMzTl9paHA5dlRYRDM1X1hrV2VEV2p3Z0XSAacBQVVfeXFMTktCa054U011ZHI4TFlSWG5VR0VHUkJUUGtURGNiMG5QMXlqUjIzalJqZTNPQTJZd2ZYUC1JYXpQT3drRTE2OGhPcmNlY2gydmhlQktlVXNwZklQVS05bGhCMy15VVJoZ3p6UmFLYjhJNkhwZVc4UnY4dGhTUkhrUmxZYlJRS2JRWnRmdnNEZF9MOG5FZ0NaM2xwb1ZVX1lNTkJ6bjJ4cGM?oc=5",
-   "pub": "Mon, 28 Dec 2026 05:07:00 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 티켓오픈",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "‘누가 출연하나 봤더니’ 내년 3월 日 베로나돔 ‘쇼 음악중심’ 26일 1차 선예매 오픈 - 뉴스엔",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01bHFSR05RSzR1NWFtczZZekdCVGc2NXFfbGpBTmlzbnBXb2lzS3hHWUZvcml0aGQ2VjJ1SGk0b0s3dUhQa1VjMXo2MTV6aHRFd1U2ZTI2bFFYSjhCM0xLeWlqTUlXSEl2?oc=5",
-   "pub": "Sat, 26 Dec 2026 05:49:59 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 티켓오픈",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "통틀어 아일릿이 유일했다. 지난 4월과 10월에 각각 나온 네 번째 미니앨범 타이틀곡 'It's Me'와 다섯 번째 미니앨범 타이틀곡 '체포하겠어'는 지금도 멜론, 벅스, 지니뮤직 등 국내 주요 음원차트 상위권을 지키고 있다. 최근에는 오리콘 '주간 스트리밍 랭킹' 톱...",
-   "url": "http://v.daum.net/v/20261230100431649",
-   "engine": "daum_news",
-   "query": "아일릿 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "신·구 발표곡이 고루 포진해 있다. 무대 위에서 선명해진 ‘아일릿 코어’도 인기 비결로 꼽힌다. 매 앨범 새로운 장르에 도전하면서...두 시상식의 공식 유튜브 채널에 게재된 이들의 공연 영상은 지난 29일 기준 올해 출연진 무대 영상 가운데 각각 조회 수...",
-   "url": "http://v.daum.net/v/20261230095831208",
-   "engine": "daum_news",
-   "query": "아일릿 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "\"무대에 돌아와 줘 고마워\"…아일릿, 모카와 첫 투어 피날레 - 전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81VDNWYWtMNGNENzBMUWlmUGk3MC1FYzEyanJFWDRJZWItT0hJME5Jc1FZc1BVZWFBRE1WUUZ6NmdvVjdlYTBxQnJMcmlUQQ?oc=5",
-   "pub": "Mon, 28 Dec 2026 01:19:44 GMT",
-   "engine": "gnews",
-   "query": "빌리프랩 아일릿 출연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "아일릿, 일본 앙코르서 5인 완전체 컴백 - 톱스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xWnJhNXBjeUtjNldMVXJxWk55OGhZYThNTXJvekxaU1RTaDZsT2h1SEJobmxBVkg4X0hobk5XVUJmRldjQS1RNVZZdTNuOUFINGgxQWQ4bFkwLTFRRDJJU3ZTUTByM3NOZmpOdTdjRHpLQQ?oc=5",
-   "pub": "Sun, 27 Dec 2026 23:22:58 GMT",
-   "engine": "gnews",
-   "query": "빌리프랩 아일릿 출연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "아일릿, 日 앙코르 공연 4만 관객 동원…모카 합류로 완전체 피날레 - https://www.ppss.kr/",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RN2pCcGdyQVRvY18yZkZHc0tJQ2VJN1JIUFNWc0d5UGtyMElkZmF0VHVRWkprZ2o5TGxMcjR4NGxVTjRxSGhhbzNDcjN3OXlyTjJSNHd1LXlGQ1dkWXhHbDJneHQ?oc=5",
-   "pub": "Mon, 28 Dec 2026 07:00:00 GMT",
-   "engine": "gnews",
-   "query": "빌리프랩 아일릿 출연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "유포하는 사례가 잇따랐다고 설명했다. 멤버들을 겨냥한 인격 모독성 게시물과 댓글도 다수 확인했다고 밝혔다. 앞서 아일릿은 앙코르 콘서트에서 '체포하겠어' 무대를 선공개할 당시 짧은 치마와 무릎까지 오는 양말, 허리선이 들어간 제복 등을 착용해 여성 경찰관...",
-   "url": "http://v.daum.net/v/20261230110641020",
-   "engine": "daum_news",
-   "query": "아일릿 콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "2026 CRUSH CONCERT [CRUSH H♥UR]’(2026 크러쉬 콘서트 [크러쉬 아워])를 개최했다. ‘잊어버리지마’로 공연의 포문을 연 크러쉬는...네이션 반전 매력이 돋보이는 무대도 이어졌다. 크러쉬는 그룹 아일릿의 ‘It‘s Me’(잇츠 미)를 자신만의 스타일로 재해석...",
-   "url": "http://v.daum.net/v/20261228191832664",
-   "engine": "daum_news",
-   "query": "아일릿 콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "서울 송파구 올림픽공원 티켓링크 라이브 아레나에서 단독 콘서트 ‘2026 CRUSH CONCERT [CRUSH H♥UR](크러쉬 아워)’를 개최했다...돋보이는 무대로 공연장을 채웠다. 반전 매력도 돋보였다. 걸그룹 아일릿의 ‘It’s Me(잇츠 미)’를 자신만의 음악적 색깔로...",
-   "url": "http://v.daum.net/v/20261228150606836",
-   "engine": "daum_news",
-   "query": "아일릿 콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "에서는 관객들의 떼창과 유쾌한 밴드 인터랙션이 곁들여져 콘서트 현장의 일체감을 더욱 고조시켰다. 'All I Want for Christmas Is...을 선물했다. 반전 매력이 돋보이는 무대도 즐거움을 선사했다. 아일릿의 'It's Me(잇츠 미)'를 크러쉬만의 색깔로 재해석...",
-   "url": "http://v.daum.net/v/20261228140030839",
-   "engine": "daum_news",
-   "query": "아일릿 콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "타이틀곡이다. 최예나는 이후 10월 '보기 드문 여자', 11월 '사쿠란보'를 발표했다. '사쿠란보' 뮤직비디오는 공개 한 달 만에 조회수...AAA 베스트 아티스트와 글로벌 핫 트렌드를 받았다. 공연으로도 국내외 팬들을 만났다. 지난 4월 서울에서 시작한 라이브 투어...",
-   "url": "http://v.daum.net/v/20261230092211700",
-   "engine": "daum_news",
-   "query": "최예나 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "서울 공연을 열었고, 이후 워터밤 서울·속초, 울산뮤직페스티벌, 인천 이슬라이브 등 페스티벌 무대를 이어 왔다. 26일에는 한강버스에서 미국 유튜버 IShowSpeed를 만난 영상을 공유했다. 2027년 2월 13~14일에는 올림픽홀에서 월드투어 앙코르 콘서트를 연다...",
-   "url": "http://v.daum.net/v/20261229204907442",
-   "engine": "daum_news",
-   "query": "최예나 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "노래를 부르고 있었다고 해도 과언이 아니다. 이뿐만 아니라 최예나, ITZY 리아, 하츠투하츠, 태연 등의 음악에 작사·작곡 등으로...놓치지 않았다. '상생관계'의 더블 타이틀곡 '다큐멘터리'는 왜 공연 업계와 K팝 업계 양쪽에서 모두 윤마치에게 끊임없이 러브콜...",
-   "url": "http://v.daum.net/v/20261229100223450",
-   "engine": "daum_news",
-   "query": "최예나 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "이정현, 아일릿도 놀란 2000년대 스케줄..\"걷다가 털썩, 하루 11개\"('편스토랑') - 조선일보",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZEdtQ2VsMkJjRmVpbGtNLVlwNmpvOE5PbWpfLVpYV2RCNkRPZEhxYjNmYnIzYzdQeHJ6cjB4R2RFbHRBSmhidVlvWTRHY3NXb1RzQWVwLVd4UWplQlQzSWVGbnVEdmVpUURLc1p4R0xyWlBtMWhTVVRjU2RfOVpRd0hHamQxWFF6UFFGODY4TQ?oc=5",
-   "pub": "Thu, 24 Dec 2026 13:17:00 GMT",
-   "engine": "gnews",
-   "query": "아일릿 행사",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "아일릿 원희, '런닝맨' 욕설 논란 이어 또 구설 - bnt뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80S1NGWU5JMjY3YUU3VzVfU1d3VXZQREVRRkl5aVd0Wm53VkJXNFdWY1JTZXJRZFJ2UXMxeHcwQ2tYT2I0NzZrUWpCTVhIN0t2bnVyMUFjdDRKelRVMWVuTVFPV1k?oc=5",
-   "pub": "Tue, 29 Dec 2026 04:02:36 GMT",
-   "engine": "gnews",
-   "query": "아일릿 행사",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "이정현, 과감한 배꼽티 위해 탄수화물 끊었는데‥스케줄 11개 하다 바닥에 털썩(편스토랑) - 뉴스엔",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YLVQ4TEtHbnFOdVEzODBVSXVQcF9RTDJxR3d2R3NYRVZjTlNodlBWMnpMNEVBWkZuZFBpLTZMZEZpQlRNVXJwQk54a1R4V2VVekZhcHJFMmpldWRwNjJBOXR2aEZqdFBH?oc=5",
-   "pub": "Thu, 24 Dec 2026 20:58:17 GMT",
-   "engine": "gnews",
-   "query": "아일릿 행사",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "스포티파이도 '체포하겠어'…아일릿, 2026년 K팝 걸그룹 '1위' - 전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lM3ktY1hKckJTampDNUFITUZ1UzhmOFNLdElXOUNLTDlNeGctWTBqMWdGVFYwNWxseFl6RHpyWEMwaGFPdTBqazlxQ0x0QQ?oc=5",
-   "pub": "Wed, 30 Dec 2026 01:02:26 GMT",
-   "engine": "gnews",
-   "query": "아일릿 행사",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "아이브, 아일릿이 그 주인공이다. 이들은 10월 이전에도 각기 한 장 이상 앨범 또는 EP를 발매하며 2026년 전체를 그룹 성장을 위한 교두보로 삼았다. 코르티스 / 사진=빅히트 뮤직 케이팝의 대세, 코르티스 어느 대중음악평론가는 방송에 나와 이들 곡의 가사가 잘...",
-   "url": "http://v.daum.net/v/20261228133206883",
-   "engine": "daum_news",
-   "query": "아일릿 팬콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "스타였던 호나우지뉴는 비니시우스가 바르셀로나로 이적한다면 캄 노우에서 열렬한 환영을 받을 것이라 확신시켜 줬다. 브라질 국가...레알을 떠나고자 하는 또 다른 이유는 베르나베우에서 열린 콘서트들로 인해 만성 불면증을 겪었기 때문이며, 경기장에서 다시...",
-   "url": "http://v.daum.net/v/20261228183105675",
-   "engine": "daum_news",
-   "query": "이적 콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "소속사 이적 후 팬미팅과 사진전 등으로 활동 보폭을 넓힌 데 이어 본격적인 음악적 홀로서기에 나선다. 28일 소속사 그리드엔터테인먼트에 따르면 에릭은 내년 1월 21일 오후 6시 첫 솔로 미니앨범 ‘디 에너지 파트 원’을 발매한다. 에릭은 이날 0시 공식 SNS에...",
-   "url": "http://v.daum.net/v/20261228141636597",
-   "engine": "daum_news",
-   "query": "이적 콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "가수 겸 배우 도경수(D.O.)가 지난해 말 블리츠웨이 이적 이후 다방면에서 활발한 행보를 이어가고 있다. 도경수는 지난 10월 서울 공연을 시작으로 '2026-2027 도경수 콘서트 투어 [데이 오프](2026-2027 DOH KYUNG SOO CONCERT TOUR [DAY OFF])'를 진행하며 마카오...",
-   "url": "http://v.daum.net/v/20261228093100676",
-   "engine": "daum_news",
-   "query": "이적 콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "웨이뮤직 가수 겸 배우 도경수(D.O.)가 소속사 이적 후에도 열일 행보를 보이고 있다. 도경수는 지난해 말 블리츠웨이에 이적한 후 콘서트 투어부터 음원 발매, 광고 모델 발탁, 아티스트 IP(지식재산권)을 활용한 콘텐츠 출시까지 여러 방면에서 활발하게 활동하고...",
-   "url": "http://v.daum.net/v/20261228091922181",
-   "engine": "daum_news",
-   "query": "이적 콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "'김부장'·'멋진 신세계' OST 라이브로 다시…'2026 SBS 연기대상' 축하무대 공개 - SBS연예뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZQ0NGMWRrSXFuMXdDZGI5YXhFemIxLWZyTHptNEU5U3ZmRl9DX3h4WGt0RHlFVm40c0R0UVBKT1ZsZk9ORGFFX2NiSEVTSHFDcy1LUnVrZ1hiekZGWHVpV2J2OF9ISDlkNGxqRVRR0gFsQVVfeXFMTXNMWFFyV0Rlbi1hdmRFaHF3elljSVNIQXl6enBkc21mRHRya3REeVhvcVRCejJNRDFEVkRtSjJXRC1BdnJEWVRHaFpCbjBTcU54dXp4eXpxTnVsYld0ZzhlUVVrSy1YSnptTkpU?oc=5",
-   "pub": "Mon, 28 Dec 2026 07:03:40 GMT",
-   "engine": "gnews",
-   "query": "에이투오 라이트 행사 출연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "‘2026 가요대전’ 필릭스·종호·시리 불참 - 톱스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FdDdyVFBURE12WWZLVjZROVJVYldDVDdLNmdjVXMwNGVnTkVlSmlPYmxuT3RXRWgxdUpLNEU3Z3NNTnk4MzV3dFF0UDJjRmVLT1ZrM0JCdlZ2ckhhSGk3cmhTWWJna1hoMXdjaDlKSThhQQ?oc=5",
-   "pub": "Fri, 25 Dec 2026 07:33:15 GMT",
-   "engine": "gnews",
-   "query": "에이투오 라이트 행사 출연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "1회 - MBC",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOFNwOTYzZ3RSWW9RaFV6TXNUb2lEbl9Ib3V6UDZzQkhNbThEdWtLUHdaZWEzM282QnR4WTl1WHVEblN3TUFqeGhieXhhYXVMaEt4bEwxRUVoWkNEa0hHU0pJTUd3d0dieUsydjZsdGtuNjZZUE5sa0xLTU0zZ0FQTks5SFpLMkpPSW9aTzE3OTNmYkw2VFd3eUtFRWpYcG9EazlF?oc=5",
-   "pub": "Wed, 30 Dec 2026 01:39:40 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "‘MBC 방송연예대상’ 오늘(29일) 개최, A2O LITE 축하무대→구자욱 시상자 등판 - 뉴스엔",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xSXM4Y211VWI4OTRMbkdrRXBwMGJLVms0eFc3eFYwalpiSzlONUZoOWh3SWRSeDVGcVRxTHRpRVFYekM3cGZuWnpEbF9RbHgzeE9MM3M0bl92SG1WYlMySEdhYzhiZ3NDSm93Y2hzNFJwdjFmUUtqSHlBWQ?oc=5",
-   "pub": "Tue, 29 Dec 2026 02:36:22 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "유재석·김연경도 기립박수..A2O LITE, 축하공연으로 MBC 뒤집었다 - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDdPbXd2N2NZTG1qTG9wM2s3aFZxR1lIeDMwZnlUQXljdmpPMTBfS3haTFlrODVFbXJ3UENoOTFrNkUtSjdJNjNYN3NMSzhiQVFZMU1HTk1kWEE3a2tLakdqRm1PbkNOTlpLY1REaWxuaXJfSmxlN3pqTW5FRkZ0VkR3b0p1bjFSbkFRZnN1M0thYVnSAacBQVVfeXFMTkZSUWw3TG1ZdjZIcktsRDJyNzFIekQwMURVMTNPbWJFV2IxM2p3SXI0QlNXV1pYYm5ibFBqWGJQS3dEanpFQ1ZjREExYXpjSzFNdW84eE52cm5EZHRpd3U3NG5rZjFFdHhvZUE5ZFB5MFBzbW9fdTlxR21ueDRuUXdwcE5jS0xCV3pnVV9Hc2pJelpvM2dGYUdOZEVFT0ZnVXJUZGVwTHc?oc=5",
-   "pub": "Wed, 30 Dec 2026 09:12:00 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "MBC 방송연예대상 오늘 개최…기안84·소연 합동 무대 최초 공개 - 스포츠동아",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqQ1pCTTRlTHZSZFZQRFppcExsRkROS2FBSlN6dk83UnFUekNKWV9mZlBKTjBWMkFFZzdXOFZvWnZDaUdSSWhqRFZ3NWtEME01TTk5THhVcU1jNm9aY1ZVZTZ3WDNQaHR3MEQ5aEFR?oc=5",
-   "pub": "Tue, 29 Dec 2026 11:16:42 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "유재석·김연경의 기립 박수..데뷔 2개월만에 연예인들의 연예인 된 A2O LITE - 스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mRFctNkN3RVJrd0wzdll0b0NCZnpXU1NPalRUTFFXOXdXUjliaUVZRG9WOUhjQ2dFZTVYZ192RUxWakRQVUdsRDh5dE5FdW9tT093emxwS2VHTXV2SUdKajlraHZPS2xTY3VuV3hZekhxOEE?oc=5",
-   "pub": "Wed, 30 Dec 2026 08:30:19 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "‘MBC 방송연예대상’ 볼거리 셋…전현무 또? - 스포츠경향",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42TFdFYTVJRXB6M3h5bEg4WjA5bGxwc0dlN2VScUJIS1Jvc2xmRnhDc1pBUFJoejJzZEZKTW1lOHI1UVJWMFc4Q1pxUVFMNkp5SmhRX2lKYnVJbXkwT3fSAWNBVV95cUxNRDhoNUNsc1BaeHRRTGJZdkRFc3JGMGxDcVpQWFlkaW16d0ZrUDh6Xy1fZnNlWjFJeG9lakxzRWZFU0VOQ1ptSkgxZ0t6RGRMb25wOFN1dmRlaTI3MXV0dkxwWUE?oc=5",
-   "pub": "Tue, 29 Dec 2026 00:17:00 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "'김부장'·'멋진 신세계' OST 라이브로 다시…'2026 SBS 연기대상' 축하무대 공개 - SBS연예뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zTFhRcldEZW4tYXZkRWhxd3pZY0lTSEF5enpwZHNtZkR0cmt0RHlYb3FUQnoyTUQxRFZEbUoyV0QtQXZyRFlUR2haQm4wU3FOeHV6eHl6cU51bGJXdGc4ZVFVa0stWEp6bU5KVNIBbEFVX3lxTE1zTFhRcldEZW4tYXZkRWhxd3pZY0lTSEF5enpwZHNtZkR0cmt0RHlYb3FUQnoyTUQxRFZEbUoyV0QtQXZyRFlUR2haQm4wU3FOeHV6eHl6cU51bGJXdGc4ZVFVa0stWEp6bU5KVA?oc=5",
-   "pub": "Mon, 28 Dec 2026 07:03:40 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "'니돈내산' 조진수, 제이블랙 10년 차 배우 이력 27일 2회 방송서 공개 - 뉴스클레임",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zSm5UNndUMEk3TjZPdTQtcUhPbUtlQ2x6amVyYXI5VjN0RXB5cmNnc1Z2bEFidGtOY01US1MxQ25UUVN6a21uRUltYWJOUV9FR0hYcEtkd1pVSi1SbGJkQlVYYXc3R1lWMzdpZFJ0Z1HSAXRBVV95cUxNallRTjF4aXdFbTYzaDFfZHJJMVBERnNvRjFVT2JZaW1QM1JTcjYwcXRMUGZSNEM3UmJ3UTh0UEM0RkZrUXdIbWhRakR2cmphRDY3Z3pNOVBiN08ySGRvOHoyS3E2WFdTLUw0VThmUVN3ajFNNg?oc=5",
-   "pub": "Sat, 26 Dec 2026 15:30:36 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "'2026 MBC 연예대상' 오늘 개최…유재석·기안84 대상 놓고 웃을 자 누구? - 머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03dG05NmNjTnAwaFNjMUFpMVdhaUptTklRTmc1VzUtWjdDZHFZcmdYb3d0eWNmUE5DMHZudHNtVUNtNFRQdXZJR016TnBmSzBtYXNSYWt6QTBYOFpBVFJVeXZfWkxiUjNEWFRZTDlhbk8zaGvSAXhBVV95cUxPNllnV1FmMWtfcGxMMUJzb3dZSXhTSVJGTlBYdjhsYlN0d2tXVHNFNjFPV1VOTlVLLXRVRFVIZjFrWVVpSVVwR1dwU0xPY18tdDdCcU1IS21aaHp5ekhKN0dXc2pQSTc0dW1vekJCMGRETjVaNldyMG4?oc=5",
-   "pub": "Tue, 29 Dec 2026 00:14:22 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "A2O LITE, ‘MBC 방송연예대상’ 축하무대…유재석 기립박수 - 비즈엔터",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HUkpwSDJzVmo4N01vclNXVWlldmtSLU1ZRlhGaFpwNGVGYWp4Yl8tMjBsN00xOU5acm1qcHpPT0VHaFd1QWJPTGVFQ3hzMWJ6U1AxeGc0Yk5XYV9CZTFJVEdDMkdhZEFDQXpPWVViVGk?oc=5",
-   "pub": "Wed, 30 Dec 2026 02:24:43 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "클라라, '코리아나 리더' 父 검진 결과에 눈물 \"더 챙겨드려야겠다\" (솔로라서2) - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3RqZjJyQUVwV2FZTk1JcmNBME1nT0hjRGRXNGdfRlBYM2ZVSFJVOFJuOEpONm0wVTh5VDhDRXlrTXZMUkoxNnUwVTJEVzVqZGFESWVtR09JMnVZeldKVFhNdDJQQVhwbU9lbGtvRXNBdURheVlNSzNzbE5pSXVCdUxoelnSAZgBQVVfeXFMT3MyUUkzc0NycnNnV0ZBVDBNUEJpa3U1VzJBVm9US09INlVCaDk4cFNRcVdYMDZrZ1pqV29GcnNQa3NyRVo2cjdpYWFkcnc1WFdHdUx4VEtILTFwMndCS1lrbW4xMDQ2dTRXVjRQd3RacWQ5UzZUN2o5YURBNTFuemUyYzdnVTBtaUdEQUhLcFdBR3lqcEFpM1k?oc=5",
-   "pub": "Tue, 29 Dec 2026 03:28:00 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "이수만, SM 떠나도 대박…유재석도 기립박수 친 A2O LITE - 뉴스엔",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6LURha3lfZGNoM1NTSmx3UzJhcngwNzFaRm9GbFNGcTNoQnEtazVMRnlrNmFnOFRKSjVXQm1QMnJmd2JXMEJNTURFY0NmeC1YaVRxTGVxSWVlS2JSNVFLNjZTUkt0QmtW?oc=5",
-   "pub": "Wed, 30 Dec 2026 08:09:30 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "'2026 MBC 방송연예대상' 오늘(29일) 개최… 대상·베스트 커플상 주인공은? - 뉴스버즈",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EOUdubzJLaHgzZTRha2hvMl9aRm1CTVo0SUlPYmwwS0lPaDJleV9YbGt1RFpZemdUckJiTkhrWTB2N2JFWlpmVVNPVEpEcGN1eGk3Zm5qeVNDZVhsQWtVRDNQdmxWb3JHVHhOdQ?oc=5",
-   "pub": "Mon, 28 Dec 2026 23:45:50 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "'2026 MBC 방송연예대상', 오늘(29일) 방송…대상 주인공은? - iMBC 연예",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxNTA5X1F4RFdhb1BHSVVGT1BfRkE4Qm5DLWFGX2dFLWk2Zi1WSXVUZnhkeVB3SC1xZWJZRjFvTkxRSVp2U3ZCaHprUmtPbkNuWHdDNnZSbkNnS0xwX2tyZg?oc=5",
-   "pub": "Mon, 28 Dec 2026 23:57:00 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "MBC '방송연예대상' A2O LITE 무대에 유재석·김연경 기립박수…전현무 “쉬운 일이 아니다” - 뉴스인스타",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KTkpRdlBaUGZBNVVYeFNzYVhFZmpFQmJNaWVtQnY2RU9QMFFDazFzaUg4VHl3eHpnU2IxbGZSSnFXNTc4bjJBY0pQZWxETGpNellMSEFVbm1ueEZJT0h2N1F0UQ?oc=5",
-   "pub": "Wed, 30 Dec 2026 07:27:12 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "유재석, 10번째 대상 받을까? '2026 MBC 방송연예대상' 관전 포인트 공개 - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjJ1U2xocUIwTVFncm9KeGhUSThXR2RiMVY5bDdRYWQ4Znh6NFhIRHZRb3NNdzVGRUstQUQxQXN0UEp4ZUJVZlNTdG5tUnhfQzBveXRSc3JqMENOU2JteGthOVNRcDZLVnhJZzRLUGtmZE1rZ01hSU5XQjVhN29VeDlYTEjSAZgBQVVfeXFMTldEZFNOQ1FyVVg2TF9IZF9lYzc1SXlJSzY2WFhUNXo0RkhCaEhjUTdJd3Y3UTMzdXlWcl9HWEJEY2g1N1dtQUhtdE5PTTRDOU9JUFQ4RkJtTVhGMS1RM0lZd3hrdnZ0bHV1OXZkSUNKaTRMRnhNWjlXYkpmb2ZWQnU3cWVySFNyMGhsQUZTUW1DYjlLUHZyR2k?oc=5",
-   "pub": "Tue, 29 Dec 2026 00:40:00 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "‘결혼 발표’ 8일 만…’예비 아빠’ 허경환, 오늘(29일) ‘MBC 연예대상’ 무대 오른다 [공식] - MHN스포츠",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhS2paSGx5SGV3NGRBUllneFBIYmNTVXlHbFl1NEdPR19QWlJobmJPbTZrSG5aWm9FRFJGMkdWQzY2bHpYeFg0dkpBV0VlNlFValJYNmxHQzh6aDhlRWJnUVYyWQ?oc=5",
-   "pub": "Tue, 29 Dec 2026 03:12:40 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "‘MBC 방송연예대상’ 김연경·유재석·전현무 등 대상 격돌 - 비즈엔터",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3UVVuZHAxNUNmSUdZb1lZeXlSaWR0THlPS1Q4TklXVHdlUjhhZGJVSmRObjNUR0dpNXJ4ejBEcTNfVXZMdEtzb2h5ZXVoVjF4LUY3Nk1n?oc=5",
-   "pub": "Tue, 29 Dec 2026 09:00:00 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "`천천히 강렬하게` 파격 변신 김설현, `2026 MBC 방송연예대상` 시상자 출격…대상은 누가? - 마이데일리",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yZi00NU82SGxTVi0yMm93UzdtamV1aE5EMm85NGhaYkpTemg5Mm5RNkxmSGZGcFlSM3dueDRCMGJnN1dZcnRlNWdBdVIwWFA1TFFKNV9tRFdBaUJ4OXczRA?oc=5",
-   "pub": "Tue, 29 Dec 2026 01:26:00 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "‘MBC 방송연예대상’, 차준환·김설현·구자욱 시상자 출격…대상 주인공은? - 싱글리스트",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZSWlwVTVyUHpyMFNkNU9ocmtpczM3WU8xTjY4T014RTZQY2t6c3BHX0p6Y3B0M2pUdFl6UkdwcEdLa3B1ZmtzV0RwQ21jRjlyRVRoVW1lNEV0bXJ2NG5NVzQ4NkQ2UQ?oc=5",
-   "pub": "Mon, 28 Dec 2026 23:34:21 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "김영희, '옥문아' 단독 출연 - bnt뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9heWRQS2NrZk1xWkVrbXlaaHRGQzJPSmxnNkNfVFhyMzBBOVJPSjBGenlrRWhxQlVCT05tMjF5ejFNc3NsYWRtdXJOLVlHOFU4elBCRG5ySmM3U0lMNVM5Y2dkTWg?oc=5",
-   "pub": "Tue, 29 Dec 2026 01:57:12 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "'2026 헬로루키', 30일 결선 110분 특별 편성 - bnt뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zSDE2YTROMTVEaTQtUm8yaXNYOTduWnRuYWYzS2ROM3RtUVptUlZMTUJyNV9rWnpjaVhMNUQ4X1ZkNUE2S2t4U0RHcmJra285WWVJcC1yTElpSWFnVUFvTC1xLWg?oc=5",
-   "pub": "Tue, 29 Dec 2026 00:33:37 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "음악중심 결방…복면가왕: 황금마스크 재방송 - bnt뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXd0QxdFNrMkdUNlhRaTgySzYwc3M0QVU0V3dHX1VodmVNMmxTUmVYRFNyaHFVQjMtNk1uanJubmlDbUpGdGpFMThEN0FNRGtEdk1IQnBxN1JiSFZyWFdOTGo1akk?oc=5",
-   "pub": "Sat, 26 Dec 2026 06:29:53 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "설현, 오늘 'MBC 연예대상' 뜬다 - bnt뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1icmpfcklUN0xpeVNMV2lObW5sWWNRRktyQ2puRDhYcno4X3FGRklFZjZwa18tY2R5aXc3NnZYWUU1a01TX2xadEFfakRFSF9tRmhLOFdlYWNBQlR1ZFlsM1hqQVM?oc=5",
-   "pub": "Tue, 29 Dec 2026 01:51:04 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "'2026 헬로루키' 본선 마지막 현장 공개 - bnt뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qb0NpSFNyQzRiZTBTeWhFSDRpUGpXZVh1V0l2UjRmWTUzaURqcjFXWWdDTm1kbkZuTm1EWHZqQ1dzVmtYV2d4ckJERmtJUFZuajBqSG5xekw4SEo2Z0o2Z2ZqVUU?oc=5",
-   "pub": "Sat, 26 Dec 2026 00:26:10 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "MBC '연기대상', 관전 포인트 공개 - bnt뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ILVNWU0p4MHZLOU02Z1h4MUNSeDF4S1VZY3FjWUlTX0M4SWRRUlJGbFV0UGJkQ1IwaEhJbGNReVhlRzdnQmFGMWRvNFcxOVRVTU9HSms5ZmxlQWJscHJtU09wVEI?oc=5",
-   "pub": "Wed, 30 Dec 2026 01:23:42 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "천천히 강렬하게, 노희경 종영 소감 - bnt뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tb05ZaEUyOXdjWXQ4MzlYVVdoMGJETDRzZVFxcFVORWUwZWZ1TjRJUF8tei1RVzd1MndSNlNscDRQLTJ4Z0J4NjhqLTk4dEVoWnh5WWU1NHJKRnNWUDhkdFptMUc?oc=5",
-   "pub": "Tue, 29 Dec 2026 23:18:08 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "최시훈, 에일리 이혼 후 근황 - bnt뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWWjR2amR6MWthTkx3d19JNWpUUUN0anVfNXU3MkVuRUdzdU1ISzJvc1AxTmVpbEJjNW85RlhOTFg0MllfbTdkN3lkS2ZTRHhEWll3NUNVOHdidVY0NHBxX3hYXzQ?oc=5",
-   "pub": "Tue, 29 Dec 2026 23:17:24 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "고우림, ‘불후의 명곡’ 댄스 챌린지 선보여…아내 김연아에겐 “비밀” - https://www.diarypoint.com/",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrbk9nZ0JncGg0ckpLbVhIdmRkcHlmSmNrbE0wVTFqRFZJd25qTVdwV3JYNEloaWlDM05UbHg4M1NJaGFMNXppVTdicDFiQ1ZUdGpqQnJBeEJwZGZObFJKMzIzZDMxTURRaXBZ?oc=5",
-   "pub": "Sat, 26 Dec 2026 16:20:00 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "데이식스 영케이, SBS 연기대상 출격…‘예뻤어’부터 드라마 OST까지 라이브 - https://www.diarypoint.com/",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nQWZfNlpfUndEN2hlUFlqZU96SmtVcWhxelNHdFUtT05oRnBCcUJ5YmV2NTItMjdTdUZjdW5ORld2Wld4NkV0N1NZZHZlZXdfd1BCdjRWMTlwUlBjTWFMam9KUldNTFplalEw?oc=5",
-   "pub": "Mon, 28 Dec 2026 21:58:00 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "'2026 MBC 방송연예대상' 대상 후보 누구일까? - 디시인사이드",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02Tjh1RkVaajlwVkNJWWE3eE50dlJEbVdkcWh1UWVYbHRDOUF5ZUhqWE1lbE1mUF9pR09EaklRVHVYVG02MWVmQWpZVU0tRV9SLTNRbDdaNA?oc=5",
-   "pub": "Tue, 29 Dec 2026 11:45:02 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "아일릿, 글로벌 연간 지표에 롱런까지…'아일릿 코어' 안착 - 뉴스컬처",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pZGVCci00SHlrX2xIUjd1RUV2R19SLV80NWhSRXA0YjA3OUxWUUJieGxScmhxNkZSOF9NVDFDWG51eXkxajZWdElndDhTdVdleWV3NG9tVkpRQnREeEhsV21hUFdmQQ?oc=5",
-   "pub": "Wed, 30 Dec 2026 01:31:29 GMT",
-   "engine": "gnews",
-   "query": "아일릿 MMA",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "키라스, 말레이시아 팬콘 10분 만에 매진 - bnt뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CcDhzc2piUTZpc25qY0NieTJBbDhvOUw4QWliUDV3VHdobk9XbDV0eXdwSWtDZC1DSlh6bHozanhUZnpaem0yb0gybWRjMElETnZGWjJRYllQY3pTMUp4UUpYUjU?oc=5",
-   "pub": "Tue, 29 Dec 2026 23:40:21 GMT",
-   "engine": "gnews",
-   "query": "아일릿 팬콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "아일릿, 모카 합류한 5인 완전체로 첫 투어 피날레…日 앙코르 4만 관객 열광 - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN0pmUnFKMXdZbU9Sb1dkT3ZSX2M5VFV1UkFzU1ZYa3k1b2hscGozRlJaZVJyNl9vMWNLcUdPVktvVndpc1JBM29nT2Qzd3FNcTByTU9pT0h4YzJkRVJhMFBkVDhSYWQ4RW5CcmRrcFVNa1Fpa1I0ZksxVUJFMno2WWRVbkE1WnlkTkZIcHlvZXh5NWfSAacBQVVfeXFMUGt3eG42Zm9fQVhmQS1IZmVxeDlWVDVIZ2NIdEtRTVhaamtlU3VLT0tENVphX2VmMEdpNzRJMTJXVlRHVm15MEQyb3c5M3hSRmhLNy1JSGRKTzZOc2pLQXZHU0NVWTVIWTBoT2Jvbjh3UWtoR1M1dk0xWVNsU2dGU1lPalRGa1NhT1laeDhvUmxTenJsQ041aW5Nb0FHOUFoYTVqQ1lQaFk?oc=5",
-   "pub": "Sun, 27 Dec 2026 23:23:00 GMT",
-   "engine": "gnews",
-   "query": "아일릿 팬콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "건미요 말대로 가요대전때보단 나은거같아서 조금 안심 🥹🥹https://x.com/eommoeo/ | SpinSpin 리퀘박스 - Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Wcmt4UG4wekJ1aU5NUjBhUFA5N2g4V2JaV2hNRUY5MXI0SngyVUJDbktTR1gxa1dmdzZZ?oc=5",
-   "pub": "Tue, 29 Dec 2026 07:08:51 GMT",
-   "engine": "gnews",
-   "query": "아일릿 사녹",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "Stray Kids 승민, 탈색 헤어와 재활 병행하며 소화한 콘서트 및 컴백 활동 - 팸타임스 FAM Times",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jMFB5VERubHg1aU5lM3B1Q2hqSjBsUW01cVctUnBqR3YtTHQteGtHU2UxR3ZuYmNEWlJ4eUdoU3NjZHF3UDFCMDFQeFE5TGJ1aE12TkR6Nnd2aWhXaEVlQmQ2aVBMbXl0YWVPc0dn?oc=5",
-   "pub": "Wed, 30 Dec 2026 01:30:13 GMT",
-   "engine": "gnews",
-   "query": "최예나 콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "이영지, 빠니보틀 프사 3일 만에 팔로워 '7000명 이탈'..\"죄송, 내기 못 지키는 인간\" - 스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Td1llVTlDX3RlNThFb3E4OWdqbnFrWV81TkJaamxiZXpfVWRycHlMOWV4cU55SlFTMTEtVXBoc19SaVRraEVSaHd1d2V4ZU5JalRndjcxS2xOQW13dEZERmI2d1RUVTJhMVZhX3FNYkFCR2c?oc=5",
-   "pub": "Tue, 29 Dec 2026 10:07:12 GMT",
-   "engine": "gnews",
-   "query": "최예나 콘서트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "GDA 2027에서 A2O LITE가 보아의 음악을 커버하고, IVE가 \"고윤정이 가장 좋아하는 세 명\"과 협업할 것이라는 힌트가 공개됐다. - Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVVHSXVNR3ZBSU1Ea19MS0hMRmNlZTgwbm4tbTBCclVReVZnb0N2RS1tRGVOWDhjeFFJWnlzZkNmSW93UlA2TWp5M3h5MmxaWHFXTzc3RDdGMWxobnpfcTd5b2JtUXhRU21XWDVHSFNWdmo1dUhuRWFkZkdzSUVRREFjQmJJY0I3WnUzZWZXa1BiNlNzYm1yeVNyQ0dtTFBpOE1PbWlpMWZmUQ?oc=5",
-   "pub": "Mon, 28 Dec 2026 10:28:03 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "[HD포토] A2O LITE 영, ‘러블리’ (한림연예예술고등학교 졸업식) - 톱스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CVmpwZjZzaVpWUFJoQWR6dUJUZEV2UFQ3RGR6YkFsSC1SeTRORUJOcmEwUVRzQVdZLVZjZDRTWVZINjVuVDJ3cVUyT0FNb1RqS2EwRlU0RnpNLUVfamFHajNXYU1NRUF0UFFjYURfdUY1QQ?oc=5",
-   "pub": "Tue, 29 Dec 2026 02:09:07 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "A2OLITE, 방송연예대상 축하무대서 유재석도 일으킨 퍼포먼스 - 톱스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5elB5Q09TcEw0dXhiSUV3RzI1Vi1ocWlTWk9aOFo4Q29Sd1BXeWQ2bW1HcHUzNkRMOGVHa1laMl9ERzFnVm1STVhocC1xNnE2aVdKT3BESTdDN0VuRW4tY2pQbkxtcGhvUjYycjQtc3JlUQ?oc=5",
-   "pub": "Wed, 30 Dec 2026 02:25:11 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "‘쇼! 음악중심 in JAPAN’, 심상찮은 흥행 기세…양일권부터 응모 쇄도 - 앳스타일",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13T0o0Z09rUk1sMzVYWFlma2ZTbjRlb2ZtVi12aEJqTWRMdU8zRGtkV2hFLUQxLVFVcDljSTRkY3JDeTZfX0hlT3UtMnh4eVBWYnFkS09WUmJiNGpYcXJlSkEyZjNaOFJqR3U40gFuQVVfeXFMTXJfcEJFalpocHZjS1VxQmxieDN3cS1rQWhfWldTdlhjWXJDYmdYUngtMnBnQWZ0bFdZcmU1MWZGQzdIUWl2d2xjX1FOVDFjNVZUSEpMckJBU2o4d0lDazNXclhXRnZpVWZRZGRiN2c?oc=5",
-   "pub": "Mon, 28 Dec 2026 00:17:06 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "“또 유재석 대상?”…29일 방송되는 ‘2026 MBC 연예대상’ 관전 포인트 총정리 - mhnse.com",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Bd2ItWXNsYks0bTVaQV96R1p6NnlZWFMzdmJtQ1JsUXlNQXhJQUtWaVZMOTZRWXE3XzYwcVJMY2NaTkl2WVh3a0VQaTBGRTBXeGIzYlZkVVVSNTdWMFdweXJJYw?oc=5",
-   "pub": "Mon, 28 Dec 2026 23:09:42 GMT",
-   "engine": "gnews",
-   "query": "A2O LITE 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "역에 이해원, 최선호, ‘라울’ 역에는 송원근, 김성식이 이름을 올렸다. 이어 ‘무슈 앙드레’ 역에 윤영석, ‘무슈 피르맹’ 역에 이상준, ‘마담 지리’ 역에 김아선, ‘칼롯타’ 역에 에블린, 한보라 등이 맡을 예정이다. 뮤지컬 ‘오페라의 유령’ 40...",
-   "url": "http://v.daum.net/v/20261224120305425",
-   "engine": "daum_news",
-   "query": "이해원 부산문화회관",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "연기로 사랑받고 싶었던 천재 음악가의 고독과 비애를 절절하게 그려냈다. 에스앤코 제공 서울대 성악과 출신 소프라노로 이번에 뮤지컬에 데뷔한 이해원은 고난도의 노래를 시원하게 뽑아내며 새로운 뮤지컬 스타 탄생을 예고했다. 미숙한 발레단 신인이 유령을...",
-   "url": "http://v.daum.net/v/20261225203233638",
-   "engine": "daum_news",
-   "query": "이해원 소프라노",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "목소리도 이어졌다. 앞서 원희는 SBS 예능 프로그램 ‘런닝맨’ 출연 당시 비속어를 사용한 장면으로도 구설에 오른 바 있다. 당시...데뷔 이후 음악과 예능 등 다양한 분야에서 활동을 이어가고 있다. 소속사 빌리프랩은 지난 28일 아티스트를 향한 허위사실 유포와...",
-   "url": "http://v.daum.net/v/20261229123533410",
-   "engine": "daum_news",
-   "query": "빌리프랩 아일릿 출연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "전조로 감정선을 끌어올리는 편곡 아이디어도 제안했다. 사진=빌리프랩 영상은 팬들 곁으로 돌아올 준비를 하는 모카를 따라간다...글릿들 덕분에 내가 무대로 돌아올 수 있게 됐다\"고 말했다. 아일릿은 지난 23일과 24일, 26일과 27일 일본 지바 라라 아레나 도쿄...",
-   "url": "http://v.daum.net/v/20261229103833289",
-   "engine": "daum_news",
-   "query": "빌리프랩 아일릿 출연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "기안84는 '퇴사할게여' 합동 무대를 최초로 공개하며, 신인 걸그룹 A2O LITE는 데뷔곡 'NEON'을 선보인다. 메타코미디의 곽범, 유영우...전현무는 이번이 열 번째, 장도연은 세 번째 'MBC 방송연예대상' 진행이다. 여기에 미나미가 새롭게 합류하며 신선한 호흡을...",
-   "url": "http://v.daum.net/v/20261229121031880",
-   "engine": "daum_news",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "MBC [뉴스엔 김명미 기자] '2026 MBC 방송연예대상'이 드디어 개최된다. 12월 29일 오후 8시 50분 ‘2026 MBC 방송연예대상’이...소연과 기안84의 ‘퇴사할게여’ 합동 무대가 최초 공개되며, A2O LITE(에이투오 라이트)는 데뷔곡 ‘NEON’을 선보인다. 메타코미디...",
-   "url": "http://v.daum.net/v/20261229113631290",
-   "engine": "daum_news",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "기안84가 '퇴사할게여' 합동 무대를 최초로 공개하며, 2026년 데뷔한 A2O LITE가 'NEON' 무대를 선보인다. 메타코미디 3인방인 곽범...이 모든 내용은 29일 오후 8시 50분 MBC '2026 MBC 방송연예대상'에서 확인할 수 있다. 출처:2026 KBS 연예대상 앞서 전현무는...",
-   "url": "http://v.daum.net/v/20261229112254627",
-   "engine": "daum_news",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "아이들 소연과 기안84의 합동 무대 '퇴사할게여'가 최초 공개되며, A2O LITE와 메타코미디 3인방, 허경환도 무대에 올라 축제 분위기...상까지 어떤 주인공이 트로피를 거머쥘지 기대를 모은다. 한편 '2026 MBC 방송연예대상'은 29일 밤 8시 50분 방송된다. 허정은...",
-   "url": "http://v.daum.net/v/20261229105322969",
-   "engine": "daum_news",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "다른 수상자들에 대한 배려가 부족했다고 지적했다. '2026 MBC 방송연예대상'에서는 대상 외에도 시청자 투표로 결정되는 올해의 예능...i-dle) 소연과 기안84의 '퇴사할게여' 합동 무대가 최초 공개되며, A2O LITE(에이투오 라이트)의 데뷔곡 'NEON' 무대와 허경환...",
-   "url": "http://v.daum.net/v/20261229103122897",
-   "engine": "daum_news",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "기안84가 뭉친 ‘퇴사할게여’ 합동 무대가 최초 공개되며, 최고 신예 A2O LITE(에이투오 라이트)는 데뷔곡 ‘NEON’으로 패기 넘치는...로 파격적인 연기 변신에 성공한 김설현이 ‘2026 MBC 방송연예대상’ 시상자로 무대에 오른다./MBC 또한 메타코미디 3...",
-   "url": "http://v.daum.net/v/20261229102802730",
-   "engine": "daum_news",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "2026 MBC 방송연예대상’ 축하 무대에서 아이들(i-dle) 소연과 기안84의 ‘퇴사할게여’ 합동 무대가 최초 공개된다. 2026년 최고의 신인 A2O LITE(에이투오 라이트)는 데뷔곡 ‘NEON’을 선보이며 메타코미디 3인방 곽범, 유영우, 이선민이 스페셜 스테이지를 통해...",
-   "url": "http://v.daum.net/v/20261229102522583",
-   "engine": "daum_news",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "명단은 공개되지 않았지만, '놀면 뭐하니?'의 유재석과 '나 혼자 산다', '전지적 참견 시점'의 전현무, '신인감독 김연경'의 김연경, '나 혼자 산다'와 '극한84'에서 활약한 기안84 등이 대상 유력 후보로 거론되고 있다. 유재석은 '놀면 뭐하니?'를 통해 올해도 MBC...",
-   "url": "http://v.daum.net/v/20261229093732179",
-   "engine": "daum_news",
-   "query": "A2O LITE 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "순회한 투어의 연장선으로, 한국과 일본에서 진행됐다. 공연은 총 4회차의 일반 지정석 티켓이 일찌감치 매진된 데 이어, 추가 오픈된 시야제한석까지 모두 동나 아일릿의 탄탄한 인기를 입증했다. 관객들은 현지 음원 차트를 휩쓸고 있는 ‘체포하겠어’, ‘It’s...",
-   "url": "http://v.daum.net/v/20261228230932822",
-   "engine": "daum_news",
-   "query": "아일릿 티켓오픈",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "순회한 투어의 연장선으로, 한국과 일본에서 진행됐다. 이번 공연은 총 4회차의 일반 지정석 티켓이 일찌감치 매진된 데 이어, 추가 오픈된 시야제한석까지 모두 동나 아일릿의 탄탄한 인기를 입증했다. 관객들은 현지 음원 차트를 휩쓸고 있는 ‘체포하겠어...",
-   "url": "http://v.daum.net/v/20261228144013622",
-   "engine": "daum_news",
-   "query": "아일릿 티켓오픈",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "보드를 통해 1차 선예매(추점) 양일권 티켓을 오픈했다. 이번 공연은 1차 선예매 티켓 오픈 직후부터 응모자가 몰리며 뜨거운 열기를...맞추며, A2O 라이트, A2O 소울, 앤더블, 코르티스, 에반, 아일릿, NCT NJ JM, 넥스지, 니쥬, 엔믹스, 튜이스, 투어스, 오브더...",
-   "url": "http://v.daum.net/v/20261228140723166",
-   "engine": "daum_news",
-   "query": "아일릿 티켓오픈",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "아일릿(윤아, 민주, 모카, 원희, 이로하)은 지난 23~24일과 26~27일 일본 치바 라라 아레나 도쿄 베이(LaLa arena TOKYO-BAY)에서...진행됐다. 총 4회차 일반 지정석 티켓이 일찌감치 매진된 데 이어 추가 오픈된 시야제한석까지 모두 동나며 현지에서의 탄탄한...",
-   "url": "http://v.daum.net/v/20261228132104591",
-   "engine": "daum_news",
-   "query": "아일릿 티켓오픈",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "열기를 다시 한번 끌어올렸다. 티켓 열기도 뜨거웠다. 총 4회차 일반 지정석이 일찌감치 매진된 데 이어 추가 오픈한 시야제한석까지 모두 팔리며 아일릿의 현지 인기를 입증했다. 관객들은 일본 음원 차트에서 사랑받고 있는 ‘체포하겠어’와 ‘It’s Me’의 무대...",
-   "url": "http://v.daum.net/v/20261228082231377",
-   "engine": "daum_news",
-   "query": "아일릿 티켓오픈",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "지난 25일부터 27일까지 사흘간 서울 송파구 올림픽공원 티켓링크 라이브 아레나에서 '2026 CRUSH CONCERT [CRUSH H♥UR](2026 크러쉬...만났다. 당초 이틀 일정으로 기획됐으나 예매 오픈과 동시에 전석 매진을 기록하며 추가 회차까지 열렸고, 크러쉬는 '잊어...",
-   "url": "http://v.daum.net/v/20261228080636988",
-   "engine": "daum_news",
-   "query": "아일릿 티켓오픈",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "1차 티켓 오픈에 32만 여명이 몰렸고 2차 티켓 오픈에도 15만 명 이상이 신청했다. 당시 공연이 열린 3만5000석 규모의 베루나돔이...SOUL), 알파드라이브원(ALPHA DRIVE ONE), 앤더블(AND2BLE), 코르티스(CORTIS), 에반(EVAN), 아일릿(ILLIT), NCT JNJM, 넥스지...",
-   "url": "http://v.daum.net/v/20261227235049926",
-   "engine": "daum_news",
-   "query": "아일릿 티켓오픈",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "그룹 있지(ITZY)류진이 스크린에 도전하며 연기자로서 존재감을 넓혀가고 있다. 30일 오후 서울 용산구 CGV 아이파크몰에서 영화 '고딩 형사' 언론시사회가 열렸다. 이날 행사에는 양준호 감독을 비롯해 배우 윤경호, 김혜윤, 이서환, 유수빈, 장영남, 신류진이 참석...",
-   "url": "http://v.daum.net/v/20261230202158956",
-   "engine": "daum_news",
-   "query": "ITZY 행사 출연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "대서특필하며 현지 이목을 단숨에 끌어올렸다. 여기에 A2O LITE, A2O SOUL, ALPHA DRIVE ONE, AND2BLE, CORTIS, EVAN, ILLIT, NCT...2024년 상반기 특집 당시 1차 티켓 오픈에는 약 32만 명이 몰렸고, 2차 티켓 오픈에도 약 15만 명 이상의 신청자가 몰리며 폭발적인...",
-   "url": "http://v.daum.net/v/20261227091403197",
-   "engine": "daum_news",
-   "query": "A2O LITE 티켓오픈",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "A2O LITE(에이투오라이트), A2O SOUL(에이투오소울), ALPHA DRIVE ONE(알파드라이브원), AND2BLE(앤더블), CORTIS(코르티스), NCT JNJM(엔시티 제노제민), NEXZ(넥스지), NiziU(니쥬), NMIXX(엔믹스), oftheblue(오브더블루), TUIDE(튜이드), TWS(투어스), WayV...",
-   "url": "http://v.daum.net/v/20261226145033988",
-   "engine": "daum_news",
-   "query": "A2O LITE 티켓오픈",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "A2O LITE(에이투오라이트), A2O SOUL(에이투오소울), ALPHA DRIVE ONE(알파드라이브원), AND2BLE(앤더블), CORTIS(코르티스), NCT JNJM(엔시티 제노제민), NEXZ(넥스지), NiziU(니쥬), NMIXX(엔믹스), oftheblue(오브더블루), TUIDE(튜이드), TWS(투어스), WayV...",
-   "url": "http://v.daum.net/v/20261226105431946",
-   "engine": "daum_news",
-   "query": "A2O LITE 티켓오픈",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "조은정 기자]2026 MAMA AWARDS(2026 마마 어워즈) 레드카펫 행사가 20일 일본 교세라 돔 오사카 인근에서 열렸다.20일과 21일 양일간...음악을 통해 연결되는 새로운 세계를 선보일 예정이다.아일릿 원희가 레드카펫을 밟고 있다. 2026.11.20 /cej@osen.co.kr 이런...",
-   "url": "http://v.daum.net/v/20261229113635292",
-   "engine": "daum_news",
-   "query": "아일릿 행사",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "에서는 아일릿의 ‘체포하겠어’와 투모로우바이투게더의 ‘앤젤 바이트’를 제치고 1위를 차지했다. 1위 순위 발표를 기다리던 아티스트들은 AI 음악에 박수를 보내야 했다. 이 광경을 본 그룹 동방신기 출신 제작자 김재중은 “휴머노이드에 노벨상을 줘야 하냐...",
-   "url": "http://v.daum.net/v/20261228142333861",
-   "engine": "daum_news",
-   "query": "아일릿 행사",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "서대문구 연세대학교 대강당에서 자신의 별명 중 하나인 '키키'에서 착안한 단독 팬 파티 'KIKI TOWN : CHRISTMAS TO YOO'(키키타운...행사다. 공연 예매 시작과 동시에 전석 매진되며 기현의 막강한 티켓 파워를 체감하게 했다. 기현은 'Lazy Day(레이지 데이)'로...",
-   "url": "http://v.daum.net/v/20261225123938834",
-   "engine": "daum_news",
-   "query": "연세여 사랑한다 티켓",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "채령(ITZY), 최예나(YENA), 코르티스(CORTIS), QWER(큐더블유이알), 클로즈 유어 아이즈(CLOSE YOUR EYES), 키스오브라이프(KISS OF LIFE), 키키(KiiiKiii), 킥플립(KickFlip), 투모로우바이투게더(TOMORROW X TOGETHER), TWS(투어스), 튜이드(TUIDE), 트리플에스...",
-   "url": "http://v.daum.net/v/20261225204435755",
-   "engine": "daum_news",
-   "query": "ITZY 공개방송",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "[포포투=박진우] 모리야스 하지메 감독이 일본 J리그 구단들의 이적시장 정책에 목소리를 냈다. 일본 ‘라이브도어’는 29일(한국시간...지난 28일 방송된 일본 TV도쿄의 한 집 프로그램에 게스트로 출연해 일본 축구의 비즈니스적 가치에 대해 소신을 밝혔다. 이날...",
-   "url": "http://v.daum.net/v/20261229205003465",
-   "engine": "daum_news",
-   "query": "이적 게스트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "그는 웨이취안 드래곤스의 우승을 함께한 데 이어 최근 응원단 이적설에 휩싸였다. 권희원은 메이크업을 전공한 이색 이력의 소유자다...해 5월 23일에는 타이베이돔에서 웨이취안의 특별 응원 게스트로 무대에 올랐다. 같은 달 29일 김나연과 함께 정식 입단을 발표...",
-   "url": "http://v.daum.net/v/20261227182653069",
-   "engine": "daum_news",
-   "query": "이적 게스트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "이대호가 게스트로 출연해 멤버들과 연봉 협상 레이스를 펼친다. 오는 27일 방송되는 SBS 예능 프로그램 '런닝맨'에서는 2020년 선보였던 '불꽃 튀는 스토브리그' 레이스가 6년 만에 부활한다. 이날 방송은 기존보다 10분 확대 편성돼 오후 6시부터 시청자들과...",
-   "url": "http://v.daum.net/v/20261227070130696",
-   "engine": "daum_news",
-   "query": "이적 게스트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "성시경과 호흡을 맞추는 듀엣 프로젝트 ‘두 사람’의 37번째 게스트로도 이름을 올린 이영지는 합동 공연에 대한 긴장감을 드러냈다...쓸쓸함에 대해서도 솔직하게 털어놓았다. 배우 지창욱은 이적의 ‘숫자’를 자신만의 감성으로 소화하며 객석을 차분하게 물...",
-   "url": "http://v.daum.net/v/20261226085806666",
-   "engine": "daum_news",
-   "query": "이적 게스트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "로이킴, 규현, 이영지, 지창욱, 스트레이 키즈(Stray Kids)가 게스트로 출연한다. 이날 지창욱은 하정우의 결혼식에서 성시경과 처음...비하인드를 전한다. 또한, 지창욱은 좋아하는 아티스트로 이적을 꼽으며 그의 곡 ‘숫자’를 관객들에게 선물하고, 배우로서의...",
-   "url": "http://v.daum.net/v/20261225215416560",
-   "engine": "daum_news",
-   "query": "이적 게스트",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "전폭적인 지원을 아끼지 않을 것”이라고 전했다. 아티스트의 이적과 독립이 빈번한 연예계에서 16년간 한 소속사와 인연을 이어온 한...브랜뉴뮤직과의 신뢰를 재확인한 한해는 앞으로도 음악, 방송, 공연 등 다양한 분야에서 활발한 활동을 이어갈 예정이다...",
-   "url": "http://v.daum.net/v/20261229111404170",
-   "engine": "daum_news",
-   "query": "이적 공연",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "팬들의 관심도 계속해서 이어지고 있다. 이런 인기를 증명하듯 최예나는 '2026 케이 월드 드림 어워즈' 베스트 음원상, '2026 올해의...최예나는 오는 31일 대만에서 진행되는 카운트다운 행사와 내년 1월 9일 '제41회 골든디스크'에 출연하는 등 2027년에도 활발한...",
-   "url": "http://v.daum.net/v/20261230103122009",
-   "engine": "daum_news",
-   "query": "최예나 행사",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "아니다. 하츠투하츠의 이안, 미야오의 엘라, 엔하이픈의 정원, 최예나 등이 자신의 소셜 미디어나 팬 플랫폼에 청취 기록을 공유했고 에이티즈 홍중과 코르티스 멤버 전원은 스포티파이 공식 행사와 영상 등에서 '랩드'를 공개하기도 했다. 자신이 응원하는 K팝 스타...",
-   "url": "http://v.daum.net/v/20261230100106397",
-   "engine": "daum_news",
-   "query": "최예나 행사",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "축제를 누비며 페스티벌 퀸의 입지를 다졌다. 또한 '2026 MBC 대학가요제', '2026 KBS 가요대축제 글로벌 페스티벌' 등 주요 음악 행사에도 출연했다. 특히 가요대축제에서는 그룹 아이즈원으로 함께 활동했던 최예나와 씨스타19의 '마 보이(Ma Boy)' 컬래버레이션...",
-   "url": "http://v.daum.net/v/20261226074307992",
-   "engine": "daum_news",
-   "query": "최예나 행사",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "등 신·구곡이 고루 포진했다. 매 앨범 새로운 장르와 콘셉트에 도전하면서도 특유의 엉뚱하고 발랄한 정체성을 지켜 온 ‘아일릿 코어’는 무대 위에서 더욱 선명해졌다. 최근 ‘2026 멜론뮤직어워드(MMA2026)’와 ‘2026 MAMA AWARDS’에서 선보인 무대는 뛰어난...",
-   "url": "http://v.daum.net/v/20261230094013396",
-   "engine": "daum_news",
-   "query": "아일릿 MMA",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "그룹 아일릿 원희가 지난 6일 방송된 SBS TV 예능물 '런닝맨'에 출연해 추리 레이스를 펼치고 있는 모습이다. (사진= SBS 유튜브 캡처) 2026.12.10. photo@newsis.com *재판매 및 DB 금지 앞서 SBS 예능 ‘런닝맨’에서 비속어를 쓴 일도 재조명됐다. 원희는 추리...",
-   "url": "http://v.daum.net/v/20261229120247537",
-   "engine": "daum_news",
-   "query": "아일릿 MMA",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "● ILLIT LIVE ‘PRESS START♥’ ENCORE in KOREA 부제: Who's your bias? I'm your bias (with 모카) 1. 총평 - 재미: ☆☆☆☆ (공연 자체가 짧아서 아쉽) - 음향/편곡: ☆☆☆☆ - 무대... 같고 이번활동때는 어렵겠지만 하루빨리 완전체 모습을 빨리 보길 기원한다. #아일릿 #illit #체포",
-   "url": "https://blog.naver.com/lovejiyoon7/224445999296",
-   "engine": "naver_web",
-   "query": "ILLIT concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "네이버뉴스새 창 열림",
-   "url": "https://n.news.naver.com/mnews/article/044/0000293222?sid=104",
-   "engine": "naver_web",
-   "query": "ILLIT concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "for Illit, and the lead track, “You’re Under Arrest,” won first place on television music programs in Korea six times. From Dec.... Tokyo concert. Moka has taken time off since April due to health rea",
-   "url": "https://www.koreaherald.com/article/10963692?ref=naver",
-   "engine": "naver_web",
-   "query": "ILLIT concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "네이버뉴스새 창 열림",
-   "url": "https://n.news.naver.com/mnews/article/044/0000292712?sid=104",
-   "engine": "naver_web",
-   "query": "ILLIT concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "Only two K-pop groups — Illit and Japan-based &Team, both under Hybe — were included in the initial lineup for this year's show... K-pop concerts generated 88.3 billion yen ($554.8 million) in revenue",
-   "url": "https://www.koreaherald.com/article/10950632?ref=naver",
-   "engine": "naver_web",
-   "query": "ILLIT concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "재학생 중심의 아카라카를 온누리에는 2026년 5월 23일 토요일 노천극장에서 진행되는 일정으로 확인하는 편이 좋습니다. 2026 아카라카 라인업 정리 라인업은 아카라카 관심도를 가장 크게 끌어올리는 요소입니다. 제공된 자료 기준으로 2026년 1차 공개 라인업에는 화사, 카라, QWER이 포함되어 있습니다. 각각 장르와 팬층이 뚜렷해 무대 분위기가 꽤 다",
-   "url": "https://blog.naver.com/goodvalueinfomation/224279518771",
-   "engine": "naver_web",
-   "query": "아카라카를 온누리에 라인업",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "현장에서 보려면 (12월 24일 기준 · MBC 방청 공지·작년 사녹 공지) MBC 공식 방청 신청은 12월 16일부터 21일 밤 11시 59분까지였어요. 지금은 신청할 수 없어요. 당첨자는... 24일 ITZY(있지) SBS 25일 IVE(아이브) SBS 24일 izna(이즈나) KBS 18일 · SBS 24일 KickFlip(킥플립) SBS 24일 Ki",
-   "url": "https://blog.naver.com/dhgksskfo/224520013426",
-   "engine": "naver_blog",
-   "query": "ITZY 사녹",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "2026 연말연시 TV 편성표의 핵심은 오늘(12월 30일 수) 밤 8시 50분 SBS 연예대상과 MBC 연기대상이 같은 시간에 시작한다는 점이에요. 12월 31일(목)에는 저녁 7시 15분 KBS 연기대상, 밤 8시 50분 SBS 연기대상과 MBC 가요대제전이 이어지고, 밤 11시 15분부터 보신각 제야의 종 행사가 생중계돼요. 새해 첫날인 2027년 1",
-   "url": "https://blog.naver.com/shortformdb/224536073519",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "KOREA SAMSUNG Smartphone Community 이제 올해도 얼마 남지 않았네요. 2026년에도 여러모로 많은 일들이 있었습니다. 우리는 무슨 일이 있거나 궁금한 것이 있을 때 검색창을 열어 찾아 보곤... 오랫동안 기다려 온 무대부터 리센느, A2O Lite 등 새롭게 주목받는 아티스트까지 뜨거운 한해였습니다. 네이버의 올해 뮤직 분야에서는",
-   "url": "https://blog.naver.com/mutantcell/224536848324",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "스크랩출처 : 롯데월드타워 (https://www.lwt.co.kr/ko/thecountdown.do) 전체 플레이리스트 Adieu 2026 잔나비 – 환상의 나라 Alan Silvestri – Suite From The Polar Express 1막 · A New Spark 정재일 – The Rope is Tied BTS – 소우주 2막 · City of",
-   "url": "https://blog.naver.com/phonecc891/224536769800",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "DAY6 영케이, 댄스팀 베베, 신인 A2O LITE가 나와요. 올해 KBS 주말극이나 대하드라마를 챙겨 봤다면 KBS가 더 반가울 거예요. 잠이 먼저 올 것 같으면 무리하지 마세요. SBS는... ※ 2026년 12월 29일에 확인한 기사 기준이에요. 생방송이라 끝나는 시간은 달라질 수 있어요. 썸네일 사진: 소지섭, 2025년 (Marie Claire ",
-   "url": "https://blog.naver.com/homedgge/224536392415",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "kr) 편성에 22:20부터 올라와 있어요 KBS1 23:00~23:59 ‘2027 카운트다운 쇼 Light Now’ (해외 KBS KOREA) 주변 통제 몰 22:00 폐장 후 단지 통제 · 동호 일부 22:00~00:10 · 산책로 일방통행 · 주변 도로 23:00~00:30 DDP 앞 8차선 등 21:00~01:00 · 1번 출구 출입 통제 · 버스 ",
-   "url": "https://blog.naver.com/moadamda_note/224536224727",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "출처: Korea.net, CC BY-SA 4.0 방송 전 여러 예능 프로그램의 주역들이 유력한 대상 후보로 거론됐습니다. 유력 후보 주요 출연 프로그램 유재석 놀면 뭐하니? 기안84 나 혼자 산다... 출연진 공연 내용 아이들 소연·기안84 퇴사할게여 합동 무대 A2O LITE NEON 곽범·유영우·이선민 K-POP 커버 공연 허경환 있는데 특히 소연과 ",
-   "url": "https://blog.naver.com/today_topic_/224535960101",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "30점 · 순위제 2개 리스트 · 최고 1위(Genius Korea K-POP) · Genius Korea K-POP 1위, InMusic 100 98위 #33 A2O SOUL — Dancing in the Dark · 10.33점 · 순위제 3개 리스트 · 최고 11위(The Bias List K-POP) · The Bias List K-POP 11위, ",
-   "url": "https://blog.naver.com/go_da_ru/224535570381",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "'유재석 캠프' 행사에 참석한 유재석과 출연진 / 사진: Republic of Korea / CC BY-SA 4.0 / 출처: Wikimedia Commons mMBC 연예대상이 오늘 밤 생방송으로 열립니다. 12월 29일 화요일 오후 8시... 신인 그룹 A2O LITE는 데뷔곡 'NEON'을 부릅니다. 메타코미디의 곽범, 유영우, 이선민은 올해 인기 있",
-   "url": "https://blog.naver.com/ggasgirl/224535457039",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "축하 무대는 신인 그룹 A2O LITE의 'NEON'으로 시작해, 소연과 기안84가 '퇴사할게여' 첫 합동 무대를 선보입니다. 곽범·유영우·이선민의 K팝 커버 무대와 허경환의 '있는데'도... ※ 사진 출처: 유재석 Republic of Korea(Korea.net)·CC BY-SA 4.0, 김연경·장도연 TV10·CC BY 4.0, 전현무 디스패치·CC ",
-   "url": "https://blog.naver.com/ohsk/224535087195",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "구분 시간 내용·배경음악 1부 Adieu 2026 23:00~ 오프닝 → 카운트다운 5분 전 석촌호수 동호 뮤지컬 불꽃쇼 → 행사 안내 및 60초 카운트다운 2부 Main Show 1막 A New Spark 00:00~ 'The Rope is Tied' 정재일 · '소우주' BTS 2막 City of Dreams 00:00~ 'NEON' A2O LITE ·",
-   "url": "https://me1bus.tistory.com/545",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "새 창 열림 한국경제새 창 열림9시간 전네이버뉴스새 창 열림 BTS 진이 띄운 '이 술' 뭐길래…美서 금메달 따더니 '깜짝'새 창 열림방탄소년단(BTS) 진이 한국 술에 대한 애정을 담아 선보인 프리미엄 발효주로 입소문을 탄 ‘온더램프’의 신규 라인업인 ‘온더램프 로제’가 새로... 블라인드 심사로 진행되는 품평회여서 BTS 진의 인지도가 아니라 제품 자체",
-   "url": "https://blog.naver.com/inmuk/224534866029",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "베스트 커플상 8팀과 축하 무대 4팀(A2O LITE, 소연×기안84, 곽범·유영우·이선민, 허경환)은 어제 올린 글에서 자세히 정리해 뒀으니 참고해 주세요. 온라인으로는 MBC 공식... 출처: Netflix Korea '하이 코리아: 약한 사람들' 공식 예고편, tvN Joy '히든에이지' 티저, TVCHOSUN '미스터트롯4' 2회 예고·'한 컷의 비",
-   "url": "https://blog.naver.com/real48679/224533900440",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "베베가 첫 무대를 열고, 데이식스 영케이와 A2O LITE도 출연해요. ■ 영케이의 첫 곡은 따로 있어요 2017년 대만 DAY6 Live & Meet 무대의 영케이 사진: Shuohyun, Wikimedia... 2026년 11월 22일 서울 SDF 콘서트의 베베 리더 바다 사진: Cassaldewi, Wikimedia Commons · CC0 1.0 ·",
-   "url": "https://blog.naver.com/xldjfm/224534476252",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "축하무대 A2O LITE, 소연·기안84, 곽범·유영우·이선민, 허경환 베스트커플 투표 12월 25일 마감, 결과는 생방송 중 발표 대상 후보 공식 발표 없음 (12월 28일 기준)... 작년 대상 유재석(2026년 행사) (출처: Republic of Korea, Wikimedia Commons, CC BY-SA 4.0) 작년 결과 : 2025 MBC 방",
-   "url": "https://blog.naver.com/billionrich-/224534457848",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "축하 무대는 소연·기안84의 '퇴사할게여' 첫 합동 무대, A2O LITE, 메타코미디, 허경환 네 팀이에요. 베스트 커플상 투표는 12월 25일에 이미 끝났고 결과는 내일 발표돼요. 한 줄 요약: 12/29(화) 밤 8시 50분 MBC 생방송 · MC 전현무·장도연·미나미 · 대상 후보 비공개 · 2025년 대상은 유재석(MBC 9번째) 2026 MBC ",
-   "url": "https://blog.naver.com/shortformdb/224533207889",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "영케이, A2O LITE 왼쪽 위부터 시계방향으로 임지연, 소지섭, 장나라, 김지원의 대상 후보 티저 소지섭은 '김부장'이 끝난 뒤 스타뉴스 인터뷰에서 \"상 욕심이 없다\"고 했어요.... 김지원은 'W KOREA' 유튜브 영상에서 이 일을 전하며 \"뿌듯해서 자랑하고 싶었다\"고 했어요. 의사 가운 차림으로 옆을 바라보는 '닥터X' 속 김지원 장나라, '굿파트",
-   "url": "https://blog.naver.com/yojeumcheck/224533736011",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "12월 28일 연예 뉴스 TOP 10 한 줄 요약: '어벤져스: 둠스데이' 2주 연속 주말 1위(누적 458만)·'듄: 파트 3' 예매율 1위 역전, 북미 크리스마스 주말 $275M(역대 2위) 속 '둠스데이' $118M, 이병헌·손석우 BH엔터 이탈설에 \"결정된 사항 없다\", SM 3년 만 신인 보이그룹 '익스틴스' 1월 11일 데뷔, '기프트' 8.1%",
-   "url": "https://blog.naver.com/charliefoodsong/224533755142",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "새 창 열림 한국경제새 창 열림4일 전네이버뉴스새 창 열림 BTS RM도 반한 '이 술'…한국서 판매량 90% 뛰었다는데새 창 열림박찬욱 감독의 영화 '헤어질 결심'과 방탄소년단(BTS) 멤버 RM 등 유명인의 선호 브랜드로 알려지면서 지난해 국내 내수 판매량은 전년 대비 91.6% 급증했다. 제품별로는 '카발란 솔리스트 비노바리끄'(123.1%), 스테디",
-   "url": "https://blog.naver.com/inmuk/224533381485",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "· 기안84·소연 — 퇴사할게여 · A2O LITE(에이투오 라이트) — NEON · 곽범·유영우·이선민 · 허경환 다만 각각의 공연이 몇 시에 진행되는지에 대한 세부 순서는 확인되지 않았어요. 좋아하는 출연자의 무대를 놓치고 싶지 않다면 방송 시작 시간부터 시청하는 것이 가장 확실해요. 06. MBC 연예대상 실시간 시청 방법 2026 MBC 방송연예대상",
-   "url": "https://blog.naver.com/da_x_on/224533368656",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "Top 50 Girl Group Songs of 2026: Year-End Ranking This video presents the top 50 girl group songs of 2026, based on the total number of streams on Spotify’s South Korea weekly... Rankings 10–1 and Fin",
-   "url": "https://blog.naver.com/bbsqsq017657/224533300633",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "2026 MBC 가요대제전은 12월 31일 목요일 저녁 8시 50분 MBC에서 방송됩니다. 진행은 샤이니 민호, 에스파 카리나, 투어스 도훈이 맡아요. 올해는 서로 다른 팀의 가수들이 섞여 서는 합동 무대가 지금까지 11개 조합 공개됐어요. 그중 하나가 ‘6000만 유튜버’로 소개된 아이쇼스피드와 그룹 롱샷의 만남입니다. 12월 22일에 7개가 먼저 나왔고",
-   "url": "https://blog.naver.com/yojeumcheck/224532932340",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
-  },
-  {
-   "title": "사진=Republic of Korea / Wikimedia Commons (CC BY-SA 4.0) · 예능 포토타임에 나선 방송인 유재석과 출연진 2026 MBC 방송연예대상 시간은 12월 29일 화요일 저녁 8시 50분으로, 서울... 허경환 '있는데', A2O LITE 'NEON', 메타코미디 3인방 베스트 커플상도 기안84·권화운, 유재석·허경환, ",
-   "url": "https://blog.naver.com/movieforest_kr/224532913663",
-   "engine": "naver_blog",
-   "query": "A2O LITE concert Korea",
-   "first_seen": "2026-12-30T21:15:28+09:00"
   }
  ],
  "errors": [
-  "daum_news '브랜든최 하모닉스 공연': <urlopen error timed out>",
-  "daum_web '충남대 백마대동제 라인업': <urlopen error timed out>",
-  "daum_news '연세대 응원단 아카라카 티켓': <urlopen error timed out>",
-  "daum_news '이해원 부산문화회관': <urlopen error timed out>",
-  "daum_news 'ILLIT festival lineup': <urlopen error timed out>",
-  "daum_news '우송대 축제 라인업': <urlopen error timed out>",
-  "daum_blog '송소희 축제 라인업': <urlopen error timed out>",
-  "daum_web 'A2O LITE festival lineup': <urlopen error timed out>",
-  "daum_news '연세여 사랑한다 라인업': <urlopen error timed out>",
-  "daum_news '배재대 축제 라인업': <urlopen error timed out>",
-  "daum_news 'ITZY 공개방송': <urlopen error timed out>",
-  "daum_cafe '락 페스티벌 인천 송소희': <urlopen error timed out>",
-  "daum_blog '가요대축제 방청 신청 라인업': <urlopen error timed out>",
-  "daum_web '에이투오 라이트 팬미팅': <urlopen error timed out>",
-  "daum_web 'A2O LITE 티켓오픈': <urlopen error timed out>",
-  "daum_news 'Masters & Protégés 브랜든 최': <urlopen error timed out>",
-  "daum_blog 'A2O LITE concert Korea': <urlopen error timed out>",
-  "daum_blog '아일릿 시상식 출연': <urlopen error timed out>",
-  "daum_news 'ILLIT concert Korea': <urlopen error timed out>",
-  "daum_cafe '브랜든 최 출연': <urlopen error timed out>",
-  "daum_cafe '아일릿 공연': <urlopen error timed out>",
-  "daum_news 'ITZY 콘서트': <urlopen error timed out>",
-  "daum_news '아카라카 라인업': <urlopen error timed out>",
-  "daum_blog '브랜든 최 예매 오픈': <urlopen error timed out>",
-  "daum_web '빌리프랩 아일릿 출연': <urlopen error timed out>",
-  "daum_news '아일릿 공개방송': <urlopen error timed out>",
-  "daum_web '한남대 축제 라인업': <urlopen error timed out>",
-  "daum_web '연세대 총동문회 아카라카': <urlopen error timed out>",
-  "daum_blog '아카라카 티켓 예매 일정': <urlopen error timed out>",
-  "daum_web 'A2O LITE 공개방송': <urlopen error timed out>"
+  "gnews '연말 카운트다운 출연 걸그룹 무료': HTTP Error 503: Service Unavailable",
+  "gnews '송소희 축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '브랜든 최 색소폰 협연': HTTP Error 503: Service Unavailable",
+  "gnews '대전 대학 축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '최예나 콘서트': HTTP Error 503: Service Unavailable",
+  "gnews '연세여 사랑한다 티켓': HTTP Error 503: Service Unavailable",
+  "gnews '이해원 소프라노 캐스팅 스케줄': HTTP Error 503: Service Unavailable",
+  "gnews '충남대 축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews 'ITZY 행사 출연': HTTP Error 503: Service Unavailable",
+  "gnews '아일릿 공연': HTTP Error 503: Service Unavailable",
+  "gnews '브랜든 최 출연': HTTP Error 503: Service Unavailable",
+  "gnews 'YENA festival': HTTP Error 503: Service Unavailable",
+  "gnews '아일릿 MMA': HTTP Error 503: Service Unavailable",
+  "gnews '디 어워즈 2027 인천 티켓 예매': HTTP Error 503: Service Unavailable",
+  "gnews '연세인몰 아카라카 동문 티켓': HTTP Error 503: Service Unavailable",
+  "gnews '브랜든 최 공연': HTTP Error 503: Service Unavailable",
+  "gnews 'ITZY 사녹': HTTP Error 503: Service Unavailable",
+  "gnews 'A2O LITE 티켓오픈': HTTP Error 503: Service Unavailable",
+  "gnews '박효신 선예매 팬클럽 티켓 오픈': HTTP Error 503: Service Unavailable",
+  "gnews '가요대축제 방청 신청 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '한밭대 축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews '아카라카를 온누리에 라인업': HTTP Error 503: Service Unavailable",
+  "gnews 'ITZY 공개방송': HTTP Error 503: Service Unavailable",
+  "gnews 'YENA concert Korea': HTTP Error 503: Service Unavailable",
+  "gnews '목원대 축제 라인업': HTTP Error 503: Service Unavailable",
+  "gnews 'ILLIT concert Korea': HTTP Error 503: Service Unavailable",
+  "gnews '송소희 공연': HTTP Error 503: Service Unavailable",
+  "gnews 'ITZY concert Korea': HTTP Error 503: Service Unavailable",
+  "gnews 'ILLIT festival lineup': HTTP Error 503: Service Unavailable",
+  "gnews '최예나 사녹': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 440
+ "skipped_for_time": 0
 }
