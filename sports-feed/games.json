@@ -1,6 +1,6 @@
 {
  "schema": "kr-sports-feed/1",
- "updated": "2026-12-30T06:30+09:00",
+ "updated": "2026-12-31T06:23+09:00",
  "range": [
   "2026-12-01",
   "2027-07-01"
@@ -86,14 +86,14 @@
    "source": "ksoc",
    "ok": true,
    "count": 0,
-   "note": "연간 일정 POST searchYear 2026:전체842, 2027:전체60 (https://g1.sports.or.kr/m/schedule/year.do)",
+   "note": "연간 일정 POST searchYear 2026:전체843, 2027:전체91 (https://g1.sports.or.kr/m/schedule/year.do)",
    "name": "ksoc"
   },
   {
    "source": "roadrun",
    "ok": true,
    "count": 2,
-   "note": "POST syear_key·area_key(EUC-KR), 요일 맞는 것만 2026대전:18, 2026충남:32, 2027대전:2, 2027충남:12 (http://www.roadrun.co.kr/schedule/list.php)",
+   "note": "POST syear_key·area_key(EUC-KR), 요일 맞는 것만 2026대전:18, 2026충남:32, 2027대전:2, 2027충남:11 (http://www.roadrun.co.kr/schedule/list.php)",
    "name": "roadrun"
   },
   {
