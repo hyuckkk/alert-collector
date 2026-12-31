@@ -17315,6 +17315,137 @@
    "url": "https://sgcc.or.kr/page/renta/hall"
   },
   {
+   "apply_end": "2027-01-20T18:00",
+   "apply_method": "카카오톡·전화·문자 접수(010-7519-0100)",
+   "apply_start": "2026-12-30",
+   "audience": null,
+   "cond": {
+    "ages": null,
+    "birth": null,
+    "gender": "any",
+    "grades": {
+     "from": "유아5세",
+     "to": "초6",
+     "year": null
+    },
+    "none": false,
+    "residence": [],
+    "unclear": null
+   },
+   "fee": null,
+   "fields": [
+    "피아노",
+    "현악",
+    "관악·타악",
+    "성악",
+    "작곡·실용음악"
+   ],
+   "first_seen": "2026-12-31",
+   "format": "현장",
+   "host": "국제영재음악교수연구회·국제영재예술진흥회",
+   "id": "contest_co:23308:0",
+   "kids_ok": true,
+   "note": "3월 27일 청주 대회 장소는 추후 공고하며, 우수입상자 연말 콘서트가 열립니다.",
+   "prize": null,
+   "region": "세종",
+   "result_date": null,
+   "rounds": [
+    {
+     "address": null,
+     "city": "세종",
+     "end": "2027-01-23",
+     "label": "대회",
+     "place": "비오케이아트센타",
+     "start": "2027-01-23"
+    },
+    {
+     "address": null,
+     "city": "청주",
+     "end": "2027-02-20",
+     "label": "대회",
+     "place": "한국공예관",
+     "start": "2027-02-20"
+    },
+    {
+     "address": null,
+     "city": "대전",
+     "end": "2027-02-27",
+     "label": "대회",
+     "place": "유성선병원 김인홀",
+     "start": "2027-02-27"
+    },
+    {
+     "address": null,
+     "city": "대전",
+     "end": "2027-03-20",
+     "label": "대회",
+     "place": "유성선병원 김인홀",
+     "start": "2027-03-20"
+    },
+    {
+     "address": null,
+     "city": "청주",
+     "end": "2027-03-27",
+     "label": "대회",
+     "place": null,
+     "start": "2027-03-27"
+    },
+    {
+     "address": null,
+     "city": "세종",
+     "end": "2027-04-24",
+     "label": "대회",
+     "place": "비오케이아트센타",
+     "start": "2027-04-24"
+    },
+    {
+     "address": null,
+     "city": "세종",
+     "end": "2027-06-12",
+     "label": "대회",
+     "place": "비오케이아트센타",
+     "start": "2027-06-12"
+    },
+    {
+     "address": null,
+     "city": "청주",
+     "end": "2027-06-12",
+     "label": "대회",
+     "place": "한국공예관",
+     "start": "2027-06-12"
+    },
+    {
+     "address": null,
+     "city": "대전",
+     "end": "2027-06-19",
+     "label": "대회",
+     "place": "유성선병원 김인홀",
+     "start": "2027-06-19"
+    },
+    {
+     "address": null,
+     "city": "세종",
+     "end": "2027-08-21",
+     "label": "대회",
+     "place": "비오케이아트센타",
+     "start": "2027-08-21"
+    },
+    {
+     "address": null,
+     "city": null,
+     "end": null,
+     "label": "입상자 연주회",
+     "place": null,
+     "start": null
+    }
+   ],
+   "source": "contest_co",
+   "source_name": "콘테스트(contest.co.kr)",
+   "target_text": "유치부 · 초등부 · 중등부 · 고등부 · 일반부",
+   "title": "2027 국제영재음악콩쿠르",
+   "url": "https://contest.co.kr/contest/view1/23308"
+  },
+  {
    "apply_end": null,
    "apply_method": null,
    "apply_start": null,
@@ -18164,8 +18295,8 @@
  "note": "대전·세종 예술 대회. 맥북 kr_contests.py 가 매일 갱신. 칸은 GPT 가 공고에서 옮겨 적은 것(원문 링크로 확인).",
  "report": [
   {
-   "count": 57,
-   "listed": 584,
+   "count": 58,
+   "listed": 591,
    "name": "콘테스트(contest.co.kr)",
    "ok": true,
    "secs": 14,
@@ -18176,7 +18307,7 @@
    "listed": 116,
    "name": "콘테스트코리아",
    "ok": true,
-   "secs": 47,
+   "secs": 51,
    "source": "contestkorea"
   },
   {
@@ -18189,10 +18320,10 @@
   },
   {
    "count": 4,
-   "listed": 301,
+   "listed": 0,
    "name": "국악신문 경연 공고",
    "ok": true,
-   "secs": 9,
+   "secs": 1,
    "source": "kukak21"
   },
   {
@@ -18208,7 +18339,7 @@
    "listed": 35,
    "name": "세종시청 공지",
    "ok": true,
-   "secs": 20,
+   "secs": 22,
    "source": "sejong_notice"
   },
   {
@@ -18224,7 +18355,7 @@
    "listed": 15,
    "name": "유성구청 공지",
    "ok": true,
-   "secs": 18,
+   "secs": 19,
    "source": "yuseong"
   },
   {
@@ -18233,7 +18364,7 @@
    "name": "서구청 공지",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 10,
+   "secs": 11,
    "source": "seogu"
   },
   {
@@ -18242,7 +18373,7 @@
    "name": "중구청 공지",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 10,
+   "secs": 11,
    "source": "junggu"
   },
   {
@@ -18250,7 +18381,7 @@
    "listed": 11,
    "name": "대전교육청 보도자료",
    "ok": true,
-   "secs": 16,
+   "secs": 17,
    "source": "dje_press"
   },
   {
@@ -18312,7 +18443,7 @@
   },
   {
    "count": 1,
-   "listed": 2,
+   "listed": 1,
    "name": "세종문화원 공지",
    "ok": true,
    "secs": 1,
@@ -18364,7 +18495,7 @@
    "listed": 9,
    "name": "목원대·배재대 공지",
    "ok": true,
-   "secs": 5,
+   "secs": 2,
    "source": "univ"
   },
   {
@@ -18405,7 +18536,7 @@
    "listed": 8,
    "name": "대전시립연정국악원 공연 달력",
    "ok": true,
-   "secs": 18,
+   "secs": 19,
    "source": "kmusic"
   },
   {
@@ -18421,7 +18552,7 @@
    "listed": 2,
    "name": "대전예술가의집 달력",
    "ok": true,
-   "secs": 2,
+   "secs": 1,
    "source": "dcaf_hall"
   },
   {
@@ -18429,7 +18560,7 @@
    "listed": 15,
    "name": "중구·동구·대덕 문화원 행사 달력",
    "ok": true,
-   "secs": 48,
+   "secs": 47,
    "source": "cc_centers"
   },
   {
@@ -18445,7 +18576,7 @@
    "listed": 4,
    "name": "세종시 행사 달력",
    "ok": true,
-   "secs": 18,
+   "secs": 19,
    "source": "sejong_cal"
   },
   {
@@ -18461,7 +18592,7 @@
    "listed": 2,
    "name": "충남대 정심화홀 일정",
    "ok": true,
-   "secs": 34,
+   "secs": 62,
    "source": "cnu_hall"
   },
   {
@@ -18485,7 +18616,7 @@
    "listed": 17,
    "name": "문화원 공지(중구·동구·대덕·서구·유성)",
    "ok": true,
-   "secs": 8,
+   "secs": 7,
    "source": "cc_notices"
   },
   {
@@ -18498,7 +18629,7 @@
   },
   {
    "count": 0,
-   "listed": 2,
+   "listed": 1,
    "name": "세종 전통문화체험관",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
@@ -18555,7 +18686,7 @@
    "name": "유성구 보도자료",
    "note": "목록은 읽었지만 대전·세종 대회 없음",
    "ok": true,
-   "secs": 9,
+   "secs": 8,
    "source": "yuseong_press"
   },
   {
@@ -18601,5 +18732,5 @@
    "source": "ggilbo"
   }
  ],
- "updated": "2026-12-31T05:47:04+09:00"
+ "updated": "2026-12-31T17:47:04+09:00"
 }
