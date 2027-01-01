@@ -965,24 +965,32 @@ async function handleMessage(env, cat, m) {
 // 모든 봇(12-08 변경, 처음엔 베네핏봇만)에서 "카드"·"카드 실적" 등을 보내면 맥북이 하루 3번 계산해 올린 state/card_perf.json 을 읽어 답한다.
 // 답하는 사람은 소유자(CHAT_ID)와 그 파일의 allow(chat_id 목록, 맥북이 넣음: 아내)뿐(12-08 사용자: 본인 질문도 답). 다른 사람은 아무 반응 없이 평소 처리로 넘어간다.
 export const CARD_PERF_RE = /^(\/card(@\w+)?|\/?카드(\s*실적)?|카드\s*실적(\s*확인)?|카드\s*한도|카드\s*실적\s*한도|실적\s*확인|실적)$/i;
-export function cardPerfReply(data, from, now = Date.now(), owner = "") {
+// (2027-01-01 사용자) 카드 이름만 보내면 그 카드만. 이름만 쓴 말("현대")은 투자 봇 등에서 다른 뜻일 수 있어 베네핏봇에서만, 다른 봇은 "현대카드"처럼 쓸 때.
+export function cardPerfOne(text, cat) {
+  const t = text.toLowerCase().replace(/\s+/g, "").replace(/^\//, "");
+  const m = t.match(/^(kb국민|kb|국민|신한|현대)(카드)?$/);
+  if (!m || (!m[2] && cat !== "sale")) return null;
+  return { "신한": "sh", "현대": "hd" }[m[1]] || "kb";
+}
+export function cardPerfReply(data, from, now = Date.now(), owner = "", one = null) {
   if (!data || ![...(data.allow || []), owner].filter(Boolean).map(String).includes(String(from))) return null;
   const at = Date.parse(data.at || ""); const hrs = isFinite(at) ? (now - at) / 3600000 : 999;
-  let t = data.text || "아직 확인한 실적이 없습니다.";
+  let t = (one && data.cards && data.cards[one]) || data.text || "아직 확인한 실적이 없습니다.";
   if (hrs > 14) t += `\n\n⚠️ 마지막 확인이 ${Math.round(hrs)}시간 전입니다. 카드사 로그인이 끊겼을 수 있어 진혁 씨가 다시 로그인해야 합니다.`;
   return t;
 }
 async function cardPerfCommand(env, tok, cat, chat, from, text) {
   const t = text.replace(/[\s?？!.~]+$/u, "");
   // (12-08 사용자) 아무 봇에서나 답. 단 "실적"·"실적 확인"만 쓴 말은 투자 봇 등에서 다른 뜻일 수 있어 베네핏봇에서만.
-  if (!CARD_PERF_RE.test(t) || (cat !== "sale" && !/카드|card/i.test(t))) return false;
+  const one = cardPerfOne(t, cat);
+  if (!one && (!CARD_PERF_RE.test(t) || (cat !== "sale" && !/카드|card/i.test(t)))) return false;
   let data = null;
   try {
     const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/contents/state/card_perf.json`, {
       headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github.raw+json", "user-agent": "telegram-relay-worker" } });
     if (r.ok) data = await r.json();
   } catch {}
-  const reply = cardPerfReply(data, from, Date.now(), env.CHAT_ID);
+  const reply = cardPerfReply(data, from, Date.now(), env.CHAT_ID, one);
   if (reply === null) return false;
   await tg(tok, "sendMessage", { chat_id: chat, text: reply });
   return true;
