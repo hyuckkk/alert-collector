@@ -1,8 +1,735 @@
 {
- "updated": "2027-01-02T01:44:16+09:00",
+ "updated": "2027-01-02T04:31:54+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 2207,
+ "new_this_run": 92,
  "hits": [
+  {
+   "title": "대전 서구, 충청권 유일 ‘그린시티’…환경정책 빛났다 - 투데이충남",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkalFRQlEzNGgyUFlHdFF6Nk15Nk9IZlk4VXN3dXdTWUJEUTI5UkFxWUJ6X3JNaWZVeFY3VlVvTjE3OUdrSGdjVEQ3LW9FbEdwS1h3YmpmaTRHNVRQZHZqelBJWWFJdUd5eE95alMzdTVMQQ?oc=5",
+   "pub": "Wed, 30 Dec 2026 01:55:21 GMT",
+   "engine": "gnews",
+   "query": "노루벌 생태원 체험",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "대전 서구, 제12회 그린시티 평가서 기후에너지환경부 장관상 - 뉴스티앤티",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2NGswVjdKZG1vTTFqQWdrQ2MzblNlTmR2WTBRUjlaS0hRWVp5enluRzdXaVV6RjAyeHV6OXIxM01fMGw2Z21oQkE0N1JMVUc1ZGRnZ3haeF9LNG5maE1rWWFsU1VQR1luQ3c?oc=5",
+   "pub": "Wed, 30 Dec 2026 06:49:20 GMT",
+   "engine": "gnews",
+   "query": "노루벌 생태원 체험",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[주말여행가이드] 부모님과 함께하는 겨울 온천여행, 어디가 편리할까 - 강릉뉴스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sNC00aUxQS0NhS3BTS2pzTXJQeW9IZFZORVRWdUlIMlJBR2dzdzJQZzZVcFptME44V25KU3dWa3NGNi1xY0hfdHp6MlY5a0ZidVo0eUJiX3l3V2F2bFRUdWRYVHRDU1pNWGZCTzhYbw?oc=5",
+   "pub": "Sun, 27 Dec 2026 09:09:33 GMT",
+   "engine": "gnews",
+   "query": "대전 겨울 숙박 할인쿠폰 유성온천",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[주말여행가이드] 2027 영동곶감축제 1월 22일 개막…공연·눈썰매·곶감 구매 총정리 - 강릉뉴스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40OC0wMi1GZ1JJOGozQ25NQ3dPNDQ3cVBDM2hJUUl1cTJLMEhkQ09IbTd6WGg2MmxTRkliYXR1RkNnMXBtdWxNbUdSS1I4b0NXUjhpT1oxajFfU3VpLVZZbEc5aTRVS1h2RVNxWTdQaw?oc=5",
+   "pub": "Sun, 27 Dec 2026 13:47:13 GMT",
+   "engine": "gnews",
+   "query": "체류형 여행 숙박비 1박 지원 신청",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[심층분석] “진도에서 한 달 살아볼까”… 재외동포·도시민의 새 삶터로 주목받는 보배섬 - 글로벌 비즈 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mTW16eEhsbGdRczhvUHktQTdOaHZvRVpVX1FyMjdKVWs0OV9aUUR6YmNmdHlVWmFiemhrMF9ueENIUGdwQzVtV2ZrUHBESWZKY2dzcWxEaFV3STlmLU9XN1Y0aFQ1d9IBakFVX3lxTE5oN2xOMUx1WUVYLThERVRyTDU4dkhseHI5TlF4Unc2OU50ejVsTWxvNlk1TXlmbVFqb3Rva2Jqczc0MGZBQlRHeVlJOGNURC1JUHMwSEh0OHoyQmdweTZiR3JCeXZQdVZFUkE?oc=5",
+   "pub": "Wed, 30 Dec 2026 02:42:18 GMT",
+   "engine": "gnews",
+   "query": "체류형 여행 숙박비 1박 지원 신청",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "인천교육청 화도진도서관, 겨울방학 독서교실…그림책 읽고 꽈배기·스노볼 제작 - 경인미래신문",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RWTRSMC1SdTd6aWhHNEVLZEhzV0dPT2dpYmZ0ZG9RSnZmbi1GNFVia2lRT09xRVNaNUhJMWJ1SUJLY19aNWc?oc=5",
+   "pub": "Mon, 28 Dec 2026 09:13:00 GMT",
+   "engine": "gnews",
+   "query": "어린이 경제캠프 무료 모집",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "평택시, 초등 돌봄 공백 해소를 위한 협력 방안 논의…틈새돌봄 사업 확대 - 뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RcldCLS1lMzJjazB3Rmxwd0xsSnhXaWFIeDRxUGhfZDEwN0F3d3pMNHlQNXgxZWJGWWR4U0lRNlpNbXNzQTBybE5iZmo2U25JeGdqWEJVXzhWUTVU?oc=5",
+   "pub": "Mon, 28 Dec 2026 04:44:00 GMT",
+   "engine": "gnews",
+   "query": "초등 방학 틈새돌봄 대전",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "평택시, 돌봄서비스 활성화를 위한 소통의 장 마련 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81OW42U0RmUDBCVTA3Rk9sRmVXVWxGYjFoR2tHMGNwRkhRN1lxUlV3dkwweG9LX0Raemh1bjUwb01FV05BZV80a3hUQURIOEFkeTRHbGREQ3RrR28?oc=5",
+   "pub": "Mon, 28 Dec 2026 06:08:53 GMT",
+   "engine": "gnews",
+   "query": "초등 방학 틈새돌봄 대전",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "충북도, 한파 속 취약계층 곁을 촘촘히 살핀다 - 대한뉴스방송",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hNFpoNllybkg0SW5QZEs4RVBhT1lhUkxjYW1NWmZfanFqdXliZy1ObWRpRVU4dDRMelNxTENGV3g3OFBEb2wxTC1VMkVOTVRGNWhaWHRzRGVMS3plYnlmeFZzODYxbHE3QnhISQ?oc=5",
+   "pub": "Mon, 28 Dec 2026 09:25:35 GMT",
+   "engine": "gnews",
+   "query": "초등 방학 틈새돌봄 대전",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "제주도, 방학 중 평일 아동 '온종일 돌봄' 22곳 운영 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82dU9XZEZ4S1VQUkdyRFNPRmVpaFVaS0VwM0t6YVFDSWVEdmtlTEJwRk9qWUNRNHZQdWNRazJGU2h2b1J1NlRQQ1BkbHEwY2NmdUkyYmZQWWRicDDSAWBBVV95cUxNcjVzLUxyT1I5RmRHRHUtek1PRHhEM0ItYllHN0VhdUI2SjE3ZHd2ckZMbFpUVS1GaGxYMDJtZ29taTBUUUFzZEZLeGtibU53RHpFYk83UkRyckt0Q0YyemM?oc=5",
+   "pub": "Mon, 28 Dec 2026 05:36:03 GMT",
+   "engine": "gnews",
+   "query": "초등 방학 틈새돌봄 대전",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "완주군, 다자녀 가구 패밀리카 최대 500만 원 지원 - 한국미디어뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PZ18tRU5TUHdzYUM2dGR6V2kxYzM3UmMyUng4T3hjMERWck1EYlA2cXJpdVFleVM4OW0xNFlWZXJqLWZTY0piLWF0V2doQ1lnUWZ3QUMzOGhsMlBhYmNnUnNKVDVoZw?oc=5",
+   "pub": "Thu, 31 Dec 2026 02:51:29 GMT",
+   "engine": "gnews",
+   "query": "3자녀 이상 다자녀 지원 신청 대전",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "공주시, 군밤축제·밤산업 박람회로 세계인 입맛 사로잡는다 - 동양일보",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1scFlWSjZlTGxaUllWTTdReVZ2N3RqSHlkZ2ptMWdwRm1FUXJXOTRHc2VmQWlQeC16aEtHazExbk5KMWdldUQ2eFk2S2dWcnAwd3JPWUpydFJGWHJaQWVMbHpyM1pwNzZpY2FB?oc=5",
+   "pub": "Tue, 29 Dec 2026 04:46:35 GMT",
+   "engine": "gnews",
+   "query": "공주 논산 가족 체험 모집",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수능 응시자 대상 'KB금융캠프' 참가자 모집 - PRESS9",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RaWNDZWhMN2s2M3FGU3NSeDE5QjdQbS11eEUycEdEM05HSTc3cDdpdUZVVURsZTQ2Nnl1UndsNVpoWEFITUc4Mjdra2pjTEtXSXdBbC1na3pUanl5UkdVZmpPUFdxQQ?oc=5",
+   "pub": "Mon, 28 Dec 2026 02:58:05 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[금융독립 첫걸음]KB국민은행, 수능 끝낸 청년 100명에 금융교육 캠프 연다 - 전국뉴스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oMUl6ZEZMNlVfQ1Nib1RYcEJZVm14T2k4Wk5DY2k1SXJaX0xZSkV6azdUR3JQakl5QTQ4TklVUm9sVWZPMXdCYTRzOVV5di1Pd3hyUUhSWXRfZHNWZEFWd1dEUEpaUkp2cnZEc1dPSGE?oc=5",
+   "pub": "Mon, 28 Dec 2026 08:38:53 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수험생 100명 금융교육 캠프 연다 - 더리포트",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxUzQzWms0QnFUd01PQVdlb1lSbl9FS1B2bi10ODZlS3dkZ0RtekNLclNqbER3dmdrV1l0UXhTZ1RfR0dBcWg4SGF3YWxZTmtjQjM3cTJnTGxRSE9TVTFfSnRodDdFZ1FHbVl6Znp3?oc=5",
+   "pub": "Mon, 28 Dec 2026 03:08:38 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수능 응시자 '금융캠프' 모집...금융권, 청년교육 확대 - 초이스경제",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZcHhRSEJGeVh6bmZqajQ0TGRmeGJ4RzRyRnpOQWNFUXRyNWtoOG9yWHI5Wjh4a01YTl8taEN1V2RxWjA4U21WSWx6WElNOU5qOG9oVGtCdkwySFM2azFTaFJINk9VNHlsTmVsTkhwU0zSAXNBVV95cUxNTDU3T0RnT0xScHVuaFd6cURLQVNTLWg4SzFQOWw3aThDakk1WXBqZG9fY1B3clljU095aDFBZGc1cVF5X3N0TjkxZTNGZlVXRUtVUnh0bkE2eGhZcGxFeGdUcF9GNTk4S2F2WG5hbDh6dzhF?oc=5",
+   "pub": "Mon, 28 Dec 2026 03:01:36 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "곡성군, 2027년 장애인일자리사업 참여자 31명 선발 및 사전교육 실시 > 뉴스 - 더코리아",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GcDdHQmhFSDZ3M3ViSlNWQU02VHN6MXFHR3pzYmZpcG11Vkxqb1JZLXdjWG9vdWNPNS1HbEdTVmdyZXFlVkJJNnJ3MA?oc=5",
+   "pub": "Mon, 28 Dec 2026 07:36:11 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수능 마친 청년 대상 금융캠프 개최 … 내년 1월 10일까지 모집 - 워크투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nUUJaWTRJZEF4ZFhxeGNoM3JqUUhxSjdvT3RSTkdXYjQ2bG9TemRiZ3lPUUNrMDRoNU5vaE1sbGp3T0plZUN0RjlGajBPNXVQdkdNSEFxOU5fREtnZF9fS2wxTnhuSk40cHY3Ug?oc=5",
+   "pub": "Mon, 28 Dec 2026 04:11:18 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수능 응시자 100명 금융캠프 모집…체험형 교육 확대 - 메가경제",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IMEZua3JLa0JrRU93RmlUTG1LT0Y5QWlTTzV6cDhrT0VFNDhBeDZsWE4tdzhDMzF4U3RiQjJFX3loZXIybHVpbXYtM243SEZBY3dtWHE5dDBiazU1STVsU0pYSV83RFdnQ3NJeE5BUTd3dWJX0gFyQVVfeXFMTkZiX3Y3VHlpMWZzcjh3OWkxSzhpeVNqSXBLNWtLT3ZzVERMbExXQnhTZTlLRURxMktRcUFYS2U1OEN6Tnd0THg4OGlEczJYOW4xVXFuOXRvRTNDRTFvX1BUWjVNaFNNd20yMGlhN0RxTG9B?oc=5",
+   "pub": "Mon, 28 Dec 2026 06:51:39 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수능 응시자 대상 금융캠프 참가자 100명 모집 - 로이슈",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5bUJiMVdKSld6alRYVl9kbGhKTEpQcm16VkgxV2hudGVTZF9wUml0d2NEME5ER2ZzcGxKNTN3UURnY3FZaHdfZDFQejZmV0dxbDJ0bURrMjFJN3NWLXJUN1dWcWh3ZGg3ZzBDTGsyVTlQQ04tQlZQWHh3?oc=5",
+   "pub": "Mon, 28 Dec 2026 12:57:35 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수능 응시자 100명 금융캠프 모집 - 센트럴경제",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Vay1zaGxaMnhrRGdHX3lRbVZnQU5rX0N1NDhWSWN1aEk4WHR4Z2ZWdDJSbGFVQVNXczBhdTMxSlhyaXlITVZadmxFV3l5cHRTNWpfSThmN0FvOXBVM3ZfbFBYWnB4SWPSAWpBVV95cUxQNjlqa1ZVS2tTbmVmZ3FjTldhdUFYM01NVndfVUVSVE4wSXo1Wjl4TUQ3Z3JjemtzZEVNcjNRVW00ZUo0dGs2d3hOWGlRSDY2UmlTMFRqaWx1SDNVNE5tRU5DRDZOWHhKclN3?oc=5",
+   "pub": "Mon, 28 Dec 2026 05:16:08 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수능 마친 청년 100명 금융캠프 초대…체험교육 확대 - 퍼블릭타임스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CSmNVSHB0bXdIM0JVUUFycWZVWHhidS1BdmRrUU1kQm5WYU5LM0VZNXJ6cWxvMlFSenhZZXVuZkNJSF9IbGVJUktYQUlrLU9rS0dkRWZUeFJESUxyRjhDZUl1Tm5SNE4xSXfSAW5BVV95cUxNYXV5VkVTM0pSZjVmcjYwbFFTa2ZKZDZwM2xON0JtOXhaaUhUc1g1UTZaQkNyRnFQTDMyaFRaNERkTzU1QkU4M3N2OFM4RUpiZnJfelFjWGtjRTVZQllxNWZMUng5QVhLaFhQbk5ydw?oc=5",
+   "pub": "Mon, 28 Dec 2026 05:00:00 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수험생 100명 초청 ‘KB금융캠프’ 연다…체험형 프로그램 확대 - 비즈중앙",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtSHNjbDlEOWd2MVB1cW1sR1F6ZS1lYnhiSWtsQS0xZjVFSkFWZkRBeTZtNFBRdDlsVUNkZC0tLUFPcks4NThwVlJ4MkROWHRndmRXRnpuTHBaX0k0MEZneHp2emwzRUlXN1VkcHhvUTM?oc=5",
+   "pub": "Mon, 28 Dec 2026 05:24:07 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "국민은행, 수능 응시자 대상 ‘KB금융캠프’ 참가자 모집 - 비즈월드",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84M3RqdnN3S0I4S1NySWNRRTVBeXhkTkxTdDJXS0hpZWhWdEtJQWExa25yLVlJUzllbkZRbVlBWXRPWDNzYXpESElrNERtaTdoQTN2TkhpeEhFd2dacXF1emFDZzhDUi05Sm40?oc=5",
+   "pub": "Thu, 31 Dec 2026 22:16:00 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "“수능 끝, 금융 시작”…KB국민은행, 2027학년도 수험생 100명 ‘KB금융캠프’ 모집 - 뉴스로드",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xbERZZHRuRHp2b0pkSHd2YzJEYUFPdl9KeEpKX2NzZTdManhQTWhOeGp4QkNXMHh6VnJsTTRxMUJ6UDFPNi1KZ3ZKaTdEZXNOMjFMcnlyaUdjOXVaUDFXRmtiRnRhNGNXeVNZ0gFvQVVfeXFMTllybTE2TlZOUFZVRVB5ODdmazNpQ2x4YkdhQ1M5TUNLRzlRM2dRTE95UkNMR3psbU84LUVHNkN2bHE5SU1TbWJYU0dxLVBKdXJkNWllZmJZbU16aXhxLVBiZzFQcndNNjcwaVNMVGo4?oc=5",
+   "pub": "Mon, 28 Dec 2026 05:00:00 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 2027학년도 수능 응시자 대상 ‘KB금융캠프’ 참가자 모집 - 나눔경제뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yLTQ0Ti1Ic1dwcU1nbkQzbkpaYXI0Uk5ZUHVwelVwV29WRXpsbkNXLUpCU1lJNWZKU0EyZ3U3RlB6R28tdVliLXFuWDBxa3FBS09HV2EtZDlRX21HMVBCSzJfc0VLekdkOUR4aQ?oc=5",
+   "pub": "Mon, 28 Dec 2026 04:59:41 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[은행] KB국민, 수능 응시자 금융캠프 100명 모집…NH농협, 가상자산 통합 조회…우리벤처파트너스 ‘사람 살리는 금융’ 동참…NH농협, 15개 지역서 겨울방학 금융교육…KB국민은행, 주중 공휴일 기업 외환거래 - 웹이코노미",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmQnFzRHBvRVU4QkU4NUFoMURzenlhQ1kyQ2o2NC1NS1ZPTnhoaTVoNDNkRXVxS3ZjdTAyTXp5YjN3ZW5XbWNQbUt6b0pPYldMMS0wTjdkUUp0c3BOZEZfTGZsd2VfNjdvbmZVY2VhWkFadw?oc=5",
+   "pub": "Mon, 28 Dec 2026 15:31:06 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수능 응시자 대상 ‘KB금융캠프’ 참가자 모집…100명 선발 - 공감신문",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxTTZkVUZOQ2RLT0F2a1hrSlVtWkxsZng1d25UUkpkSi1yUHQ1cW1uZ1h5b1JPTVk5ZEppZnNwSkxxanloU1BVNXIyQmI2UmhHRzVLbFFySEdfSEJrY0FqUTFSMDQ2cFkx?oc=5",
+   "pub": "Mon, 28 Dec 2026 04:45:55 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "‘실전 금융’ 배운다…KB금융, 예비 대학생 캠프 열어 - 파이낸셜포스트",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEcEVYdDk3OW1FcXRucTZXZGlMTHJ2OHVWTGluMUN3c292RU1vMjhieWp3RXFZUWZPT2Qwa3ptMDVGbTlmcG9raVpPS3NhVWtTaFNBNVJaamxIaG9HdThibHI3Q1NzSmVwTG9Kbkh2ZDY1Y0JJ?oc=5",
+   "pub": "Mon, 28 Dec 2026 06:09:12 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수능 응시자 대상 금융캠프 100명 모집 - 스페셜경제",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZQmRjMzRXckxsMGxxSmRxVUFLVGZnQUViNF9rMWNlX00wbGZXUVNyMktQYlVBQzlrTlp5UzJNazZTWUdZVWZScW1PNzFLWUQ2MXhTbklnU3E1WDdkREVPZTh2LUdobjh0M1RWQg?oc=5",
+   "pub": "Mon, 28 Dec 2026 07:12:34 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수능 마친 청년 100명에 금융교육…'제2회 KB금융캠프' 참가자 모집 - Queen 이코노미퀸",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EblJjckZCNm1kdW5nZ0lzeFNNclRKQXBGYS1lYWpSaXNCaHFHb056aDVTU2Npa0lMWGlSYzZXMXRBQTlpaURsUkp6WVp0TDVLZXNNTjhFMXpKM1huWEN5VDN5TUZXOFcx?oc=5",
+   "pub": "Mon, 28 Dec 2026 02:38:49 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "수능 마친 청년들의 '금융독립' 돕는다…KB국민은행, 금융캠프 참가자 모집 - 뉴스인사이드",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwcE1kX3ZkUDRsc2NYWXFmNlhrVURpTUpQVDNYLVhuRmlEM1pPREVyR2ZMOV9qRTlqYWdsdHVYY3UzVTZuTXZ2X3ZXQmtZaGpkLW5PN093b3FjVmZmbXRQMUhNYkFuLUdhMzhUUWdB?oc=5",
+   "pub": "Mon, 28 Dec 2026 07:23:07 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "“수능 응시자 대상” KB국민은행, ‘KB금융캠프’ 참가자 모집 - 스포츠동아",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MSE5Vd3pwYzE0ZUFsQVh6T0hWNjA4MURuMW5ReUxsRndRNm8zd3kwd3lQNVZhblpZRnR6YmlFX0Z0d2NvZFl2YXFvMUV2RWNCVkwyWlB1RmU3bVVmLUtlMHZieFFzT1JNNHRYZUl1N0pnajQ?oc=5",
+   "pub": "Wed, 30 Dec 2026 03:24:05 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 수능 응시자 대상 '제2회 KB금융캠프' 100명 모집 - IT타임스",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iM2U0UkE1THZIeGVXR2p3RVFaTGdNaVVRWERHT0N2OW56M2RXWjhCX0kybkE2Yng1TWF0LTcwRVZSZWhsSVNrZndRQ0Nqcmdad18tNUpPcF9pY2tKcWM4Zl9zbkhnVExF?oc=5",
+   "pub": "Tue, 29 Dec 2026 00:21:00 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "수능 끝낸 청년 금융 독립 돕는다…KB국민은행, ‘제2회 KB금융캠프’ 개최 - 더페어",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pLXF1SDJTQ0RaaVZlbkFCcmRfZ0VlbXA0cFdkODMtMUc0eW9jamZNU3dLWnAwbkdNcm84dlMzNFdIekdiYzBzdm13OFo5S2JaZlhoVG9sUGZmRnkwZVRralR2cUhPdmFiQU50R2J2TjTSAXRBVV95cUxPT3lwN0JoX2VhaFpTUHZaSkN4cXZKZHZ1ZFVCVkFoTmNSYWNYS3pySWxpRUFJS2JtSzA3UEtleHYtT3ZkT0lnZG9TSTJZZXp4Wm9yWE45NzlZaUJHeXduMlpTNHEyTHpmUzYxcjRqLVFoZmNRRA?oc=5",
+   "pub": "Mon, 28 Dec 2026 03:15:45 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "KB국민은행, 2027학년도 수능 응시자 대상 'KB금융캠프' 모집 - 화이트페이퍼",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TSVBTMEN4VndtR19yNU1NdzI2ZW12SlFCZHViNGhEZWtEdGJOS1BsSEMwZmNFR0lfUk9mYTJwUVJ1OTdWQ2VIQnV3UVBrMzRfSEdlc01jT1JRbUhKWnZDZjZadnRObnVULWNvcjhJONIBc0FVX3lxTE5tY3ktYW1uRUxyXzl5NDFPNjR2VWw2QXZXWFNSckRuRC1feHM3QUZieDF3cGc2RW9WcVFZS0o0bERmallITDBkNVVTaW5oVU8xUWFVZ3YwempfSHo1ZGVaOXZQNnF0UjhUeVlfQXdFMER0UG8?oc=5",
+   "pub": "Mon, 28 Dec 2026 04:21:16 GMT",
+   "engine": "gnews",
+   "query": "어린이 금융교육 캠프 선발",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "자영업자·소상공인과 특고·프리랜서 등이 대상이다. 육아로 인한 일시적인 소득 감소를 보전하기 위해 150만원을 지원한다. 신청은 거주지 또는 사업장 관할 고용센터에서 고용24 온라인 신청이나 우편·방문 방식으로 할 수 있다. Q. 출산전후휴가 급여는 얼마나...",
+   "url": "http://v.daum.net/v/20270101060250264",
+   "engine": "daum_news",
+   "query": "소상공인 출산 육아 인건비 지원 신청",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "대전 중구, 공동주택관리 관계자 실무교육 진행 - 뉴스파고",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWklWWk1hSHN6ZmQ4bzNGUmRuVlIxRnNTZ3M1RGVzYllNeWpfYnQwbVY0VTlyazdSM3lQMjJLRERzSERpYUJ3Rmtyd3c5eWdoVF9aY1NYbVNkWFpFQzJ6ZHNkSjFycEx3eUF4bFJ0c3ZHcGRvbVBfaC15UVNwOTNxd2tJa3hkSG9UdU5YUkF4enc1RWZ0UlZwSjVRcmVYbWV3WE4zSDJ2TzlmaWdvRW5JR3BRYkhubHJNMlNydHBvUTZDdHFpaG5ONE0wMA?oc=5",
+   "pub": "Wed, 30 Dec 2026 08:16:00 GMT",
+   "engine": "gnews",
+   "query": "대전 중구 가족 체험",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "대전 중구, 유등천변 중촌파크골프장 준공 - 뉴스파고",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1rT0lwX21FRFczR19xQzBzdHhNZk1fRDNXYnlER0Q0cnJCd0EwRnROczAyVnM2al9KampnUFQ0YjE?oc=5",
+   "pub": "Thu, 31 Dec 2026 06:59:00 GMT",
+   "engine": "gnews",
+   "query": "대전 중구 가족 체험",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "대전 중구, 중촌문화공원 눈썰매장 개장... 가족 겨울 나들이 공간 마련 - 투데이플러스",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03SDdjQWpQVzBFYkIxekw3SWtuMXBQY0gwQWhLN2t1U1Zlbnp3NlpIbkFYVTR6Tk5wQTVaUkJYazNBZW5oRUxHdDRmV1U4MVI4anJvQ2dlSVpLTGh1ZXJ5RFo1eWFWRHFq?oc=5",
+   "pub": "Thu, 31 Dec 2026 06:23:29 GMT",
+   "engine": "gnews",
+   "query": "대전 중구 가족 체험",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "충남다우리학교, 2026학년도 수료식 개최 - 글로컬타임스",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WWkk5aFpBZklkY3drSU5VLVZFeHJNMFJzYnhaUkdDZWZJUENMNzgxTGM5SWxpMUYwT2VidUNaRnpheW9BZ3FMeHMtWmFsVmdkaFFQVU16NkFwRzJlM0huM0Z1TGhIRFow0gFsQVVfeXFMT2NZS0NLWTZZQTVVS2JmWVlUM2x2eWdkZWVHcXNabmVmbGtsdmROcEdLQ1ZXb1JTZlpMV1pGUjhmeTlrN05HZ2t5ZDdybkpndDRhVFFTNlZ6QVY1V2E4aW95WHdXbG1EMmJzWEox?oc=5",
+   "pub": "Tue, 29 Dec 2026 14:14:35 GMT",
+   "engine": "gnews",
+   "query": "대전 중구 가족 체험",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "대전중구 김제선 구청장 “구민 생명·안전 최우선… 빈틈없는 안전중구 만들겠다” - 뉴스파고",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tdmFDUm1DLThSZkluaV9JMDUySnVFMXBhelFVOTNPOVFWZFRJdHVEWEU4OUdPd25qQi1MS194dEhGNWRDVlE?oc=5",
+   "pub": "Wed, 30 Dec 2026 05:22:00 GMT",
+   "engine": "gnews",
+   "query": "대전 중구 가족 체험",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "김제선 대전중구청장 “폭염·한파로부터 구민 지키는 생활밀착형 안전정책 강화” - 뉴스파고",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lWGtZZVktQlhsaFZacFk0ZFREWHZDVFVzSllkYnQ1YTlQOHV6TkozM1VDNFBSOWRQUVd3T1lWUnBfXzQwVXpWdmc4dnM3N1VQWnc?oc=5",
+   "pub": "Tue, 29 Dec 2026 07:28:00 GMT",
+   "engine": "gnews",
+   "query": "대전 중구 가족 체험",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "\"4인 호수뷰 휴양림이 50,000원이라고?\"... 최신식 숙소로 교체된 알뜰 힐링 휴양지 - 아던트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZSC1QS2JuYUtmZ3RYSkpCN0F1T0RKbFpiaGJTc3hXRUE1cFlVbFhKWlZjQno4WXV4WXE3elVYZ18xSGgwMjluUDlsY28yTkV0TlRHM1lWZjZkeFJ3N29LdllWbjF0SEZRS1RQeWhqMNIBc0FVX3lxTE1tNVZ4SWtWajYzU2wzVDlDUnd4V2JpV1dkOWxobWIzekVBUkJwM2gzYkVtYldveVFIYnI1TEwxMFh3UnF6bUhkTmkyV3FoUnZUbUQ5WU5Zc21yVjNnZmE5YkpFQkMtUF9IZVcxTk5ONTJickk?oc=5",
+   "pub": "Mon, 28 Dec 2026 07:30:00 GMT",
+   "engine": "gnews",
+   "query": "숲나들e 휴양림 힐링여행 신청",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "화순군, 겨울방학 맞이 '초등생 틈새돌봄' 운영 - 전남일보|진일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jUHRRZm9EZUtGb2ROekd5eV9jYzBmMlRSd1hPcS1STUtBTVVOWjNjdU8zeDN3TldfZ0FIWnRYSWFiS3ZyZTdCeFFSc0piT0VNVmVfYWJieERiSGczWVdnTVRuajdJTUhMMXhfU0Mxdw?oc=5",
+   "pub": "Sun, 27 Dec 2026 15:30:00 GMT",
+   "engine": "gnews",
+   "query": "겨울방학 틈새돌봄 신청",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "화순군, 방학 중 초등학생 돌봄 지원…지역아동센터 11곳 운영 - 스포츠동아",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiZXBPemg3RmFBYXd1T245NUFBeUM1TjNvZXFWYkFlQzhIV3lab0RScm9oNnU5X1QyWF9QcGxMX1VuTTJkdnRGR0Y3cDBMUWlyVnU3c0preU00bHFrLVhLM2ZqOG1LcGlLLWtscDhMeDgxZw?oc=5",
+   "pub": "Mon, 28 Dec 2026 05:00:54 GMT",
+   "engine": "gnews",
+   "query": "겨울방학 틈새돌봄 신청",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "‘배움의 출발선에 차별은 없다’ 충남 태안군, - 충청매일",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1SmRZNEt5OFZocXpscDIzaW9mdW5TdV9QbzA3VXVteTFsMEtpMDU4V25ic25NTFNQczU3UWhMMksyX1dQQXRhb182NkxtZFNRc3dRdzFyUzNOelhQdENkTFJlU0F4QnRsOEE?oc=5",
+   "pub": "Wed, 30 Dec 2026 04:55:26 GMT",
+   "engine": "gnews",
+   "query": "충남 가족 체험 사전신청 무료",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "기자 = 전북 군산시는 고향사랑기부제 시행 4년 차인 지난해 고향사랑기부금이 처음으로 5억 원을 돌파했다고 1일 밝혔다. 이는 당초...온·오프라인 집중 홍보와 현장 모금, 연말 맞춤형 이벤트도 성과를 뒷받침했다. 시는 네이버 광고를 비롯해 서울 명동 전광판과...",
+   "url": "http://v.daum.net/v/20270101150504551",
+   "engine": "daum_news",
+   "query": "전북 고향사랑기부 연말 이벤트 네이버페이",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[충남 논산시] 고향사랑기부하고, 네이버페이 1만 원 받자! - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YNVItM0U0Ykwwa1V3bXlvZGR6UFdMRDlEaW92bEdtRHZ2MTZiQ3llUzlXeE1wZ29YNy1LZV9Ed2hZWUZCSjZvZnlKLU5UTnFvZW5Kc0EyMWpyUQ?oc=5",
+   "pub": "Thu, 31 Dec 2026 15:08:01 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "오늘 밤 23:30 마감! 고향사랑기부제 위기브 네이버페이·상품권 추가 이벤트 40종 한눈에 보기 (지자체·제휴사 최종본) - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIVFk1U09fVnBrakdRejZocHIyS1RELWdxUXE5X0JMV3o5M2hueWxudWNrT2oyWXlmTnJIMTd1RXVJdzVSTGw4WGh4LUZ3X0pfU3o2TGNB?oc=5",
+   "pub": "Thu, 31 Dec 2026 17:38:22 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "도입 4년차 고향사랑기부제…올해 도내 모금액 100억원 돌파 - 강원일보",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YSGNxUF95SXlqdDloeXJkd0VLdlN2Ym8ybGI5ODY1Q3BnTllRZHFtUGNjRXZiWDRjUXBCc2pGNFU4bFBLN3pvNDRrZ3ZGazh6al9XdUlYaVloVG8?oc=5",
+   "pub": "Wed, 30 Dec 2026 15:03:00 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "연말 재테크족 막차 행렬에 뜨거워진 ‘고향사랑기부’ - 조선일보",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2RWMExIUmlqZHVTTlJpSU1iZV9XVUUxbkNrVS1PLXRPeEpjNEVFZ2hoRXR3Q0tDc29HZmQ3TlpVdVFhMTFsT3BlTXU3YloxdFAtaUE5SjFNM3NhTVJxd01PVWxnRHBTYVA0ZkwxQlJzSDVkX21zeE41c3pSc0VSaDgxUFJtWDNielFDdFVR?oc=5",
+   "pub": "Tue, 29 Dec 2026 15:48:52 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "나도, 친구도 고향사랑기부하고 네이버페이 1,000P 받자 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGaXl0NFZsX1VmNGIxUVRoaTVHUXcwMFRpWW9ES2V4QUlDNUJnR3Jja3UwTGFlOVlfLWRDcWtnUE1MMWFBSEQ5dzJfTXlsRVVTalFfbWtTMWNFQQ?oc=5",
+   "pub": "Wed, 30 Dec 2026 02:03:27 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[전북 무주군] 무주군 선착순 1,500명 기부 이벤트 N페이 1만5천원 선착순 증정! - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWX2UwLTRLYmVHLXc1YzRMUVgtS2RLYTAwY0VYSEIxS0lWd290ZFEzZ3NFMGx4eXZ0aENNQ2V6cHhHbUxYRGJ1bDk3VTZPOGJRMGNZampGOHZaZw?oc=5",
+   "pub": "Thu, 31 Dec 2026 03:26:49 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[전남광주 구례군] 고향사랑기부 시 네이버페이 1만 원 추가 증정! - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15YUl4YlBGZHpwSUZsVG42WkpJLW5hSGQ4bFZ3Yks3b0VSOF9ZeDZNall4RWNQTUhNUVVqb2Fra2w0MThjbHZEZmVDY2ZZaDhvX0drY2Zkd2lZZw?oc=5",
+   "pub": "Wed, 30 Dec 2026 09:00:13 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "연말정산 마감 D-3! 고향사랑기부제 위기브 최다 검색 키워드·인기 답례품·연말 이벤트 총정리 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rNHhzMmE5c25KbElENlZFNlEwUUtUQWhFVThNd0t4ZlZwRXVTVEhFRkNyTXpQekFBWFVkbXc5ZFlwQTdHaGhjSHZRRDBtZ3Q2SFd1VTZR?oc=5",
+   "pub": "Thu, 31 Dec 2026 06:13:06 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[D-DAY] 전주 '얼굴 없는 천사' 27년째 선행… 오늘(31일) 우리도 지역을 살리는 천사가 되는 법 (고향사랑기부제 위기브) - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94bU85alJyaUV0dUpTLWVSdGRRLU85MVAwczYycWdMaEUtZVV6NHlvcmZicGVwa0pncFM5b2V0a19PU1JyMERPZDhyc0RBRjVFNHJoUUdR?oc=5",
+   "pub": "Thu, 31 Dec 2026 14:39:26 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "2026년 44% 세액공제 개편! 10만 원 vs 20만 원 기부, 왜 20만 원 기부가 더 이득일까? (고향사랑기부제 위기브 D-1 총정리) - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DbGxCTGVsYWlDN0lxeTMtSVA3dFc2OGhKLWhIWExJU1Q3T0RmMmMyZkt2dHpmaWVwelpfcDVGekJzTUJrUU4tUkF5eW1LTGx6QUFoZ053?oc=5",
+   "pub": "Wed, 30 Dec 2026 18:19:11 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "천원택시부터 유기묘 센터까지! 광주 남구 217억 기적, 딱 이틀(D-2) 남은 고향사랑기부제 위기브 참여 가이드 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIWVdDRGg4MVhwaXhtMWNSajlJd09FMy1BTk4zVDJrY0oyR2NyaWpHNl9QeGRPZVJna3o2Z2JJNWRibDZrekc5bmEyaG9ialpaRm1B?oc=5",
+   "pub": "Tue, 29 Dec 2026 02:29:01 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[D-DAY] 눈 오는 12월 31일, 제야의 종 울리기 30분 전(23:30) 마감! 따뜻한 집에서 5분 만에 끝내는 고향사랑기부제 위기브 연말 막차 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94S2kya2I2bG9zT1A4RVFsQWJvY1prVlFPZDZHdXVoZ2tLVjFVbXhBdHdwSk1qUlJfNU5xSFFwcjBvNUM0VGNZMGJWRjVNVWt1NTdKRTln?oc=5",
+   "pub": "Thu, 31 Dec 2026 14:02:59 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[D-DAY] 새해 '모두의카드' 교통비 반값만큼 쏠쏠한 연말정산! 오늘 23:30 놓치면 손해 보는 고향사랑기부제 위기브 13만 원 혜택 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GdVB6NlI2SnRiV2Nob0FlbDQ4akhadDBNaF9qU0k4Uk1pTWpIUG9kejJzbVloS0Q0bkhBVFd3R2JRVnBhQlFvVGVVcE1FQ0cySGIxN2tB?oc=5",
+   "pub": "Thu, 31 Dec 2026 13:41:43 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "딱 3일 남았다! 15만·20만 원 44% 공제부터 성심당·한우·햅쌀·지정기부까지 위기브 연말 총정리 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSDBIYWVEMXhkcUlwalFqYXlCVlFTNEJCOGNWLUhVdlVRcWl2eTF5cXdsbjZYcVpta1VwM1dUUWRLbENaMlFTMk1JOU42Ymc5SGRBeUVB?oc=5",
+   "pub": "Mon, 28 Dec 2026 03:15:35 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "세계가 반한 대한민국 로컬 여행! D-2 마감 전 위기브 지역사랑상품권으로 새해 여행비 아끼는 법 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMaUV5RVlLa2JERUtiNmhyTFR5R0ZRTUVwWTlTbmItS1M2dDNLVnhMT29kbjBIVldTRU5XTGhJSHRuMW5FTTRYSl9WRWFsaXBsdUVj?oc=5",
+   "pub": "Tue, 29 Dec 2026 01:50:34 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[D-DAY] 올해 소비자물가 2.7% 3년 만에 최고! 오늘 밤 23:30 전 내 돈 0원으로 장바구니 채우는 고향사랑기부제 위기브 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xVFgySWQycmJqWEJNMFBpblBDTXlkTzJ6aVVZcGFhZFRObVVjaWVxZ1FieW9PbzE3cFJybzQxUHA3Q21XUTlkVm11Yk9kTmtMeHVyMDBR?oc=5",
+   "pub": "Thu, 31 Dec 2026 13:34:22 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "[D-DAY] 인주~염치 고속도로·양산도시철도 오늘(31일) 개통! 새해 로컬 나들이 경비 무료로 챙기는 고향사랑기부제 위기브 가이드 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xcDN2OXJoaDBSbXAxMlMtZkNoMGhyWnhNTlotWjVpckpnaWpuOHRfZmlTSkVwN1JJV09hSXpSV05DVWNodFdYWjdGRUtrODl6RmFpX0h3?oc=5",
+   "pub": "Thu, 31 Dec 2026 14:22:50 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "고속철도 세종 연결선 반영! 더 가까워질 로컬 여행, 위기브로 여행 경비 무료 챙기기 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83MUZmbm00UzdKRS1kNUE5YlQ1ZmFfYmM3Z0J6NjVzUWZySXdWTlFNNlo4clc1aW5HUlBVYmthVzlFN2x6TVhJVTJWRnMyNVJUYzR6Nzln?oc=5",
+   "pub": "Wed, 30 Dec 2026 05:27:17 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "연말정산 마감 D-3! 배당락 걱정 없는 130% 확정 수익 고향사랑기부제 위기브 총정리 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wclA4ZjE1YkNaOW1lck9LX1BkeDJLaG9ZZzY1ZlE3UjdraW1BZXZOQlVHNElJeHNiRUJCMkZBM0RibHpqcnNNV1dIRDctckZFT1FmSlZn?oc=5",
+   "pub": "Mon, 28 Dec 2026 12:03:57 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "'기부를 낳은 기부' 서로의 난로가 되는 연말, 내 돈 0원으로 아이·청소년·임산부 지키는 위기브 지정기부 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BVUw3blMzZmRlS1BXZnlKRHFET1lVODdCTmZxcjJCaWtjQV9zcjdEM0hmUE9ZWHlTcEREdW02Q0pKREdobE56UHhHT21yRHpjQzVzMDVB?oc=5",
+   "pub": "Mon, 28 Dec 2026 00:23:37 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "연말정산 D-2! 안성쌀 12kg·한돈·성심당으로 로컬 상권 살리고 10만원 100% 전액 환급받기 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PeEpDaWVMWHdoRTZBZFV0RWp6YXVCMVVuLTlTOTVfbGFUclhxbmxLRkY0UDMwakhJd0lXYUZHV0M0VHBzYWhfRFZkQWNPTWVoOW5OcElR?oc=5",
+   "pub": "Tue, 29 Dec 2026 13:44:27 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "예비 대학생·학부모 필독! 2027 1학기 국가장학금 신청 가이드 & 12월 31일 23시 30분 연말정산 마감 체크 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JbUh6czRGdGdjZmliRlFSYUk1Nmh4Nl85YkxRdXpIWHlOV3g5LUlOOVloYjZ3YVNvbXVobGt4YUI2dTE5dUZsRkUzc1JGNElJTmZn?oc=5",
+   "pub": "Tue, 29 Dec 2026 02:39:50 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "공무원 보수 인상 소식! 새해 급여 인상만큼 든든한 연말정산 13만 원 보너스 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0VGNjczRrR2R0aWV3LV9IMnJPSDZVMVZBWDVxU241OHBWOEljY3BaQml2UldzZTk0ZktlV3pITGVyTjNDbTlZdTQ1cnQydXRSVDFGV0JB?oc=5",
+   "pub": "Wed, 30 Dec 2026 17:21:36 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "직장인 소득세 감세 소식! 내년 감세 전, 당장 내일(D-1) 10만 원 100% 환급받는 위기브 - 고향사랑기부제 위기브",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MTWM5UGNwdUxULWhzcEhDNGNVbnFKb2hFM2J1Y0JqTm0xem1pTmRVZWNhaWlmay1ROFVxejl0NmE5YUkzWDJRYmJOdkducFJ2Y09qZDFR?oc=5",
+   "pub": "Wed, 30 Dec 2026 17:01:51 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "군산 고향사랑기부금 시행 4년만에 첫 5억 돌파…전년보다 11.4% 증가 - 투데이 군산",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pUjRPSXZrUFBONGRfb2FRWElMdDctWUZQNVVNOU1WUEFTT05ycjUxeExpanc1WHZjQVZ5WWdGSnJLTTBNZ0I4YWo2a0FEcGdYajdUbzQ1a3QtUFhwSzAtX0VDaGEzRnRXSHRQaWU2SGk?oc=5",
+   "pub": "Thu, 31 Dec 2026 00:39:35 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "“10만원 내면 13만원 돌려받는다”... 내일 지나면 사라지는 '혜택' 1가지 - 위키트리",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9INHNGRVVycHd2RHpwbmtaSTRwS1NteFNXaGZLQktMYi1iOWVaYVNkbGZveVZKekRvOHdwcjdaS08zc0szekIxNFRPd0VxdElySUhZTDNB?oc=5",
+   "pub": "Wed, 30 Dec 2026 03:10:00 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "군산시, 고향사랑기부금 5억4000만원 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YMmtKVXIxZ2VOUnBHS054NnhBTTRSd3pYZFBDY1U5YVJZNkxLVkdLQzlJd21LSVNKVmhZNk81VzNOa1hEVzI1dEQ5LTViMlB6V2VsY25YamlvSnZ6eHNPLdIBeEFVX3lxTFB5RUdCdUZCc2htWUsyV0c4UG02Q0RRX0VIc0N2TlVnMnFoN1l6RkloSldua3RjU3lNVnZqU1llNmZKZWNvZTJteTg4OWs0V293MHRUeDRGb2JEbVRndHNsa042QVQxYTlLa1F1MFhveTlFalBxa1pUNQ?oc=5",
+   "pub": "Thu, 31 Dec 2026 04:57:50 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "군산시 고향사랑기부금, 사상 첫 5억원 돌파 - 뉴스파이어",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pLWkzSFZiNFNTcmRudDY5YmJRbDhzTUxqdVhhOEU5OVliSW5ZRmRIc0t3NWRqS3BFeGRlWnI3N19kMHlGTF8zaEQ5b19ka2tIQUVDcWFmZnQ5Q2ZUT2pUTmhWcnA3NUFFbjUxMnYwQQ?oc=5",
+   "pub": "Tue, 29 Dec 2026 08:00:00 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "군산시 고향사랑기부금, 사상 첫 5억 원 돌파 - https://www.focus1.kr/",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBENzVvNnZPNEVBQjFuMGFHQzBFWW16ZkRiY25OZmlRNTdYMEFaSWFpMW5icEVyWDM3VE85dmhxUVJqZnB1OWRFYTJ5S3Y4S3JrSVV3WjdvWmp0Sm45a2ttSXZvT0pEUQ?oc=5",
+   "pub": "Tue, 29 Dec 2026 08:00:00 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "군산시 고향사랑기부금, 시행 4년 만에 역대 최고 5억 돌파 - 전북중앙",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tRVQtVHYyLUxMUDlMY2luX2FmMjZsV2F1RHJ0X3dncGRQNHZMa1Q1N0R1ckdZVm1oODFmUWE2YTFHaXZPUlo1RTBjeVZKbko2Y2hTRGYxVVRHeVNzcXo2d3RvZ0NwM0HSAWtBVV95cUxQdFFqcHFFOEpkNWV6X1MwZjNmVjZFTWRGX3JrZjY0ZDVrRVhSMXBUUlVlSXNmR0kxLVpRZ1JJLXg2eGZqbEZ2RkM4Qko4ZkxqQzBHSGpmNkhOM0xOaXVzSUtwcmtENmlkNU1vQQ?oc=5",
+   "pub": "Thu, 31 Dec 2026 05:37:08 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "군산 고향사랑기부금 첫 5억원 돌파…민간 플랫폼 도입 효과 - 더펜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hdmQzaHFYeXllN3RRUm9DbjlTOEdFakpCcHl2ZTN3dS1wN04tMjN5eGZqb0F4SU5qT2pkNE0wYnUwZlQ2ZDNDLS1pWlJTdHVXMWs2MzZrV0dSOWRLLXljUG5kaw?oc=5",
+   "pub": "Thu, 31 Dec 2026 05:16:00 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "구례북초등학교 동문 연이은 고향사랑기부 참여로 구례사랑 실천 - 동방일보",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIVl96ZHYtVHpzai1WblAtbWlsTHE2UEtsRnJNNTBjQ2VQb1llalBNaENqYWhHOG1uamVSdUJjZ2M3eDI2MU96RGdjVFhmekRBZ0NHZmk3YVVSeDl2VV9XM3JkWVZaNUxYcXhxT2lud0h0SU0?oc=5",
+   "pub": "Sun, 27 Dec 2026 07:15:42 GMT",
+   "engine": "gnews",
+   "query": "고향사랑기부 네이버페이 이벤트",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "전남광주 햇빛소득마을 총 221곳 선정…전국 최다 - 남도일보",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RbTllS25XTG9oeEdESm04VlNJSTJzS2VaRjV4aGM5ZXpHMGdoaE9SUV9vYV9hVm91b1piN0dBcmQ2RHJ6bGhXYkcxYjVsMk9ONnBkYWpMZ3NzZFVTMEt4amZsQVRDQlQtY01WaNIBcEFVX3lxTE1hQWpNS205N1Q1MXFyTFhCc19WWTloRGJ4ajVqZ2pRWEFyNUUwRUN5cDJUUF9kdTJ6WEN6eE1LTlItYk91Q0l4TmhXOWZjb2ZjcGcxOUswVlJvOXFsd1FkQXF6MjhyRUVTTmMwZkl2YXg?oc=5",
+   "pub": "Thu, 31 Dec 2026 05:08:00 GMT",
+   "engine": "gnews",
+   "query": "반값여행 3차 신청",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "이천시, 정부 햇빛소득마을 3차 공모서 21개 마을 선정 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ITjBjWTBsRUMtTjNiUmg2bTJBa25PMElldTlnZ1Rja0ViYTBPZ09DbGR6b05Rd1FKMFVjTDBGbFhoekZNOFl2M2thTUlWTktEYWl3TFkzUWRZU0ozeEdUVdIBeEFVX3lxTE5LQ25RZTVvVUw5UTcwbEpfcS15Rk12R0FPTjRKYWQxWlNKU1R4c2RUV2hDMTlyckZBTlNOWlE3eXFiV2RpcDNHbk9uVnhHLUFqaTZQelJHaG5TblI1YVo5YVhzSnFJOUNYYmNJX0xBOVRMNTNkNFJYTA?oc=5",
+   "pub": "Wed, 30 Dec 2026 06:35:06 GMT",
+   "engine": "gnews",
+   "query": "반값여행 3차 신청",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "“2027년에는 또 어떤 시간들이…” 의미심장했던 최주환, 왜 방출 요청 했나…3억 옵션 불발→연봉 협상 난항 - 머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CbndPRUFfM05wZWJpcmJlQVpqRjgyOUpucms5ZnVhT1BBTnBTQWs1RnZwcjFHTHZDUlFjelBWbHFFWFk1Ri1Sazlpd0tJaUtHMC1IX2tLcU5QbjVVR3RLNFVzX3l0NHhZUUHSAW9BVV95cUxONnNxOUpyNW9ySW8yaUk1czFSVkJxcmtLdXd1Nk5KaUM2MEZaNjdyMXc0NlNqT2d6QXExTWpQN1AxQkUteVVVcEktUkJPNmxmR2ppVTdObGxHRDRpclhNRFhWYTVwQzRhT0tqMnJjc3c?oc=5",
+   "pub": "Fri, 01 Jan 2027 16:10:00 GMT",
+   "engine": "gnews",
+   "query": "다키움",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "발행어음 늦깎이 삼성·메리츠증권의 반격…후발주자 간 경쟁 본격화 - 녹색경제신문",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kZDlzX3k2ZWRhdHlOaGdaX3U2aG9oUkhzcThaeGR1UVdtT0w1TlpwRTRYWjQxbmYwRTZfX1RST2NxTlJ2amx5VzBSQ2lROTd5c2J6WE9nbzFRdFFaM0NQWXJ2UnRzdnJH?oc=5",
+   "pub": "Wed, 30 Dec 2026 07:30:34 GMT",
+   "engine": "gnews",
+   "query": "다키움",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "“2027년엔 또 어떤 시간이 기다릴지 모르겠지만…” 최주환 방출요청 논란, 부활은 키움에서 하는 게 가장 쉽다 - 마이데일리",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zT2dqRzA0MGJOZThLamlrOVlLbWFORzhsWmlkRVpZeTE5VWs4aHI5bWNZRU1lRllsNnhwSy1xOG1aMzF0bl9vQjRXMU54MVlNWHVUazUxTS1nNmVSNWdXZFRkcDRndw?oc=5",
+   "pub": "Fri, 01 Jan 2027 19:00:00 GMT",
+   "engine": "gnews",
+   "query": "다키움",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "이용하면 여행 첫날 오후부터 현지 일정을 소화할 수 있다. 푸꾸옥은 올 겨울 자녀를 동반한 한국인 여행객이 숙소를 가장 많이 검색...등 관광시설 등 관광상품까지 개발했다. 썬푸꾸옥항공도 부산 노선을 알리면서 혼똔섬으로 가는 해상 케이블카와 선셋타운 공연...",
+   "url": "http://v.daum.net/v/20270101101002838",
+   "engine": "daum_news",
+   "query": "여행가는 달 혜택",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "식사·체험 등에 쓴 비용의 증빙자료를 제출하면 지출액의 절반을 모바일 지역화폐로 돌려받을 수 있다. 국내여행 할인 혜택을 한데 모은 ‘여행가는 달’도 활용할 만하다. 문체부와 한국관광공사는 2027년 캠페인을 봄(4~5월)과 가을(10~11월) 두 차례 운영한다...",
+   "url": "http://v.daum.net/v/20270101100204607",
+   "engine": "daum_news",
+   "query": "여행가는 달 혜택",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "관람료는 무료이며, 휴관일을 제외한 매일 오후 3시 작품 해설을 제공한다. ●Festival (홍천군) ◇홍천강 꽁꽁축제 일정 1월 8~24일...어느새 겨울 추위를 잊을 수 있다. 추위가 부담스럽다면 가족 실내 낚시터를 이용할 수 있다. 직접 잡은 송어는 회나 구이로...",
+   "url": "http://v.daum.net/v/20270101060113080",
+   "engine": "daum_news",
+   "query": "농촌체험 가족 무료",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "엄마 양, 1m 안팎의 아기 양 두 마리가 가족을 이룬다. 어린 양이 첫걸음을 내딛는 순간을 기뻐하는 모습에 가족의 의미와 새해 희망...에는 억새 양 색칠하기, 제기차기, 투호 놀이 등 체험 프로그램도 운영한다. 대구동구문화재단 아양아트센터 아양갤러리에서는...",
+   "url": "http://v.daum.net/v/20270101050325565",
+   "engine": "daum_news",
+   "query": "대전 동구 가족 체험",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "할 공과 마음가짐은 같다는 게 윤석민의 얘기다. 선발과 마무리를 다 해본 윤석민은 당연히 정해영이 왜 그런 얘기를 자신에게 했는지...돔에서 열린 '2026 신한 SOL KBO리그' KIA 타이거즈와 키움 히어로드의 경기. KIA 정해영이 8회말 구원등판해 투구를 준비하고...",
+   "url": "http://v.daum.net/v/20270101150207500",
+   "engine": "daum_news",
+   "query": "다키움",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "자연유산 등재와 충남 최초 국제크루즈 기항 유치로 서산의 위상도 한층 높아졌습니다. 고용 위기 선제대응지역 지정기간 연장과 고기능성 특수고분자 중합 실증기반 구축사업의 정부 공모 선정으로 지역경제의 위기 극복과 석유화학산업의 고부가가치 전환을 위한...",
+   "url": "http://v.daum.net/v/20270101055104978",
+   "engine": "daum_news",
+   "query": "국가유산 무료 개방 기간",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
+  {
+   "title": "전시·영화·도서에 더해 체육 분야에서도 사용할 수 있다. ‘반값여행’ 사업은 지원 인원이 30만명에서 40만명으로, 대상 지역은...내년 3월부터 지역별 여건에 맞춰 사업을 시행하며 여행 전 사전 신청을 하고 여행 후 지출 증빙자료를 제출하면 환급받을 수 있다...",
+   "url": "http://v.daum.net/v/20270101051206764",
+   "engine": "daum_news",
+   "query": "반값여행 신청",
+   "first_seen": "2027-01-02T04:31:54+09:00"
+  },
   {
    "title": "전남·광주 한쪽만 누리던 18개 복지혜택, 전역으로 확대 - 연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBScE5zSTZQWmhaVjl6Wm1kOVBIU01kN0pBLUVqVkJ2MXFoSDZORXdFaDRHcUoyb2pmZzNKUGJqUWdDTFZlVDVFd18tUDVxaWNVNG0xb3hYc09zVHfSAWBBVV95cUxNUlFuR2xMTVh4ZDNjaS1BcVlyRG42U3NVZkFFajE0WjlWSkRiUTZUakhHb0lSQllTbWRTN2xGdWJLeTJNNDVVRUVkWDlCeXVJV2w5dk5qQlE4YXdGT1gzbDU?oc=5",
@@ -60,35 +787,11 @@
    "first_seen": "2027-01-02T01:44:16+09:00"
   },
   {
-   "title": "신년특집〉혼인지원금 최대 100만원…새해 달라지는 전남광주 - 전남일보|진일보",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnNThnS2RpajFNYjg0VHN0UjBram0tbmNER2V5TVM0bkVueHlyUFhpUkZxWjZWSVd0X0p2WHlvcm92T19ESTdpYlhWVktJbVdLblJRcTRMTUFfQ0pQXzVDd1IyblYtTm1EQThUTFlGNA?oc=5",
-   "pub": "Wed, 30 Dec 2026 16:00:00 GMT",
-   "engine": "gnews",
-   "query": "전남광주 365 반값여행 신청",
-   "first_seen": "2027-01-02T01:44:16+09:00"
-  },
-  {
    "title": "2027년 서울 궁궐여행, 6,000원으로 4대 궁궐과 종묘를 모두 둘러볼 수 있을까 - 강릉뉴스",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiRU5UREFtc0lVY3lBZDQtaTExQzNYUUN4QUlvRWJzY0xiRGdrRktkQXUwTDhlZEVQSm82YWdKbVUydFNwX0lSbWVtMTlsMTVuMGRrMGtVVVV3NHQxT3VhcWJGcTZDV3BLMUJOMnRGYw?oc=5",
    "pub": "Wed, 30 Dec 2026 08:39:58 GMT",
    "engine": "gnews",
    "query": "궁궐 무료개방",
-   "first_seen": "2027-01-02T01:44:16+09:00"
-  },
-  {
-   "title": "문화 향유 기회 넓히고 관광 수도권 편중 완화 - 농촌여성신문",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kSVE1NGhONk5SanFNa09HdkFySVpkSDgtZmZaSkVSQzZ6TnBnVjdOSGo1dlFfeS00cWw4S1ltQVlMaWUzQTEtcEhVZVZfUTBFVVZRWmk4U1N4bEZuRU5UNEx0R1IzZ9IBakFVX3lxTE9HNlpnWnk1SGdsQUhCUmlUMHY1ZVcyZVRYenFZN2hsUW1aanc1OWN6R3FTenJNOEl0bkIzNDk5LUVFMkhRTDJ1RkJZbFB6SFBxYlpnZFhOaU5hWUUyLURnWEw5V1FLMjFCdkE?oc=5",
-   "pub": "Fri, 01 Jan 2027 08:15:16 GMT",
-   "engine": "gnews",
-   "query": "스포츠강좌이용권 다자녀 확대",
-   "first_seen": "2027-01-02T01:44:16+09:00"
-  },
-  {
-   "title": "최저임금 1만700원으로…지역 국립대 신입생 등록금 무료(의약학계열 제외) - 국제신문",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOFF1QXNJMFp4N0d6dFF2TDhKSU9nRmQ1Y2V6bDgxejMxMjJqdV9BLWxvdmt6ZkJSejBwcmxLQ2VFRmdMZndoNTZyWXFxR1BTWVVFYzhqYXBfaklibFFYZ3pNazNRaEU3eG1YYng4MGN0bGxjendDZnpLcXRnMlZ0M25SY1ZpYmFDY2dqeWd3?oc=5",
-   "pub": "Thu, 31 Dec 2026 09:22:00 GMT",
-   "engine": "gnews",
-   "query": "스포츠강좌이용권 다자녀 확대",
    "first_seen": "2027-01-02T01:44:16+09:00"
   },
   {
@@ -1481,13 +2184,6 @@
    "url": "https://biz.heraldcorp.com/article/10985864?ref=naver",
    "engine": "naver_news",
    "query": "대전 소상공인 아이돌봄 지원사업",
-   "first_seen": "2027-01-02T01:44:16+09:00"
-  },
-  {
-   "title": "공휴일이나 대체공휴일과 겹치면 개방하고 다음 첫 비공휴일에 쉽니다. 그다음 동행 중 무료 대상자를 빼고 각자 실제 낼 입장료만 더합니다. 6,000원보다 크면 통합권, 작으면... #궁궐통합관람권 #경복궁입장료 #창덕궁입장료 #덕수궁 #창경궁 #종묘 #창덕궁후원 #서울궁궐투어 #문화가있는날 #서울가족여행 #서울나들이 #관람료비교 #여행경비절약새 창 열림",
-   "url": "https://blog.naver.com/kukhyou/224539916872",
-   "engine": "naver_blog",
-   "query": "궁궐 무료개방",
    "first_seen": "2027-01-02T01:44:16+09:00"
   },
   {
@@ -3556,13 +4252,6 @@
    "first_seen": "2027-01-02T01:44:16+09:00"
   },
   {
-   "title": "가난과 굶주림, 일제강점기의 수탈, 제주4·3의 아픔, 가족을 먹여 살리기 위해 낯선 나라의 바다까지 건너갔던 여성들의 이야기가 있다. 그들의 노동에는 오늘날 우리가 이야기하는... 바다에서 목숨을 걸고 얻은 전복이 자신의 가족을 먹여 살리는 식량이 아니라 국가에 바쳐야 할 공물이었던 것이다. 과도한 공물과 부역, 남성 인구의 유출 등 여러 사회적 변화..",
-   "url": "https://blog.naver.com/kailro63/224539933076",
-   "engine": "naver_blog",
-   "query": "대전 숲체험 가족 모집",
-   "first_seen": "2027-01-02T01:44:16+09:00"
-  },
-  {
    "title": "장박 모집 안내 덕포진숲속카라반파크 반응형 모바일 덕포진숲속카라반파크 반응형 모바일 캠핑장홈페이지 야영장홈페이지 글램핑장홈페이지 카라반홈페이지 체험농장홈페이지 농원캠핑장홈페이지 캠핑장 야영장 홈페이지 빠른제작 상담... 캠핑나라 부도 화성시 서신면 승봉도 영종도 해수욕장 제주도 부산 양산 대구 대전 천안 대부도날씨 안성 남양주 가평군, 고양시... 새 창 ",
    "url": "https://blog.naver.com/smartme2/224539595046",
    "engine": "naver_blog",
@@ -4123,22 +4812,8 @@
    "first_seen": "2027-01-02T01:44:16+09:00"
   },
   {
-   "title": "한국국악협회 안산시지부도 민요 무대에 참여합니다. 가수 박상철은 국악관현악 반주에 맞춰 빵빵, 시작이 반, 항구의 남자 등을 부를 예정입니다. 마지막은 타악그룹 한얼의... 프로그램에 표시된 악장 구성을 미리 읽어두면 처음 관람할 때도 도움이 됩니다. 공식 공연 및 예매 안내 대전예술의전당 — 대전시향 마스터즈 시리즈 1 문화체육관광부... 새 창 열림",
-   "url": "https://blog.naver.com/nomadist_2/224539912951",
-   "engine": "naver_blog",
-   "query": "대전 아빠 참여 프로그램",
-   "first_seen": "2027-01-02T01:44:16+09:00"
-  },
-  {
    "title": "바로 MBN의 트로트 오디션 프로그램 '무명전설2' 때문인데요. 오는 1월 26일 첫 방송을 앞두고 화려한 출연진이 공개되면서 새로운 트로트 스타의 탄생에 기대가 모이고 있습니다. 오늘은... 여기에 감성 발라드 가수 백지영도 본선 경연인 국민가요대전에 레전드 가수로 참여할 예정입니다. 정통 트로트와 발라드, K팝의 다양한 음악적 경험이 어우러지면서 한층 ",
    "url": "https://blog.naver.com/1mateo/224539911886",
-   "engine": "naver_blog",
-   "query": "대전 아빠 참여 프로그램",
-   "first_seen": "2027-01-02T01:44:16+09:00"
-  },
-  {
-   "title": "지난 마이저널들을 하나씩 돌아보니 정말 많은 활동을 함께했더라구요 1차 드림랩스 대전 유성구 종합사회복지관에서... 봉사 참여를 유도하기 위한 '드림대학교 동아리 박람회'를 기획했습니다! 피피티 디자인 하면서 가상의 드림대학교 로고도 만들고, 실제 축제 부스도 구성했어요! 비록 수상하지는 못했지만 ㅜ ㅜ 팀원들과 새로운 봉사 프로그램을 기획해 볼... 새 ",
-   "url": "https://blog.naver.com/minine__/224539907701",
    "engine": "naver_blog",
    "query": "대전 아빠 참여 프로그램",
    "first_seen": "2027-01-02T01:44:16+09:00"
@@ -7674,13 +8349,6 @@
   {
    "title": "6 ~ 8 내 친구들 가족 모임~! 친구들끼리 자유부인으로 갔었던 여수가 좋았대서, 이번엔 가족들 데리고 재방문 했음당 여수가 애들 좋아하는거 다 있걸랑~~ㅋ 썬글끼고 홈런볼 먹으면서 여수 가요~!ㅎㅎ <랜드숲> 일단 우리 다 모이면 14명이라 제일 중요한 단체 숙소!!!!! 방 6개, 화장실 6개가 실존하다니ㅠㅠㅠㅠㅠ❤️ 각 방에 도어락까지 있어서 이 방",
    "url": "https://blog.naver.com/yunhui87/224539923784",
-   "engine": "naver_blog",
-   "query": "가족캠프 무료 모집",
-   "first_seen": "2027-01-02T01:44:16+09:00"
-  },
-  {
-   "title": "뒤 무료로 이용 가능 진단·감별검사비 연령·소득·센터 검사 의뢰 조건 충족 시 지원 가능 치매치료관리비 치매 진단 및... 센터에서 등록 절차를 밟고 인지강화교실 모집 기간, 운영 요일, 참여 정원을 확인합니다. 4. 담당 의료진과 센터에서... 조사를 앞두고 있다면 가족이 어떤 활동을 얼마나 자주 도와주는지 적어 두세요. 목욕이나 외출처럼 도움이 필요한 ",
-   "url": "https://blog.naver.com/weekendpickkr/224539920926",
    "engine": "naver_blog",
    "query": "가족캠프 무료 모집",
    "first_seen": "2027-01-02T01:44:16+09:00"
@@ -15533,6 +16201,65 @@
    "first_seen": "2027-01-02T01:44:16+09:00"
   },
   {
+   "title": "신년특집〉혼인지원금 최대 100만원…새해 달라지는 전남광주 - 전남일보|진일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnNThnS2RpajFNYjg0VHN0UjBram0tbmNER2V5TVM0bkVueHlyUFhpUkZxWjZWSVd0X0p2WHlvcm92T19ESTdpYlhWVktJbVdLblJRcTRMTUFfQ0pQXzVDd1IyblYtTm1EQThUTFlGNA?oc=5",
+   "pub": "Wed, 30 Dec 2026 16:00:00 GMT",
+   "engine": "gnews",
+   "query": "전남광주 365 반값여행 신청",
+   "first_seen": "2027-01-02T00:56:12+09:00"
+  },
+  {
+   "title": "문화 향유 기회 넓히고 관광 수도권 편중 완화 - 농촌여성신문",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kSVE1NGhONk5SanFNa09HdkFySVpkSDgtZmZaSkVSQzZ6TnBnVjdOSGo1dlFfeS00cWw4S1ltQVlMaWUzQTEtcEhVZVZfUTBFVVZRWmk4U1N4bEZuRU5UNEx0R1IzZ9IBakFVX3lxTE9HNlpnWnk1SGdsQUhCUmlUMHY1ZVcyZVRYenFZN2hsUW1aanc1OWN6R3FTenJNOEl0bkIzNDk5LUVFMkhRTDJ1RkJZbFB6SFBxYlpnZFhOaU5hWUUyLURnWEw5V1FLMjFCdkE?oc=5",
+   "pub": "Fri, 01 Jan 2027 08:15:16 GMT",
+   "engine": "gnews",
+   "query": "스포츠강좌이용권 다자녀 확대",
+   "first_seen": "2027-01-02T00:56:12+09:00"
+  },
+  {
+   "title": "최저임금 1만700원으로…지역 국립대 신입생 등록금 무료(의약학계열 제외) - 국제신문",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOFF1QXNJMFp4N0d6dFF2TDhKSU9nRmQ1Y2V6bDgxejMxMjJqdV9BLWxvdmt6ZkJSejBwcmxLQ2VFRmdMZndoNTZyWXFxR1BTWVVFYzhqYXBfaklibFFYZ3pNazNRaEU3eG1YYng4MGN0bGxjendDZnpLcXRnMlZ0M25SY1ZpYmFDY2dqeWd3?oc=5",
+   "pub": "Thu, 31 Dec 2026 09:22:00 GMT",
+   "engine": "gnews",
+   "query": "스포츠강좌이용권 다자녀 확대",
+   "first_seen": "2027-01-02T00:56:12+09:00"
+  },
+  {
+   "title": "아래 계산은 무료·할인 혜택이 없는 만 25~64세 내국인 한 사람이 일반 관람을 한 번씩 하는 경우입니다. 1. 세 곳인데... 40세·42세 부모와 10세·11세 자녀가 유료일에 다섯 곳을 가는 예시입니다. 부모는 별도 감면이 없다고 봅니다. 개별권은... 덕수궁 #창경궁 #종묘 #창덕궁후원 #서울궁궐투어 #문화가있는날 #서울가족여행 #서울나들이 #관람",
+   "url": "https://blog.naver.com/kukhyou/224539916872",
+   "engine": "naver_blog",
+   "query": "여행가는 달 혜택",
+   "first_seen": "2027-01-02T00:56:12+09:00"
+  },
+  {
+   "title": "2015년 제주해녀어업은 대한민국 제1호 국가중요어업유산으로 지정되었다. 이듬해인 2016년에는 제주해녀문화가 유네스코 인류무형문화유산에 등재되었으며, 2017년에는 국가무형문화재로 지정되었다. 2023년 11월에는 유엔식량농업기구인 FAO의 세계중요농업유산(GIAHS)에 이름을 올렸다. 세계가 제주해녀를 주목한 이유는 단순히 산소통 없이 깊은 바다에 들어",
+   "url": "https://blog.naver.com/kailro63/224539933076",
+   "engine": "naver_blog",
+   "query": "국가유산 답사 모집",
+   "first_seen": "2027-01-02T00:56:12+09:00"
+  },
+  {
+   "title": "새해를 맞아 가족과 공연을 보러 가고 싶다면 1월 신년음악회를 찾아보세요. 대전에서는 5,000원부터 교향악단 공연을 관람하고, 안산에서는 국악관현악 반주에 맞춰 가수... 프로그램에 표시된 악장 구성을 미리 읽어두면 처음 관람할 때도 도움이 됩니다. 공식 공연 및 예매 안내 대전예술의전당 — 대전시향 마스터즈 시리즈 1 문화체육관광부... 새 창 열림",
+   "url": "https://blog.naver.com/nomadist_2/224539912951",
+   "engine": "naver_blog",
+   "query": "대전 가족 프로그램 모집",
+   "first_seen": "2027-01-02T00:56:12+09:00"
+  },
+  {
+   "title": "지난 마이저널들을 하나씩 돌아보니 정말 많은 활동을 함께했더라구요 1차 드림랩스 대전 유성구 종합사회복지관에서... 비록 수상하지는 못했지만 ㅜ ㅜ 팀원들과 새로운 봉사 프로그램을 기획해 볼 수 있었던 좋은 경험이었어요! 이외에도... https://www.univ20.com/Twenties/Detail?id=5067 지금은 4기 모집중 !! 자세한 지원 ",
+   "url": "https://blog.naver.com/minine__/224539907701",
+   "engine": "naver_blog",
+   "query": "대전 가족 프로그램 모집",
+   "first_seen": "2027-01-02T00:56:12+09:00"
+  },
+  {
+   "title": "후 프로그램 참여 기준 충족 시 가능 인지선별검사 검진 필요 여부를 확인한 뒤 무료로 이용 가능 진단·감별검사비 연령... 센터에서 등록 절차를 밟고 인지강화교실 모집 기간, 운영 요일, 참여 정원을 확인합니다. 4. 담당 의료진과 센터에서... 조사를 앞두고 있다면 가족이 어떤 활동을 얼마나 자주 도와주는지 적어 두세요. 목욕이나 외출처럼 도움이 필요한 ",
+   "url": "https://blog.naver.com/weekendpickkr/224539920926",
+   "engine": "naver_blog",
+   "query": "대전 가족 프로그램 모집",
+   "first_seen": "2027-01-02T00:56:12+09:00"
+  },
+  {
    "title": "내년 전남광주 전역서 '반값여행'…두 지역 이상 돌면 3만원 더 - 연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5na2dsbjJaSG96YVUtNVQ0Vl9CNWdvNnZaMmx6Tmt1TWxWN3FSUk9uNHpKeWVPdWhSbThWd1J4aTNPcElMamNtVXpfa1lhWlhlajFyMFNUSG5SY3fSAWBBVV95cUxNSHpHMXYya3NEb2tLUm9mTFBYZ0RRb0JYb3Fic3FXQ2hWbjNXRjRPal9VamU4TjhoMGdpcmZrZzJXd3pWNjNmcGRVakx6cXR3MjlnSC1HZzZfc1FwcXhyV24?oc=5",
    "pub": "Mon, 28 Dec 2026 00:46:38 GMT",
@@ -16405,14 +17132,6 @@
    "first_seen": "2027-01-02T00:56:12+09:00"
   },
   {
-   "title": "문화 향유 기회 넓히고 관광 수도권 편중 완화 - 농촌여성신문",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kSVE1NGhONk5SanFNa09HdkFySVpkSDgtZmZaSkVSQzZ6TnBnVjdOSGo1dlFfeS00cWw4S1ltQVlMaWUzQTEtcEhVZVZfUTBFVVZRWmk4U1N4bEZuRU5UNEx0R1IzZ9IBakFVX3lxTE9HNlpnWnk1SGdsQUhCUmlUMHY1ZVcyZVRYenFZN2hsUW1aanc1OWN6R3FTenJNOEl0bkIzNDk5LUVFMkhRTDJ1RkJZbFB6SFBxYlpnZFhOaU5hWUUyLURnWEw5V1FLMjFCdkE?oc=5",
-   "pub": "Fri, 01 Jan 2027 08:15:16 GMT",
-   "engine": "gnews",
-   "query": "스포츠강좌이용권 다자녀 확대",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
    "title": "34세도 청년문화패스 받는다…청년 여행비 최대 70% 환급 [2027 달라지는 것] - 시사저널",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Wm9rNE1La0Qxa1FsSnZtWlZnOUhBSzhQbGpndVY4WjZYMjdjdVF6QkFPWTYyOGJVQzk2NTR4R2lXRElEOFpVdnVZUGhWXzkwdkFUVTd5QVRBLXlHOGpTVHE5azg0OWRldlJoRmFZa9IBc0FVX3lxTFA3RjJCTHBUNE4zVFJmbXdVRTdWZlo5NzJyZEw5RVN0Qld5ZWd5T0dLSmJaSmYtcExKU21HcE9jcXNZNUdydUZuaUNyT3RyRmhjcnlWMWFYLWxMOG1XV2k0cW1Cd0ZhazFDeUdRWWUxT0ZSZHM?oc=5",
    "pub": "Thu, 31 Dec 2026 07:00:17 GMT",
@@ -16432,14 +17151,6 @@
    "title": "19~34세 청년 919만명에 문화비 최대 15만원…'반값여행' 40만명 지원[새해 달라지는 것] - 이투데이",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Fcm0wZG5pZnZZOXF1bFFRZVRfYUZMV1kzY1BqVkZtS2Y5alh4eThuUkZfRzF0VlNWYlRfc2kxZkZUdGFWM3dVMjdzb2pDMW1FbkFXUg?oc=5",
    "pub": "Thu, 31 Dec 2026 01:00:00 GMT",
-   "engine": "gnews",
-   "query": "스포츠강좌이용권 다자녀 확대",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "최저임금 1만700원으로…지역 국립대 신입생 등록금 무료(의약학계열 제외) - 국제신문",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOFF1QXNJMFp4N0d6dFF2TDhKSU9nRmQ1Y2V6bDgxejMxMjJqdV9BLWxvdmt6ZkJSejBwcmxLQ2VFRmdMZndoNTZyWXFxR1BTWVVFYzhqYXBfaklibFFYZ3pNazNRaEU3eG1YYng4MGN0bGxjendDZnpLcXRnMlZ0M25SY1ZpYmFDY2dqeWd3?oc=5",
-   "pub": "Thu, 31 Dec 2026 09:22:00 GMT",
    "engine": "gnews",
    "query": "스포츠강좌이용권 다자녀 확대",
    "first_seen": "2027-01-02T00:56:12+09:00"
@@ -16560,14 +17271,6 @@
    "title": "광주 도심도 여수 밤바다도…전남광주 전역 '반값' 여행한다 - 뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtVVROYWluR3Btd2x6NmdZd0JCWDNmRlBlY3RyZC15ZndDVmZUdXoyQjFkU3ZLcUxVLVR6TnlqcmlNbGQ5R0VKM3NlYXkwWGZEQ0FldWhQUC1JVm4xbEw0?oc=5",
    "pub": "Sun, 27 Dec 2026 00:05:00 GMT",
-   "engine": "gnews",
-   "query": "전남광주 365 반값여행 신청",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "신년특집〉혼인지원금 최대 100만원…새해 달라지는 전남광주 - 전남일보|진일보",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnNThnS2RpajFNYjg0VHN0UjBram0tbmNER2V5TVM0bkVueHlyUFhpUkZxWjZWSVd0X0p2WHlvcm92T19ESTdpYlhWVktJbVdLblJRcTRMTUFfQ0pQXzVDd1IyblYtTm1EQThUTFlGNA?oc=5",
-   "pub": "Wed, 30 Dec 2026 16:00:00 GMT",
    "engine": "gnews",
    "query": "전남광주 365 반값여행 신청",
    "first_seen": "2027-01-02T00:56:12+09:00"
@@ -17668,13 +18371,6 @@
    "url": "https://blog.naver.com/papapedia/224536734914",
    "engine": "naver_web",
    "query": "다자녀 하이패스 통행료 감면 등록",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "2015년 제주해녀어업은 대한민국 제1호 국가중요어업유산으로 지정되었다. 이듬해인 2016년에는 제주해녀문화가 유네스코 인류무형문화유산에 등재되었으며, 2017년에는 국가무형문화재로 지정되었다. 2023년 11월에는 유엔식량농업기구인 FAO의 세계중요농업유산(GIAHS)에 이름을 올렸다. 세계가 제주해녀를 주목한 이유는 단순히 산소통 없이 깊은 바다에 들어",
-   "url": "https://blog.naver.com/kailro63/224539933076",
-   "engine": "naver_blog",
-   "query": "국가유산 답사 모집",
    "first_seen": "2027-01-02T00:56:12+09:00"
   },
   {
@@ -18945,13 +19641,6 @@
    "first_seen": "2027-01-02T00:56:12+09:00"
   },
   {
-   "title": "아래 계산은 무료·할인 혜택이 없는 만 25~64세 내국인 한 사람이 일반 관람을 한 번씩 하는 경우입니다. 1. 세 곳인데... 40세·42세 부모와 10세·11세 자녀가 유료일에 다섯 곳을 가는 예시입니다. 부모는 별도 감면이 없다고 봅니다. 개별권은... 덕수궁 #창경궁 #종묘 #창덕궁후원 #서울궁궐투어 #문화가있는날 #서울가족여행 #서울나들이 #관람",
-   "url": "https://blog.naver.com/kukhyou/224539916872",
-   "engine": "naver_blog",
-   "query": "여행가는 달 혜택",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
    "title": "포천아트밸리 경기 포천시 신북면 아트밸리로 234 매일 09:00 - 18:00 매달 1번째 화요일 정기 휴무 동절기 입장 마감 17시 이번에 포천 나들이를 다녀왔는데 포천하면 많이 가는 곳 중 하나가 바로 포천아트밸리더라고요 겨울이라서 볼 게 없지 않을까 싶었는데 생각보다 더 괜찮았던 곳이었어요 모노레일은 꼭 타시는 거 추천해요 포천 아트밸리 모노레일 겨",
    "url": "https://blog.naver.com/ttukk2/224539915735",
    "engine": "naver_blog",
@@ -19526,13 +20215,6 @@
    "first_seen": "2027-01-02T00:56:12+09:00"
   },
   {
-   "title": "후 프로그램 참여 기준 충족 시 가능 인지선별검사 검진 필요 여부를 확인한 뒤 무료로 이용 가능 진단·감별검사비 연령... 센터에서 등록 절차를 밟고 인지강화교실 모집 기간, 운영 요일, 참여 정원을 확인합니다. 4. 담당 의료진과 센터에서... 조사를 앞두고 있다면 가족이 어떤 활동을 얼마나 자주 도와주는지 적어 두세요. 목욕이나 외출처럼 도움이 필요한 ",
-   "url": "https://blog.naver.com/weekendpickkr/224539920926",
-   "engine": "naver_blog",
-   "query": "대전 가족 프로그램 모집",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
    "title": "한국 노동생산성 29위, 폴란드와 연간 1,638달러 격차가 뒤집힌 과정 2027.01.01. | 복덩이의 복기 노트 일본생산성본부가 내놓은 국제 비교표에서 한국과 폴란드를 찾아 두 나라 사이에 선을 그어 봤습니다. 2024년 한 해 동안 취업자 한 명이 만든 금액을 비교한 부표 6에서는 한국이 선 위에 있습니다. 1,638달러 차이입니다. 같은 자료의 부",
    "url": "https://blog.naver.com/greatkimbb/224539915589",
    "engine": "naver_blog",
@@ -19542,20 +20224,6 @@
   {
    "title": "· 다만 지급 근거인 건강가정기본법 개정안은 2027년 1월 1일 기준 국회 성평등가족위원회 심사 단계라, 세부 내용은 시행령과 공고로 확정됩니다. 울산 혼인지원금 100만 원, 누가... 대전광역시는 2027년 접수분 기준 부부 모두 조건을 갖추면 가구당 300만 원(온통대전)을 주고, 충남 계룡시는 최대 500만 원, 경남 사천시는 부부당 100만 원(",
    "url": "https://blog.naver.com/01lord83/224539914996",
-   "engine": "naver_blog",
-   "query": "대전 가족 프로그램 모집",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "새해를 맞아 가족과 공연을 보러 가고 싶다면 1월 신년음악회를 찾아보세요. 대전에서는 5,000원부터 교향악단 공연을 관람하고, 안산에서는 국악관현악 반주에 맞춰 가수... 프로그램에 표시된 악장 구성을 미리 읽어두면 처음 관람할 때도 도움이 됩니다. 공식 공연 및 예매 안내 대전예술의전당 — 대전시향 마스터즈 시리즈 1 문화체육관광부... 새 창 열림",
-   "url": "https://blog.naver.com/nomadist_2/224539912951",
-   "engine": "naver_blog",
-   "query": "대전 가족 프로그램 모집",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "지난 마이저널들을 하나씩 돌아보니 정말 많은 활동을 함께했더라구요 1차 드림랩스 대전 유성구 종합사회복지관에서... 비록 수상하지는 못했지만 ㅜ ㅜ 팀원들과 새로운 봉사 프로그램을 기획해 볼 수 있었던 좋은 경험이었어요! 이외에도... https://www.univ20.com/Twenties/Detail?id=5067 지금은 4기 모집중 !! 자세한 지원 ",
-   "url": "https://blog.naver.com/minine__/224539907701",
    "engine": "naver_blog",
    "query": "대전 가족 프로그램 모집",
    "first_seen": "2027-01-02T00:56:12+09:00"
@@ -20693,277 +21361,39 @@
    "engine": "naver_cafe",
    "query": "공영주차장 다자녀 감면 충남",
    "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "당일 헷갈리시지 않도록 오시는 길과 집결지, 주차 정보를 정리해 드립니다. 함께 첨부한 안내 카드 3장도 꼭 확인해 주세요... 경차·친환경차·장애인·국가유공자·다자녀 50% 감면 ※ 바로 옆 구획 '카카오T 수색역 주차장'은 30분당 3,000원 / 일 최대 20,000원으로 요금이 다르니 진입 전 간판을 꼭 확인해 주세요! 2) 가장 경제적인 곳: 수색",
-   "url": "https://cafe.naver.com/papamimoonsoo/10233?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InBhcGFtaW1vb25zb28iLCJhcnRpY2xlSWQiOjEwMjMzLCJpc3N1ZWRBdCI6MTc5ODgxOTQ4NjAyNX0.sYzB5iuec2ExHm-LwyH5RHXa57K_JPCYywwaV-OqR-k&q=%ea%b3%b5%ec%98%81%ec%a3%bc%ec%b0%a8%ec%9e%a5%20%eb%8b%a4%ec%9e%90%eb%85%80%20%ea%b0%90%eb%a9%b4%20%ec%b6%a9%eb%82%a8&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "확인 시각 2026-12-28 08:50 KST · 서울 기준 · 사정에 따라 현장에서 달라질 수 있습니다. [오늘 날씨] 눈(아침까지) → 맑아짐, 최저 -3℃ / 최고 2℃, 일출 07:45 / 일몰 17:21 · 현재(08:31) 대체로 흐림 -2℃(체감 -1℃) · 습도 82% · 바람 북서 5km/h · 오늘 강수확률 73% — 아침까지 눈 → 오",
-   "url": "https://cafe.naver.com/tcstourguide/2083?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InRjc3RvdXJndWlkZSIsImFydGljbGVJZCI6MjA4MywiaXNzdWVkQXQiOjE3OTg4MTk0ODYwMjV9.UyVe5QHyCUlQ00BQbco2d5C4S7WpPN7LgUDJlZodJMQ&q=%ea%b3%b5%ec%98%81%ec%a3%bc%ec%b0%a8%ec%9e%a5%20%eb%8b%a4%ec%9e%90%eb%85%80%20%ea%b0%90%eb%a9%b4%20%ec%b6%a9%eb%82%a8&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "공사 운영 공영주차장에서 자녀 2명 이상이고 가장 어린 자녀가 18세 이하인 다자녀가구는 주차요금 50% 감면 대상입니다. 경기똑D 앱 카드 또는 주민등록등본 등 증빙을 준비해 주세요.... 실제 화서시장 주차요금은 아닙니다. 화서시장 가기 전에 1. 공식 공영주차장 주소 검색에서 화서시장 주차장별 요금과 운영 상황을 확인하세요. 2. 경기똑D 카드나 등본",
-   "url": "https://cafe.naver.com/hwaseosuwonlife/2?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Imh3YXNlb3N1d29ubGlmZSIsImFydGljbGVJZCI6MiwiaXNzdWVkQXQiOjE3OTg4MTk0ODYwMjV9.6VO6GMghyGWK0DsohyWIc4I6Am1BY8NfpbcYDfDmbR0&q=%ea%b3%b5%ec%98%81%ec%a3%bc%ec%b0%a8%ec%9e%a5%20%eb%8b%a4%ec%9e%90%eb%85%80%20%ea%b0%90%eb%a9%b4%20%ec%b6%a9%eb%82%a8&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "- 경차·저공해차: 일반 50% 할인 (환승주차장 이용 시 최초 3시간 면제 후 80% 감면) - 다자녀(서울 다둥이행복카드 2자녀 이상)·임산부: 50% 할인 - 장애인·국가유공상이자: 80% 할인 - 주의: 12월... 더 편한 주차 팁 있으시면 댓글로 나눠 주세요! #보신각제야의종 #보신각주차 #종로공영주차장 #종묘공영주차장 #세종로공영주차장 #서울환",
-   "url": "https://cafe.naver.com/one1daymoney/10?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6Im9uZTFkYXltb25leSIsImFydGljbGVJZCI6MTAsImlzc3VlZEF0IjoxNzk4ODE5NDg2MDI1fQ.Sl6XslX30u1N1c-jlxkX_BnkiXYje60sWEmfLLeLfpk&q=%ea%b3%b5%ec%98%81%ec%a3%bc%ec%b0%a8%ec%9e%a5%20%eb%8b%a4%ec%9e%90%eb%85%80%20%ea%b0%90%eb%a9%b4%20%ec%b6%a9%eb%82%a8&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "이 글에서는 서울온 앱카드 신청 대상과 세대 조건, 신청 방식별 준비 서류, 공영주차장과 가맹점 할인을 이용할 때 확인할 사항을 정리합니다. 서울온 앱카드 신청 대상과 세대 조건 서울온 앱카드 신청... 서울온 다자녀 할인 주차장 차량 등록이 필요한 곳에서는 차량번호와 다자녀 자격을 미리 연계해 두어야 무인 정산기에서 감면을 받을 수 있습니다. 차량 연계가",
-   "url": "https://cafe.naver.com/ecoskt/1849?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImVjb3NrdCIsImFydGljbGVJZCI6MTg0OSwiaXNzdWVkQXQiOjE3OTg4MTk0ODYwMjV9.uNbEMx3c7N8fs5xo8UBu0PjrP3OPVHSpY_ZO6fmr0uo&q=%ea%b3%b5%ec%98%81%ec%a3%bc%ec%b0%a8%ec%9e%a5%20%eb%8b%a4%ec%9e%90%eb%85%80%20%ea%b0%90%eb%a9%b4%20%ec%b6%a9%eb%82%a8&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "전주 다자녀 가구라면 요금 감면과 다둥이카드부터 챙겨 보세요. 전주시청 누리집 내용을 정리해 봤어요. 도시가스 요금 감면은 주민등록표상 3자녀 이상 가구인 주거용 주택 세대주가 대상이에요.... 동물원과 경기전 무료입장, 체육시설과 공영주차장 50% 감면, 육아종합지원센터 연회비 면제에 민간 할인가게 혜택도 있어요. 신분증과 주민등록등본 들고 전북은행 지점",
-   "url": "https://cafe.naver.com/slayerz1004/31099?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNsYXllcnoxMDA0IiwiYXJ0aWNsZUlkIjozMTA5OSwiaXNzdWVkQXQiOjE3OTg4MTk0ODYwMjV9.DfrCCi8WulucUccYEYq8LIfCOR2e1bLrAW-bMUt6drw&q=%ea%b3%b5%ec%98%81%ec%a3%bc%ec%b0%a8%ec%9e%a5%20%eb%8b%a4%ec%9e%90%eb%85%80%20%ea%b0%90%eb%a9%b4%20%ec%b6%a9%eb%82%a8&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "특히 아이가 둘 이상 있으면 주차비 부담이 더 크게 느껴집니다. 다행히 성남시가 제공하는 요금 감면 제도가 있어 조금은 안심이 됩니다. 이번에 정리한 내용은 다자녀 가구, 저공해·경차, 경로우대, 장애인·임산부·국가유공자 등 다양한 대상에게 적용되는 감면 혜택과 월정기 계약 시 필요한 서류를 한눈에 볼 수 있게 정리한 것입니다. ■ 1. 주요 내용 핵심 요",
-   "url": "https://cafe.naver.com/seongnampeople/3951?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6InNlb25nbmFtcGVvcGxlIiwiYXJ0aWNsZUlkIjozOTUxLCJpc3N1ZWRBdCI6MTc5ODgxOTQ4NjAyNX0.tiM5qlMbxFqMTzCd-yZFgebkkx3c-4crOmalgPv9pEc&q=%ea%b3%b5%ec%98%81%ec%a3%bc%ec%b0%a8%ec%9e%a5%20%eb%8b%a4%ec%9e%90%eb%85%80%20%ea%b0%90%eb%a9%b4%20%ec%b6%a9%eb%82%a8&tc=naver_search",
-   "engine": "naver_cafe",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "부여군이 다자녀 가정의 경제적 부담을 줄이고 출산 친화적인 환경을 조성하기 위해 공영주차장 주차요금 감면 제도를 시행하고 있다.지난 8월 개정된 「부여군 주차장 조례」에 따라 다자녀 가정에 대한 주차요금 감면 조항이 신설되면서, 해당 가정은 공영주차장 이용 시 주차요금의 50%를 감면새 창 열림",
-   "url": "http://www.ccn365.co.kr/news/articleView.html?idxno=69052",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "전기·도시가스 다자녀 요금 감면은 카드 실적과 무관하게 매달 고정비를 줄여 주며, 해외여행 시 인천공항 주차장 50% 할인도... 충남 다자녀카드 발급·사용처·공영주차장 감면 핵심 요약 카드 C씨도 체크카드 발급과 함께 천안 공영주차장 사전등록을 마치며 매주 나가던 주차비를 줄였습니다. 농협 영업점에 들를 일이 있다면 등본 한 장 챙겨 연회비 없는... 새",
-   "url": "https://blog.naver.com/light_zoo/224518400342",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "충청남도 출산·양육 지원에 관한 조례에서는 충남에 거주하며 18세 미만 자녀를 두 명 이상 양육하는 가구를... 무료주차 2시간 초과 이후 주차요금 50% 감면 준비서류 신분증 가족관계증명서 등 다자녀 가정임을 확인할 수 있는 서류 공영주차장 이용 시 감면 대상임을 증명할 수 있는 서류를 준비해 두면 좋겠습니다. 민간 유료주차장까지 모두... 새 창 열림",
-   "url": "https://blog.naver.com/jsy861227/224521821356",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "충남 부여군(군수 이용우)이 다자녀 가정의 경제적 부담을 줄이고 출산 친화적인 환경을 조성하기 위해 공영...새 창 열림",
-   "url": "http://www.ezonenews.kr/news/articleView.html?idxno=97037",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "공영주차장에서 경차나 다자녀 가정은 요금을 깎아 준다는 건 알아도, 얼마나 깎아 주는지는 지역마다 달라요. 같은 장애인... 대구나 충남 아산의 무인 주차장은 정산기에서 관리실을 호출하거나 감면 요청을 누르고 증빙을 보여 주는 방식이에요. 미리 등록해야 하는 곳도 있어요. 서울 성동구는 다자녀 차량을 공단 홈페이지에 한 번 등록하면 그다음부터 자동으로...",
-   "url": "https://blog.naver.com/todayisgood728/224474779726",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "전국 공통 2자녀 다자녀 혜택 충남 외 다른 지역에 거주하는 가정도 조건을 충족하면 다음 혜택을 받을 수 있어요. 지원 제도 주요 혜택 자동차 취득세 2자녀 최대 70만 원 감면 KTX·SRT 2자녀 30%, 3자녀 이상 50% 할인 공항 주차장 주차요금 50... 시·군별 다자녀 혜택 확인 방법 충청남도 공통 혜택 외에도 거주 지역에 따라 추가 지원을 받",
-   "url": "https://blog.naver.com/hyo1244/224536765486",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "해당 공영주차장의 다자녀 감면을 확인해 보세요. ♥ 주요 조건 천안시에 주민등록을 둔 가정 두 자녀 이상 양육 막내... 2시간 주차요금 면제 2시간 초과분은 50% 감면 모든 민간·공공 주차장에 자동으로 적용되는 혜택은 아닙니다. 이용하려는... 시설의 감면 기준을 확인해보세요. ③ 충남 다자녀 행복키움카드 충남 다자녀 행복키움카드는 충청남도에 거주하는.",
-   "url": "https://blog.naver.com/with_songei/224438211750",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "부여군이 다자녀 가정의 경제적 부담을 줄이고 출산 친화적인 환경을 조성하기 위해 공영주차장 주차요금 감면 제도를 시행하고 있다.지난 8월 개정된 '부여군 주차장 조례'에 따라 다자녀 가정에 대한 주차요금 감면 조항이 신설되면서, 해당 가정은 공영주차장 이용 시 주차요금의 50%를 감면받을 수 있다.감면 대상은 19세 미만의...새 창 열림",
-   "url": "http://www.skypress.co.kr/news/articleView.html?idxno=175171",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "특히 충남에서는 시·군별로 공영주차장을 운영하는 경우가 많기 때문에 지역별 조례와 운영기준에 따라 다자녀 가정의 주차요금 감면 여부가 달라질 수 있습니다. 여기에서 가장 조심해야 하는 게 한 지역의 할인율을 충남 전체 혜택으로 생각하는 것이에요. 예를 들어 천안의 공영주차장 기준과 아산, 서산, 당진 등의 기준이 반드시 같다고 볼 수는 없습니다. 따라서 ①",
-   "url": "https://blog.naver.com/hello_twinkle4/224442260807",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "충남 부여군이 다자녀 가정의 공영주차장 이용요금을 50% 감면한다고 22일 밝혔다. 지난 8월 개정된 '부여군 주차장 조례'에 다자녀 가정 주차요금 감면 조항이 신설되면서 관련 제도가 시행됐다. 대상은 19세 미만 자녀 1명을 포함해 2명 이상의 자녀를 둔 가정이다. 올해 11월 기준 2008년 11월 이후 출생한... 새 창 열림",
-   "url": "https://www.bzeronews.com/news/articleView.html?idxno=827060",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "부여군이 다자녀 가정의 경제적 부담을 덜기 위해 공영주차장 주차요금 감면 제도를 도입했다.지난 8월 개정된 조례에 따라 19세 미만 자녀 2명 이상을 둔 가정은새 창 열림",
-   "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2425947",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "화성시(시장 정명근)는 관내 다자녀가정의 공영주차장 이용 편의성을 높이기 위해 ‘다자녀가정 공영주차장 주차요금 자동감면제’를 시행한다고 9일새 창 열림",
-   "url": "https://www.localtoday.co.kr/news/articleView.html?idxno=400655",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "부여군은 다자녀 가정의 주차비 부담을 줄이기 위해 공영주차장 주차요금 50% 감면 제도를 시행하고 있다.이번 조치는 지난 8월 개정된 부여군 주차장 조례에 따라새 창 열림",
-   "url": "https://www.naeponews.co.kr/news/articleView.html?idxno=77519",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "네이버뉴스새 창 열림",
-   "url": "https://n.news.naver.com/mnews/article/003/0014178619?sid=102",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "네이버뉴스새 창 열림",
-   "url": "https://n.news.naver.com/mnews/article/001/0015822049?sid=102",
-   "engine": "naver_all",
-   "query": "공영주차장 다자녀 감면 충남",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "(주말 가족) 종이의 마법정원(업사이클링 팝업북 만들기[별도예약X] <말을 거는 그림책> 정규 도슨트 프로그램이지은 작가의 목소리로 만나는 그림책 - 이지은 작가의 움직이는 환상의 섬새 창 열림",
-   "url": "https://picturebookgarden1937.chungbuk.go.kr/home/sub.php?menukey=3729",
-   "engine": "naver_web",
-   "query": "그림책정원1937 프로그램 예약",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "꽃이 쏙! 정원이 짠! ; 접수기간 : 2026.09.08 10:00 ~ 2026.12.16 16:00, 운영기간 : 2026.10.04 ~ 2026.12.20, 대 상 : 가족, 장 소 : 그림책정원 3층 메이커스페이스, 참 가 비 : 무료, 선정방법 : 선착순 모집, 모집인원 : 회차당 20명, 문 의 처 : 043-299-9363새 창 열림",
-   "url": "https://picturebookgarden1937.chungbuk.go.kr/home/sub.php?menukey=3729&mod=view&no=61",
-   "engine": "naver_web",
-   "query": "그림책정원1937 프로그램 예약",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "작품을 더 깊이 이해하는 도슨트 프로그램 청주 그림책정원 1937에서는 이수지 작가 전시와 연계한 도슨트 프로그램도 운영하고 있어요. 전시를 관람하다 보면 작품을 보면서도 어떤... <도슨트 프로그램 안내> - 운영 기간: 2026년 8월 4일~11월 8일 - 장소: 2층 로비 - 참여 대상: 전 연령 - 참여 인원: 회차당 최대 25명 - 참가비: 무료 ",
-   "url": "https://blog.naver.com/sk00319/224455949437",
-   "engine": "naver_web",
-   "query": "그림책정원1937 프로그램 예약",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "전시해설 프로그램도 이용해 보세요. 구분 세부 내용 운영기간 2026.12.1.~2027.2.21. 운영횟수 하루 4회 (휴관일 제외) 참여인원 회차당 20명 집결장소 2층 중앙홀 참가비 무료 참여방법 별도 예약 없이 현장 참여 전시해설 운영시간 회차 시작... 별도의 사전 예약이 필요 없으니 전시해설 시간에 맞춰 방문해 보세요. 「주차 정보 및 관람 유의",
-   "url": "https://blog.naver.com/alfk-0223/224530999105",
-   "engine": "naver_web",
-   "query": "그림책정원1937 프로그램 예약",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "일정이 바뀌면 미리 취소하거나 담당자에게 문의해 주세요. 청주에서 초등 저학년 아이와 함께할 크리스마스 무료 체험을 찾고 계셨다면, 책 읽기와 만들기를 함께 경험할 수 있는 이번 프로그램을 확인해 보세요. 그림책정원1937 공식 안내·예약 확인하기 #청주크리스마스체험 #그림책정원1937 #청주아이와가볼만한곳 #청주무료체험 #청주초등학생체험새 창 열림",
-   "url": "https://blog.naver.com/destiny1223/224509452331",
-   "engine": "naver_web",
-   "query": "그림책정원1937 프로그램 예약",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "그림책정원1937이에요. 지금 이곳에서는 특별전 ‘말을 거는 그림책’이 무료로 열리고 있고, 1월 2일과 3일에는 예약... 아이가 어리다면 해설을 끝까지 듣기보다 첫 전시실만 함께 듣고 나머지는 아이 속도에 맞춰 보는 것도 방법입니다.... 마법정원 활동가가 들려주는 팝업북 이야기를 듣고, 버려지는 헌책으로 나만의 팝업북을 만드는 가족 프로그램입니다...",
-   "url": "https://blog.naver.com/ai_artist/224536070908",
-   "engine": "naver_web",
-   "query": "그림책정원1937 프로그램 예약",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "무료 전시와 도슨트 참여를 구분해요 전시는 2026년 11월 24일부터 2027년 2월 21일까지 그림책정원1937 2층 전시실 전관에서 열리며 관람료는 무료예요. 시설은 오전 10시부터 오후 6시까지... 정규 도슨트는 2026년 12월 1일부터 전시 종료일까지 정해진 시간에 2층 중앙홀에서 별도 예약 없이 무료로 참여할 수 있어요. 회차당 안내 인원은 ",
-   "url": "https://blog.naver.com/sweetbrie/224515384609",
-   "engine": "naver_web",
-   "query": "그림책정원1937 프로그램 예약",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "\"북콘서트 프로그램 안내\" 무료 예약 방법과 충북도청 주차 청주 그림책정원1937 홈페이지에서 교육·체험 → 교육·체험 예약 → 〈시, 그림을 만나다〉 북콘서트로 들어가면 돼요. 신청 마감은 11월 27일 금요일 오후 3시예요. 승인 방식으로 안내돼 있으니 신청 후에는 승인 여부까지 확인해 주세요. 차로 가신다면 도청 의회청사 주차장을 이용하면 돼요....",
-   "url": "https://blog.naver.com/destiny1223/224471249023",
-   "engine": "naver_web",
-   "query": "그림책정원1937 프로그램 예약",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "그림책을 함께 읽고 이야기를 나누며, 만들기와 놀이까지 즐기는 가족 프로그램이에요. 언제 어디서 열릴까요? • 날짜: 2026년 11월 21일(토) • 시간: 14:00~15:30, 총 90분... 예약은 어떻게 하나요? 그림책정원1937 홈페이지에서 사전예약해야 합니다. • 신청 시작: 11월 17일(화) 18:30 • 신청 마감: 11월 20일(금) 1",
-   "url": "https://blog.naver.com/alj6089/224481555696",
-   "engine": "naver_web",
-   "query": "그림책정원1937 프로그램 예약",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "교육·체험 프로그램은 전시 관람과 별도로 신청 여부를 확인하셔야 합니다. • 전시 문의: 043-299-9364 • 대표번호: 043... 수령 방법을 직원에게 확인해주세요. 주차증 적용 시간을 넘기는 경우의 요금도 출차 전에 확인하시면 좋겠습니다. 대중교통은 지도 앱에서 ‘그림책정원1937’을 검색해 출발지별 버스와 도보 경로를 확인해주세요. 삑삑이의 방",
-   "url": "https://blog.naver.com/alj6089/224481525337",
-   "engine": "naver_web",
-   "query": "그림책정원1937 프로그램 예약",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "정식 이름은 그림책정원 1937이에요. 청주시 상당구 상당로 82, 1937년에 지은 옛 충북도청 본관을 고쳐 올해 3월 31일에 문을 열었어요. 화요일부터 일요일까지 오전 10시에 열고 오후... 보고 한 시간 안쪽으로 다녀오는 게 무난해요. 네 살이 넘고 만들기를 좋아하는 아이라면 3층을 둘러보고 2층 전시도 관람해 보세요. 주말 가족 프로그램까지 예약",
-   "url": "https://blog.naver.com/asabeta88/224495949723",
-   "engine": "naver_web",
-   "query": "그림책정원1937 프로그램 예약",
-   "first_seen": "2027-01-02T00:56:12+09:00"
-  },
-  {
-   "title": "※ 사인은 그림책에 한하여 가능하며, 그 외 물품에는 사인을 받으실 수 없습니다. 예약방법 그림책정원1937 홈페이지를 통한 사전 예약 그림책정원1937홈페이지 https://picturebookgarden1937.chungbuk.go.kr/home/main.php ※ 프로그램별 예약은 순차적으로 진행되며, 회차별 신청 일정은 그림책정원1937 홈페이지 및",
-   "url": "http://www.picturebook-museum.com/article/RECRUIT/detail/3253",
-   "engine": "naver_web",
-   "query": "그림책정원1937 프로그램 예약",
-   "first_seen": "2027-01-02T00:07:51+09:00"
   }
  ],
  "errors": [
-  "gnews '스포츠가치센터 가족캠프 모집': HTTP Error 503: Service Unavailable",
-  "gnews '겨울방학 가족캠프 숙박형 모집': HTTP Error 503: Service Unavailable",
-  "gnews '공무원 가족 캠프 모집': HTTP Error 429: Too Many Requests",
-  "gnews '대전 가족 프로그램 모집': HTTP Error 503: Service Unavailable",
-  "gnews '충남 가족 체험 사전신청 무료': HTTP Error 503: Service Unavailable",
-  "gnews '숙박세일페스타 특별재난지역 할인권': HTTP Error 503: Service Unavailable",
-  "gnews '숲체원 가족 캠프': HTTP Error 503: Service Unavailable",
-  "gnews '상생소비복권 디지털온누리 응모': HTTP Error 503: Service Unavailable",
-  "gnews '여행가는 가을 지역 혜택': HTTP Error 503: Service Unavailable",
-  "gnews '전북 놀GO 선물 받GO': HTTP Error 503: Service Unavailable",
-  "gnews '대전 아빠 자녀 체험': HTTP Error 503: Service Unavailable",
-  "gnews '숲나들e 휴양림 힐링여행 신청': HTTP Error 503: Service Unavailable",
-  "gnews '가족 여행비 지원 모집': HTTP Error 503: Service Unavailable",
+  "gnews '초록여행 휴양림 힐링 여행 모집': HTTP Error 503: Service Unavailable",
+  "gnews '다자녀 가족 무료 체험': HTTP Error 503: Service Unavailable",
+  "gnews '지역사랑 휴가지원 차수 접수 시작': HTTP Error 503: Service Unavailable",
+  "gnews '한밭수목원 체험 신청': HTTP Error 503: Service Unavailable",
   "gnews '전북 가족 역사문화 투어 무료 참가자 모집': HTTP Error 503: Service Unavailable",
-  "gnews '청주 가족 체험 모집': HTTP Error 503: Service Unavailable",
-  "gnews '고궁 무료관람 기간': HTTP Error 503: Service Unavailable",
-  "gnews '반값여행 차수 11월 신청': HTTP Error 503: Service Unavailable",
-  "gnews '부산형 워케이션 숙박비 지원 신청': HTTP Error 503: Service Unavailable",
-  "gnews '다키움': HTTP Error 503: Service Unavailable",
-  "gnews '고향사랑기부 네이버페이 이벤트': HTTP Error 503: Service Unavailable",
-  "gnews '지역화폐 할인 캐시백 환급 대전 세종 충남 충북 전북': HTTP Error 503: Service Unavailable",
-  "gnews '여행가는 달 혜택': HTTP Error 503: Service Unavailable",
+  "gnews '테마파크 체험 페이백 이벤트 관광객': HTTP Error 503: Service Unavailable",
+  "gnews '어린이 가족 피크닉 신청': HTTP Error 503: Service Unavailable",
+  "gnews '전주 가족 참여형 역사 체험 무료 모집': HTTP Error 503: Service Unavailable",
+  "gnews '그림책정원1937 프로그램 예약': HTTP Error 503: Service Unavailable",
   "gnews '숙박 할인권 발급 시작 선착순': HTTP Error 503: Service Unavailable",
-  "gnews '대전 결혼장려금 2027 변경': HTTP Error 503: Service Unavailable",
-  "gnews '공공기관 과학 가족캠프 무료 모집 접수': HTTP Error 503: Service Unavailable",
-  "gnews '대전 중구 가족 체험': HTTP Error 503: Service Unavailable",
-  "gnews '세종 가족 체험 모집': HTTP Error 503: Service Unavailable",
-  "gnews '대전 세종 충남 가족 숙박 체험 지원 모집': HTTP Error 503: Service Unavailable",
-  "gnews '여행지원금 방문객 거주지 제한': HTTP Error 503: Service Unavailable",
-  "gnews '초등학생 경제금융캠프 참가자 모집': HTTP Error 503: Service Unavailable"
+  "gnews '숙박세일페스타': HTTP Error 503: Service Unavailable",
+  "gnews '공무원연금공단 가족캠프 무료': HTTP Error 503: Service Unavailable",
+  "gnews '세종 가족 오리엔티어링': HTTP Error 503: Service Unavailable",
+  "gnews '대전 빵지순례 겨울 관광 프로모션 쿠폰': HTTP Error 503: Service Unavailable",
+  "gnews '대전 초등 자녀 가족 체험': HTTP Error 503: Service Unavailable",
+  "gnews '공무원 가족 캠프 모집': HTTP Error 503: Service Unavailable",
+  "gnews '가족캠프 무료 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 가족 프로그램 모집': HTTP Error 429: Too Many Requests",
+  "gnews '천문대 가족캠프 1박2일 모집': HTTP Error 503: Service Unavailable",
+  "gnews '가족 윈터캠프 숙박 할인 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 돌봄 페스티벌': HTTP Error 503: Service Unavailable",
+  "gnews '초록여행 휴양림 힐링여행 모집': HTTP Error 503: Service Unavailable",
+  "gnews '겨울방학 가족캠프 숙박형 모집': HTTP Error 503: Service Unavailable",
+  "gnews '대전 과학 체험 가족 신청': HTTP Error 503: Service Unavailable",
+  "gnews '모두의 나눔 프로젝트 자연휴양림 할인': HTTP Error 503: Service Unavailable",
+  "gnews '고궁 무료관람 기간': HTTP Error 503: Service Unavailable",
+  "gnews '1박2일 가족 무료 프로그램': HTTP Error 503: Service Unavailable",
+  "gnews '다함께돌봄센터 방학 일반아동 신청': HTTP Error 503: Service Unavailable",
+  "gnews '방학 돌봄 공백 초등 지원 신청 2027': HTTP Error 503: Service Unavailable",
+  "gnews '철도 할인 가족': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 101
+ "skipped_for_time": 0
 }
