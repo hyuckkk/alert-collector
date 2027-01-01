@@ -1,50 +1,61 @@
-[blog-cnos-224498272322] rendered 1301 chars CHANGED
-[sejong-council-mnts-6947] RENDER ERROR rendered but too little text (60 chars)
-[sejong-council-mnts-6948] rendered 2120 chars CHANGED
-[wegive-event-list-local] rendered 2357 chars CHANGED
-[djto-notice] rendered 1959 chars CHANGED
-[dosol-youth-program] rendered 1785 chars CHANGED
-[galma-youth-program] RENDER ERROR rendered but too little text (76 chars)
-[sje-edu-culture-programs] rendered 5148 chars CHANGED
-[blog-makerjeong-224531642362] rendered 13131 chars CHANGED
-[blog-eommassi-224532087021] rendered 13712 chars CHANGED
-[blog-mysticbp-224530279847] rendered 7790 chars CHANGED
-[blog-yeennews-224533556873] rendered 11428 chars CHANGED
-[komsco-museum-main] rendered 2332 chars same
-[mnd-main] rendered 16347 chars CHANGED
-[pyoungsong-performance] rendered 856 chars same
-[kopis-time-beyond-daejeon] rendered 8087 chars same
-[dsecc-programs] rendered 1981 chars CHANGED
-[seogu-exprn-list] rendered 799 chars CHANGED
-[zeropay-events] rendered 586 chars CHANGED
-[chuncheon-festival-news] rendered 7634 chars CHANGED
-[chuncheon-festival-news-459539] rendered 7562 chars CHANGED
-[galleria-timeworld-culture] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+[sejong-math-list] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://dept.galleria.co.kr/g-culture/culture-center/branch/timeworld/open-lecture", waiting until "domcontentloaded"
+  - navigating to "https://edu.sje.go.kr/math/home/experienceList.do?menu_cd=000018", waiting until "domcontentloaded"
 
-[chuncheon-festival-news-464131] RENDER ERROR Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view
+[leis-spectator-rowing-schedule] rendered 1734 chars CHANGED
+[leis-spectator-wrestling-schedule] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
-  - navigating to "https://www.chuncheon.go.kr/happiness/festival-news/?bbsId=BBSMSTR_000000000295&nttId=464131&flag=view", waiting until "
-[pyeongtaek-news-board] rendered 3026 chars CHANGED
-[oworld-notice-list] rendered 1009 chars CHANGED
-[donggu-yeyak-exprn-list] rendered 1342 chars CHANGED
-[djac-perf-5603] rendered 3222 chars CHANGED
-[djac-perf-5606] rendered 3441 chars CHANGED
-[djac-perf-5441] rendered 3410 chars CHANGED
-[nol-product-ghibli-love-daejeon-2027] rendered 3248 chars CHANGED
-[nol-product-your-name-film-concert-daejeon-2027] rendered 3279 chars CHANGED
-[nol-product-mianhae-appa-daejeon-2027] rendered 2298 chars CHANGED
-[hwaseong-hac-main] rendered 1341 chars CHANGED
-[nol-product-ghibli-disney-daejeon-2027] rendered 3538 chars CHANGED
-[nol-product-dorothy-oz-sejong] rendered 2297 chars CHANGED
-[miraeasset-kids-economic-class] rendered 102 chars same
-[aircanada-kr-flights-from-korea] rendered 24806 chars CHANGED
-[sslib-sanseong-lecture] rendered 1990 chars CHANGED
-[daejeoni-parent-edu-list] rendered 3198 chars CHANGED
-[ktostay-special-disaster-stay] rendered 212 chars CHANGED
-[kspo-svoucher-notice] rendered 1888 chars CHANGED
-[oasis-fsale-coupon] rendered 6194 chars CHANGED
-[nol-product-christmas-film-carol-festa-daejeon] rendered 5585 chars CHANGED
-[nol-product-stagem-christmas-carol-daejeon] rendered 1857 chars CHANGED
-[nol-product-lab-concert-daejeon] rendered 5273 chars CHANGED
+  - navigating to "https://result.sports.or.kr/WR/INF001.do", waiting until "domcontentloaded"
+
+[leis-spectator-jujitsu-domestic] rendered 1527 chars CHANGED
+[mintarchive-komsco-shop-renewal-1214] rendered 2771 chars CHANGED
+[wegive-event-775-goesan] rendered 5312 chars CHANGED
+[leis-run-seocheon-2027] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://scrun.co.kr/", waiting until "domcontentloaded"
+
+[nol-product-26018033] rendered 2212 chars CHANGED
+[sje-life-program-list] rendered 9038 chars CHANGED
+[blog-happy-yc-224528363395] rendered 10927 chars CHANGED
+[interpark-goods-26018033] rendered 2212 chars CHANGED
+[pyeongtaek-festival-alrimi] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.pyeongtaek.go.kr/alrimi/festival/list.do?mid=0101000000", waiting until "domcontentloaded"
+
+[pyeongtaek-gosi] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.pyeongtaek.go.kr/pyeongtaek/saeol/gosi/list.do?mid=0401020100", waiting until "domcontentloaded"
+
+[pyoungsong-event-nunkkot] rendered 454 chars same
+[pyoungsong-event-sandmagic] rendered 498 chars same
+[pyoungsong-event-stonesoup] rendered 335 chars same
+[donghae-dhdmo-program] rendered 275 chars same
+[daejeon-okr-edu] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/okr2019/OkrExpList.do?menuSeq=8201", waiting until "domcontentloaded"
+
+[daejeon-okr-hanbatlib] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/okr2019/OkrEduList.do?menuSeq=8101", waiting until "domcontentloaded"
+
+[djac-performance-2026-12-p2] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/djac/performanceList.do?listCondition=&menuSeq=6709&pageIndex=2&type=image&yyyymm=202612", waiting until "domcontentloaded"
+
+[nol-product-melon-disney-ghibli-christmas-daejeon] rendered 4319 chars CHANGED
+[usmint-product-schedule-2026] rendered 160 chars CHANGED
+[djbea-biz-pbnc] rendered 2139 chars CHANGED
+[chungbuk-picturebookgarden-programs] rendered 1277 chars CHANGED
+[koreanair-promo-2610prg] rendered 50566 chars CHANGED
+[koreanair-promo-list] rendered 55477 chars CHANGED
+[djac-perf-5487] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.daejeon.go.kr/djac/performanceView.do?menuSeq=6709&code=5487&yyyymm=202612&type=image&listCondition=&pageIndex=1", waiting until "domcontentloaded"
+
+[nol-product-26015783] rendered 3058 chars CHANGED
+[nol-product-26016080] rendered 2945 chars CHANGED
+[leis-cycling-cbsports-list] rendered 1013 chars CHANGED
+[epost-fsale-coupon] RENDER ERROR TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://mall.epost.go.kr/fo/display/plnbefDspyNewView.do?plnbefId=10027894", waiting until "domcontentloaded"
+
