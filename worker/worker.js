@@ -972,6 +972,10 @@ export function cardPerfOne(text, cat) {
   if (!m || (!m[2] && cat !== "sale")) return null;
   return { "신한": "sh", "현대": "hd" }[m[1]] || "kb";
 }
+// (2027-01-01 사용자 "이번 달 금액이 눈에 안 띄어") 맥북이 굵은 글씨판(html)을 올렸으면 그것으로 답한다. 없으면 예전처럼 보통 글.
+export function cardPerfView(data) {
+  return data && data.html && data.html.text ? { data: { ...data, ...data.html }, opt: { parse_mode: "HTML" } } : { data, opt: {} };
+}
 export function cardPerfReply(data, from, now = Date.now(), owner = "", one = null) {
   if (!data || ![...(data.allow || []), owner].filter(Boolean).map(String).includes(String(from))) return null;
   const at = Date.parse(data.at || ""); const hrs = isFinite(at) ? (now - at) / 3600000 : 999;
@@ -990,9 +994,10 @@ async function cardPerfCommand(env, tok, cat, chat, from, text) {
       headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github.raw+json", "user-agent": "telegram-relay-worker" } });
     if (r.ok) data = await r.json();
   } catch {}
-  const reply = cardPerfReply(data, from, Date.now(), env.CHAT_ID, one);
+  const view = cardPerfView(data);
+  const reply = cardPerfReply(view.data, from, Date.now(), env.CHAT_ID, one);
   if (reply === null) return false;
-  await tg(tok, "sendMessage", { chat_id: chat, text: reply });
+  await tg(tok, "sendMessage", { chat_id: chat, text: reply, ...view.opt });
   return true;
 }
 

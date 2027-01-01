@@ -21,4 +21,9 @@ const dc = { ...d, cards: { hd: "현대만" } };
 if (W.cardPerfReply(dc, 111, now, "", "hd") !== "현대만") fail("그 카드만");
 if (W.cardPerfReply(d, 111, now, "", "hd") !== "KB 카드 실적") fail("카드별 글이 없으면 전체");
 if (W.cardPerfReply(dc, 222, now, "", "hd") !== null) fail("다른 사람은 null(카드 이름)");
+// 2027-01-01 굵은 글씨판
+const dh = { ...dc, html: { text: "<b>전체</b>", cards: { hd: "<b>현대</b>" } } }, vh = W.cardPerfView(dh);
+if (vh.opt.parse_mode !== "HTML" || W.cardPerfReply(vh.data, 111, now) !== "<b>전체</b>" || W.cardPerfReply(vh.data, 111, now, "", "hd") !== "<b>현대</b>") fail("굵은 글씨판");
+if (W.cardPerfReply(vh.data, 222, now) !== null) fail("굵은 글씨판도 다른 사람은 null");
+if (W.cardPerfView(d).opt.parse_mode || W.cardPerfView(d).data !== d || W.cardPerfView(null).data !== null) fail("html 없으면 보통 글");
 console.log("card ok");
