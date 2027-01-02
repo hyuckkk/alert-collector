@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T21:49:44+09:00",
+ "updated": "2027-01-02T22:40:43+09:00",
  "note": "hits = 최근 7일 검색 결과(first_seen 내림차순). 각 JOB은 first_seen이 자기 직전 실행(state/runs/<job>.json의 last_run) 이후인 것만 판정한다. 이 파일은 수정하지 않는다.",
- "new_this_run": 2,
+ "new_this_run": 0,
  "hits": [
   {
    "title": "그리고 새해 첫날 LA에 강력한 겨울 폭풍이 덮쳐 홍수가 났다. 2027년 시작하자마자 큰 사건이 계속 터진다. 이제... CNN 댐 월류: 파코이마 댐과 투헝가 저수지에서 2004~05년 이후 처음으로 물이 넘쳤는데, 계획된 방류예요. foxla... 시·카운티 재난 문자와 배수로·저지대 통제 정보를 수시로 확인해야 합니다. 한 줄 정리 요약: ① 중동은",
@@ -1766,8 +1766,8 @@
  ],
  "errors": [
   "gnews 'site:geumriver.go.kr 대청댐 방류 승인': HTTP Error 503: Service Unavailable",
-  "gnews '대청댐 여수로 방류 예정 변경 취소': HTTP Error 503: Service Unavailable",
+  "gnews 'site:kwater.or.kr 대청댐 수문 개방': HTTP Error 429: Too Many Requests",
   "gnews '대청댐 방류': HTTP Error 503: Service Unavailable"
  ],
- "skipped_for_time": 9
+ "skipped_for_time": 2
 }
